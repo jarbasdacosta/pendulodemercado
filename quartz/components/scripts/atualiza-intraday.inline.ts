@@ -1,4 +1,5 @@
 import { getFullSlug } from "../../util/path"
+import { decidirPagina } from "./intraday-decisao"
 
 // v1 (25/11/2026): recarrega a pagina do intraday QUANDO HA publicacao nova.
 //
@@ -44,28 +45,16 @@ document.addEventListener("nav", () => {
   const caixa = document.querySelector("[data-atualiza-intraday]") as HTMLElement | null
   if (!caixa) return
 
-  const slug = String(getFullSlug(window))
-  if (!slug.startsWith("intraday/")) return
-  // MARCA_INDICE_V2 (26/11/2026) — duas familias de pagina caem aqui:
-  //
-  //   intraday/index              o espelho do pregao CORRENTE, reescrito a
-  //                               cada 15 min. E a pagina do menu e a que
-  //                               fica aberta durante o pregao.
-  //   intraday/2026-11-26         o arquivo daquele dia; os slugs antigos
-  //   intraday/2026-04-20-1351    trazem a hora junto, entao o dia sao os dez
-  //                               primeiros caracteres.
-  //
-  // A v1 exigia AAAA-MM-DD na cauda do slug e tratava o resto como "nao e
-  // pagina de pregao" — ou seja, desligava o componente exatamente no indice,
-  // o unico caso que importa com o mercado aberto. Medido em 26/11/2026 com a
-  // aba parada em 13:30 enquanto o site publicava 14:30.
-  const cauda = slug.slice("intraday/".length)
-  const ehIndice = cauda === "index" || cauda === ""
-  const diaDaPagina = cauda.slice(0, 10)
-  if (!ehIndice && !/^\d{4}-\d{2}-\d{2}$/.test(diaDaPagina)) {
-    caixa.textContent = "atualização automática só vale na página do pregão do dia"
+  // A decisao mora no intraday-decisao.ts, com as provas ao lado: ela e funcao
+  // pura e por isso pode ser provada fora do navegador, que e o que faltava
+  // quando ela desligou o indice por um pregao inteiro (ARMADILHAS, Parte 32).
+  const decisao = decidirPagina(String(getFullSlug(window)))
+  if (!decisao.liga) {
+    if (decisao.motivo) caixa.textContent = decisao.motivo
     return
   }
+  const ehIndice = decisao.ehIndice
+  const diaDaPagina = decisao.dia
 
   // MARCA_CARIMBO_ATTR_TS_V1 — o carimbo tem elemento proprio desde 26/11/2026.
   // Ler o primeiro carimbo do corpo inteiro era sorte: bastava um bloco
