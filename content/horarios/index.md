@@ -2,7 +2,7 @@
 title: "🕐 Quando este site atualiza"
 ---
 
-*Lido do agendamento do próprio servidor em 29/11/2026 08:59.*
+*Lido do agendamento do próprio servidor em 29/11/2026 18:50.*
 
 
 Esta página não é escrita à mão. Ela é **lida do agendamento do servidor** toda vez que o
@@ -35,7 +35,6 @@ O que acontece em todo dia útil, sempre no mesmo horário. É daqui que vem o n
 | dias úteis, 19h00 | **Rodada diária** — Refaz todas as páginas do dia e dispara o aviso diário. Roda às 19h, antes de a B3 publicar o boletim — por isso existe o vigia abaixo. |
 | dias úteis, 19h30 | **Resumo do dia** — Fecha o resumo e envia. |
 | dias úteis, 19h40 | **Varredura de omissões** — Compara o que cada rodada escreveu com o que ela sempre escreve, e avisa quando alguma coisa deixa de sair sem dar erro. |
-| dias úteis, 19h45 | **Publicação do Pêndulo** — Envia ao GitHub as páginas que a rodada das 19h gerou. Tem horário próprio desde 25/11/2026: antes ela saía no fim da rodada dos setups, e o site do Pêndulo esperava meia hora sem precisar. |
 | dias úteis, 19h50 | **Série do Ibovespa** — Estende a série diária do Ibovespa com o pregão que acabou de fechar, vindo da corretora. É a série que os estudos leem. Confere antes se as duas fontes ainda batem e não grava nada se divergirem: série contaminada não se percebe, série atrasada sim. |
 | dias úteis, 20h15 | **Setups** — Testa e republica as páginas dos setups. |
 | dias úteis, 21h15 | **Velas de uma hora** — Monta as velas de uma hora a partir das de um minuto que a corretora entrega. A conferência ignora a última vela, que é parcial por construção — era isso que fazia esta rotina parecer parada. |
@@ -75,6 +74,7 @@ Vigilância e documentação. Não dependem de haver pregão.
 |---|---|
 | todo dia, a cada 20 min, das 06h00 às 21h40 | **Vigia da publicação** — O site é construído e publicado em dois passos, e o segundo falha de vez em quando do lado do GitHub. Sem isto, o site seguiria mostrando o conteúdo do dia anterior sem avisar ninguém. |
 | todo dia, 18h50 | **Documentação do sistema** — Refaz esta página e os dois inventários (scripts e dados) a partir do próprio servidor. Documentação lida do sistema não envelhece; lista digitada à mão envelhece na primeira mudança. |
+| todo dia, 19h45 | **Publicação do Pêndulo** — Envia ao GitHub as páginas que a rodada das 19h gerou. Tem horário próprio desde 25/11/2026: antes ela saía no fim da rodada dos setups, e o site do Pêndulo esperava meia hora sem precisar. |
 | todo dia, 20h40 | **Inventário dos dados** — Confere as séries do acervo — preços, boletins da B3, fluxo — e avisa quando alguma para de atualizar. O atraso é medido em pregões, então feriado não conta como falha. |
 
 
@@ -91,6 +91,7 @@ Cálculos que se movem devagar: refazer todo dia mostraria a mesma figura. Três
 | domingos, 07h13 | **Séries longas ajustadas** — Reconstrói o ajuste por proventos da série histórica da B3, na ordem obrigatória dos seis passos — trocar a ordem faz os ajustes contarem duas vezes. |
 | sábados, 07h15 | **Ofertas na CVM** — Atualiza a página de ofertas públicas com os registros da CVM e publica só quando algo mudou. |
 | sábados, 08h00 | **Setups** — Testa e republica as páginas dos setups. |
+| fins de semana, 09h00 | **Publicação do Pêndulo** — Envia ao GitHub as páginas que a rodada das 19h gerou. Tem horário próprio desde 25/11/2026: antes ela saía no fim da rodada dos setups, e o site do Pêndulo esperava meia hora sem precisar. |
 | sextas, 21h10 | **Espectro wavelet** — Recalcula a decomposição em frequências dos últimos 504 pregões e refaz a página do espectro. Roda na sexta à noite, bem depois do fechamento, para a figura estar pronta antes do fim de semana. Só uma vez por semana porque as frequências do mercado se movem devagar: refazer isso todo dia mostraria a mesma figura. |
 
 
