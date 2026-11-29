@@ -58,24 +58,58 @@ const menuCelular = Component.Explorer({
   folderClickBehavior: "link",
   useSavedState: true,
   sortFn: (a, b) => {
-    const ordem = ["por-onde-comecar", "avisos", "diario", "intraday", "amplitude", "larry-williams",
-                   "tecnico", "calendario", "mercados", "juros", "inflacao-e-cambio", "operacoes",
-                   "sinais-topo-fundo", "estrangeiros",
-                   "adr", "ofertas", "posicionamento", "agro", "linha-do-tempo", "historico",
-                   "historico-anterior", "metodologia", "integridade", "horarios", "ranking", "tendencia", "entradas",
-                   "ultimas-operacoes", "historico-por-ano", "todos-os-sinais", "tutorial",
-                   "crise", "sinais", "regras-de-operacao", "o-que-nao-passou",
-                   "avanco-declinio", "aluguel", "derivativos"]
+    const ordem = [
+      "por-onde-comecar",
+      "avisos",
+      "diario",
+      "intraday",
+      "amplitude",
+      "larry-williams",
+      "tecnico",
+      "calendario",
+      "mercados",
+      "juros",
+      "inflacao-e-cambio",
+      "operacoes",
+      "sinais-topo-fundo",
+      "estrangeiros",
+      "adr",
+      "ofertas",
+      "posicionamento",
+      "agro",
+      "linha-do-tempo",
+      "historico",
+      "historico-anterior",
+      "metodologia",
+      "integridade",
+      "horarios",
+      "ranking",
+      "tendencia",
+      "entradas",
+      "ultimas-operacoes",
+      "historico-por-ano",
+      "todos-os-sinais",
+      "tutorial",
+      "crise",
+      "sinais",
+      "regras-de-operacao",
+      "o-que-nao-passou",
+      "avanco-declinio",
+      "aluguel",
+      "derivativos",
+    ]
     const ia = ordem.indexOf(a.slugSegment)
     const ib = ordem.indexOf(b.slugSegment)
     if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
     if (a.isFolder && b.isFolder)
       return a.displayName.localeCompare(b.displayName, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     if (!a.isFolder && !b.isFolder)
       return b.slugSegment.localeCompare(a.slugSegment, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     return a.isFolder ? -1 : 1
   },
@@ -85,26 +119,52 @@ const grupos = [
   grupo(
     "1 · Onde está o mercado",
     (node) => {
-      const dentro = ["por-onde-comecar", "avisos", "diario", "intraday", "amplitude",
-                      "larry-williams", "tecnico", "calendario", "mercados", "juros",
-                      "inflacao-e-cambio", "espectro", "lppl"]
+      const dentro = [
+        "por-onde-comecar",
+        "avisos",
+        "diario",
+        "intraday",
+        "amplitude",
+        "larry-williams",
+        "tecnico",
+        "calendario",
+        "mercados",
+        "juros",
+        "inflacao-e-cambio",
+        "espectro",
+        "lppl",
+      ]
       const s = node.slug ?? ""
       return dentro.some((d) => s === d || s.startsWith(d + "/"))
     },
     (a, b) => {
-      const ordem = ["por-onde-comecar", "avisos", "diario", "intraday", "amplitude",
-                     "larry-williams", "tecnico", "calendario", "mercados", "juros",
-                     "inflacao-e-cambio", "espectro", "avanco-declinio"]
+      const ordem = [
+        "por-onde-comecar",
+        "avisos",
+        "diario",
+        "intraday",
+        "amplitude",
+        "larry-williams",
+        "tecnico",
+        "calendario",
+        "mercados",
+        "juros",
+        "inflacao-e-cambio",
+        "espectro",
+        "avanco-declinio",
+      ]
       const ia = ordem.indexOf(a.slugSegment)
       const ib = ordem.indexOf(b.slugSegment)
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       if (a.isFolder && b.isFolder)
         return a.displayName.localeCompare(b.displayName, undefined, {
-          numeric: true, sensitivity: "base",
+          numeric: true,
+          sensitivity: "base",
         })
       if (!a.isFolder && !b.isFolder)
         return b.slugSegment.localeCompare(a.slugSegment, undefined, {
-          numeric: true, sensitivity: "base",
+          numeric: true,
+          sensitivity: "base",
         })
       return a.isFolder ? -1 : 1
     },
@@ -118,13 +178,20 @@ const grupos = [
       return dentro.some((d) => s === d || s.startsWith(d + "/"))
     },
     (a, b) => {
-      const ordem = ["operacoes", "ranking", "tendencia", "entradas", "ultimas-operacoes",
-                     "historico-por-ano"]
+      const ordem = [
+        "operacoes",
+        "ranking",
+        "tendencia",
+        "entradas",
+        "ultimas-operacoes",
+        "historico-por-ano",
+      ]
       const ia = ordem.indexOf(a.slugSegment)
       const ib = ordem.indexOf(b.slugSegment)
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       return a.displayName.localeCompare(b.displayName, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     },
   ),
@@ -142,7 +209,8 @@ const grupos = [
       const ib = ordem.indexOf(b.slugSegment)
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       return a.displayName.localeCompare(b.displayName, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     },
   ),
@@ -160,7 +228,8 @@ const grupos = [
       const ib = ordem.indexOf(b.slugSegment)
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       return a.displayName.localeCompare(b.displayName, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     },
   ),
@@ -178,7 +247,8 @@ const grupos = [
       const ib = ordem.indexOf(b.slugSegment)
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       return a.displayName.localeCompare(b.displayName, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     },
   ),
@@ -196,7 +266,8 @@ const grupos = [
       const ib = ordem.indexOf(b.slugSegment)
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       return a.displayName.localeCompare(b.displayName, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     },
   ),
@@ -217,11 +288,13 @@ const grupos = [
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       if (a.isFolder && b.isFolder)
         return a.displayName.localeCompare(b.displayName, undefined, {
-          numeric: true, sensitivity: "base",
+          numeric: true,
+          sensitivity: "base",
         })
       if (!a.isFolder && !b.isFolder)
         return b.slugSegment.localeCompare(a.slugSegment, undefined, {
-          numeric: true, sensitivity: "base",
+          numeric: true,
+          sensitivity: "base",
         })
       return a.isFolder ? -1 : 1
     },
@@ -235,13 +308,21 @@ const grupos = [
       return dentro.some((d) => s === d || s.startsWith(d + "/"))
     },
     (a, b) => {
-      const ordem = ["metodologia", "integridade", "horarios", "crise", "sinais", "regras-de-operacao",
-                     "o-que-nao-passou"]
+      const ordem = [
+        "metodologia",
+        "integridade",
+        "horarios",
+        "crise",
+        "sinais",
+        "regras-de-operacao",
+        "o-que-nao-passou",
+      ]
       const ia = ordem.indexOf(a.slugSegment)
       const ib = ordem.indexOf(b.slugSegment)
       if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
       return a.displayName.localeCompare(b.displayName, undefined, {
-        numeric: true, sensitivity: "base",
+        numeric: true,
+        sensitivity: "base",
       })
     },
   ),
@@ -265,7 +346,7 @@ export const sharedPageComponents: SharedLayout = {
   ],
   footer: Component.Footer({
     links: {
-      "Repositório": "https://github.com/jarbasdacosta/pendulodemercado",
+      Repositório: "https://github.com/jarbasdacosta/pendulodemercado",
     },
   }),
 }

@@ -1,3 +1,10 @@
 public
 node_modules
 .quartz-cache
+
+# 29/11/2026 — o que NAO e codigo nosso, e por isso nao e conferido aqui.
+# Medido: dos 385 arquivos que o prettier acusava, 375 eram content/*.md, que
+# os geradores escrevem. Reformatar ali reescreveria pagina publicada, e a
+# regra da casa diz que diario/ e intraday/ publicados sao o registro.
+content
+quartz/static
