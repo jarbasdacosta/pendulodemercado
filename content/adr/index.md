@@ -4,7 +4,7 @@ date: 2026-11-30
 pregao: 2026-11-27
 ---
 
-*Dados da B3 de 27/11/2026 · atualizado em 30/11/2026 06:26*
+*Dados da B3 de 27/11/2026 · atualizado em 30/11/2026 19:04*
 
 
 <!-- NOTAS-INICIO -->

@@ -31,6 +31,7 @@ data;modo;fechamento;zona;risco (%);ima (%);lppl (%)
 2026-11-30 10:30;intraday;177896;VERDE;0,0;0,0;0,0
 2026-11-30 10:15;intraday;177054;VERDE;0,0;0,0;0,0
 2026-11-30 10:00;intraday;177117;VERDE;0,0;0,0;0,0
+2026-11-30;diario;178348;VERDE;2,3;2,3;0,0
 2026-11-27 18:00;intraday;176573.0;VERDE;0,0;0,0;0,0
 2026-11-27 17:45;intraday;176655.0;VERDE;0,0;0,0;0,0
 2026-11-27 17:30;intraday;176779.0;VERDE;0,8;0,8;0,0

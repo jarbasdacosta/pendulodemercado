@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **27/11/2026**, com 65 tabelas no acervo · página gerada em 30/11/2026 18:30*
+*Pregão conferido: **27/11/2026**, com 65 tabelas no acervo · página gerada em 30/11/2026 19:04*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
-| Páginas publicadas | 376 |
+| Páginas publicadas | 377 |
 | Conferências cruzadas das páginas | 71 certas, nenhuma divergência |
-| Página escrita mais recentemente | 30/11 18:30 |
+| Página escrita mais recentemente | 30/11 19:04 |
 | Páginas sem data no cabeçalho | 9 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -126,23 +126,13 @@ Nenhuma tabela do pregão conferido ficou abaixo da metade do seu próprio norma
 
 Duas medidas diferentes, que antes eram confundidas numa só. O **mtime** diz quando o gerador escreveu o arquivo e pega gerador que parou de rodar. A **data declarada** diz a que pregão o conteúdo se refere e pega gerador que roda mas cujo dado não anda — que foi o defeito do agro em 16/11.
 
-Pregão mais recente declarado por alguma página: **27/11/2026**.
+Pregão mais recente declarado por alguma página: **30/11/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `por-onde-comecar.md` | 16/11 15:20 | 14.1 |
+| `por-onde-comecar.md` | 16/11 15:20 | 14.2 |
 | `autopsias/index.md` | 19/11 14:39 | 11.2 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 8.0 |
-| `espectro/diario-x-intraday.md` | 27/11 18:45 | 3.0 |
-| `espectro/zeta-no-teto.md` | 27/11 18:45 | 3.0 |
-| `sinais-topo-fundo/index.md` | 27/11 19:03 | 3.0 |
-| `sinais-topo-fundo/todos-os-sinais.md` | 27/11 19:03 | 3.0 |
-| `sinais-topo-fundo/tutorial.md` | 27/11 19:03 | 3.0 |
-| `amplitude/index.md` | 27/11 19:06 | 3.0 |
-| `amplitude/avanco-declinio.md` | 27/11 19:06 | 3.0 |
-| `larry-williams/index.md` | 27/11 19:06 | 3.0 |
-| `tecnico/index.md` | 27/11 19:07 | 3.0 |
-| `diario/index.md` | 27/11 19:07 | 3.0 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 8.1 |
 | `espectro/index.md` | 27/11 21:22 | 2.9 |
 | `ofertas.md` | 28/11 07:15 | 2.5 |
 
