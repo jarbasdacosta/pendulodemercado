@@ -1,12 +1,12 @@
 ---
 title: "🔎 Integridade dos dados"
-date: 2026-11-27
-pregao: 2026-11-26
+date: 2026-11-30
+pregao: 2026-11-27
 description: "O que foi conferido, contra qual fonte e quando — medido na hora, tabela por tabela e página por página"
 tags: [integridade]
 ---
 
-*Pregão conferido: **26/11/2026**, com 61 tabelas no acervo · página gerada em 27/11/2026 21:10*
+*Pregão conferido: **27/11/2026**, com 65 tabelas no acervo · página gerada em 30/11/2026 06:27*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -16,14 +16,14 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 
 | o que | situação |
 |---|---|
-| Tabelas do boletim conferidas | **55** de 61 guardadas |
+| Tabelas do boletim conferidas | **59** de 65 guardadas |
 | Tabelas **incompletas** | **1** — veja abaixo |
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 375 |
 | Conferências cruzadas das páginas | 71 certas, nenhuma divergência |
-| Página escrita mais recentemente | 27/11 21:10 |
+| Página escrita mais recentemente | 30/11 06:27 |
 | Páginas sem data no cabeçalho | 9 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -36,69 +36,73 @@ A conferência é por **conjunto**, não por contagem de linhas: várias tabelas
 
 | tabela | declarado pela B3 | obtido | completude |
 |---|---:|---:|---:|
-| `Renewals` | 422 | 204 | **48,3%** |
+| `Renewals` | 387 | 341 | **88,1%** |
 
 **O que isso significa para quem opera.** Número calculado sobre tabela incompleta é número sobre amostra, não sobre o mercado. Onde a completude estiver abaixo de 100%, trate o que vier dessa tabela como indicativo e confira na fonte antes de decidir. A avaliação é leitura de risco; o risco é de quem opera.
 
-### Completas (54)
+### Completas (58)
 
 Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repetem aqui.
 
 | tabela | linhas | tickers obtidos | declarados pela B3 |
 |---|---:|---:|---:|
-| `AnalyticalFramework2` | 458 | 458 | 458 |
-| `BTBLendingOpenPosition` | 2.912 | 1.026 | 1.026 |
-| `BTBLoanBalance` | 3.157 | 1.611 | 1.611 |
-| `BTBTrade` | 35.086 | 528 | 528 |
+| `AnalyticalFramework2` | 461 | 461 | 461 |
+| `BTBLendingOpenPosition` | 2.889 | 1.012 | 1.012 |
+| `BTBLoanBalance` | 4.750 | 1.658 | 1.658 |
+| `BTBTrade` | 46.432 | 522 | 522 |
 | `CNLDistrionCoffeLocation` | 1 | 1 | 1 |
 | `CNLHarvestCoffeApprov` | 1 | 1 | 1 |
 | `CNLValidLotsSettle` | 1 | 1 | 1 |
 | `COEInventory` | 1 | 1 | 1 |
 | `COERegistration` | 1 | 1 | 1 |
-| `ConsolidatedTradesDerivatives` | 7.763 | 7.763 | 7.763 |
-| `ConsolidatedTradesDerivativesAfter` | 52 | 52 | 52 |
-| `ConsolidatedTradesEquities` | 63.348 | 63.348 | 63.348 |
-| `ConsolidatedTradesRVAfter` | 31 | 31 | 31 |
+| `ConsolidatedRecords` | 168.329 | 168.329 | 168.329 |
+| `ConsolidatedTradesDerivatives` | 7.797 | 7.797 | 7.797 |
+| `ConsolidatedTradesDerivativesAfter` | 55 | 55 | 55 |
+| `ConsolidatedTradesEquities` | 64.315 | 64.315 | 64.315 |
+| `ConsolidatedTradesRVAfter` | 396 | 396 | 396 |
 | `Custody` | 57 | 57 | 57 |
 | `DailyAverageDerivatives2` | 9 | 9 | 9 |
 | `DailyAverageStocks` | 9 | 9 | 9 |
-| `DeadlineDepositSecurities` | 9 | 9 | 9 |
-| `DebenturesBusiness` | 79 | 79 | 79 |
+| `DeadlineDepositSecurities` | 22 | 22 | 22 |
+| `DebenturesBusiness` | 78 | 78 | 78 |
 | `DerivativesMtM` | 4 | 4 | 4 |
-| `DerivativesOperation2` | 85 | 85 | 85 |
+| `DerivativesOperation2` | 93 | 93 | 93 |
 | `DistrionCoffeLocation` | 17 | 17 | 17 |
-| `EconomicIndicators` | 266 | 64 | 64 |
+| `EconomicIndicators` | 442 | 64 | 64 |
 | `EletronicTerm` | 1 | 1 | 1 |
-| `FlexibleOptions` | 1.063 | 126 | 126 |
-| `Forward` | 5 | 5 | 5 |
-| `ForwardMarket` | 203 | 114 | 114 |
+| `FlexibleOptions` | 1.050 | 118 | 118 |
+| `ForwardMarket` | 162 | 90 | 90 |
 | `FugibleCustody` | 5 | 5 | 5 |
 | `HarvestCoffeApprov` | 2 | 2 | 2 |
 | `HistoricalExchange` | 1 | 1 | 1 |
 | `IOPV` | 72 | 72 | 72 |
 | `IbovespaStockBiggestHighs` | 10 | 10 | 10 |
-| `IbovespaStockBiggestLow` | 1 | 1 | 1 |
+| `IbovespaStockBiggestLow` | 10 | 10 | 10 |
 | `InCash` | 5 | 5 | 5 |
 | `InCashMarketBiggestHighs` | 10 | 10 | 10 |
 | `InCashMarketBiggestLow` | 10 | 10 | 10 |
-| `InstrumentsDerivatives` | 9.695 | 9.695 | 9.695 |
-| `MarginScenarios` | 131.064 | 7.046 | 7.046 |
-| `NegotiStrategi` | 269 | 30 | 30 |
+| `InstrumentRegistration` | 271.059 | 271.059 | 271.059 |
+| `InstrumentsDerivatives` | 9.752 | 9.752 | 9.752 |
+| `InstrumentsEquities` | 70.836 | 70.836 | 70.836 |
+| `MarginScenarios` | 111.244 | 6.328 | 6.328 |
+| `NegotiStrategi` | 175 | 20 | 20 |
 | `OTCInventoryCCP` | 3 | 3 | 3 |
 | `OTCInventoryWCCP` | 4 | 4 | 4 |
 | `OTCRegistrationCCP` | 3 | 3 | 3 |
 | `OTCRegistrationWCCP` | 4 | 4 | 4 |
-| `OpenPositionsEquities` | 37.906 | 37.906 | 37.906 |
+| `OpenPositionsEquities` | 37.206 | 37.206 | 37.206 |
 | `OptionsPurshase` | 5 | 5 | 5 |
 | `OptionsSelling` | 5 | 5 | 5 |
-| `ProventionCreditVariable` | 24 | 24 | 24 |
+| `ProventionCreditVariable` | 21 | 21 | 21 |
 | `Register` | 20 | 20 | 20 |
+| `Repodebenture` | 3.587 | 1.218 | 1.218 |
 | `SaleOff` | 12 | 12 | 12 |
 | `SharesInvesVolum` | 5 | 5 | 5 |
 | `SharesInvesVolumMonthly` | 5 | 5 | 5 |
 | `Stock` | 43 | 43 | 43 |
 | `StocksOperationSummary` | 57 | 57 | 57 |
-| `SwapFlex` | 1 | 1 | 1 |
+| `SwapFlex` | 2 | 2 | 2 |
+| `Trade` | 31.169 | 2.386 | 2.386 |
 | `ValidLotsSettle` | 1 | 1 | 1 |
 
 ### O pregão realmente aconteceu?
@@ -107,8 +111,8 @@ A conferência acima compara o arquivo com a lista de tickers que o próprio arq
 
 | tabela | linhas no dia | referência | linhas | piso (70%) | |
 |---|---:|---|---:|---:|---|
-| `OpenPositionsEquities` | 37.906 | 25/11/2026 | 37.286 | 26.100 | ok |
-| `ConsolidatedTradesDerivatives` | 756 | 25/11/2026 | 757 | 529 | ok |
+| `OpenPositionsEquities` | 37.206 | 26/11/2026 | 37.906 | 26.534 | ok |
+| `ConsolidatedTradesDerivatives` | 774 | 26/11/2026 | 756 | 529 | ok |
 
 ### Alguma tabela veio magra demais?
 
@@ -126,10 +130,37 @@ Pregão mais recente declarado por alguma página: **27/11/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `por-onde-comecar.md` | 16/11 15:20 | 11.2 |
-| `autopsias/index.md` | 19/11 14:39 | 8.3 |
-| `ofertas.md` | 21/11 07:15 | 6.6 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 5.2 |
+| `por-onde-comecar.md` | 16/11 15:20 | 13.6 |
+| `autopsias/index.md` | 19/11 14:39 | 10.7 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 7.5 |
+| `espectro/diario-x-intraday.md` | 27/11 18:45 | 2.5 |
+| `espectro/zeta-no-teto.md` | 27/11 18:45 | 2.5 |
+| `sinais-topo-fundo/index.md` | 27/11 19:03 | 2.5 |
+| `sinais-topo-fundo/todos-os-sinais.md` | 27/11 19:03 | 2.5 |
+| `sinais-topo-fundo/tutorial.md` | 27/11 19:03 | 2.5 |
+| `amplitude/index.md` | 27/11 19:06 | 2.5 |
+| `amplitude/avanco-declinio.md` | 27/11 19:06 | 2.5 |
+| `larry-williams/index.md` | 27/11 19:06 | 2.5 |
+| `tecnico/index.md` | 27/11 19:07 | 2.5 |
+| `intraday/index.md` | 27/11 19:07 | 2.5 |
+| `diario/index.md` | 27/11 19:07 | 2.5 |
+| `historico.md` | 27/11 19:07 | 2.5 |
+| `index.md` | 27/11 19:07 | 2.5 |
+| `operacoes/index.md` | 27/11 19:07 | 2.5 |
+| `operacoes/tendencia.md` | 27/11 19:07 | 2.5 |
+| `operacoes/entradas.md` | 27/11 19:07 | 2.5 |
+| `operacoes/ultimas-operacoes.md` | 27/11 19:07 | 2.5 |
+| `operacoes/historico-por-ano.md` | 27/11 19:07 | 2.5 |
+| `operacoes/ranking.md` | 27/11 19:07 | 2.5 |
+| `metodologia/index.md` | 27/11 19:07 | 2.5 |
+| `metodologia/crise.md` | 27/11 19:07 | 2.5 |
+| `metodologia/sinais.md` | 27/11 19:07 | 2.5 |
+| `metodologia/regras-de-operacao.md` | 27/11 19:07 | 2.5 |
+| `metodologia/o-que-nao-passou.md` | 27/11 19:07 | 2.5 |
+| `lppl.md` | 27/11 19:07 | 2.5 |
+| `mercados/index.md` | 27/11 19:08 | 2.5 |
+| `integridade/index.md` | 27/11 21:10 | 2.4 |
+| `espectro/index.md` | 27/11 21:22 | 2.4 |
 
 ### Página declarando data sem pregão
 
@@ -156,7 +187,7 @@ Outras **6** estão **dispensadas** de declarar `pregao:` por não se referirem 
 
 Cada página do safecluster é conferida contra as operações do motor. Isso não basta: em 17/11/2026 a página de operações mostrava o pregão do dia e o extrato da carteira parava no dia anterior — **as duas corretas em relação à própria fonte, e contraditórias entre si**. A auditoria passou com "68 certas, 0 erradas" porque ninguém comparava as duas versões do mesmo fato. Desde 18/11/2026 ela também compara.
 
-*Última auditoria: 2026-11-27 às 20:25:45 · 71 conferências, 0 divergência(s).*
+*Última auditoria: 2026-11-29 às 17:46:00 · 71 conferências, 0 divergência(s).*
 
 Nenhuma divergência entre páginas nesta rodada.
 

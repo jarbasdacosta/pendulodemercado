@@ -1,10 +1,10 @@
 ---
 title: "🌾 Agro: o que a curva está dizendo"
-date: 2026-11-27
-pregao: 2026-11-26
+date: 2026-11-30
+pregao: 2026-11-27
 ---
 
-*Dados da B3 de 26/11/2026 · atualizado em 27/11/2026 19:07*
+*Dados da B3 de 27/11/2026 · atualizado em 30/11/2026 06:26*
 
 
 <!-- NOTAS-INICIO -->
@@ -34,77 +34,77 @@ vencimento ao lado — porque vencimento sem posição tem preço publicado e n�
 > [!abstract] O agro na B3 hoje
 > **5 commodities** com mercado ativo, somando **37 vencimentos** com posição acima de 100 contratos.
 > 
-> Histórico guardado: 29 pregões.
+> Histórico guardado: 30 pregões.
 
 
 ## Boi Gordo · BGI
-**R\$ 396,75** no vencimento mais próximo
-(30/11/2026, 4 dias), 0,00% no pregão.
-Posição em aberto somando todos os vencimentos: **56.821 contratos**
-(+0,2% no dia).
+**R\$ 396,80** no vencimento mais próximo
+(30/11/2026, 3 dias), +0,01% no pregão.
+Posição em aberto somando todos os vencimentos: **56.673 contratos**
+(-0,3% no dia).
 
 Cada contrato equivale a **330 unidades**, então um contrato vale hoje
-**R\$ 130.928**. É esse número que dimensiona risco, não
+**R\$ 130.944**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 30/11/2026 | BGIX26 | 4 | **R\$ 396,75** | 0,00% | 18.920 | R\$ 130.928 |
-| 30/12/2026 | BGIZ26 | 34 | **R\$ 407,95** | -0,55% | 21.294 | R\$ 134.624 |
-| 29/01/2027 | BGIF27 | 64 | **R\$ 410,00** | -0,58% | 8.864 | R\$ 135.300 |
-| 26/02/2027 | BGIG27 | 92 | **R\$ 410,00** | -0,35% | 4.176 | R\$ 135.300 |
-| 31/03/2027 | BGIH27 | 125 | **R\$ 410,00** | -0,07% | 2.631 | R\$ 135.300 |
-| 30/04/2027 | BGIJ27 | 155 | **R\$ 406,25** | +0,06% | 283 | R\$ 134.062 |
-| 31/05/2027 | BGIK27 | 186 | **R\$ 402,55** | -0,09% | 498 | R\$ 132.842 |
-| 29/10/2027 | BGIV27 | 337 | **R\$ 411,85** | -0,58% | 155 | R\$ 135.910 |
+| 30/11/2026 | BGIX26 | 3 | **R\$ 396,80** | +0,01% | 18.730 | R\$ 130.944 |
+| 30/12/2026 | BGIZ26 | 33 | **R\$ 406,55** | -0,34% | 20.758 | R\$ 134.162 |
+| 29/01/2027 | BGIF27 | 63 | **R\$ 408,65** | -0,33% | 9.162 | R\$ 134.854 |
+| 26/02/2027 | BGIG27 | 91 | **R\$ 408,95** | -0,26% | 4.351 | R\$ 134.954 |
+| 31/03/2027 | BGIH27 | 124 | **R\$ 409,10** | -0,22% | 2.724 | R\$ 135.003 |
+| 30/04/2027 | BGIJ27 | 154 | **R\$ 405,50** | -0,18% | 289 | R\$ 133.815 |
+| 31/05/2027 | BGIK27 | 185 | **R\$ 402,95** | +0,10% | 504 | R\$ 132.974 |
+| 29/10/2027 | BGIV27 | 336 | **R\$ 410,50** | -0,33% | 155 | R\$ 135.465 |
 
 
-A curva do boi Gordo **sobe 3,8%** ao longo de 11 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+A curva do boi Gordo **sobe 3,5%** ao longo de 11 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ -0,64 (-0,2%)** — o vencimento mais curto está abaixo do físico (R\$ 397,39, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 396,17 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ -1,40 (-0,4%)** — o vencimento mais curto está abaixo do físico (R\$ 398,20, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 396,53 (*BOI GORDO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Milho · CCM
-**R\$ 70,76** no vencimento mais próximo
-(15/01/2027, 50 dias), -0,99% no pregão.
-Posição em aberto somando todos os vencimentos: **152.544 contratos**
+**R\$ 70,04** no vencimento mais próximo
+(15/01/2027, 49 dias), -1,02% no pregão.
+Posição em aberto somando todos os vencimentos: **151.400 contratos**
 (-0,7% no dia).
 
 Cada contrato equivale a **450 unidades**, então um contrato vale hoje
-**R\$ 31.842**. É esse número que dimensiona risco, não
+**R\$ 31.518**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 15/01/2027 | CCMF27 | 50 | **R\$ 70,76** | -0,99% | 49.395 | R\$ 31.842 |
-| 15/03/2027 | CCMH27 | 109 | **R\$ 75,62** | -1,38% | 29.303 | R\$ 34.029 |
-| 17/05/2027 | CCMK27 | 172 | **R\$ 74,59** | -1,23% | 6.493 | R\$ 33.566 |
-| 15/07/2027 | CCMN27 | 231 | **R\$ 74,52** | -0,96% | 14.241 | R\$ 33.534 |
-| 15/09/2027 | CCMU27 | 293 | **R\$ 75,03** | -0,95% | 45.570 | R\$ 33.764 |
-| 16/11/2027 | CCMX27 | 355 | **R\$ 77,63** | -0,65% | 7.542 | R\$ 34.934 |
+| 15/01/2027 | CCMF27 | 49 | **R\$ 70,04** | -1,02% | 48.607 | R\$ 31.518 |
+| 15/03/2027 | CCMH27 | 108 | **R\$ 75,02** | -0,79% | 29.563 | R\$ 33.759 |
+| 17/05/2027 | CCMK27 | 171 | **R\$ 74,13** | -0,62% | 6.669 | R\$ 33.358 |
+| 15/07/2027 | CCMN27 | 230 | **R\$ 74,34** | -0,24% | 14.341 | R\$ 33.453 |
+| 15/09/2027 | CCMU27 | 292 | **R\$ 75,03** | 0,00% | 44.679 | R\$ 33.764 |
+| 16/11/2027 | CCMX27 | 354 | **R\$ 77,90** | +0,35% | 7.541 | R\$ 35.055 |
 
 
-A curva do milho **sobe 9,7%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+A curva do milho **sobe 11,2%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ 2,76 (+4,1%)** — o vencimento mais curto está acima do físico (R\$ 68,00, *Cotação de Milho - Preço a vista R\$/60kg*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** milho, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 68,03 (*MILHO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ 2,06 (+3,0%)** — o vencimento mais curto está acima do físico (R\$ 67,98, *Cotação de Milho - Preço a vista R\$/60kg*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** milho, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 67,97 (*MILHO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
-O milho também é publicado em duas formas de pagamento: R\$ 68,00 à vista e R\$ 68,81 a prazo, com prazo médio de **23,2 dias**. A diferença é **+1,19% no período**, o que equivale a **+20,5% ao ano**. Esse é o juro que o mercado físico cobra embutido no preço, e quem vende a prazo está financiando o comprador a essa taxa. Comparar com o custo do próprio dinheiro — CDI, capital de giro, crédito rural — diz de que lado do balcão está a vantagem: quem consegue pagar à vista compra mais barato do que o dinheiro lhe custa, e quem vende a prazo só ganha se esse juro for maior que o que paga para se financiar.
+O milho também é publicado em duas formas de pagamento: R\$ 67,98 à vista e R\$ 68,82 a prazo, com prazo médio de **24,1 dias**. A diferença é **+1,24% no período**, o que equivale a **+20,4% ao ano**. Esse é o juro que o mercado físico cobra embutido no preço, e quem vende a prazo está financiando o comprador a essa taxa. Comparar com o custo do próprio dinheiro — CDI, capital de giro, crédito rural — diz de que lado do balcão está a vantagem: quem consegue pagar à vista compra mais barato do que o dinheiro lhe custa, e quem vende a prazo só ganha se esse juro for maior que o que paga para se financiar.
 
 ## Café Arábica 4/5 · ICF
-**US\$ 329,00** no vencimento mais próximo
-(18/12/2026, 22 dias), -0,20% no pregão.
-Posição em aberto somando todos os vencimentos: **7.798 contratos**
-(+0,5% no dia).
+**US\$ 334,20** no vencimento mais próximo
+(18/12/2026, 21 dias), +1,58% no pregão.
+Posição em aberto somando todos os vencimentos: **7.888 contratos**
+(+1,2% no dia).
 
 Cada contrato equivale a **100 unidades**, então um contrato vale hoje
-**US\$ 32.900**. É esse número que dimensiona risco, não
+**US\$ 33.420**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 18/12/2026 | ICFZ26 | 22 | **US\$ 329,00** | -0,20% | 327 | US\$ 32.900 |
-| 22/03/2027 | ICFH27 | 116 | **US\$ 337,55** | +0,75% | 4.736 | US\$ 33.755 |
-| 20/05/2027 | ICFK27 | 175 | **US\$ 332,10** | +0,76% | 1.141 | US\$ 33.210 |
-| 22/09/2027 | ICFU27 | 300 | **US\$ 311,35** | +0,81% | 1.594 | US\$ 31.135 |
+| 18/12/2026 | ICFZ26 | 21 | **US\$ 334,20** | +1,58% | 327 | US\$ 33.420 |
+| 22/03/2027 | ICFH27 | 115 | **US\$ 342,75** | +1,54% | 4.810 | US\$ 34.275 |
+| 20/05/2027 | ICFK27 | 174 | **US\$ 337,30** | +1,57% | 1.157 | US\$ 33.730 |
+| 22/09/2027 | ICFU27 | 299 | **US\$ 316,55** | +1,67% | 1.594 | US\$ 31.655 |
 
 
 A curva do café Arábica 4/5 **vira em 22/03/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
@@ -115,74 +115,74 @@ Enquanto isso durar, a curva acima é só o ajuste da B3, sem comparação com o
 
 *Esta linha aparece porque o dado faltou, não porque a página falhou. Ela sai sozinha quando a B3 voltar a publicar.*
 
-## Etanol Hidratado · ETH
-**R\$ 3.074,00** no vencimento mais próximo
-(30/11/2026, 4 dias), -0,29% no pregão.
-Posição em aberto somando todos os vencimentos: **21.222 contratos**
-(0,0% no dia).
-
-Cada contrato equivale a **30 unidades**, então um contrato vale hoje
-**R\$ 92.220**. É esse número que dimensiona risco, não
-o ajuste.
-
-| Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
-|---|---|---|---|---|---|---|
-| 30/11/2026 | ETHX26 | 4 | **R\$ 3.074,00** | -0,29% | 2.647 | R\$ 92.220 |
-| 30/12/2026 | ETHZ26 | 34 | **R\$ 3.169,00** | -0,44% | 4.733 | R\$ 95.070 |
-| 29/01/2027 | ETHF27 | 64 | **R\$ 3.173,00** | -0,47% | 6.108 | R\$ 95.190 |
-| 26/02/2027 | ETHG27 | 92 | **R\$ 3.180,00** | +0,06% | 4.767 | R\$ 95.400 |
-| 31/03/2027 | ETHH27 | 125 | **R\$ 3.050,50** | -0,28% | 1.537 | R\$ 91.515 |
-| 30/06/2027 | ETHM27 | 216 | **R\$ 2.565,50** | -0,29% | 200 | R\$ 76.965 |
-| 30/07/2027 | ETHN27 | 246 | **R\$ 2.565,50** | -0,29% | 200 | R\$ 76.965 |
-| 31/08/2027 | ETHQ27 | 278 | **R\$ 2.565,50** | -0,29% | 200 | R\$ 76.965 |
-| 30/09/2027 | ETHU27 | 308 | **R\$ 2.613,00** | -0,29% | 200 | R\$ 78.390 |
-| 29/10/2027 | ETHV27 | 337 | **R\$ 2.653,50** | -0,28% | 105 | R\$ 79.605 |
-| 30/11/2027 | ETHX27 | 369 | **R\$ 2.707,00** | -0,28% | 105 | R\$ 81.210 |
-| 30/12/2027 | ETHZ27 | 399 | **R\$ 2.759,50** | -0,29% | 105 | R\$ 82.785 |
-| 31/01/2028 | ETHF28 | 431 | **R\$ 2.789,00** | -0,29% | 105 | R\$ 83.670 |
-| 25/02/2028 | ETHG28 | 456 | **R\$ 2.789,00** | -0,29% | 105 | R\$ 83.670 |
-| 31/03/2028 | ETHH28 | 491 | **R\$ 2.743,00** | -0,29% | 105 | R\$ 82.290 |
-
-
-A curva do etanol Hidratado **vira em 26/02/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
-
-**Base: R\$ -17,00 (-0,5%)** — o vencimento mais curto está abaixo do físico (R\$ 3.091,00, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando **menos** que o balcão. Travar preço no futuro aqui significa aceitar desconto contra o que o mercado físico paga hoje — quem produz costuma preferir vender à vista. Para quem **compra**, é o lado bom: a mercadoria futura sai mais barata que a imediata. O valor usado na liquidação é outro: R\$ 3.086,00 (*ETANOL - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
-
 ## Minicontrato de Soja do CME Group · SJC
-**US\$ 27,43** no vencimento mais próximo
-(29/12/2026, 33 dias), 0,00% no pregão.
-Posição em aberto somando todos os vencimentos: **4.169 contratos**
-(0,0% no dia).
+**US\$ 27,92** no vencimento mais próximo
+(29/12/2026, 32 dias), +1,79% no pregão.
+Posição em aberto somando todos os vencimentos: **4.218 contratos**
+(+1,2% no dia).
 
 Cada contrato equivale a **450 unidades**, então um contrato vale hoje
-**US\$ 12.341**. É esse número que dimensiona risco, não
+**US\$ 12.562**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 29/12/2026 | SJCF27 | 33 | **US\$ 27,43** | 0,00% | 1.684 | US\$ 12.341 |
-| 25/02/2027 | SJCH27 | 91 | **US\$ 27,45** | 0,00% | 486 | US\$ 12.351 |
-| 29/04/2027 | SJCK27 | 154 | **US\$ 27,54** | 0,00% | 1.824 | US\$ 12.393 |
-| 29/06/2027 | SJCN27 | 215 | **US\$ 27,62** | 0,00% | 175 | US\$ 12.428 |
+| 29/12/2026 | SJCF27 | 32 | **US\$ 27,92** | +1,79% | 1.659 | US\$ 12.562 |
+| 25/02/2027 | SJCH27 | 90 | **US\$ 27,95** | +1,83% | 503 | US\$ 12.577 |
+| 29/04/2027 | SJCK27 | 153 | **US\$ 28,05** | +1,86% | 1.881 | US\$ 12.624 |
+| 29/06/2027 | SJCN27 | 214 | **US\$ 28,12** | +1,84% | 175 | US\$ 12.656 |
 
 
-A curva do minicontrato de Soja do CME Group está **plana** (+0,7% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
+A curva do minicontrato de Soja do CME Group está **plana** (+0,8% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
 
 **Contra CME Group (Chicago).** A B3 publica, para cada vencimento do minicontrato de soja do cme group, o preço do contrato de soja em CME Group — cotado em centavos de dólar por bushel. Convertendo para a mesma unidade do contrato daqui:
 
 
 | Vencimento | Dias | YK lá fora | Convertido | Ajuste na B3 | Diferença |
 |---|---|---|---|---|---|
-| 29/12/2026 | 33 | 1.244,00 | US\$ 27,43 | US\$ 27,43 | 0,00% |
-| 25/02/2027 | 91 | 1.245,00 | US\$ 27,45 | US\$ 27,45 | 0,00% |
-| 29/04/2027 | 154 | 1.249,25 | US\$ 27,54 | US\$ 27,54 | 0,00% |
-| 29/06/2027 | 215 | 1.252,75 | US\$ 27,62 | US\$ 27,62 | 0,00% |
+| 29/12/2026 | 32 | 1.266,25 | US\$ 27,92 | US\$ 27,92 | 0,00% |
+| 25/02/2027 | 90 | 1.267,75 | US\$ 27,95 | US\$ 27,95 | 0,00% |
+| 29/04/2027 | 153 | 1.272,50 | US\$ 28,05 | US\$ 28,05 | 0,00% |
+| 29/06/2027 | 214 | 1.275,75 | US\$ 28,13 | US\$ 28,12 | 0,00% |
 
 
 
 Os dois são **o mesmo preço** (diferença média de 0,00% entre todos os vencimentos). Isso não é coincidência nem oportunidade: este contrato da B3 é liquidado pelo preço de lá, e o que se negocia aqui é o preço de CME Group convertido de centavos de dólar por bushel para a unidade brasileira.
 
 **A vantagem, aqui, não é de preço — é de acesso e de moeda.** Quem opera este contrato está comprando ou vendendo o mercado externo com liquidação em reais, sem conta lá fora e sem remessa. Quem procurar descolamento entre os dois para arbitrar vai achar só o custo da operação. O risco real é o cambial: o resultado vem em reais, e o dólar entra na conta inteiro.
+
+## Etanol Hidratado · ETH
+**R\$ 3.050,50** no vencimento mais próximo
+(30/11/2026, 3 dias), -0,76% no pregão.
+Posição em aberto somando todos os vencimentos: **21.262 contratos**
+(+0,2% no dia).
+
+Cada contrato equivale a **30 unidades**, então um contrato vale hoje
+**R\$ 91.515**. É esse número que dimensiona risco, não
+o ajuste.
+
+| Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
+|---|---|---|---|---|---|---|
+| 30/11/2026 | ETHX26 | 3 | **R\$ 3.050,50** | -0,76% | 2.647 | R\$ 91.515 |
+| 30/12/2026 | ETHZ26 | 33 | **R\$ 3.144,50** | -0,77% | 4.733 | R\$ 94.335 |
+| 29/01/2027 | ETHF27 | 63 | **R\$ 3.148,50** | -0,77% | 6.148 | R\$ 94.455 |
+| 26/02/2027 | ETHG27 | 91 | **R\$ 3.155,50** | -0,77% | 4.767 | R\$ 94.665 |
+| 31/03/2027 | ETHH27 | 124 | **R\$ 3.027,00** | -0,77% | 1.537 | R\$ 90.810 |
+| 30/06/2027 | ETHM27 | 215 | **R\$ 2.546,00** | -0,76% | 200 | R\$ 76.380 |
+| 30/07/2027 | ETHN27 | 245 | **R\$ 2.546,00** | -0,76% | 200 | R\$ 76.380 |
+| 31/08/2027 | ETHQ27 | 277 | **R\$ 2.546,00** | -0,76% | 200 | R\$ 76.380 |
+| 30/09/2027 | ETHU27 | 307 | **R\$ 2.593,00** | -0,77% | 200 | R\$ 77.790 |
+| 29/10/2027 | ETHV27 | 336 | **R\$ 2.633,00** | -0,77% | 105 | R\$ 78.990 |
+| 30/11/2027 | ETHX27 | 368 | **R\$ 2.686,50** | -0,76% | 105 | R\$ 80.595 |
+| 30/12/2027 | ETHZ27 | 398 | **R\$ 2.738,50** | -0,76% | 105 | R\$ 82.155 |
+| 31/01/2028 | ETHF28 | 430 | **R\$ 2.767,50** | -0,77% | 105 | R\$ 83.025 |
+| 25/02/2028 | ETHG28 | 455 | **R\$ 2.767,50** | -0,77% | 105 | R\$ 83.025 |
+| 31/03/2028 | ETHH28 | 490 | **R\$ 2.722,00** | -0,77% | 105 | R\$ 81.660 |
+
+
+A curva do etanol Hidratado **vira em 26/02/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
+
+**Base: R\$ -32,00 (-1,0%)** — o vencimento mais curto está abaixo do físico (R\$ 3.082,50, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando **menos** que o balcão. Travar preço no futuro aqui significa aceitar desconto contra o que o mercado físico paga hoje — quem produz costuma preferir vender à vista. Para quem **compra**, é o lado bom: a mercadoria futura sai mais barata que a imediata. O valor usado na liquidação é outro: R\$ 3.086,00 (*ETANOL - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
 ## O preço físico, e de onde ele vem
 O futuro de cada uma dessas mercadorias é liquidado contra um **indicador de
@@ -194,7 +194,7 @@ A diferença entre os dois chama-se **base**, e é a medida que o produtor usa p
 trava preço na bolsa ou vende no mercado local, e que o especulador usa para saber se o futuro
 está esticado em relação ao que a mercadoria vale de fato.
 
-Os indicadores publicados acima vêm do **próprio boletim diário da B3** (29
+Os indicadores publicados acima vêm do **próprio boletim diário da B3** (30
 pregões fechados no arquivo), na tabela de Indicadores Econômicos e Agropecuários. Não há
 raspagem de site nenhum aqui: é a bolsa divulgando a referência que ela mesma usa para
 liquidar. E a descrição de cada indicador aparece como a B3 a publica, em vez de atribuída por
@@ -225,7 +225,7 @@ tabela entrega esse número pronto.
 
 Se a inclinação da curva antecipa o preço à vista — se backwardation forte hoje prevê queda do
 curto adiante — é plausível pela teoria do estoque e **não está medido aqui**. São
-29 pregões de histórico. O arquivo cresce todo dia útil; com alguns anos de
+30 pregões de histórico. O arquivo cresce todo dia útil; com alguns anos de
 curva guardada a pergunta fica respondível, e aí o número substitui a teoria.
 
 ### Quanto custa estar errado
@@ -251,5 +251,5 @@ safra. Quando a curva vira num mês específico, o mercado está dizendo onde a 
 > [!abstract] Confira a conta você mesmo
 > <a href="agro.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar agro.xlsx</a> — os 37 vencimentos com ajuste, posição e valor do contrato, mais a série pregão a pregão.
 > 
-> Fonte: Boletim Diário do Mercado da B3 — *Negócios consolidados*, *Posições em aberto* e *Cadastro de instrumentos*, este último para multiplicador, moeda e data de vencimento. Histórico de 29 pregões arquivados. Os indicadores de preço físico vêm da tabela *Indicadores Econômicos e Agropecuários* do mesmo boletim (29 pregões fechados; 0 arquivo(s) de pregão em andamento descartados).
+> Fonte: Boletim Diário do Mercado da B3 — *Negócios consolidados*, *Posições em aberto* e *Cadastro de instrumentos*, este último para multiplicador, moeda e data de vencimento. Histórico de 30 pregões arquivados. Os indicadores de preço físico vêm da tabela *Indicadores Econômicos e Agropecuários* do mesmo boletim (30 pregões fechados; 0 arquivo(s) de pregão em andamento descartados).
 
