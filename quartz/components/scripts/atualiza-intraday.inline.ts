@@ -48,9 +48,24 @@ document.addEventListener("nav", () => {
   // A decisao mora no intraday-decisao.ts, com as provas ao lado: ela e funcao
   // pura e por isso pode ser provada fora do navegador, que e o que faltava
   // quando ela desligou o indice por um pregao inteiro (ARMADILHAS, Parte 32).
+  // MARCA_DESLIGADO_VISIVEL_V1 (30/11/2026, item #0068): estado de DESLIGADO
+  // precisa ser visto. Em 0.85rem com opacity .7, no fim da pagina, o
+  // desligamento legitimo passava despercebido e a pagina seguia parecendo
+  // viva. So os tres estados que PARAM a atualizacao acendem; os transitorios
+  // continuam discretos, porque aviso que aparece sempre se aprende a ignorar.
+  const ACESO =
+    "margin:1.2rem 0 0;font-size:1rem;opacity:1;font-weight:600;" +
+    "border-left:3px solid currentColor;padding:.35rem .7rem"
+
+  const dizerParado = (texto: string) => {
+    caixa.textContent = `⏹ ${texto}`
+    caixa.setAttribute("style", ACESO)
+    caixa.setAttribute("data-estado", "parado")
+  }
+
   const decisao = decidirPagina(String(getFullSlug(window)))
   if (!decisao.liga) {
-    if (decisao.motivo) caixa.textContent = decisao.motivo
+    if (decisao.motivo) dizerParado(decisao.motivo)
     return
   }
   const ehIndice = decisao.ehIndice
@@ -66,7 +81,7 @@ document.addEventListener("nav", () => {
   const carimboNaTela =
     attrCarimbo.match(RE_CARIMBO)?.[1] ?? (document.body.textContent ?? "").match(RE_CARIMBO)?.[1]
   if (!carimboNaTela) {
-    caixa.textContent = "atualização automática desligada: não achei o carimbo nesta página"
+    dizerParado("atualização automática desligada: não achei o carimbo nesta página")
     return
   }
 
@@ -87,7 +102,7 @@ document.addEventListener("nav", () => {
     // o indice recebe o pregao novo, entao nao encerra na virada do dia:
     // encerrar ali deixaria parada uma aba aberta de um dia para o outro.
     if (!ehIndice && t.dia !== diaDaPagina) {
-      caixa.textContent = `pregão encerrado — esta é a página de ${diaDaPagina}, não muda mais`
+      dizerParado(`pregão encerrado — esta é a página de ${diaDaPagina}, não muda mais`)
       parar()
       return
     }
