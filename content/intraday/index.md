@@ -99,7 +99,7 @@ title: "🌊 IMA Intraday"
 |---|---|---|---|---|---|---|
 | 🔪 | **BRADESCO** `BBDC4` | Financeiro | 15,85 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔪 **98.4%** | +9,0% (p89) |
 | 🔴 | **GERDAU** `GGBR4` | Siderurgia | 26,66 <span style="opacity:.45" title="estável">▬</span> | 🔴 **98.4%** | 0.8% | +3,4% (p86) |
-| 🟡 | **USD/BRL** `USDBRL=X` | Câmbio | 5,58 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 **73.4%** | 0.0% | −3,8% (p10) |
+| 🟡 | **USD/BRL** `USDBRL=X` | Câmbio | 5,58 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 **73.4%** | 0.0% | −3,7% (p10) |
 | 🟡 | **EMBRAER** `EMBJ3` | Outros | 107,43 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 **72.7%** | 0.0% | +0,8% (p58) |
 | 🔵 | **ITAUSA** `ITSA4` | Financeiro | 14,24 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **67.2%** | 🔴 +6,3% (p94) |
 | 🔵 | **BTGP BANCO** `BPAC11` | Financeiro | 61,33 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **66.4%** | 🔴 +14,3% (p93) |
