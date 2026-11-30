@@ -81,7 +81,7 @@ title: "🌊 IMA Intraday"
 
 **19% dos ativos em tensão** (5 de 27 · 1🔪 4🔵) · leitura de 30/11 10:15 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
 
-*Origem do preço: 25 da corretora, em tempo real · 2 da reserva, com cerca de 45 min de atraso (ITAUSA, USD/BRL).*
+*Origem do preço: 26 da corretora, em tempo real · 1 da reserva, com cerca de 45 min de atraso (USD/BRL).*
 
 > [!danger] Em destaque no multi-ativo
 > 🔪 **SUZANO S.A.** `SUZB3` ζ Fundo 98% · 🔵 **SABESP** `SBSP3` ζ Fundo 83% · 🔵 **RUMO S.A.** `RAIL3` ζ Fundo 66% · 🔵 **VIBRA** `VBBR3` ζ Fundo 66% · 🔵 **EQUATORIAL** `EQTL3` ζ Fundo 61%
@@ -95,6 +95,7 @@ title: "🌊 IMA Intraday"
 | 🔵 | **EQUATORIAL** `EQTL3` | Energia | 38,71 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **60.9%** | 🔴 +11,6% (p97) |
 | 🟢 | **TELEF BRASIL** `VIVT3` | Outros | 35,48 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 58.6% | 🔵 +0,2% (p9) |
 | 🟢 | **PETROBRAS** `PETR3` | Petróleo | 46,74 <span style="color:#f85149" title="caiu">▼</span> | 2.3% | 46.9% | −2,9% (p57) |
+| 🟢 | **ITAUSA** `ITSA4` | Financeiro | 14,15 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 46.9% | 🔴 +6,1% (p96) |
 | 🟢 | **BTGP BANCO** `BPAC11` | Financeiro | 60,54 <span style="color:#3fb950" title="subiu">▲</span> | 0.8% | 46.9% | 🔴 +14,2% (p95) |
 | 🟢 | **REDE D OR** `RDOR3` | Saúde | 39,53 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 45.3% | 🔴 +6,5% (p91) |
 | 🟢 | **ULTRAPAR** `UGPA3` | Outros | 32,73 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 45.3% | 🔴 +5,7% (p93) |
@@ -103,7 +104,6 @@ title: "🌊 IMA Intraday"
 | 🟢 | **LOCALIZA** `RENT3` | Aluguel | 34,65 <span style="opacity:.45" title="estável">▬</span> | 3.9% | 41.4% | 🔴 +14,0% (p96) |
 | 🟢 | **PETROBRAS** `PETR4` | Petróleo | 41,47 <span style="color:#f85149" title="caiu">▼</span> | 2.3% | 39.1% | −2,0% (p72) |
 | 🟢 | **GERDAU** `GGBR4` | Siderurgia | 26,07 <span style="color:#3fb950" title="subiu">▲</span> | 3.9% | 28.9% | +1,6% (p57) |
-| 🟢 | **ITAUSA** `ITSA4` | Financeiro | 14,16 <span style="opacity:.45" title="estável">▬</span> | 5.5% | 23.4% | 🔴 +6,1% (p97) |
 | 🟢 | **BRADESCO** `BBDC4` | Financeiro | 16,16 <span style="color:#3fb950" title="subiu">▲</span> | 2.3% | 23.4% | 🔴 +12,0% (p98) |
 | 🟢 | **EMBRAER** `EMBJ3` | Outros | 105,30 <span style="color:#3fb950" title="subiu">▲</span> | 0.8% | 22.7% | −1,4% (p39) |
 | 🟢 | **BRASIL** `BBAS3` | Financeiro | 16,87 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 21.1% | 🔴 +13,0% (p95) |
