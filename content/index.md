@@ -7,7 +7,7 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 30/11/2026 14:30 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 30/11/2026 14:45 BRT · Intraday 15min · preço da corretora, tempo real*
 
 > [!info] Onde o mercado está agora (30/11 14:15, candles de 15 min): **🔵 Esticado para baixo**
 > `Pânico ◀────●────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **60%** · régua = ζ Topo − ζ Fundo = **−60 p.p.**
@@ -24,7 +24,7 @@ tags: [home]
 | Módulo | Agora | |
 |---|---|---|
 | 🌊 **Sinal IMA** | 🟢 VERDE · 🔵 esticado para baixo · ζ Topo 0% | [relatório](intraday/2026-11-30) |
-| 📈 **Tendência MME9** | Diário 🟢 comprado desde 27/11 (+0,3% às 14:30)<br>Semanal — fora | [abrir](operacoes/tendencia) |
+| 📈 **Tendência MME9** | Diário 🟢 comprado desde 27/11 (+0,4% às 14:45)<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
 | 🧪 **Placar ao vivo** | 1 operação(ões), 0 com lucro, soma -0,8% | [abrir](operacoes/) |
