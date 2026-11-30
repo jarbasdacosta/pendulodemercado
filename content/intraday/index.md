@@ -9,32 +9,32 @@ title: "🌊 IMA Intraday"
 > *Todos os pontos de atenção do site estão juntos em [Avisos](/avisos/).*
 <!-- NOTAS-FIM -->
 
-<p style="margin:.4rem 0 .2rem"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">ζ Topo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#58a6ff">60%</span><br><span style="font-size:.95rem;opacity:.75">ζ Fundo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#f78166">+4,7%</span><br><span style="font-size:.95rem;opacity:.75">Dist. da média · p92</span></span></p><p data-carimbo="30/11/2026 14:15 BRT" style="margin:0 0 .9rem;opacity:.7;font-size:.9rem">30/11/2026 14:15 BRT · início do candle de 15 min</p>
+<p style="margin:.4rem 0 .2rem"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">ζ Topo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#58a6ff">60%</span><br><span style="font-size:.95rem;opacity:.75">ζ Fundo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#f78166">+4,8%</span><br><span style="font-size:.95rem;opacity:.75">Dist. da média · p93</span></span></p><p data-carimbo="30/11/2026 14:30 BRT" style="margin:0 0 .9rem;opacity:.7;font-size:.9rem">30/11/2026 14:30 BRT · início do candle de 15 min</p>
 
-> [!info] Onde o mercado está agora (30/11 14:15, candles de 15 min): **🔵 Esticado para baixo**
+> [!info] Onde o mercado está agora (30/11 14:30, candles de 15 min): **🔵 Esticado para baixo**
 > `Pânico ◀────●────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **60%** · régua = ζ Topo − ζ Fundo = **−60 p.p.**
 >
-> **O Ibovespa sobe 0,60% agora, aos 177.624 pontos.** Mesmo assim, o preço segue abaixo da sua faixa habitual.
+> **O Ibovespa sobe 0,66% agora, aos 177.733 pontos.** Mesmo assim, o preço segue abaixo da sua faixa habitual.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
-> [!info] IMA Intraday · 15 min (30/11 14:15): 🔵 **ESTICADO P/ BAIXO** — ζ Fundo **60%** · ζ Topo 0% · ＝ +0 p.p. vs leitura anterior
+> [!info] IMA Intraday · 15 min (30/11 14:30): 🔵 **ESTICADO P/ BAIXO** — ζ Fundo **60%** · ζ Topo 0% · ＝ +0 p.p. vs leitura anterior
 > `████████████░░░░░░░░` **60%**
 > Atenção — preço esticado abaixo da tendência. Medido por episódio, esta faixa não teve retorno melhor que um dia qualquer: +0,18% em 60 pregões contra +3,34% da base.
 
 
-> [!warning] ⚠️ Nível alto agora — IMA Intraday · 15 min (30/11 14:15)
+> [!warning] ⚠️ Nível alto agora — IMA Intraday · 15 min (30/11 14:30)
 > - 🔵 **ζ Fundo 60%** — preço esticado abaixo da tendência
 
 
 
-| Indicador — IMA Intraday · 15 min (30/11 14:15) | Valor |
+| Indicador — IMA Intraday · 15 min (30/11 14:30) | Valor |
 |---|---|
 | ζ Topo — preço esticado acima da tendência | **0%** |
 | 🔵 ζ Fundo — preço esticado abaixo da tendência | 🔵 **60%** |
 | 🔵 Zona | ESTICADO P/ BAIXO |
-| 📊 Ibovespa | 177.624 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,01%) |
-| 📏 Distância da média | 🔴 +4,7% (p92) |
+| 📊 Ibovespa | 177.733 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,06%) |
+| 📏 Distância da média | 🔴 +4,8% (p93) |
 | 🛰️ Fonte do preço | preço da corretora, tempo real |
 
 > [!warning] O que o acervo mede sobre esta situação
@@ -53,6 +53,7 @@ title: "🌊 IMA Intraday"
 
 | Início do candle | Fechamento | Zona | Evento | ζ Topo | ζ Fundo | Dist. média |
 |---|---|---|---|---|---|---|
+| 2026-11-30 14:30 | 177.733 <span style="color:#3fb950" title="subiu">▲</span> | 🔵 |  | **0%** | 🔵 **60%** | 🔴 +4,8% (p93) |
 | 2026-11-30 14:15 | 177.624 <span style="color:#3fb950" title="subiu">▲</span> | 🔵 |  | **0%** | 🔵 **60%** | 🔴 +4,7% (p92) |
 | 2026-11-30 14:00 | 177.611 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **0%** | **59%** | 🔴 +4,8% (p92) |
 | 2026-11-30 13:45 | 177.633 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **1%** | **54%** | 🔴 +4,8% (p93) |
@@ -82,13 +83,12 @@ title: "🌊 IMA Intraday"
 | 2026-11-27 16:00 | 177.055 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **4%** | **29%** | 🔴 +4,8% (p96) |
 | 2026-11-27 15:45 | 177.059 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 |  | **6%** | **28%** | 🔴 +4,9% (p96) |
 | 2026-11-27 15:30 | 176.871 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **12%** | **30%** | 🔴 +4,8% (p96) |
-| 2026-11-27 15:15 | 177.119 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 |  | **19%** | **30%** | 🔴 +4,9% (p97) |
 
 <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 candles de 15 min — **≈ 7,6 pregões**, medido em 33 barras por pregão — e, entre parênteses, o percentil dessa distância nos 500 candles anteriores (**≈ 15 pregões**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 
 ## Monitor Multi-Ativo
 
-**30% dos ativos em tensão** (8 de 27 · 1🔪 4🔵 1🔴 2🟡) · leitura de 30/11 14:45 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
+**30% dos ativos em tensão** (8 de 27 · 1🔪 4🔵 1🔴 2🟡) · leitura de 30/11 14:46 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
 
 *Origem do preço: 26 da corretora, em tempo real · 1 da reserva, com cerca de 45 min de atraso (USD/BRL).*
 
@@ -99,7 +99,7 @@ title: "🌊 IMA Intraday"
 |---|---|---|---|---|---|---|
 | 🔪 | **BRADESCO** `BBDC4` | Financeiro | 15,85 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔪 **98.4%** | +9,0% (p89) |
 | 🔴 | **GERDAU** `GGBR4` | Siderurgia | 26,66 <span style="opacity:.45" title="estável">▬</span> | 🔴 **98.4%** | 0.8% | +3,4% (p86) |
-| 🟡 | **USD/BRL** `USDBRL=X` | Câmbio | 5,58 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 **73.4%** | 0.0% | −3,9% (p10) |
+| 🟡 | **USD/BRL** `USDBRL=X` | Câmbio | 5,58 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 **73.4%** | 0.0% | −3,8% (p10) |
 | 🟡 | **EMBRAER** `EMBJ3` | Outros | 107,43 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 **72.7%** | 0.0% | +0,8% (p58) |
 | 🔵 | **ITAUSA** `ITSA4` | Financeiro | 14,24 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **67.2%** | 🔴 +6,3% (p94) |
 | 🔵 | **BTGP BANCO** `BPAC11` | Financeiro | 61,33 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **66.4%** | 🔴 +14,3% (p93) |
@@ -129,7 +129,7 @@ title: "🌊 IMA Intraday"
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 30/11/2026 14:45 BRT (leitura da barra de 2026-11-30 14:15 BRT · preço da corretora, tempo real).*
+*Página atualizada em 30/11/2026 14:46 BRT (leitura da barra de 2026-11-30 14:30 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
