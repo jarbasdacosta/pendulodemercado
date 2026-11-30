@@ -3,7 +3,7 @@ title: "🧮 Inflação e dólar: o que o mercado paga × o que os economistas e
 date: 2026-11-30
 pregao: 2026-11-27
 ---
-*Curvas da B3 de 27/11/2026 · Focus de 19/11/2026 · PTAX de 27/11/2026 · atualizado em 30/11/2026 06:26*
+*Curvas da B3 de 27/11/2026 · Focus de 27/11/2026 · PTAX de 27/11/2026 · atualizado em 30/11/2026 13:20*
 
 
 <!-- NOTAS-INICIO -->
@@ -66,16 +66,16 @@ Esse número não é opinião de analista: é o preço em que as duas pontas fec
 
 | contrato | vencimento | dias úteis | real (DAP) | nominal (DI interpolado) | implícita | Focus no mesmo intervalo | diferença | contratos no dia | em aberto |
 |---|---|---|---|---|---|---|---|---|---|
-| DAPZ26 ⚠️ | 15/12/2026 | 12 | 6,863% | 13,667% | **6,367%** | 5,15% | +1,22 p.p. | 0 | 3.700 |
-| DAPF27 ⚠️ | 15/01/2027 | 33 | 4,800% | 13,671% | **8,465%** | 5,14% | +3,32 p.p. | 31 | 39.898 |
-| DAPG27 ⚠️ | 15/02/2027 | 52 | 3,747% | 13,680% | **9,575%** | 5,13% | +4,44 p.p. | 0 | 460 |
-| DAPH27 ⚠️ | 15/03/2027 | 72 | 2,725% | 13,702% | **10,686%** | 5,13% | +5,55 p.p. | 0 | 182 |
-| DAPJ27 ⚠️ | 15/04/2027 | 94 | 3,043% | 13,713% | **10,355%** | 5,13% | +5,23 p.p. | 0 | 65 |
-| DAPK27 ⚠️ | 17/05/2027 | 115 | 4,085% | 13,721% | **9,258%** | 5,13% | +4,13 p.p. | 20.318 | 470.537 |
-| DAPF28 | 17/01/2028 | 285 | 7,021% | 13,670% | **6,213%** | 5,08% | +1,13 p.p. | 0 | 3.985 |
-| DAPQ28 | 15/08/2028 | 430 | 7,090% | 13,669% | **6,143%** | 4,72% | +1,43 p.p. | 30.114 | 524.928 |
-| DAPK29 | 15/05/2029 | 614 | 7,210% | 13,733% | **6,084%** | 4,50% | +1,59 p.p. | 29.653 | 347.912 |
-| DAPQ30 | 15/08/2030 | 928 | 7,405% | 13,850% | **6,000%** | 4,32% | +1,68 p.p. | 20.233 | 462.469 |
+| DAPZ26 ⚠️ | 15/12/2026 | 12 | 6,863% | 13,667% | **6,367%** | 5,17% | +1,20 p.p. | 0 | 3.700 |
+| DAPF27 ⚠️ | 15/01/2027 | 33 | 4,800% | 13,671% | **8,465%** | 5,18% | +3,29 p.p. | 31 | 39.898 |
+| DAPG27 ⚠️ | 15/02/2027 | 52 | 3,747% | 13,680% | **9,575%** | 5,18% | +4,39 p.p. | 0 | 460 |
+| DAPH27 ⚠️ | 15/03/2027 | 72 | 2,725% | 13,702% | **10,686%** | 5,18% | +5,50 p.p. | 0 | 182 |
+| DAPJ27 ⚠️ | 15/04/2027 | 94 | 3,043% | 13,713% | **10,355%** | 5,18% | +5,17 p.p. | 0 | 65 |
+| DAPK27 ⚠️ | 17/05/2027 | 115 | 4,085% | 13,721% | **9,258%** | 5,19% | +4,07 p.p. | 20.318 | 470.537 |
+| DAPF28 | 17/01/2028 | 285 | 7,021% | 13,670% | **6,213%** | 5,14% | +1,07 p.p. | 0 | 3.985 |
+| DAPQ28 | 15/08/2028 | 430 | 7,090% | 13,669% | **6,143%** | 4,76% | +1,39 p.p. | 30.114 | 524.928 |
+| DAPK29 | 15/05/2029 | 614 | 7,210% | 13,733% | **6,084%** | 4,53% | +1,56 p.p. | 29.653 | 347.912 |
+| DAPQ30 | 15/08/2030 | 928 | 7,405% | 13,850% | **6,000%** | 4,34% | +1,67 p.p. | 20.233 | 462.469 |
 | DAPK31 | 15/05/2031 | 1.114 | 7,420% | 13,914% | **6,046%** | — | — | 21.868 | 169.043 |
 | DAPQ32 | 16/08/2032 | 1.432 | 7,490% | 14,042% | **6,095%** | — | — | 5.742 | 386.039 |
 | DAPK33 | 16/05/2033 | 1.619 | 7,415% | 14,086% | **6,210%** | — | — | 8.002 | 267.555 |
@@ -108,7 +108,7 @@ Esse número não é opinião de analista: é o preço em que as duas pontas fec
 ### O que fazer com isso
 
 **Medido:** nos vencimentos não contaminados, a diferença entre a implícita e o caminho do
-Focus vai de 1,43 p.p. a 1,68 p.p., e a maior está em **DAPQ30** (15/08/2030), com 1,68 p.p..
+Focus vai de 1,39 p.p. a 1,67 p.p., e a maior está em **DAPQ30** (15/08/2030), com 1,67 p.p..
 
 **Interpretação, e aqui é leitura de risco e não previsão:** uma diferença dessa ordem não
 se explica só por prêmio. Ela diz que o mercado está disposto a pagar caro por proteção
@@ -195,18 +195,18 @@ que erraria um mês inteiro de carrego.
 
 | ano | contrato | futuro | Focus (30 dias) | Focus (5 dias) | futuro − Focus | ganho no período se o Focus acertar | o mesmo ao ano |
 |---|---|---|---|---|---|---|---|
-| 2026 | DOLF27 | R\$ 5,5609 | R\$ 5,5500 | R\$ 5,6500 | +R\$ 0,0109 | +0,2% | +1,9% |
-| 2027 | DOLF28 | R\$ 5,9430 | R\$ 5,5000 | R\$ 5,5247 | +R\$ 0,4430 | +8,1% | +7,3% |
-| 2028 | DOLF29 | R\$ 6,3287 | R\$ 5,5000 | R\$ 5,6000 | +R\$ 0,8287 | +15,1% | +6,9% |
-| 2029 | DOLF30 | R\$ 6,7844 | R\$ 5,5469 | R\$ 5,6000 | +R\$ 1,2375 | +22,3% | +6,7% |
+| 2026 | DOLF27 | R\$ 5,5609 | R\$ 5,6000 | R\$ 5,5967 | R\$ -0,0391 | -0,7% | -6,5% |
+| 2027 | DOLF28 | R\$ 5,9430 | R\$ 5,5000 | R\$ 5,5000 | +R\$ 0,4430 | +8,1% | +7,3% |
+| 2028 | DOLF29 | R\$ 6,3287 | R\$ 5,5120 | R\$ 5,5000 | +R\$ 0,8167 | +14,8% | +6,8% |
+| 2029 | DOLF30 | R\$ 6,7844 | R\$ 5,5500 | R\$ 5,5469 | +R\$ 1,2344 | +22,2% | +6,7% |
 | 2030 | DOLF31 | R\$ 7,2730 | R\$ 5,6000 | R\$ 5,6000 | +R\$ 1,6730 | +29,9% | +6,6% |
 
 
 ### O que fazer com isso
 
 **Medido:** a curva de dólar embute depreciação de **6,87% ao ano** nos vencimentos longos. O
-Focus projeta o dólar saindo de R\$ 5,55 em 2026 para R\$ 5,60 em 2030, o que equivale a **0,22% ao ano**.
-As duas coisas discordam em torno de 6,64 p.p. ao ano.
+Focus projeta o dólar saindo de R\$ 5,60 em 2026 para R\$ 5,60 em 2030, o que equivale a **0,00% ao ano**.
+As duas coisas discordam em torno de 6,87 p.p. ao ano.
 
 **O que isso NÃO é:** não é o mercado discordando do Focus sobre o dólar. O futuro é
 aritmética do diferencial de juros — ele subiria do mesmo jeito se todo mundo no mercado
