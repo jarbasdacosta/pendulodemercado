@@ -7,7 +7,7 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 30/11/2026 15:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 30/11/2026 15:02 BRT · Intraday 15min · preço da corretora, tempo real*
 
 > [!success] Onde o mercado está agora (30/11 14:45, candles de 15 min): **🟢 Sem esticamento**
 > `Pânico ◀────●────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **56%** · régua = ζ Topo − ζ Fundo = **−56 p.p.**
