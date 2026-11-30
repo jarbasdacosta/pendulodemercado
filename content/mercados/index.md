@@ -24,7 +24,7 @@ pregao: 2026-11-27
 
 | sinal | situação | lado | base medida | o que NÃO fazer |
 |---|---|---|---|---|
-| configuração do dia (bolsa, dólar, juro) | bolsa cai com dolar e juro em queda · Ibovespa -0.13%, dólar -3.51%, juro -41 p.b. | FORA | 78 casos · subiu em 37,2% (± 5,7 p.p.) · p=0,024 | operar a configuração como se ela mandasse: o teste mede o dia seguinte, não a semana |
+| configuração do dia (bolsa, dólar, juro) | bolsa cai com dólar e juro em queda · Ibovespa -0.13%, dólar -3.51%, juro -41 p.b. | FORA | 78 casos · subiu em 37,2% (± 5,7 p.p.) · p=0,024 | operar a configuração como se ela mandasse: o teste mede o dia seguinte, não a semana |
 | tendência (preço contra as médias de 21 e 63 dias) | acima da média de 21 dias · média de 21 abaixo da de 63 | FORA | 170 casos · subiu em 54,1% (± 3,8 p.p.) · p=0,283 | usar isso para o intradia: a medida é de 5 pregões |
 | o dólar ainda informa a bolsa? (últimos 126 pregões) | nos últimos 126 pregões, depois de o dólar subir o Ibovespa ficou em -0.09% no dia seguint | FORA | 126 casos · subiu em 45,2% (± 4,5 p.p.) · p=0,285 | tratar o dólar como termômetro da bolsa quando esta medida não passar — o elo clássico nem sempre está ligado |
 | o juro informa a bolsa? (últimos 126 pregões) | juro de hoje -41 p.b. | FORA | 126 casos · subiu em 42,9% (± 4,5 p.p.) · p=0,109 | inverter a leitura num dia de Copom ou de leilão do Tesouro: ali o juro reage a evento, não a risco |
@@ -59,7 +59,7 @@ pregao: 2026-11-27
 
 ## Sincronia: Ibovespa, dólar e juro andam juntos?
 
-> [!example] 🟡 **bolsa cai com dolar e juro em queda** em 2026-11-27
+> [!example] 🟡 **bolsa cai com dólar e juro em queda** em 2026-11-27
 >
 > Ibovespa -0,13% · dólar -3,51% · juro -40 p.b.
 >
@@ -363,12 +363,12 @@ A curva de DI diz que o juro em reais nessa mesma janela é **+13,67% ao ano**. 
 | bloco | fonte | coletado |
 |---|---|---|
 | Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 30/11 às 15:38 |
-| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 30/11 às 15:38 |
-| Dólar | Banco Central · PTAX de venda (série SGS 1) | 30/11 às 15:38 |
-| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 30/11 às 15:38 |
+| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 30/11 às 17:06 |
+| Dólar | Banco Central · PTAX de venda (série SGS 1) | 30/11 às 17:06 |
+| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 30/11 às 17:06 |
 | Índices da B3 | B3 · acervo diário de índices | 29/11/2026 07:00 |
 | Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 30/11 às 06:27 |
-| O lado | medido sobre o painel do próprio site | 30/11 às 15:38 |
+| O lado | medido sobre o painel do próprio site | 30/11 às 17:07 |
 
 Os horários em que cada página do site atualiza estão em [🕐 Quando este site atualiza](/horarios).
 
