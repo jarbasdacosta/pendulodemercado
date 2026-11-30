@@ -7,12 +7,12 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 30/11/2026 13:30 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 30/11/2026 13:45 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está agora (30/11 13:15, candles de 15 min): **🟢 Sem esticamento**
+> [!success] Onde o mercado está agora (30/11 13:30, candles de 15 min): **🟢 Sem esticamento**
 > `Pânico ◀─────●───────────────▶ Euforia` · ζ Topo **2%** · ζ Fundo **54%** · régua = ζ Topo − ζ Fundo = **−52 p.p.**
 >
-> **O Ibovespa sobe 0,83% agora, aos 178.032 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa sobe 0,67% agora, aos 177.759 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -21,7 +21,7 @@ tags: [home]
 | Módulo | Agora | |
 |---|---|---|
 | 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 2% | [relatório](intraday/2026-11-30) |
-| 📈 **Tendência MME9** | Diário 🟢 comprado desde 27/11 (+0,6% às 13:30)<br>Semanal — fora | [abrir](operacoes/tendencia) |
+| 📈 **Tendência MME9** | Diário 🟢 comprado desde 27/11 (+0,4% às 13:45)<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
 | 🧪 **Placar ao vivo** | 1 operação(ões), 0 com lucro, soma -0,8% | [abrir](operacoes/) |
@@ -44,27 +44,27 @@ tags: [home]
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (30/11 13:15): 🟢 **VERDE** — ζ Topo **2%** · ＝ +0 p.p. vs leitura anterior
+> > [!success] IMA Intraday · 15 min (30/11 13:30): 🟢 **VERDE** — ζ Topo **2%** · ▲ +1 p.p. vs leitura anterior
 > > `░░░░░░░░░░░░░░░░░░░░` **2%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (30/11 13:15) | Valor |
+> | Indicador — IMA Intraday · 15 min (30/11 13:30) | Valor |
 > |---|---|
 > | ζ Topo — preço esticado acima da tendência | **2%** |
 > | ζ Fundo — preço esticado abaixo da tendência | 54% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 178.032 pts <span style="color:#f85149" title="caiu">▼</span> (−0,25%) |
-> | 📏 Distância da média | 🔴 +5,1% (p96) |
+> | 📊 Ibovespa | 177.759 pts <span style="color:#f85149" title="caiu">▼</span> (−0,15%) |
+> | 📏 Distância da média | 🔴 +4,9% (p94) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
-> **Multi-ativo:** 4% em tensão (1🔴 0🟡 de 27 ativos)
+> **Multi-ativo:** 7% em tensão (1🔴 1🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [30/11/2026](intraday/2026-11-30) | 178.032 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **2%** | **54%** | 🔴 +5,1% (p96) |
+> | [30/11/2026](intraday/2026-11-30) | 177.759 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **2%** | **54%** | 🔴 +4,9% (p94) |
 > | [27/11/2026](intraday/2026-11-27) | 176.573 <span style="opacity:.45" title="estável">▬</span> | 🟢 | **0%** | **54%** | 🔴 +4,5% (p93) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
