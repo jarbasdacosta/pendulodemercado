@@ -79,7 +79,7 @@ title: "🌊 IMA Intraday"
 
 ## Monitor Multi-Ativo
 
-**26% dos ativos em tensão** (7 de 27 · 1🔪 3🔵 3🔴) · leitura de 30/11 16:30 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
+**26% dos ativos em tensão** (7 de 27 · 1🔪 3🔵 3🔴) · leitura de 30/11 16:43 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
 
 *Origem do preço: 26 da corretora, em tempo real · 1 da reserva, com cerca de 45 min de atraso (USD/BRL).*
 
@@ -91,7 +91,7 @@ title: "🌊 IMA Intraday"
 | Zona | Ativo | Setor | Fechamento | ζ Topo | ζ Fundo | Dist. média |
 |---|---|---|---|---|---|---|
 | 🔪 | **B3** `B3SA3` | Financeiro | 17,19 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔪 **98.4%** | +13,2% (p89) |
-| 🔴 | **USD/BRL** `USDBRL=X` | Câmbio | 5,57 <span style="color:#3fb950" title="subiu">▲</span> | 🔴 **98.4%** | 0.0% | −3,9% (p11) |
+| 🔴 | **USD/BRL** `USDBRL=X` | Câmbio | 5,57 <span style="color:#3fb950" title="subiu">▲</span> | 🔴 **98.4%** | 0.0% | −3,8% (p11) |
 | 🔴 | **GERDAU** `GGBR4` | Siderurgia | 26,58 <span style="color:#f85149" title="caiu">▼</span> | 🟡 **89.8%** | 0.0% | +3,0% (p75) |
 | 🔴 | **EMBRAER** `EMBJ3` | Outros | 107,32 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 **89.1%** | 0.0% | +0,8% (p58) |
 | 🔵 | **COPEL** `CPLE3` | Energia | 16,31 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **78.9%** | +5,3% (p88) |
@@ -122,7 +122,7 @@ title: "🌊 IMA Intraday"
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 30/11/2026 16:30 BRT (leitura da barra de 2026-11-30 16:15 BRT · preço da corretora, tempo real).*
+*Página atualizada em 30/11/2026 16:43 BRT (leitura da barra de 2026-11-30 16:15 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
