@@ -1,11 +1,11 @@
 ---
 title: "LPPL — bolha e antibolha"
-date: 2026-11-27
+date: 2026-11-30
 ---
 
 <p style="margin:.4rem 0 0"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">bolha</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">antibolha</span></span></p>
 
-**Leitura de 27/11/2026** · pagina gerada em 27/11/2026 19:07 BRT
+**Leitura de 27/11/2026** · página gerada em 30/11/2026 10:15 BRT
 
 O LPPL **não** decide o semáforo do site — veja a nota no fim. Sobre o que conta como sinal, leia a seção *O único episódio* antes de tratar qualquer numero daqui como alto: a referencia de 30% que esta página usava perdeu o lastro na remedição de 25/11/2026.
 
@@ -72,24 +72,24 @@ Para comparar, no mesmo período publicado o **ζ Topo** falou 1.611 vezes e pas
 
 ## O único episódio, e o que veio depois
 
-Acima de 30%, o LPPL marcou bolha em **32 pregoes, entre 05/02 e 27/03 de 2026**, com pico de **62,22%** em 10/03 — o Ibovespa estava em torno de 177–191 mil pontos. O que aconteceu depois, comparado com um pregão qualquer da base (1.248 pregões desde 2021):
+Acima de 30%, o LPPL marcou bolha em **32 pregões, entre 05/02 e 27/03 de 2026**, com pico de **62,22%** em 10/03 — o Ibovespa estava em torno de 177–191 mil pontos. O que aconteceu depois, comparado com um pregão qualquer da base (1.248 pregões desde 2021):
 
 | depois do sinal | mediana do Ibovespa | um pregão qualquer |
 |---|---|---|
-| 20 pregoes | **+0,8%** · subiu em 53% | +0,9% · subiu em 55% |
-| 60 pregoes | **-5,7%** · subiu em 6% | +2,0% · subiu em 57% |
-| 120 pregoes | **-3,8%** · subiu em 28% | +6,0% · subiu em 69% |
+| 20 pregões | **+0,8%** · subiu em 53% | +0,9% · subiu em 55% |
+| 60 pregões | **-5,7%** · subiu em 6% | +2,0% · subiu em 57% |
+| 120 pregões | **-3,8%** · subiu em 28% | +6,0% · subiu em 69% |
 
 > [!danger] Um episódio não é uma estatística, e a tabela acima engana
 > Os 32 pregões estão todos dentro de **sete semanas**. Não são 32 eventos independentes: são **um episódio com 32 dias dentro**, e a amostra efetiva e **1**.
 >
-> Pior que isso: medir a partir de datas espalhadas DENTRO da subida pesa mais as do fim, que já estão perto do topo — e é por isso que a mediana aparece negativa. Medindo a partir do **primeiro dia** do episódio (05/02/2026), que é quando alguém de fato reagiria ao sinal, 60 pregoes depois o Ibovespa estava em **+0,6%**. Nenhuma vantagem.
+> Pior que isso: medir a partir de datas espalhadas DENTRO da subida pesa mais as do fim, que já estão perto do topo — e é por isso que a mediana aparece negativa. Medindo a partir do **primeiro dia** do episódio (05/02/2026), que é quando alguém de fato reagiria ao sinal, 60 pregões depois o Ibovespa estava em **+0,6%**. Nenhuma vantagem.
 >
-> Com o limiar em 50% o episódio começa mais tarde (20/02) e o desfecho a partir do primeiro dia e **-7,5% em 20 pregoes** e **-12,3% em 120**. Isso é melhor — e continua sendo **um** caso.
+> Com o limiar em 50% o episódio começa mais tarde (20/02) e o desfecho a partir do primeiro dia é **-7,5% em 20 pregões** e **-12,3% em 120**. Isso é melhor — e continua sendo **um** caso.
 
 ## O lado
 
-**O que esta medido:** o LPPL falou uma vez so, num episodio de sete semanas no inicio de 2026. Medido do primeiro dia desse episodio, com o limiar de 30%, não houve vantagem nenhuma (+0,6% em 60 pregoes). Com o limiar de 50% houve (-7,5% em 20 pregoes). Depois disso ele só produziu ruído de uma janela em 45.
+**O que está medido:** o LPPL falou uma vez só, num episódio de sete semanas no início de 2026. Medido do primeiro dia desse episódio, com o limiar de 30%, não houve vantagem nenhuma (+0,6% em 60 pregões). Com o limiar de 50% houve (-7,5% em 20 pregões). Depois disso ele só produziu ruído de uma janela em 45.
 
 **O que é interpretação:** que o limiar mais alto seja o que presta. Um caso não decide isso — pode ser só a sorte de o episódio de 50% ter começado mais perto do topo.
 

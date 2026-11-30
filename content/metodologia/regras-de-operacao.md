@@ -1,6 +1,6 @@
 ---
 title: "🎯 Regras de operação"
-date: 2026-11-27
+date: 2026-11-30
 tags: [metodologia]
 description: "Tendência MME9 e Entradas do método: regras e testes"
 ---

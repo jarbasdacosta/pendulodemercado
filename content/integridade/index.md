@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **27/11/2026**, com 65 tabelas no acervo · página gerada em 30/11/2026 06:27*
+*Pregão conferido: **27/11/2026**, com 65 tabelas no acervo · página gerada em 30/11/2026 10:15*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
-| Páginas publicadas | 375 |
+| Páginas publicadas | 376 |
 | Conferências cruzadas das páginas | 71 certas, nenhuma divergência |
-| Página escrita mais recentemente | 30/11 06:27 |
+| Página escrita mais recentemente | 30/11 10:15 |
 | Páginas sem data no cabeçalho | 9 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -130,37 +130,21 @@ Pregão mais recente declarado por alguma página: **27/11/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `por-onde-comecar.md` | 16/11 15:20 | 13.6 |
-| `autopsias/index.md` | 19/11 14:39 | 10.7 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 7.5 |
-| `espectro/diario-x-intraday.md` | 27/11 18:45 | 2.5 |
-| `espectro/zeta-no-teto.md` | 27/11 18:45 | 2.5 |
-| `sinais-topo-fundo/index.md` | 27/11 19:03 | 2.5 |
-| `sinais-topo-fundo/todos-os-sinais.md` | 27/11 19:03 | 2.5 |
-| `sinais-topo-fundo/tutorial.md` | 27/11 19:03 | 2.5 |
-| `amplitude/index.md` | 27/11 19:06 | 2.5 |
-| `amplitude/avanco-declinio.md` | 27/11 19:06 | 2.5 |
-| `larry-williams/index.md` | 27/11 19:06 | 2.5 |
-| `tecnico/index.md` | 27/11 19:07 | 2.5 |
-| `intraday/index.md` | 27/11 19:07 | 2.5 |
-| `diario/index.md` | 27/11 19:07 | 2.5 |
-| `historico.md` | 27/11 19:07 | 2.5 |
-| `index.md` | 27/11 19:07 | 2.5 |
-| `operacoes/index.md` | 27/11 19:07 | 2.5 |
-| `operacoes/tendencia.md` | 27/11 19:07 | 2.5 |
-| `operacoes/entradas.md` | 27/11 19:07 | 2.5 |
-| `operacoes/ultimas-operacoes.md` | 27/11 19:07 | 2.5 |
-| `operacoes/historico-por-ano.md` | 27/11 19:07 | 2.5 |
-| `operacoes/ranking.md` | 27/11 19:07 | 2.5 |
-| `metodologia/index.md` | 27/11 19:07 | 2.5 |
-| `metodologia/crise.md` | 27/11 19:07 | 2.5 |
-| `metodologia/sinais.md` | 27/11 19:07 | 2.5 |
-| `metodologia/regras-de-operacao.md` | 27/11 19:07 | 2.5 |
-| `metodologia/o-que-nao-passou.md` | 27/11 19:07 | 2.5 |
-| `lppl.md` | 27/11 19:07 | 2.5 |
-| `mercados/index.md` | 27/11 19:08 | 2.5 |
-| `integridade/index.md` | 27/11 21:10 | 2.4 |
-| `espectro/index.md` | 27/11 21:22 | 2.4 |
+| `por-onde-comecar.md` | 16/11 15:20 | 13.8 |
+| `autopsias/index.md` | 19/11 14:39 | 10.8 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 7.7 |
+| `espectro/diario-x-intraday.md` | 27/11 18:45 | 2.6 |
+| `espectro/zeta-no-teto.md` | 27/11 18:45 | 2.6 |
+| `sinais-topo-fundo/index.md` | 27/11 19:03 | 2.6 |
+| `sinais-topo-fundo/todos-os-sinais.md` | 27/11 19:03 | 2.6 |
+| `sinais-topo-fundo/tutorial.md` | 27/11 19:03 | 2.6 |
+| `amplitude/index.md` | 27/11 19:06 | 2.6 |
+| `amplitude/avanco-declinio.md` | 27/11 19:06 | 2.6 |
+| `larry-williams/index.md` | 27/11 19:06 | 2.6 |
+| `tecnico/index.md` | 27/11 19:07 | 2.6 |
+| `diario/index.md` | 27/11 19:07 | 2.6 |
+| `espectro/index.md` | 27/11 21:22 | 2.5 |
+| `ofertas.md` | 28/11 07:15 | 2.1 |
 
 ### Página declarando data sem pregão
 
@@ -234,8 +218,8 @@ Barras de 1 minuto dos contratos de índice, montadas dos negócios individuais 
 
 | o que | situação |
 |---|---|
-| Pregões arquivados | **26**, de 19/10/2026 a 26/11/2026 |
-| Tamanho | 536 KB |
+| Pregões arquivados | **27**, de 19/10/2026 a 27/11/2026 |
+| Tamanho | 560 KB |
 | Pregões parciais | **4** |
 | Dias úteis sem arquivo na faixa | **1** |
 
