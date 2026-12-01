@@ -64,7 +64,7 @@ description: "Só compra, diário e semanal: rompimento do candle que fecha acim
 >
 > | Tempo | Situação | Próximo passo | Histórico (ao ano · maior queda) |
 > |---|---|---|---|
-> | **Diário** | 🟢 **comprado** desde 27/11 a 177.025 · agora **-0,5%**<br><small>fechou acima da MME9 (178.348 × 172.363)</small> | segue enquanto não fechar abaixo da MME9 (⏱️ no fechamento) · ⚡ stop 159.322 (durante o pregão) | +13,1% · 35% <small>(comprar e segurar: +9,0% · 60%)</small> |
+> | **Diário** | 🟢 **comprado** desde 27/11 a 177.025 · agora **-0,4%**<br><small>fechou acima da MME9 (178.348 × 172.363)</small> | segue enquanto não fechar abaixo da MME9 (⏱️ no fechamento) · ⚡ stop 159.322 (durante o pregão) | +13,1% · 35% <small>(comprar e segurar: +9,0% · 60%)</small> |
 > | **Semanal** | — fora<br><small>fechou abaixo da MME9 (176.573 × 178.644)</small> | espera fechar acima da MME9 | +8,4% · 29% <small>(comprar e segurar: +9,0% · 57%)</small> |
 >
 > **Últimas operações** (antes do teste ao vivo = simuladas no histórico)
