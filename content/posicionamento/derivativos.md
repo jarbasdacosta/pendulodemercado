@@ -4,7 +4,7 @@ date: 2026-12-01
 pregao: 2026-11-30
 ---
 
-*Dados da B3 de 30/11/2026 · atualizado em 01/12/2026 06:37*
+*Dados da B3 de 30/11/2026 · atualizado em 01/12/2026 19:05*
 
 **Volume conta quem passou. Posição em aberto conta quem ficou.**
 

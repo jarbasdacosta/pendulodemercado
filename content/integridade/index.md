@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **30/11/2026**, com 57 tabelas no acervo · página gerada em 01/12/2026 18:30*
+*Pregão conferido: **30/11/2026**, com 57 tabelas no acervo · página gerada em 01/12/2026 19:05*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
-| Páginas publicadas | 378 |
+| Páginas publicadas | 379 |
 | Conferências cruzadas das páginas | 71 certas, nenhuma divergência |
-| Página escrita mais recentemente | 01/12 18:30 |
+| Página escrita mais recentemente | 01/12 19:05 |
 | Páginas sem data no cabeçalho | 9 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -113,13 +113,13 @@ Esta terceira pergunta não precisa saber nada sobre cada tabela: compara o volu
 
 Duas medidas diferentes, que antes eram confundidas numa só. O **mtime** diz quando o gerador escreveu o arquivo e pega gerador que parou de rodar. A **data declarada** diz a que pregão o conteúdo se refere e pega gerador que roda mas cujo dado não anda — que foi o defeito do agro em 16/11.
 
-Pregão mais recente declarado por alguma página: **30/11/2026**.
+Pregão mais recente declarado por alguma página: **01/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `por-onde-comecar.md` | 16/11 15:20 | 15.1 |
+| `por-onde-comecar.md` | 16/11 15:20 | 15.2 |
 | `autopsias/index.md` | 19/11 14:39 | 12.2 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 9.0 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 9.1 |
 | `espectro/index.md` | 27/11 21:22 | 3.9 |
 | `ofertas.md` | 28/11 07:15 | 3.5 |
 

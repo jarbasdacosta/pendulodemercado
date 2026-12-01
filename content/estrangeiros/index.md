@@ -6,7 +6,7 @@ description: "Compras e vendas dos investidores estrangeiros no mercado à vista
 tags: [estrangeiros]
 ---
 
-*Dado da B3 até **27/11/2026** (a B3 publica dois pregões depois) · página atualizada 01/12/2026 08:40. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
+*Dado da B3 até **27/11/2026** (a B3 publica dois pregões depois) · página atualizada 01/12/2026 19:04. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
 
 > [!success] 27/11/2026: **+R\$ 1,7 bi**
 > Primeiro pregão de entrada depois da sequência anterior.

@@ -1,24 +1,24 @@
 ---
 title: "📊 Amplitude (Market Breadth)"
-date: 2026-11-30
-pregao: 2026-11-30
+date: 2026-12-01
+pregao: 2026-12-01
 description: "Porcentagem das ações do Ibovespa acima das médias de 20, 50 e 200 pregões"
 tags: [amplitude]
 ---
 
-*Atualizado 30/11/2026 19:03 · fechamento de 30/11/2026.*
+*Atualizado 01/12/2026 19:04 · fechamento de 01/12/2026.*
 
 A **amplitude** mostra quantas ações do Ibovespa estão acompanhando o movimento do índice: a porcentagem das ações da carteira que estão **acima das suas médias** de 20, 50 e 200 pregões. O **sentimento** é a média das três. **Abaixo de 20**: quase todas as ações caindo — exaustão vendedora, região de fundos. **Acima de 80**: quase todas subindo — força generalizada (no teste, **não** aumentou o risco de queda).
 
-> [!note] Sentimento **62%** ▲ · neutra
-> Acima da MM 20: **87%** · MM 50: **48%** · MM 200: **52%** <small>(75 de 76 ações com dados)</small>
+> [!note] Sentimento **52%** ▲ · neutra
+> Acima da MM 20: **76%** · MM 50: **35%** · MM 200: **44%** <small>(75 de 76 ações com dados)</small>
 
-<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261130" title="Amplitude do Ibovespa — interativo" style="width:100%;height:640px;border:0;border-radius:8px" loading="lazy"></iframe>
+<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261201" title="Amplitude do Ibovespa — interativo" style="width:100%;height:640px;border:0;border-radius:8px" loading="lazy"></iframe>
 
-*Gráfico interativo: clique na legenda para ligar/desligar cada linha, arraste ou use a rodinha para zoom, botões 3m · 6m · 1a · 3a · 5a · tudo. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261130" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
+*Gráfico interativo: clique na legenda para ligar/desligar cada linha, arraste ou use a rodinha para zoom, botões 3m · 6m · 1a · 3a · 5a · tudo. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261201" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
 
 > [!note]- Imagem estática (últimos 3 anos)
-> ![Amplitude do Ibovespa](graficos/amplitude_20261130.png)
+> ![Amplitude do Ibovespa](graficos/amplitude_20261201.png)
 
 📈 Veja também a **[linha de avanço e declínio](amplitude/avanco-declinio)** — quantas ações do Ibovespa subiram menos quantas caíram, dia a dia, e se ela acompanha os topos do índice.
 
@@ -26,16 +26,16 @@ A **amplitude** mostra quantas ações do Ibovespa estão acompanhando o movimen
 
 | Data | Sentimento | MM 20 | MM 50 | MM 200 |
 |---|---|---|---|---|
-| 30/11/2026 | **62%**  | 87% | 48% | 52% |
+| 01/12/2026 | **52%**  | 76% | 35% | 44% |
+| 30/11/2026 | **63%**  | 87% | 49% | 53% |
 | 27/11/2026 | **57%**  | 79% | 43% | 50% |
-| 26/11/2026 | **56%**  | 82% | 38% | 49% |
+| 26/11/2026 | **56%**  | 82% | 37% | 49% |
 | 25/11/2026 | **33%**  | 57% | 17% | 26% |
-| 24/11/2026 | **29%**  | 46% | 18% | 22% |
+| 24/11/2026 | **29%**  | 45% | 18% | 22% |
 | 23/11/2026 | **26%**  | 36% | 18% | 24% |
-| 19/11/2026 | **25%**  | 33% | 16% | 25% |
-| 18/11/2026 | **25%**  | 30% | 14% | 29% |
-| 17/11/2026 | **25%**  | 28% | 14% | 32% |
-| 16/11/2026 | **21%**  | 21% | 13% | 30% |
+| 19/11/2026 | **24%**  | 32% | 16% | 24% |
+| 18/11/2026 | **24%**  | 30% | 14% | 28% |
+| 17/11/2026 | **24%**  | 28% | 14% | 30% |
 
 ## Quando entrou nas zonas
 
@@ -70,7 +70,7 @@ Carteiras reconstruídas por liquidez, 2001–2026, treino 2001–2013 × teste 
 
 Nas compras das regras do site, a amplitude não serviu de filtro (poucos casos nas zonas e resultados que se contradizem). Os dois eventos da MM 200 viraram **aviso no Telegram**, evento na Linha do tempo e contexto nos avisos de compra. Podem vir cedo: é região de fundo, não o dia exato.
 
-**Últimas vezes:** 09/11/2026 ⬆ voltou acima · 28/10/2026 ⬇ abaixo de 20% · 15/01/2025 ⬆ voltou acima · 27/12/2024 ⬇ abaixo de 20% · 18/06/2024 ⬆ voltou acima · 17/06/2024 ⬇ abaixo de 20% · 27/03/2023 ⬆ voltou acima · 23/03/2023 ⬇ abaixo de 20%
+**Últimas vezes:** 11/11/2026 ⬆ voltou acima · 28/10/2026 ⬇ abaixo de 20% · 15/01/2025 ⬆ voltou acima · 27/12/2024 ⬇ abaixo de 20% · 18/06/2024 ⬆ voltou acima · 17/06/2024 ⬇ abaixo de 20% · 27/03/2023 ⬆ voltou acima · 23/03/2023 ⬇ abaixo de 20%
 
 > [!info]- Como é calculado e limites
 > - Cotações ajustadas do Yahoo; médias simples de 20, 50 e 200 pregões de cada ação; só entram as ações com dados suficientes no dia.
