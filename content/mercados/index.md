@@ -84,11 +84,11 @@ pregao: 2026-11-30
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Ouro 🔴 | 3.626,30 US$/oz | -1,08% | -1,08% | -16,47% | -14,53% |
-| Cobre 🟢 | 5,60 US$/lb | 2,50% | 2,50% | -0,56% | 4,02% |
-| Petróleo Brent 🔴 | 92,03 US$/bbl | -3,79% | -3,79% | 51,24% | 44,36% |
-| Dollar Index 🟢 | 104,57 pontos | 0,17% | 0,17% | 6,40% | 5,64% |
-| Juro EUA 10 anos 🟢 | 5,05 % a.a. | 12 p.b. | 12 p.b. | 88 p.b. | 91 p.b. |
+| Ouro 🔴 | 3.625,70 US$/oz | -1,09% | -1,09% | -16,48% | -14,55% |
+| Cobre 🟢 | 5,61 US$/lb | 2,62% | 2,62% | -0,44% | 4,14% |
+| Petróleo Brent 🔴 | 91,90 US$/bbl | -3,93% | -3,93% | 51,03% | 44,16% |
+| Dollar Index 🟢 | 104,62 pontos | 0,22% | 0,22% | 6,45% | 5,69% |
+| Juro EUA 10 anos 🟢 | 5,05 % a.a. | 13 p.b. | 13 p.b. | 89 p.b. | 91 p.b. |
 
 <small>Taxas de juro variam em **pontos-base**, não em porcentagem de si mesmas: um juro que vai de 4,16% a 5,10% subiu 94 p.b.; dizer “+22%” seria tecnicamente verdade e praticamente inútil.</small>
 
@@ -98,16 +98,16 @@ pregao: 2026-11-30
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Prata 🟢 | 43,44 US$/oz | 1,23% | 1,23% | -38,05% | -25,64% |
-| Paládio 🟢 | 886,00 US$/oz | 1,16% | 1,16% | -45,62% | -39,83% |
-| Ouro 🔴 | 3.626,30 US$/oz | -1,08% | -1,08% | -16,47% | -14,53% |
-| Platina 🔴 | 1.295,00 US$/oz | -0,39% | -0,39% | -36,35% | -21,75% |
+| Prata 🟢 | 43,47 US$/oz | 1,29% | 1,29% | -38,02% | -25,59% |
+| Paládio 🟢 | 886,50 US$/oz | 1,22% | 1,22% | -45,59% | -39,79% |
+| Ouro 🔴 | 3.625,70 US$/oz | -1,09% | -1,09% | -16,48% | -14,55% |
+| Platina 🔴 | 1.296,30 US$/oz | -0,29% | -0,29% | -36,28% | -21,67% |
 
 ### Metais industriais
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Cobre 🟢 | 5,60 US$/lb | 2,50% | 2,50% | -0,56% | 4,02% |
+| Cobre 🟢 | 5,61 US$/lb | 2,62% | 2,62% | -0,44% | 4,14% |
 | Alumínio 🔴 | 2.815,25 US$/t | -0,41% | -0,41% | -3,13% | -1,60% |
 | Aço laminado 🟢 | 1.404,00 US$/t | 0,07% | 0,07% | 50,16% | 54,63% |
 | Minério de ferro 🟢 | 90,71 US$/t | 0,02% | 0,00% | -15,33% | -15,41% |
@@ -116,41 +116,41 @@ pregao: 2026-11-30
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Gás natural 🟢 | 3,59 US$/MMBtu | 6,00% | 6,00% | -2,71% | -32,20% |
-| Petróleo WTI 🟢 | 86,48 US$/bbl | 4,95% | 4,95% | 50,61% | 43,94% |
-| Petróleo Brent 🔴 | 92,03 US$/bbl | -3,79% | -3,79% | 51,24% | 44,36% |
-| Gasolina 🟢 | 2,52 US$/gal | 3,67% | 3,67% | 47,97% | 37,59% |
-| Óleo de aquecimento 🟢 | 3,76 US$/gal | 3,17% | 3,17% | 77,37% | 59,18% |
+| Gás natural 🟢 | 3,58 US$/MMBtu | 5,91% | 5,91% | -2,79% | -32,26% |
+| Petróleo WTI 🟢 | 86,32 US$/bbl | 4,76% | 4,76% | 50,33% | 43,68% |
+| Petróleo Brent 🔴 | 91,90 US$/bbl | -3,93% | -3,93% | 51,03% | 44,16% |
+| Gasolina 🟢 | 2,52 US$/gal | 3,45% | 3,45% | 47,67% | 37,30% |
+| Óleo de aquecimento 🟢 | 3,75 US$/gal | 2,81% | 2,81% | 76,76% | 58,64% |
 
 ### Grãos
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Aveia 🟢 | 378,00 ¢/bu | 6,86% | 6,86% | 24,96% | 27,49% |
+| Aveia 🟢 | 378,25 ¢/bu | 6,93% | 6,93% | 25,04% | 27,57% |
 | Trigo 🟢 | 593,25 ¢/bu | 5,84% | 5,84% | 17,01% | 10,37% |
-| Milho 🟢 | 461,00 ¢/bu | 4,65% | 4,65% | 4,71% | 5,55% |
-| Óleo de soja 🟢 | 59,87 ¢/lb | 2,43% | 2,43% | 24,55% | 16,57% |
-| Soja 🟢 | 1.271,00 ¢/bu | 0,79% | 0,79% | 23,34% | 15,00% |
-| Arroz 🟢 | 18,69 US$/cwt | 0,70% | 0,70% | 94,79% | 87,18% |
-| Farelo de soja 🔴 | 362,50 US$/t | -0,58% | -0,58% | 23,09% | 18,97% |
+| Milho 🟢 | 460,50 ¢/bu | 4,54% | 4,54% | 4,60% | 5,44% |
+| Óleo de soja 🟢 | 59,90 ¢/lb | 2,48% | 2,48% | 24,61% | 16,63% |
+| Farelo de soja 🔴 | 361,70 US$/t | -0,80% | -0,80% | 22,82% | 18,71% |
+| Soja 🟢 | 1.269,75 ¢/bu | 0,69% | 0,69% | 23,22% | 14,88% |
+| Arroz 🟢 | 18,68 US$/cwt | 0,65% | 0,65% | 94,68% | 87,08% |
 
 ### Softs
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Suco de laranja 🟢 | 131,40 ¢/lb | 7,40% | 7,40% | -35,96% | -9,81% |
+| Suco de laranja 🟢 | 131,10 ¢/lb | 7,15% | 7,15% | -36,11% | -10,02% |
 | Algodão 🟢 | 87,28 ¢/lb | 6,49% | 6,49% | 35,80% | 40,48% |
-| Cacau 🟢 | 5.254,00 US$/t | 3,55% | 3,55% | -13,37% | -6,89% |
-| Café arábica 🔴 | 265,15 ¢/lb | -2,77% | -2,77% | -23,97% | -34,73% |
-| Açúcar 🔴 | 18,31 ¢/lb | -1,98% | -1,98% | 21,99% | 23,72% |
+| Cacau 🟢 | 5.235,00 US$/t | 3,17% | 3,17% | -13,69% | -7,23% |
+| Café arábica 🔴 | 265,40 ¢/lb | -2,68% | -2,68% | -23,90% | -34,67% |
+| Açúcar 🔴 | 18,32 ¢/lb | -1,93% | -1,93% | 22,05% | 23,78% |
 
 ### Proteína
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Suíno (EUA) 🟢 | 54,42 ¢/lb | 3,22% | 3,22% | -36,05% | -33,34% |
+| Suíno (EUA) 🟢 | 54,47 ¢/lb | 3,32% | 3,32% | -35,99% | -33,28% |
 | Bezerro (EUA) 🟢 | 331,45 ¢/lb | 1,03% | 1,03% | -5,37% | -2,24% |
-| Boi gordo (EUA) 🟢 | 224,50 ¢/lb | 0,45% | 0,45% | -3,23% | -1,17% |
+| Boi gordo (EUA) 🟢 | 224,68 ¢/lb | 0,53% | 0,53% | -3,16% | -1,09% |
 
 > As agrícolas negociadas **na B3**, com a curva e o que ela diz, estão na página [🌾 Agro](/agro). Aqui é o preço lá fora, que é o que chega antes.
 
@@ -343,12 +343,13 @@ A série inteira mostra a distorção se diluindo conforme o prazo cresce: **-27
 
 | ativo | movimento | desvio | onde |
 |---|---|---|---|
-| **Milho** | 4,65% | z 3,4 | internacional |
+| **Milho** | 4,54% | z 3,3 | internacional |
 | **Trigo** | 5,84% | z 3,2 | internacional |
-| **Aveia** | 6,86% | z 2,6 | internacional |
+| **Aveia** | 6,93% | z 2,7 | internacional |
 | **Algodão** | 6,49% | z 4,1 | internacional |
-| **Juro EUA 10 anos** | 12 p.b. | z 2,6 | internacional |
-| **Juro EUA 30 anos** | 11 p.b. | z 2,7 | internacional |
+| **Juro EUA 2 anos** | 13 p.b. | z 2,5 | internacional |
+| **Juro EUA 10 anos** | 13 p.b. | z 2,7 | internacional |
+| **Juro EUA 30 anos** | 11 p.b. | z 2,9 | internacional |
 | **BNO (Petróleo Brent)** | volume 0,31× a mediana | abaixo do normal | fluxo de ETF |
 | **BEEF3 · aluguel** | 3,1% → 42,8% a.a. | 13,7× em 9 pregões | custo de ficar vendido |
 
@@ -360,13 +361,13 @@ A série inteira mostra a distorção se diluindo conforme o prazo cresce: **-27
 
 | bloco | fonte | coletado |
 |---|---|---|
-| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 01/12 às 13:15 |
-| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 01/12 às 13:15 |
-| Dólar | Banco Central · PTAX de venda (série SGS 1) | 01/12 às 13:15 |
-| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 01/12 às 13:15 |
+| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 01/12 às 13:20 |
+| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 01/12 às 13:20 |
+| Dólar | Banco Central · PTAX de venda (série SGS 1) | 01/12 às 13:20 |
+| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 01/12 às 13:20 |
 | Índices da B3 | B3 · acervo diário de índices | 01/12/2026 06:31 |
 | Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 01/12 às 06:38 |
-| O lado | medido sobre o painel do próprio site | 01/12 às 13:15 |
+| O lado | medido sobre o painel do próprio site | 01/12 às 13:20 |
 
 Os horários em que cada página do site atualiza estão em [🕐 Quando este site atualiza](/horarios).
 
