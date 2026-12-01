@@ -75,7 +75,7 @@ Todas as operações de cada regra de compra, **simuladas no histórico com as m
 
 | Regra | Entrada | Stop | Agora | Candles | Sai quando | |
 |---|---|---|---|---|---|---|
-| [Tendência MME9 · Diário](operacoes/tendencia) | 27/11/26 a 177.025 | ⚡ 159.322 | **+0,2%** | 1 | ⏱️ sinal no fechamento (candle fecha abaixo da MME9), depois ⚡ ordem stop na mínima dele | 🧪 ao vivo |
+| [Tendência MME9 · Diário](operacoes/tendencia) | 27/11/26 a 177.025 | ⚡ 159.322 | **-0,4%** | 1 | ⏱️ sinal no fechamento (candle fecha abaixo da MME9), depois ⚡ ordem stop na mínima dele | 🧪 ao vivo |
 
 > [!warning] ⚡ = vale **durante o pregão** (ordem stop: deixe a ordem na plataforma; o sistema confere a cada 15 min, avisa 🚨 a 0,5% do nível e avisa quando executar) · ⏱️ = só no **fechamento** do candle
 
