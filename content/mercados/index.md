@@ -1,14 +1,14 @@
 ---
 title: "🌍 Mercados"
-date: 2026-11-30
+date: 2026-12-01
 tags: [mercados]
 description: "O que mandou no dia: internacional, Brasil, a sincronia entre Ibovespa, dólar e juro, os índices da B3 e onde está — ou não está — a vantagem"
-pregao: 2026-11-27
+pregao: 2026-11-30
 ---
 
 > [!note] A que pregão se refere cada bloco
 >
-> **Internacional**: 2026-11-30 · **Ibovespa (fechamento oficial)**: 2026-11-27 · **Dólar (PTAX)**: 2026-11-30 · **Curva de juros**: 2026-11-27 · **O lado (painel de vantagem)**: 2026-11-27
+> **Internacional**: 2026-12-01 · **Ibovespa (fechamento oficial)**: 2026-11-30 · **Dólar (PTAX)**: 2026-11-30 · **Curva de juros**: 2026-11-30 · **O lado (painel de vantagem)**: 2026-11-30
 >
 > Blocos com datas diferentes é o normal: as bolsas lá fora negociam enquanto a B3 ainda não publicou o boletim do dia, e a PTAX sai no meio da tarde. O que não vale é comparar número de um com número de outro.
 
@@ -16,7 +16,7 @@ pregao: 2026-11-27
 
 > [!example] ⚪ nenhum sinal passou da trava hoje — sem vantagem medível, ficar de fora é a posição
 >
-> Medido em 1021 pregões (2022-10-25 a 2026-11-27), 4 sinais testados.
+> Medido em 1022 pregões (2022-10-25 a 2026-11-30), 4 sinais testados.
 >
 > **Por que a régua é dura:** testando 4 sinais a 0.05, a chance de um passar por sorte seria ~19%. Por isso a exigência de cada sinal é p < 0.0125, e não os 5% de costume. Sem essa correção o site viraria uma máquina de achar padrão onde não tem.
 >
@@ -24,32 +24,32 @@ pregao: 2026-11-27
 
 | sinal | situação | lado | base medida | o que NÃO fazer |
 |---|---|---|---|---|
-| configuração do dia (bolsa, dólar, juro) | bolsa cai com dólar e juro em queda · Ibovespa -0.13%, dólar -3.51%, juro -41 p.b. | FORA | 78 casos · subiu em 37,2% (± 5,7 p.p.) · p=0,024 | operar a configuração como se ela mandasse: o teste mede o dia seguinte, não a semana |
+| configuração do dia (bolsa, dólar, juro) | bolsa sobe com dólar em alta e juro em queda · Ibovespa +1.01%, dólar +0.13%, juro -13 p.b | FORA | 107 casos · subiu em 50,5% (± 4,8 p.p.) · p=0,923 | operar a configuração como se ela mandasse: o teste mede o dia seguinte, não a semana |
 | tendência (preço contra as médias de 21 e 63 dias) | acima da média de 21 dias · média de 21 abaixo da de 63 | FORA | 170 casos · subiu em 54,1% (± 3,8 p.p.) · p=0,283 | usar isso para o intradia: a medida é de 5 pregões |
-| o dólar ainda informa a bolsa? (últimos 126 pregões) | nos últimos 126 pregões, depois de o dólar subir o Ibovespa ficou em -0.09% no dia seguint | FORA | 126 casos · subiu em 45,2% (± 4,5 p.p.) · p=0,285 | tratar o dólar como termômetro da bolsa quando esta medida não passar — o elo clássico nem sempre está ligado |
-| o juro informa a bolsa? (últimos 126 pregões) | juro de hoje -41 p.b. | FORA | 126 casos · subiu em 42,9% (± 4,5 p.p.) · p=0,109 | inverter a leitura num dia de Copom ou de leilão do Tesouro: ali o juro reage a evento, não a risco |
-| tamanho do dia (volatilidade) | movimento de 0.13% contra 0.95% típicos de 21 dias — abaixo do normal | NÃO DÁ LADO · DIMENSIONA | razão 0.14 contra a mediana de 21 dias | dia parado costuma anteceder dia grande; não confundir calma com segurança |
+| o dólar ainda informa a bolsa? (últimos 126 pregões) | nos últimos 126 pregões, depois de o dólar subir o Ibovespa ficou em -0.077% no dia seguin | FORA | 126 casos · subiu em 46,0% (± 4,5 p.p.) · p=0,373 | tratar o dólar como termômetro da bolsa quando esta medida não passar — o elo clássico nem sempre está ligado |
+| o juro informa a bolsa? (últimos 126 pregões) | juro de hoje -13 p.b. | FORA | 126 casos · subiu em 42,9% (± 4,5 p.p.) · p=0,109 | inverter a leitura num dia de Copom ou de leilão do Tesouro: ali o juro reage a evento, não a risco |
+| tamanho do dia (volatilidade) | movimento de 1.01% contra 0.95% típicos de 21 dias — dentro do normal | NÃO DÁ LADO · DIMENSIONA | razão 1.06 contra a mediana de 21 dias | nada a ajustar por volatilidade |
 
 ## Brasil
 
-**Ibovespa** · fechamento oficial da B3 em 2026-11-27: **176.573** pontos
+**Ibovespa** · fechamento oficial da B3 em 2026-11-30: **178.348** pontos
 
 | | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Ibovespa 🔴 | 176.573 pts | -0,13% | 5,15% | 9,59% | 11,32% |
+| Ibovespa 🟢 | 178.348 pts | 1,01% | 6,21% | 10,69% | 8,45% |
 | Dólar (PTAX) 🟢 | R$ 5,5501 | 0,13% | 2,38% | 0,87% | 4,81% |
-| DI 2030 🔴 | 13,930% | -40 p.b. | -128 p.b. | 75 p.b. | 116 p.b. |
-| Dólar futuro (WDOZ26) | 5.576,50 | — | — | — | — |
+| DI 2030 🔴 | 13,800% | -13 p.b. | -141 p.b. | 62 p.b. | 116 p.b. |
+| Dólar futuro (WDOF27) | 5.607,50 | — | — | — | — |
 
-<small>Ibovespa e DI pela série do MT5 (fecha em 2026-11-27); dólar pela PTAX do Banco Central em 2026-11-30, que é a taxa oficial e não tem salto de rolagem como o futuro contínuo. Juro em pontos-base, não em porcentagem de si mesmo: de 14,00% para 15,00% são 100 p.b., não “+7%”.</small>
+<small>Ibovespa e DI pela série do MT5 (fecha em 2026-11-30); dólar pela PTAX do Banco Central em 2026-11-30, que é a taxa oficial e não tem salto de rolagem como o futuro contínuo. Juro em pontos-base, não em porcentagem de si mesmo: de 14,00% para 15,00% são 100 p.b., não “+7%”.</small>
 
-**Curva de juros** · 43 vencimentos negociados em 2026-11-27
+**Curva de juros** · 43 vencimentos negociados em 2026-11-30
 
 | 1 ano | 2 anos | 3 anos | 5 anos | 10 anos | inclinação 10a−1a |
 |---|---|---|---|---|---|
-| 13,68% | 13,67% | 13,79% | 13,98% | 14,13% | **45 p.b.** |
+| 13,58% | 13,55% | 13,71% | 13,92% | 14,07% | **49 p.b.** |
 
-> [!note] A inclinação era de -23 p.b. em 2026-10-15 e está em 45 p.b. — 69 p.b. de mudança.
+> [!note] A inclinação era de -23 p.b. em 2026-10-15 e está em 49 p.b. — 72 p.b. de mudança.
 > 
 > **O que isso significa:** curva com inclinação negativa é o mercado pagando mais no curto que no longo, o que costuma acompanhar expectativa de corte de juro à frente. Inclinação positiva é o contrário: prêmio para carregar prazo. A virada de uma para outra não é ajuste fino, é mudança de como o mercado enxerga o risco de prazo.
 > 
@@ -59,20 +59,20 @@ pregao: 2026-11-27
 
 ## Sincronia: Ibovespa, dólar e juro andam juntos?
 
-> [!example] 🟡 **bolsa cai com dólar e juro em queda** em 2026-11-27
+> [!example] 🟡 **bolsa sobe com dólar em alta e juro em queda** em 2026-11-30
 >
-> Ibovespa -0,13% · dólar -3,51% · juro -40 p.b.
+> Ibovespa +1,01% · dólar +0,13% · juro -13 p.b.
 >
-> Nos últimos 21 pregões, **12 de 21** dias tiveram os três em configuração coerente.
+> Nos últimos 21 pregões, **11 de 21** dias tiveram os três em configuração coerente.
 
 | par | correlação (postos) | percentil histórico | Pearson | sem o dia mais influente |
 |---|---|---|---|---|
-| Ibovespa × dólar | **-0.423** | 55 | -0.428 | -0.159 ⚠️ |
-| Ibovespa × juro | **-0.621** | 38 | -0.728 | -0.593 |
+| Ibovespa × dólar | **-0.529** | 32 | -0.456 | -0.201 ⚠️ |
+| Ibovespa × juro | **-0.614** | 41 | -0.725 | -0.596 |
 
 <small>⚠️ marca o par em que **um único dia carrega o número**: tirando aquele dia da janela, a correlação muda de patamar. Por isso o valor principal é o de postos (Spearman), que resiste a um ponto fora da curva, e o percentil é calculado contra ele. Vender “sincronia histórica” que na verdade é um pregão isolado seria estatística com cara de manchete.</small>
 
-> [!note] Desde 2026-10-26 (22 pregões): Ibovespa × dólar **-0.346** · Ibovespa × juro **-0.665**.
+> [!note] Desde 2026-10-26 (23 pregões): Ibovespa × dólar **-0.342** · Ibovespa × juro **-0.667**.
 > 
 > reeleição: Ibovespa -13,88%, dólar +8,8%, curva de DI +~260 p.b. em um dia, com circuit breaker.
 > 
@@ -84,10 +84,10 @@ pregao: 2026-11-27
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Ouro 🟢 | 3.653,40 US$/oz | 0,38% | -6,30% | -15,84% | -13,90% |
-| Cobre 🟢 | 5,55 US$/lb | 0,51% | -14,14% | -1,51% | 3,03% |
-| Petróleo Brent 🔴 | 88,12 US$/bbl | -7,67% | -25,09% | 44,82% | 38,23% |
-| Dollar Index 🟢 | 104,44 pontos | 0,41% | 2,51% | 6,27% | 5,50% |
+| Ouro 🟢 | 3.681,60 US$/oz | 0,43% | 0,43% | -15,19% | -13,23% |
+| Cobre 🟢 | 5,61 US$/lb | 2,69% | 2,69% | -0,37% | 4,22% |
+| Petróleo Brent 🔴 | 88,79 US$/bbl | -7,18% | -7,18% | 45,92% | 39,28% |
+| Dollar Index 🔴 | 104,19 pontos | -0,19% | -0,19% | 6,02% | 5,26% |
 | Juro EUA 10 anos 🔴 | 4,92 % a.a. | -1 p.b. | -1 p.b. | 76 p.b. | 78 p.b. |
 
 <small>Taxas de juro variam em **pontos-base**, não em porcentagem de si mesmas: um juro que vai de 4,16% a 5,10% subiu 94 p.b.; dizer “+22%” seria tecnicamente verdade e praticamente inútil.</small>
@@ -98,109 +98,109 @@ pregao: 2026-11-27
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Platina 🔴 | 1.292,20 US$/oz | -1,65% | -10,14% | -36,49% | -21,92% |
-| Paládio 🟢 | 884,00 US$/oz | 0,59% | -10,22% | -45,74% | -39,96% |
-| Ouro 🟢 | 3.653,40 US$/oz | 0,38% | -6,30% | -15,84% | -13,90% |
-| Prata 🟢 | 43,21 US$/oz | 0,09% | -12,00% | -38,40% | -26,05% |
+| Prata 🟢 | 44,37 US$/oz | 3,38% | 3,38% | -36,74% | -24,05% |
+| Paládio 🟢 | 892,50 US$/oz | 1,91% | 1,91% | -45,22% | -39,38% |
+| Platina 🟢 | 1.314,00 US$/oz | 1,07% | 1,07% | -35,41% | -20,60% |
+| Ouro 🟢 | 3.681,60 US$/oz | 0,43% | 0,43% | -15,19% | -13,23% |
 
 ### Metais industriais
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Aço laminado 🟢 | 1.438,00 US$/t | 2,20% | 6,76% | 53,80% | 58,37% |
-| Alumínio 🔴 | 2.801,00 US$/t | -0,75% | -15,39% | -3,62% | -2,10% |
-| Cobre 🟢 | 5,55 US$/lb | 0,51% | -14,14% | -1,51% | 3,03% |
-| Minério de ferro 🟢 | 90,69 US$/t | 0,06% | -0,02% | -15,35% | -15,52% |
+| Cobre 🟢 | 5,61 US$/lb | 2,69% | 2,69% | -0,37% | 4,22% |
+| Alumínio 🔴 | 2.790,75 US$/t | -1,27% | -1,27% | -3,97% | -2,46% |
+| Aço laminado 🟢 | 1.404,00 US$/t | 0,07% | 0,07% | 50,16% | 54,63% |
+| Minério de ferro 🟢 | 90,71 US$/t | 0,02% | 0,00% | -15,33% | -15,41% |
 
 ### Energia
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Petróleo Brent 🔴 | 88,12 US$/bbl | -7,67% | -25,09% | 44,82% | 38,23% |
-| Óleo de aquecimento 🔴 | 3,60 US$/gal | -3,12% | -24,88% | 69,70% | 52,30% |
-| Gás natural 🔴 | 3,41 US$/MMBtu | -2,21% | 17,81% | -7,38% | -35,45% |
-| Gasolina 🔴 | 2,42 US$/gal | -0,91% | -26,88% | 42,00% | 32,04% |
-| Petróleo WTI 🔴 | 82,54 US$/bbl | -0,65% | -20,73% | 43,75% | 37,38% |
+| Petróleo Brent 🔴 | 88,79 US$/bbl | -7,18% | -7,18% | 45,92% | 39,28% |
+| Gás natural 🟢 | 3,45 US$/MMBtu | 1,95% | 1,95% | -6,43% | -34,79% |
+| Gasolina 🟢 | 2,46 US$/gal | 0,91% | 0,91% | 44,03% | 33,92% |
+| Petróleo WTI 🟢 | 82,96 US$/bbl | 0,68% | 0,68% | 44,48% | 38,08% |
+| Óleo de aquecimento 🔴 | 3,62 US$/gal | -0,60% | -0,60% | 70,90% | 53,37% |
 
 ### Grãos
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Aveia 🟢 | 371,75 ¢/bu | 6,82% | 8,15% | 22,89% | 25,38% |
-| Trigo 🟢 | 588,00 ¢/bu | 3,80% | -2,57% | 15,98% | 9,40% |
-| Milho 🟢 | 456,25 ¢/bu | 2,13% | 1,90% | 3,63% | 4,46% |
-| Farelo de soja 🔴 | 360,30 US$/t | -1,64% | 11,00% | 22,34% | 18,25% |
-| Arroz 🔴 | 18,62 US$/cwt | -1,01% | 6,80% | 94,06% | 86,48% |
-| Soja 🔴 | 1.259,50 ¢/bu | -0,53% | 3,05% | 22,22% | 13,96% |
-| Óleo de soja 🔴 | 58,73 ¢/lb | -0,22% | -10,88% | 22,18% | 14,35% |
+| Trigo 🟢 | 593,50 ¢/bu | 5,89% | 5,89% | 17,06% | 10,42% |
+| Aveia 🟢 | 374,50 ¢/bu | 5,87% | 5,87% | 23,80% | 26,31% |
+| Milho 🟢 | 457,75 ¢/bu | 3,92% | 3,92% | 3,98% | 4,81% |
+| Arroz 🔴 | 18,56 US$/cwt | -1,33% | 6,45% | 93,43% | 85,88% |
+| Farelo de soja 🔴 | 360,80 US$/t | -1,04% | -1,04% | 22,51% | 18,41% |
+| Óleo de soja 🟢 | 58,79 ¢/lb | 0,58% | 0,58% | 22,30% | 14,47% |
+| Soja 🔴 | 1.255,75 ¢/bu | -0,42% | -0,42% | 21,86% | 13,62% |
 
 ### Softs
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Café arábica 🔴 | 267,80 ¢/lb | -4,65% | -6,75% | -23,21% | -34,08% |
-| Algodão 🟢 | 84,70 ¢/lb | 4,48% | 8,83% | 31,79% | 36,33% |
-| Cacau 🔴 | 5.172,00 US$/t | -3,96% | -5,15% | -14,72% | -8,35% |
-| Açúcar 🔴 | 18,66 ¢/lb | -0,59% | -3,62% | 24,32% | 26,08% |
-| Suco de laranja 🔴 | 122,70 ¢/lb | -0,53% | 6,37% | -40,20% | -15,79% |
+| Cacau 🔴 | 5.074,00 US$/t | -5,78% | -6,95% | -16,34% | -10,08% |
+| Algodão 🟢 | 85,84 ¢/lb | 4,73% | 4,73% | 33,56% | 38,16% |
+| Café arábica 🔴 | 272,70 ¢/lb | -2,90% | -5,05% | -21,81% | -32,87% |
+| Suco de laranja 🔴 | 122,35 ¢/lb | -0,81% | 6,07% | -40,38% | -16,03% |
+| Açúcar 🟢 | 18,74 ¢/lb | 0,32% | 0,32% | 24,85% | 26,62% |
 
 ### Proteína
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Suíno (EUA) 🟢 | 57,62 ¢/lb | 13,05% | -2,12% | -32,29% | -29,42% |
-| Boi gordo (EUA) 🟢 | 227,18 ¢/lb | 1,26% | 1,42% | -2,08% | 0,01% |
-| Bezerro (EUA) 🔴 | 328,35 ¢/lb | -0,86% | -2,79% | -6,25% | -3,16% |
+| Suíno (EUA) 🟢 | 52,72 ¢/lb | 3,43% | -10,45% | -38,04% | -35,43% |
+| Bezerro (EUA) 🔴 | 328,08 ¢/lb | -0,94% | -2,87% | -6,33% | -3,24% |
+| Boi gordo (EUA) 🔴 | 223,50 ¢/lb | -0,38% | -0,22% | -3,66% | -1,61% |
 
 > As agrícolas negociadas **na B3**, com a curva e o que ela diz, estão na página [🌾 Agro](/agro). Aqui é o preço lá fora, que é o que chega antes.
 
 ## Índices da B3
 
-Os índices publicados pela B3 no pregão de **27/11/2026**, na ordem do que mais subiu ao que mais caiu no dia. Boletim coletado no acervo em **29/11/2026 07:00** · 33 índices.
+Os índices publicados pela B3 no pregão de **30/11/2026**, na ordem do que mais subiu ao que mais caiu no dia. Boletim coletado no acervo em **01/12/2026 06:31** · 33 índices.
 
 | índice | fechamento | no dia | intradiário | mínimo | máximo |
 |---|---|---|---|---|---|
-| IBHB 🟢 | 1.893 | 5,28% | 4,64% | 1.809 | 1.970 |
-| IMOBILIARIO 🟢 | 1.264 | 4,98% | 4,98% | 1.204 | 1.314 |
-| IFIX 🟢 | 3.664 | 2,40% | 2,32% | 3.581 | 3.670 |
-| GPTW 🟢 | 1.375 | 2,38% | 2,31% | 1.344 | 1.429 |
-| SMALL CAP 🟢 | 2.226 | 2,34% | 2,34% | 2.175 | 2.315 |
-| IFIL 🟢 | 1.618 | 2,21% | 2,15% | 1.583 | 1.624 |
-| IFINANCEIRO 🟢 | 18.435 | 2,17% | 2,16% | 18.045 | 19.402 |
-| ICONSUMO 🟢 | 2.925 | 1,46% | 1,46% | 2.883 | 3.063 |
-| IEE 🟢 | 132.206 | 1,42% | 1,38% | 130.402 | 136.814 |
-| ICO2 🟢 | 3.242 | 1,31% | 1,31% | 3.200 | 3.391 |
-| UTILITIES 🟢 | 19.226 | 0,96% | 0,94% | 19.047 | 19.991 |
-| ISE 🟢 | 4.363 | 0,74% | 0,72% | 4.332 | 4.543 |
-| IDIVERSA B3 🟢 | 1.526 | 0,59% | 0,59% | 1.517 | 1.591 |
-| IBOV SD TR 🟢 | 2.010 | 0,30% | 0,25% | 2.003 | 2.080 |
-| IGNM 🟢 | 4.638 | 0,26% | 0,24% | 4.627 | 4.808 |
-| IBEP 🟢 | 1.755 | 0,17% | 0,17% | 1.752 | 1.819 |
-| AGFS 🟢 | 1.457 | 0,14% | 0,00% | 1.456 | 1.511 |
-| IVBX2 🟢 | 19.130 | 0,13% | 0,11% | 19.082 | 19.963 |
-| IBEW 🟢 | 1.497 | 0,07% | 0,07% | 1.492 | 1.551 |
-| IGC 🔴 | 27.235 | -0,01% | -0,01% | 27.130 | 28.322 |
-| I DIVIDENDOS 🔴 | 12.434 | -0,03% | -0,04% | 12.378 | 12.932 |
-| ITAG 🔴 | 38.031 | -0,03% | -0,04% | 37.862 | 39.574 |
-| IGC TRADE 🔴 | 7.841 | -0,08% | -0,08% | 7.807 | 8.162 |
-| IBOVESPA 🔴 | 176.573 | -0,13% | -0,14% | 175.898 | 183.625 |
-| IBRASIL 🔴 | 6.899 | -0,13% | -0,13% | 6.871 | 7.177 |
-| IBRX100 🔴 | 74.241 | -0,16% | -0,16% | 73.934 | 77.232 |
-| IBRX50 🔴 | 29.758 | -0,27% | -0,28% | 29.626 | 30.981 |
-| IBLV 🔴 | 1.373 | -0,44% | -0,44% | 1.366 | 1.423 |
-| MIDLARGE CAP 🔴 | 3.639 | -0,46% | -0,46% | 3.625 | 3.789 |
-| IBEE 🔴 | 4.964 | -0,68% | -0,78% | 4.947 | 5.192 |
-| INDX 🔴 | 30.957 | -1,76% | -1,76% | 30.957 | 31.811 |
-| BDRX 🔴 | 27.622 | -2,23% | -2,19% | 27.275 | 28.241 |
-| IMATBASICOS 🔴 | 6.165 | -2,31% | -2,31% | 6.161 | 6.339 |
+| IBHB 🟢 | 1.940 | 2,48% | 2,43% | 1.880 | 1.950 |
+| GPTW 🟢 | 1.404 | 2,11% | 2,03% | 1.376 | 1.410 |
+| INDX 🟢 | 31.427 | 1,52% | 1,50% | 30.964 | 31.614 |
+| BDRX 🟢 | 28.040 | 1,51% | 0,88% | 27.531 | 28.040 |
+| IMATBASICOS 🟢 | 6.250 | 1,38% | 1,33% | 6.168 | 6.291 |
+| AGFS 🟢 | 1.477 | 1,37% | 1,37% | 1.457 | 1.489 |
+| IVBX2 🟢 | 19.386 | 1,34% | 1,29% | 19.128 | 19.503 |
+| ISE 🟢 | 4.421 | 1,33% | 1,33% | 4.363 | 4.452 |
+| IBEP 🟢 | 1.778 | 1,31% | 1,25% | 1.756 | 1.784 |
+| SMALL CAP 🟢 | 2.255 | 1,30% | 1,30% | 2.225 | 2.275 |
+| IEE 🟢 | 133.899 | 1,28% | 1,19% | 132.315 | 135.032 |
+| IDIVERSA B3 🟢 | 1.545 | 1,25% | 1,25% | 1.526 | 1.555 |
+| IGNM 🟢 | 4.694 | 1,21% | 1,21% | 4.638 | 4.722 |
+| ICO2 🟢 | 3.281 | 1,20% | 1,14% | 3.244 | 3.308 |
+| UTILITIES 🟢 | 19.442 | 1,12% | 1,08% | 19.234 | 19.599 |
+| I DIVIDENDOS 🟢 | 12.571 | 1,10% | 1,00% | 12.446 | 12.587 |
+| IGC TRADE 🟢 | 7.924 | 1,06% | 1,06% | 7.841 | 7.942 |
+| IMOBILIARIO 🟢 | 1.277 | 1,03% | 1,03% | 1.260 | 1.292 |
+| IGC 🟢 | 27.513 | 1,02% | 1,02% | 27.235 | 27.606 |
+| ITAG 🟢 | 38.416 | 1,01% | 1,01% | 38.031 | 38.512 |
+| IBOVESPA 🟢 | 178.348 | 1,01% | 0,98% | 176.621 | 178.847 |
+| IBEW 🟢 | 1.512 | 1,00% | 0,93% | 1.497 | 1.517 |
+| IBRX100 🟢 | 74.974 | 0,99% | 0,96% | 74.262 | 75.167 |
+| IBRASIL 🟢 | 6.967 | 0,99% | 0,99% | 6.899 | 6.986 |
+| IBRX50 🟢 | 30.048 | 0,97% | 0,96% | 29.763 | 30.116 |
+| MIDLARGE CAP 🟢 | 3.674 | 0,96% | 0,93% | 3.640 | 3.681 |
+| IFINANCEIRO 🟢 | 18.606 | 0,93% | 0,88% | 18.396 | 18.764 |
+| ICONSUMO 🟢 | 2.948 | 0,79% | 0,75% | 2.919 | 2.982 |
+| IFIX 🟢 | 3.691 | 0,74% | 0,74% | 3.664 | 3.697 |
+| IBLV 🟢 | 1.383 | 0,73% | 0,73% | 1.370 | 1.385 |
+| IFIL 🟢 | 1.629 | 0,68% | 0,68% | 1.618 | 1.634 |
+| IBEE 🟢 | 4.996 | 0,64% | 0,48% | 4.951 | 5.027 |
+| IBOV SD TR 🟢 | 2.022 | 0,60% | 0,55% | 2.011 | 2.035 |
 
-<small><b>no dia</b> é o fechamento contra o fechamento do pregão anterior (26/11/2026) — a convenção de mercado, e a conta com que qualquer outra fonte vai ser comparada. <b>intradiário</b> é o fechamento contra a abertura do próprio pregão, que é a conta que o boletim da B3 permite direto e que <b>descarta o gap de abertura</b>. As duas aparecem porque a diferença entre elas é o gap, e gap é informação.</small>
+<small><b>no dia</b> é o fechamento contra o fechamento do pregão anterior (27/11/2026) — a convenção de mercado, e a conta com que qualquer outra fonte vai ser comparada. <b>intradiário</b> é o fechamento contra a abertura do próprio pregão, que é a conta que o boletim da B3 permite direto e que <b>descarta o gap de abertura</b>. As duas aparecem porque a diferença entre elas é o gap, e gap é informação.</small>
 
 ## Fluxo: quem subiu, quem caiu e quanto custa ficar vendido
 
 > [!note] De que pregão é cada número deste bloco
 >
-> Rankings e mais negociadas: **nossa base até 17/11**. Oscilação do dia, aluguel, termo e opções: **BDI de 27/11**. Os dois pregões são diferentes de propósito — o BDI sai depois do nosso fechamento.
+> Rankings e mais negociadas: **nossa base até 17/11**. Oscilação do dia, aluguel, termo e opções: **BDI de 30/11**. Os dois pregões são diferentes de propósito — o BDI sai depois do nosso fechamento.
 >
 > Entram no ranking os 444 papéis com volume mediano acima de R$ 1.000.000 por dia (ação 199 · ETF/FII 162 · BDR 67 · outro 9 · unit 7).
 
@@ -258,14 +258,14 @@ A variação de um BDR é a empresa lá fora multiplicada pelo dólar. É inform
 
 | papel | posição em aberto | taxa do tomador | de quando |
 |---|---|---|---|
-| **BOVA11** | R$ 23.043.626.368 | 0,62% a.a. <small>2.244 ctr</small> | hoje |
-| **PETR4** | R$ 10.574.643.951 | 1,01% a.a. <small>273 ctr</small> | hoje |
-| **VALE3** | R$ 9.608.651.664 | 0,04% a.a. <small>55 ctr</small> | 26/11 |
-| **ITUB4** | R$ 7.558.771.343 | 0,08% a.a. <small>270 ctr</small> | hoje |
-| **BBAS3** | R$ 7.526.862.755 | 0,65% a.a. <small>335 ctr</small> | 26/11 |
-| **PETR3** | R$ 6.973.813.656 | 3,75% a.a. <small>39 ctr</small> | hoje |
-| **BOVV11** | R$ 5.866.612.537 | 0,13% a.a. <small>36 ctr</small> | hoje |
-| **BBSE3** | R$ 4.630.621.321 | 0,12% a.a. <small>379 ctr</small> | hoje |
+| **BOVA11** | R$ 23.495.640.880 | 0,62% a.a. <small>2.244 ctr</small> | hoje |
+| **PETR4** | R$ 10.237.273.902 | 1,01% a.a. <small>273 ctr</small> | hoje |
+| **VALE3** | R$ 9.479.949.829 | 0,04% a.a. <small>55 ctr</small> | 26/11 |
+| **BBAS3** | R$ 7.709.636.270 | 0,65% a.a. <small>335 ctr</small> | 26/11 |
+| **ITUB4** | R$ 7.345.450.766 | 0,08% a.a. <small>270 ctr</small> | hoje |
+| **PETR3** | R$ 6.847.977.943 | 3,75% a.a. <small>39 ctr</small> | hoje |
+| **BOVV11** | R$ 5.918.189.510 | 0,13% a.a. <small>36 ctr</small> | hoje |
+| **BBSE3** | R$ 4.661.615.646 | 0,12% a.a. <small>379 ctr</small> | hoje |
 
 <small>A taxa é a média dos contratos fechados na sessão, e só aparece com ao menos 20 contratos — abaixo disso é média de quase nada. Quando o dia não tem amostra, vale a última sessão que teve, e a coluna diz qual. O acervo de taxas tem 9 sessões e cresce a cada pregão.</small>
 
@@ -286,20 +286,20 @@ A variação de um BDR é a empresa lá fora multiplicada pelo dólar. É inform
 
 | papel | empresa | prazos | prazo médio | quantidade |
 |---|---|---|---|---|
-| **POMO4** <small>ação</small> | MARCOPOLO | 3 | 41d | 950.800 |
-| **COGN3** <small>ação</small> | COGNA ON | 6 | 28d | 818.300 |
-| **VAMO3** <small>ação</small> | VAMOS | 5 | 55d | 754.100 |
-| **CSNA3** <small>ação</small> | SID NACIONAL | 4 | 113d | 402.600 |
-| **SPXH11** <small>ETF/FII</small> | TREND SP BRL | 1 | 60d | 356.345 |
-| **TGMA3** <small>ação</small> | TEGMA | 1 | 40d | 320.000 |
-| **USIM5** <small>ação</small> | USIMINAS | 2 | 115d | 262.000 |
-| **ANIM3** <small>ação</small> | ANIMA | 3 | 30d | 167.100 |
+| **ASAI3** <small>ação</small> | ASSAI | 1 | 91d | 250.000 |
+| **PGMN3** <small>ação</small> | PAGUE MENOS | 2 | 122d | 250.000 |
+| **SPXU11** <small>ETF/FII</small> | TRD SPX USD | 2 | 113d | 194.495 |
+| **XINA11** <small>ETF/FII</small> | XPETFCHINA | 4 | 227d | 194.155 |
+| **NVDC34** <small>BDR</small> | NVIDIA CORP | 5 | 72d | 178.200 |
+| **COGN3** <small>ação</small> | COGNA ON | 2 | 84d | 170.000 |
+| **PCAR3** <small>ação</small> | P.ACUCAR-CBD | 1 | 91d | 81.000 |
+| **AMER3** <small>ação</small> | AMERICANAS | 3 | 37d | 65.000 |
 
-<small>90 papéis em 162 linhas do boletim: a B3 publica uma linha por papel E prazo, então somar sem agregar mostra o mesmo papel várias vezes e nenhuma delas é o tamanho da posição.</small>
+<small>69 papéis em 121 linhas do boletim: a B3 publica uma linha por papel E prazo, então somar sem agregar mostra o mesmo papel várias vezes e nenhuma delas é o tamanho da posição.</small>
 
 ## O que o dólar futuro cobra
 
-*Boletim da B3 de 2026-11-27.*
+*Boletim da B3 de 2026-11-30.*
 
 O futuro de dólar é sempre mais caro que o à vista, e isso **não é opinião do mercado sobre o dólar** — é juro. Quem vende dólar para a frente fica com reais rendendo CDI e abre mão de dólares rendendo juro americano; a diferença entra no preço. Esse pedaço se chama carrego, e dá para medir exatamente.
 
@@ -307,28 +307,36 @@ O futuro de dólar é sempre mais caro que o à vista, e isso **não é opinião
 
 | | vencimento | ajuste | dias úteis | contratos |
 |---|---|---|---|---|
-| curto | `WDOZ26` | 5.527,767 | 2 | 4.212.822 |
-| longo | `WDOF27` | 5.560,853 | 24 | 312.367 |
+| curto | `WDOZ26` | 5.550,100 | 1 | 245.949 |
+| longo | `WDOF27` | 5.604,031 | 23 | 3.583.501 |
 
-Entre os dois vão **22 dias úteis**, e o mercado cobra **+0,599%** para atravessar esse pedaço — **+0,0272% por dia útil**, ou **+7,07% ao ano**.
+Entre os dois vão **22 dias úteis**, e o mercado cobra **+0,972%** para atravessar esse pedaço — **+0,0442% por dia útil**, ou **+11,71% ao ano**.
 
 Os dois ajustes saem do mesmo boletim, no mesmo instante, então essa inclinação é carrego limpo: não tem hora do relógio dentro.
 
 ### A conferência que o número tem de passar
 
-A curva de DI diz que o juro em reais nessa mesma janela é **+13,67% ao ano**. Tirando o carrego, sobra o juro em dólar implícito: **+6,16% ao ano**.
+A curva de DI diz que o juro em reais nessa mesma janela é **+13,69% ao ano**. Tirando o carrego, sobra o juro em dólar implícito: **+1,77% ao ano**.
 
 > [!warning] As duas curvas discordaram hoje
-> O juro em dólar deduzido aqui (+6,16%) está longe do que a B3 publica no DDI (`DDIX27` +10,61% · `DDIZ27` +10,26% · `DDIF28` +10,00%). Alguma perna está com dado ruim; trate o carrego de hoje com desconfiança.
+> O juro em dólar deduzido aqui (+1,77%) está longe do que a B3 publica no DDI (`DDIX27` +5,54% · `DDIZ27` +5,60% · `DDIF28` +5,70%). Alguma perna está com dado ruim; trate o carrego de hoje com desconfiança.
+
+Repare no vencimento mais curto do cupom cambial, o `DDIZ26`: **-27,79% ao ano**, negativo. Juro negativo em dólar não existe. Ele fica assim porque é calculado contra a PTAX da véspera e carrega a defasagem dela.
+
+A série inteira mostra a distorção se diluindo conforme o prazo cresce: **-27,8% → +0,8% → +3,0% → +3,8% → +4,3%**, até estabilizar nos vértices de um ano em diante. É o mesmo artefato explicado abaixo, impresso pela própria bolsa — e é a razão de este bloco medir o carrego entre dois vencimentos de dólar em vez de comparar futuro com PTAX.
 
 ### Por que a diferença entre o futuro e a PTAX engana
 
-> [!note] Hoje não dá para medir esse pedaço
-> PTAX é de 2026-11-30 e o boletim é de 2026-11-27. Comparar o ajuste de um dia com a PTAX de outro é exatamente o erro que esta seção existe para explicar, então o número não sai.
+| ajuste do `WDOZ26` contra a PTAX | **+0,000%** |
+|---|---|
+| carrego de verdade, nos 1 dias úteis que faltam para o vencimento | +0,044% |
+| **sobra, que não é carrego** | **-0,044%** |
+
+A sobra não é o mercado apostando em alta do dólar. A PTAX é fixada por volta das 13h; o ajuste do futuro sai no fechamento. São cinco horas de pregão entre uma medida e outra, e tudo que o dólar andou nesse intervalo aparece como se fosse prêmio.
 
 ### Onde pode estar a vantagem, e o que não fazer
 
-- **O carrego é previsível; o resto não.** Quem opera dólar futuro comprado paga esse carrego todo dia, chova ou faça sol. Num carrego de +0,0272% ao dia útil, uma posição parada por um mês já começa com essa conta contra. Posição comprada em dólar precisa de movimento maior que o carrego só para empatar.
+- **O carrego é previsível; o resto não.** Quem opera dólar futuro comprado paga esse carrego todo dia, chova ou faça sol. Num carrego de +0,0442% ao dia útil, uma posição parada por um mês já começa com essa conta contra. Posição comprada em dólar precisa de movimento maior que o carrego só para empatar.
 - **Carrego subindo é juro mudando, não dólar mudando.** Se esta inclinação se abrir sem que a curva de DI se mexa, a conta não fecha e vale desconfiar do dado antes de desconfiar do mercado.
 - **Não leia a diferença entre futuro e PTAX como sinal.** É quase toda relógio, como a tabela acima mostra. Quem conclui “o mercado está apostando no dólar” a partir daqueles dois números está lendo o calendário.
 - **Não compare número de dias corridos com dias úteis.** O carrego corre em dias úteis (252), o juro americano em dias corridos (360). Misturar os dois erra por vários por cento ao ano.
@@ -339,11 +347,9 @@ A curva de DI diz que o juro em reais nessa mesma janela é **+13,67% ao ano**. 
 
 | ativo | movimento | desvio | onde |
 |---|---|---|---|
-| **Aço laminado** | 2,20% | z 2,6 | internacional |
-| **Aveia** | 6,82% | z 2,6 | internacional |
-| **Algodão** | 4,48% | z 2,8 | internacional |
-| **Suíno (EUA)** | 13,05% | z 6,5 | internacional |
-| **Xangai** | 3,73% | z 4,0 | internacional |
+| **Milho** | 3,92% | z 2,8 | internacional |
+| **Trigo** | 5,89% | z 3,2 | internacional |
+| **Algodão** | 4,73% | z 3,0 | internacional |
 | **BNO (Petróleo Brent)** | volume 0,31× a mediana | abaixo do normal | fluxo de ETF |
 | **BEEF3 · aluguel** | 3,1% → 42,8% a.a. | 13,7× em 9 pregões | custo de ficar vendido |
 
@@ -355,13 +361,13 @@ A curva de DI diz que o juro em reais nessa mesma janela é **+13,67% ao ano**. 
 
 | bloco | fonte | coletado |
 |---|---|---|
-| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 30/11 às 19:05 |
-| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 30/11 às 19:05 |
-| Dólar | Banco Central · PTAX de venda (série SGS 1) | 30/11 às 19:05 |
-| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 30/11 às 19:05 |
-| Índices da B3 | B3 · acervo diário de índices | 29/11/2026 07:00 |
-| Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 30/11 às 19:05 |
-| O lado | medido sobre o painel do próprio site | 30/11 às 19:05 |
+| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 01/12 às 06:38 |
+| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 01/12 às 06:38 |
+| Dólar | Banco Central · PTAX de venda (série SGS 1) | 01/12 às 06:38 |
+| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 01/12 às 06:38 |
+| Índices da B3 | B3 · acervo diário de índices | 01/12/2026 06:31 |
+| Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 01/12 às 06:38 |
+| O lado | medido sobre o painel do próprio site | 01/12 às 06:38 |
 
 Os horários em que cada página do site atualiza estão em [🕐 Quando este site atualiza](/horarios).
 
