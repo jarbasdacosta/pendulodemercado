@@ -1,7 +1,7 @@
 ---
 title: "📈 Tendência MME9"
 date: 2026-12-02
-pregao: 2026-12-01
+pregao: 2026-12-02
 tags: [operacoes]
 description: "Só compra, diário e semanal: rompimento do candle que fecha acima da MME9"
 ---
@@ -58,13 +58,15 @@ description: "Só compra, diário e semanal: rompimento do candle que fecha acim
 
 > [!example] 📈 Tendência MME9 — só compra · 🧪 em teste ao vivo desde 23/10/2026
 >
-> 🌊 **Contexto do IMA para compras:** 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 8% · ζ Fundo 54% em 01/12 · *informa, não filtra*
+> 🌊 **Contexto do IMA para compras:** 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 11% · ζ Fundo 52% em 02/12 · *informa, não filtra*
 >
 > **Placar ao vivo:** nenhuma operação encerrada desde 23/10/2026.
 >
+> **Agora:** ⚠️ **sinal de saída** Diário
+>
 > | Tempo | Situação | Próximo passo | Histórico (ao ano · maior queda) |
 > |---|---|---|---|
-> | **Diário** | 🟢 **comprado** desde 27/11 a 177.025 · agora **-2,5%**<br><small>fechou acima da MME9 (174.631 × 172.816)</small> | segue enquanto não fechar abaixo da MME9 (⏱️ no fechamento) · ⚡ stop 159.322 (durante o pregão) | +13,0% · 35% <small>(comprar e segurar: +8,9% · 60%)</small> |
+> | **Diário** | 🟢 **comprado** desde 27/11 a 177.025 · agora **-2,5%**<br><small>fechou abaixo da MME9 (172.625 × 172.778)</small> | ⚡ ⚠️ zera se passar abaixo de **172.625** *(ordem stop, vale durante o pregão)* em até 3 pregões · ⚡ stop 159.322 | +12,9% · 35% <small>(comprar e segurar: +8,8% · 60%)</small> |
 > | **Semanal** | — fora<br><small>fechou abaixo da MME9 (176.573 × 178.644)</small> | espera fechar acima da MME9 | +8,4% · 29% <small>(comprar e segurar: +9,0% · 57%)</small> |
 >
 > **Últimas operações** (antes do teste ao vivo = simuladas no histórico)
@@ -80,7 +82,7 @@ description: "Só compra, diário e semanal: rompimento do candle que fecha acim
 >
 > 🌡️ **Radar de grande queda:** 13% (liga em 30%) · fora da zona de grande queda. *Só contexto: no estudo ele achou a região dos grandes fundos, mas avisa cedo demais para servir de compra.*
 >
-> <small>Atualizado 01/12 19:01. Histórico desde 2000, índice à vista, custo 0,05% por operação, sem impostos (no WIN o comprado paga o carrego dos juros).</small>
+> <small>Atualizado 02/12 19:01. Histórico desde 2000, índice à vista, custo 0,05% por operação, sem impostos (no WIN o comprado paga o carrego dos juros).</small>
 >
 > *Regra: um candle **fecha acima da MME9** → compra se o preço passar da máxima dele em até 3 candles. Um candle **fecha abaixo da MME9** → zera se o preço passar da mínima dele em até 3 candles. Stop de segurança 10% abaixo da entrada. No semanal o sinal só conta com a semana fechada, mas a ordem pode executar em qualquer dia. Funcionou com médias de 5 a 50 (não é ajuste fino), mas o histórico não é teste fora da amostra: o placar ao vivo é o que vale. [Metodologia](metodologia/regras-de-operacao#tendência-mme9). Leitura educacional do método, não recomendação.*
 

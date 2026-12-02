@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 02/12/2026 18:30 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 02/12/2026 19:07 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · qua, 02/12/2026 · 22 eventos
+### Hoje · qua, 02/12/2026 · 23 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **19:01** | Tendência · Diário | ⚠️ Ordem de venda armada (candle fechou abaixo da MME9) ⚡ | zera se passar abaixo de 172.625 em até 3 pregões | ✅ |
 | **13:42** | IMA · 15 min | 🔪 ζ Fundo entrou em nível EXTREMO | Risco 1% · ζ Topo 1% · ζ Fundo 91% · LPPL 0% | ✅ |
 | **09:49** | Derivativos · WIN | 📊 Passou a ser acompanhado: Liquidação ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 01/12/2026 · 1.334.961 contratos em aberto · ajuste 175.386,00 (-2,4% no dia) · preço cai com os dois lados desmontando | — |
 | **09:49** | Derivativos · WDO | 📊 Passou a ser acompanhado: Vendido recomprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 01/12/2026 · 749.777 contratos em aberto · ajuste 5.612,88 (+0,2% no dia) · preço sobe com posição sendo desmontada | — |
@@ -78,7 +79,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 189 | 20 | 30 | 34 | 39 |
+| **[2026](linha-do-tempo/2026)** | 194 | 20 | 30 | 35 | 38 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
