@@ -6,7 +6,7 @@ description: "Compras e vendas dos investidores estrangeiros no mercado à vista
 tags: [estrangeiros]
 ---
 
-*Dado da B3 até **30/11/2026** (a B3 publica dois pregões depois) · página atualizada 02/12/2026 05:10. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
+*Dado da B3 até **30/11/2026** (a B3 publica dois pregões depois) · página atualizada 02/12/2026 07:10. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
 
 > [!danger] 30/11/2026: **−R\$ 431 mi**
 > Primeiro pregão de saída depois da sequência anterior.
@@ -192,7 +192,7 @@ Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **
 | Ano até 30/11 (bolsa): resumo/gráfico × B3 | +R\$ 26,6 bi | +R\$ 26,6 bi | ✅ |
 | Ano até 30/11 com ofertas: total × B3 (A+C−B) | +R\$ 31,3 bi | +R\$ 31,3 bi | ✅ |
 | Meses fechados de 2026: soma dos dias × mês oficial | 10 de 10 batem | — | ✅ |
-| Ano até 27/11: nosso × publicado pelo Pai Rico | +R\$ 27,1 bi | +R\$ 27,1 bi | ✅ |
+| Ano até 30/11: nosso × publicado pelo Pai Rico | +R\$ 26,6 bi | +R\$ 26,6 bi | ✅ |
 | Tabela dos 5 tipos (até 30/11): estrangeiro no ano × série principal na MESMA data | +R\$ 26,6 bi | +R\$ 26,6 bi | ✅ |
 | Tabela dos 5 tipos: os 5 saldos de 30/11 somam zero | +R\$ 0 mi | zero | ✅ |
 
