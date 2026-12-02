@@ -7,7 +7,7 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 02/12/2026 14:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 02/12/2026 14:11 BRT · Intraday 15min · preço da corretora, tempo real*
 
 > [!info] Onde o mercado está agora (02/12 13:45, candles de 15 min): **🔵 Esticado para baixo**
 > `Pânico ◀─●───────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **89%** · régua = ζ Topo − ζ Fundo = **−89 p.p.**
@@ -34,10 +34,10 @@ tags: [home]
 | Data e hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
 | **02/12/2026 13:42** | IMA · 15 min | 🔪 ζ Fundo entrou em nível EXTREMO | Risco 1% · ζ Topo 1% · ζ Fundo 91% · LPPL 0% | ✅ |
-| **02/12/2026 11:15** | Auditoria · Páginas sem data no cabeçalho | 🔎 divergência em: diario/index.md, historico.md, intraday/index.md → divergência em: diario/index.md ⏱ | 42 páginas vivas examinadas · 7 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) | — |
-| **02/12/2026 10:52** | Auditoria · Páginas sem data no cabeçalho | 🔎 divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md → divergência em: diario/index.md, historico.md, intraday/index.md ⏱ | 42 páginas vivas examinadas · 9 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) | — |
-| **02/12/2026 10:35** | Auditoria · Páginas declarando pregão que não existiu | 🔎 divergência em: espectro/grandes-tombos.md → sem divergência ⏱ | 42 páginas vivas examinadas · data declarada contra o calendário de pregões | — |
-| **02/12/2026 10:23** | Auditoria · Conteúdo fora da curva | 🔎 Passou a ser acompanhado: divergência em: Renewals ⏱ | pregão 01/12/2026 · comparação com a mediana dos pregões de referência | — |
+| **02/12/2026 09:49** | Derivativos · WIN | 📊 Passou a ser acompanhado: Liquidação ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 01/12/2026 · 1.334.961 contratos em aberto · ajuste 175.386,00 (-2,4% no dia) · preço cai com os dois lados desmontando | — |
+| **02/12/2026 09:49** | Derivativos · WDO | 📊 Passou a ser acompanhado: Vendido recomprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 01/12/2026 · 749.777 contratos em aberto · ajuste 5.612,88 (+0,2% no dia) · preço sobe com posição sendo desmontada | — |
+| **02/12/2026 09:49** | Derivativos · DOL | 📊 Passou a ser acompanhado: Vendido recomprando ⏱ | Dólar Comercial · fechamento do pregão de 01/12/2026 · 776.915 contratos em aberto · ajuste 5.612,88 (+0,2% no dia) · preço sobe com posição sendo desmontada | — |
+| **02/12/2026 09:49** | Derivativos · DI1 | 📊 Passou a ser acompanhado: Vendido recomprando ⏱ | Taxa Média de Depósitos Interfinanceiros de Um Dia · fechamento do pregão de 01/12/2026 · 43.141.741 contratos em aberto · ajuste 98.887,80 (0,0% no dia) · preço sobe com posição sendo desmontada | — |
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
