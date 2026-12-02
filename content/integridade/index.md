@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 14:15*
+*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 14:17*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -205,6 +205,35 @@ A B3 mantém esses arquivos por cerca de 21 pregões. O acervo só cresce para f
 | 25/11/2026 | `WINZ26` | 09:47 | 18:31 |
 
 **Dia útil sem arquivo:** 28/10/2026. Houve pregão nesse dia — ele está no boletim diário —, mas o arquivo de negócios não existe no site da B3. Não é falha de coleta.
+
+## O que a auditoria viu mudar
+
+As conferências acima são recontadas a cada rodada; **esta seção é a única parte da página que vem de registro guardado**. Ela responde o que a contagem de hoje não responde: *desde quando* está assim — se o problema nasceu agora ou está aí há duas semanas sem ninguém ver.
+
+Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
+
+| conferência | situação agora | desde |
+|---|---|---|
+| Conteúdo fora da curva | divergência em: Renewals | 02/12/2026 10:23 |
+| Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
+| Páginas sem data no cabeçalho | divergência em: diario/index.md | 02/12/2026 11:15 |
+| Sinal de que o pregão aconteceu | sem divergência | 02/12/2026 10:23 |
+| Tabelas incompletas | sem divergência | 02/12/2026 10:23 |
+| Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 02/12/2026 10:23 |
+
+### As mudanças mais recentes
+
+| quando | conferência | o que mudou |
+|---|---|---|
+| 02/12/2026 11:15 | Páginas sem data no cabeçalho | divergência em: diario/index.md, historico.md, intraday/index.md → divergência em: diario/index.md |
+| 02/12/2026 10:52 | Páginas sem data no cabeçalho | divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md → divergência em: diario/index.md, historico.md, intraday/index.md |
+| 02/12/2026 10:35 | Páginas declarando pregão que não existiu | divergência em: espectro/grandes-tombos.md → sem divergência |
+| 02/12/2026 10:23 | Conteúdo fora da curva | Passou a ser acompanhado: divergência em: Renewals |
+| 02/12/2026 10:23 | Páginas sem data no cabeçalho | Passou a ser acompanhado: divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md |
+| 02/12/2026 10:23 | Páginas declarando pregão que não existiu | Passou a ser acompanhado: divergência em: espectro/grandes-tombos.md |
+| 02/12/2026 10:23 | Sinal de que o pregão aconteceu | Passou a ser acompanhado: sem divergência |
+| 02/12/2026 10:23 | Tabelas incompletas | Passou a ser acompanhado: sem divergência |
+| 02/12/2026 10:23 | Tabelas sem alvo publicado pela B3 | Passou a ser acompanhado: divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral |
 
 ## Como isto é medido
 
