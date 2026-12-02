@@ -1,12 +1,12 @@
 ---
-title: "🔎 Integridade dos dados"
+title: "🔎 Auditoria"
 date: 2026-12-02
 pregao: 2026-12-01
 description: "O que foi conferido, contra qual fonte e quando — medido na hora, tabela por tabela e página por página"
 tags: [integridade]
 ---
 
-*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 14:30*
+*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 14:35*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -221,19 +221,7 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Tabelas incompletas | sem divergência | 02/12/2026 10:23 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 02/12/2026 10:23 |
 
-### As mudanças mais recentes
-
-| quando | conferência | o que mudou |
-|---|---|---|
-| 02/12/2026 11:15 | Páginas sem data no cabeçalho | divergência em: diario/index.md, historico.md, intraday/index.md → divergência em: diario/index.md |
-| 02/12/2026 10:52 | Páginas sem data no cabeçalho | divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md → divergência em: diario/index.md, historico.md, intraday/index.md |
-| 02/12/2026 10:35 | Páginas declarando pregão que não existiu | divergência em: espectro/grandes-tombos.md → sem divergência |
-| 02/12/2026 10:23 | Conteúdo fora da curva | Passou a ser acompanhado: divergência em: Renewals |
-| 02/12/2026 10:23 | Páginas sem data no cabeçalho | Passou a ser acompanhado: divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md |
-| 02/12/2026 10:23 | Páginas declarando pregão que não existiu | Passou a ser acompanhado: divergência em: espectro/grandes-tombos.md |
-| 02/12/2026 10:23 | Sinal de que o pregão aconteceu | Passou a ser acompanhado: sem divergência |
-| 02/12/2026 10:23 | Tabelas incompletas | Passou a ser acompanhado: sem divergência |
-| 02/12/2026 10:23 | Tabelas sem alvo publicado pela B3 | Passou a ser acompanhado: divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral |
+**9 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 

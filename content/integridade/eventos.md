@@ -1,0 +1,27 @@
+---
+title: "🔎 Auditoria · o que mudou e quando"
+date: 2026-12-02
+description: "Cada mudança de situação das conferências da auditoria, com data e hora"
+tags: [integridade]
+---
+
+[← Auditoria](./)
+
+Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
+
+*9 mudança(s) registrada(s) · página escrita em 02/12/2026 14:35*
+
+[**Baixar o registro completo**](eventos-auditoria.csv) (2 KB · abre no Excel e no LibreOffice)
+
+| quando | conferência | o que mudou | detalhe |
+|---|---|---|---|
+| 02/12/2026 11:15 | Páginas sem data no cabeçalho | divergência em: diario/index.md, historico.md, intraday/index.md → divergência em: diario/index.md | 42 páginas vivas examinadas · 7 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) |
+| 02/12/2026 10:52 | Páginas sem data no cabeçalho | divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md → divergência em: diario/index.md, historico.md, intraday/index.md | 42 páginas vivas examinadas · 9 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) |
+| 02/12/2026 10:35 | Páginas declarando pregão que não existiu | divergência em: espectro/grandes-tombos.md → sem divergência | 42 páginas vivas examinadas · data declarada contra o calendário de pregões |
+| 02/12/2026 10:23 | Conteúdo fora da curva | Passou a ser acompanhado: divergência em: Renewals | pregão 01/12/2026 · comparação com a mediana dos pregões de referência |
+| 02/12/2026 10:23 | Páginas sem data no cabeçalho | Passou a ser acompanhado: divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md | 42 páginas vivas examinadas |
+| 02/12/2026 10:23 | Páginas declarando pregão que não existiu | Passou a ser acompanhado: divergência em: espectro/grandes-tombos.md | 42 páginas vivas examinadas · data declarada contra o calendário de pregões |
+| 02/12/2026 10:23 | Sinal de que o pregão aconteceu | Passou a ser acompanhado: sem divergência | pregão 01/12/2026 · 2 tabelas examinadas |
+| 02/12/2026 10:23 | Tabelas incompletas | Passou a ser acompanhado: sem divergência | pregão 01/12/2026 · 55 de 61 tabelas conferíveis · nenhuma incompleta |
+| 02/12/2026 10:23 | Tabelas sem alvo publicado pela B3 | Passou a ser acompanhado: divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | pregão 01/12/2026 · sem alvo não há como conferir |
+
