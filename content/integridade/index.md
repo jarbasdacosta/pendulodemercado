@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 17:16*
+*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 17:30*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -22,8 +22,8 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
 | Páginas publicadas | 381 |
-| Conferências cruzadas das páginas | 72 certas, nenhuma divergência |
-| Página escrita mais recentemente | 02/12 17:16 |
+| Conferências cruzadas das páginas | 74 certas, nenhuma divergência |
+| Página escrita mais recentemente | 02/12 17:30 |
 | Páginas sem data no cabeçalho | 7 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -143,7 +143,7 @@ Outras **14** estão **dispensadas** de declarar `pregao:` por não se referirem
 
 Cada página do safecluster é conferida contra as operações do motor. Isso não basta: em 17/11/2026 a página de operações mostrava o pregão do dia e o extrato da carteira parava no dia anterior — **as duas corretas em relação à própria fonte, e contraditórias entre si**. A auditoria passou com "68 certas, 0 erradas" porque ninguém comparava as duas versões do mesmo fato. Desde 18/11/2026 ela também compara.
 
-*Última auditoria: 2026-12-01 às 20:25:43 · 72 conferências, 0 divergência(s).*
+*Última auditoria: 2026-12-02 às 17:22:14 · 74 conferências, 0 divergência(s).*
 
 Nenhuma divergência entre páginas nesta rodada.
 
