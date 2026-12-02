@@ -7,7 +7,7 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 02/12/2026 14:45 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 02/12/2026 14:50 BRT · Intraday 15min · preço da corretora, tempo real*
 
 > [!info] Onde o mercado está agora (02/12 14:30, candles de 15 min): **🔵 Esticado para baixo**
 > `Pânico ◀─●───────────────────▶ Euforia` · ζ Topo **1%** · ζ Fundo **88%** · régua = ζ Topo − ζ Fundo = **−87 p.p.**
@@ -87,3 +87,48 @@ Cada grupo responde uma pergunta diferente. [Por onde começar](por-onde-comecar
 
 > [!quote]- Aviso
 > Conteúdo educacional. Não constitui recomendação de investimento.
+
+
+<div id="sb3-nova" style="position:fixed;right:1rem;bottom:1rem;z-index:9999;display:none;max-width:22rem;padding:.6rem .8rem;border:1px solid var(--lightgray,#c9c9c9);border-radius:.5rem;background:var(--light,#fffdf7);color:var(--dark,#2b2b2b);box-shadow:0 2px 8px rgba(0,0,0,.18);font-size:.85rem;line-height:1.35">
+<span id="sb3-nova-txt">Saiu leitura nova.</span>
+<button id="sb3-nova-btn" style="margin-left:.5rem;padding:.25rem .6rem;border:1px solid var(--gray,#9a9a9a);border-radius:.4rem;background:var(--lightgray,#eee);color:var(--dark,#2b2b2b);font:inherit;font-size:.85rem;cursor:pointer">Atualizar</button>
+</div>
+<script>
+(function () {
+  var caixa = document.getElementById("sb3-nova");
+  var texto = document.getElementById("sb3-nova-txt");
+  var botao = document.getElementById("sb3-nova-btn");
+  if (!caixa || !botao) return;
+  var marca = null;
+  botao.addEventListener("click", function () { location.reload(); });
+  function assinatura(r) {
+    return r.headers.get("etag") || r.headers.get("last-modified") || "";
+  }
+  function horaDe(r) {
+    var lm = r.headers.get("last-modified");
+    if (!lm) return "";
+    try {
+      return new Date(lm).toLocaleTimeString("pt-BR",
+        {hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo"});
+    } catch (e) { return ""; }
+  }
+  function olhar() {
+    fetch(location.pathname, {method: "HEAD", cache: "no-store"})
+      .then(function (r) {
+        var a = assinatura(r);
+        if (!a) return;
+        if (marca === null) { marca = a; return; }
+        if (a === marca) return;
+        if (document.hidden) { location.reload(); return; }
+        var h = horaDe(r);
+        texto.textContent = h
+          ? ("Saiu leitura nova, das " + h + ".")
+          : "Saiu leitura nova.";
+        caixa.style.display = "block";
+      })
+      .catch(function () {});
+  }
+  olhar();
+  setInterval(olhar, 90000);
+})();
+</script>

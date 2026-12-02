@@ -132,7 +132,7 @@ pregao: 2026-12-02
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 02/12/2026 14:45 BRT (leitura da barra de 2026-12-02 14:30 BRT · preço da corretora, tempo real).*
+*Página atualizada em 02/12/2026 14:50 BRT (leitura da barra de 2026-12-02 14:30 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
@@ -151,3 +151,47 @@ pregao: 2026-12-02
 
 > [!quote]- Aviso
 > Conteúdo educacional. Não constitui recomendação de investimento.
+
+<div id="sb3-nova" style="position:fixed;right:1rem;bottom:1rem;z-index:9999;display:none;max-width:22rem;padding:.6rem .8rem;border:1px solid var(--lightgray,#c9c9c9);border-radius:.5rem;background:var(--light,#fffdf7);color:var(--dark,#2b2b2b);box-shadow:0 2px 8px rgba(0,0,0,.18);font-size:.85rem;line-height:1.35">
+<span id="sb3-nova-txt">Saiu leitura nova.</span>
+<button id="sb3-nova-btn" style="margin-left:.5rem;padding:.25rem .6rem;border:1px solid var(--gray,#9a9a9a);border-radius:.4rem;background:var(--lightgray,#eee);color:var(--dark,#2b2b2b);font:inherit;font-size:.85rem;cursor:pointer">Atualizar</button>
+</div>
+<script>
+(function () {
+  var caixa = document.getElementById("sb3-nova");
+  var texto = document.getElementById("sb3-nova-txt");
+  var botao = document.getElementById("sb3-nova-btn");
+  if (!caixa || !botao) return;
+  var marca = null;
+  botao.addEventListener("click", function () { location.reload(); });
+  function assinatura(r) {
+    return r.headers.get("etag") || r.headers.get("last-modified") || "";
+  }
+  function horaDe(r) {
+    var lm = r.headers.get("last-modified");
+    if (!lm) return "";
+    try {
+      return new Date(lm).toLocaleTimeString("pt-BR",
+        {hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo"});
+    } catch (e) { return ""; }
+  }
+  function olhar() {
+    fetch(location.pathname, {method: "HEAD", cache: "no-store"})
+      .then(function (r) {
+        var a = assinatura(r);
+        if (!a) return;
+        if (marca === null) { marca = a; return; }
+        if (a === marca) return;
+        if (document.hidden) { location.reload(); return; }
+        var h = horaDe(r);
+        texto.textContent = h
+          ? ("Saiu leitura nova, das " + h + ".")
+          : "Saiu leitura nova.";
+        caixa.style.display = "block";
+      })
+      .catch(function () {});
+  }
+  olhar();
+  setInterval(olhar, 90000);
+})();
+</script>

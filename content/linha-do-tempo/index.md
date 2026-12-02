@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 02/12/2026 14:45 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 02/12/2026 14:51 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -107,3 +107,47 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 | **[2000](linha-do-tempo/2000)** | 69 | 18 | 14 | 37 | 0 |
 
 *Leitura educacional do método, não é recomendação.*
+
+<div id="sb3-nova" style="position:fixed;right:1rem;bottom:1rem;z-index:9999;display:none;max-width:22rem;padding:.6rem .8rem;border:1px solid var(--lightgray,#c9c9c9);border-radius:.5rem;background:var(--light,#fffdf7);color:var(--dark,#2b2b2b);box-shadow:0 2px 8px rgba(0,0,0,.18);font-size:.85rem;line-height:1.35">
+<span id="sb3-nova-txt">Saiu leitura nova.</span>
+<button id="sb3-nova-btn" style="margin-left:.5rem;padding:.25rem .6rem;border:1px solid var(--gray,#9a9a9a);border-radius:.4rem;background:var(--lightgray,#eee);color:var(--dark,#2b2b2b);font:inherit;font-size:.85rem;cursor:pointer">Atualizar</button>
+</div>
+<script>
+(function () {
+  var caixa = document.getElementById("sb3-nova");
+  var texto = document.getElementById("sb3-nova-txt");
+  var botao = document.getElementById("sb3-nova-btn");
+  if (!caixa || !botao) return;
+  var marca = null;
+  botao.addEventListener("click", function () { location.reload(); });
+  function assinatura(r) {
+    return r.headers.get("etag") || r.headers.get("last-modified") || "";
+  }
+  function horaDe(r) {
+    var lm = r.headers.get("last-modified");
+    if (!lm) return "";
+    try {
+      return new Date(lm).toLocaleTimeString("pt-BR",
+        {hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo"});
+    } catch (e) { return ""; }
+  }
+  function olhar() {
+    fetch(location.pathname, {method: "HEAD", cache: "no-store"})
+      .then(function (r) {
+        var a = assinatura(r);
+        if (!a) return;
+        if (marca === null) { marca = a; return; }
+        if (a === marca) return;
+        if (document.hidden) { location.reload(); return; }
+        var h = horaDe(r);
+        texto.textContent = h
+          ? ("Saiu leitura nova, das " + h + ".")
+          : "Saiu leitura nova.";
+        caixa.style.display = "block";
+      })
+      .catch(function () {});
+  }
+  olhar();
+  setInterval(olhar, 90000);
+})();
+</script>
