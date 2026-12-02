@@ -5,7 +5,7 @@ date: 2026-12-02
 
 <p style="margin:.4rem 0 0"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">bolha</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">antibolha</span></span></p>
 
-**Leitura de 01/12/2026** · página gerada em 02/12/2026 16:30 BRT
+**Leitura de 01/12/2026** · página gerada em 02/12/2026 16:35 BRT
 
 O LPPL **não** decide o semáforo do site — veja a nota no fim. Sobre o que conta como sinal, leia a seção *O único episódio* antes de tratar qualquer número daqui como alto: a referência de 30% que esta página usava perdeu o lastro na remedição de 25/11/2026.
 
@@ -46,7 +46,7 @@ As 30 leituras mais recentes. O registro completo tem **274 datas** e esta no ar
 | 14/10/2026 | 0% | 0% |
 | 13/10/2026 | 0% | 0% |
 
-[**Baixar o histórico completo**](lppl-completo.csv) (274 datas · abre no Excel e no LibreOffice)
+<a href="lppl-completo.csv" target="_blank" download type="text/csv">⬇ Baixar o histórico completo (274 datas)</a>
 
 ## O que ele mede
 
@@ -143,4 +143,4 @@ A coluna **Bolha** não é probabilidade de queda: é a fração das 45 janelas 
 > 
 > **O que ainda falta, dito claramente:** cada papel tem UMA leitura — a de hoje. Sem o histórico por papel não dá para dizer há quantos dias um papel está aceso, e é isso que separa sinal de ruído. O histórico está sendo preenchido.
 
-[**Baixar as leituras de todos os 120 papéis**](lppl-acoes.csv) (7 KB · abre no Excel e no LibreOffice)
+<a href="lppl-acoes.csv" target="_blank" download type="text/csv">⬇ Baixar as leituras de todos os 120 papéis (7 KB)</a>

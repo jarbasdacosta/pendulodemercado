@@ -8,7 +8,7 @@ tags: [historico]
 
 **2.769 leituras** desde 2026-07-03. Na página ficam os últimos 3 dias leitura por leitura e o resumo de cada dia anterior; o registro inteiro está no arquivo para baixar.
 
-[**Baixar o histórico completo**](historico-completo.csv) (145 KB · abre no Excel e no LibreOffice)
+<a href="historico-completo.csv" target="_blank" download type="text/csv">⬇ Baixar o histórico completo (145 KB)</a>
 
 > [!info] Antes de 03/07/2026
 > As leituras do método v3 ficam em [histórico anterior](historico-anterior) — a escala do risco era outra, por isso elas não entram na mesma tabela.
