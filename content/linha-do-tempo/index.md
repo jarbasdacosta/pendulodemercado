@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 02/12/2026 14:51 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 02/12/2026 14:56 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -116,10 +116,10 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 (function () {
   var caixa = document.getElementById("sb3-nova");
   var texto = document.getElementById("sb3-nova-txt");
-  var botao = document.getElementById("sb3-nova-btn");
-  if (!caixa || !botao) return;
+  var btn = document.getElementById("sb3-nova-btn");
+  if (!caixa || !btn) return;
   var marca = null;
-  botao.addEventListener("click", function () { location.reload(); });
+  btn.addEventListener("click", function () { location.reload(); });
   function assinatura(r) {
     return r.headers.get("etag") || r.headers.get("last-modified") || "";
   }
