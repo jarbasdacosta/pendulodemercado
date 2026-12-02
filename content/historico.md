@@ -1,11 +1,12 @@
 ---
 title: "🌊 IMA · Histórico"
+pregao: 2026-12-02
 tags: [historico]
 ---
 
 # 📜 Histórico de leituras (v5)
 
-**2.755 leituras** desde 2026-07-03. Na página ficam os últimos 3 dias leitura por leitura e o resumo de cada dia anterior; o registro inteiro está no arquivo para baixar.
+**2.756 leituras** desde 2026-07-03. Na página ficam os últimos 3 dias leitura por leitura e o resumo de cada dia anterior; o registro inteiro está no arquivo para baixar.
 
 [**Baixar o histórico completo**](historico-completo.csv) (145 KB · abre no Excel e no LibreOffice)
 
@@ -18,6 +19,7 @@ tags: [historico]
 
 | Data | Fechamento | Zona | ζ Topo |
 |---|---:|---|---|
+| 2026-12-02 11:00 | 174.231 ▼ | 🟢 | **0%** |
 | 2026-12-02 10:45 | 174.291 ▲ | 🟢 | **0%** |
 | 2026-12-02 10:30 | 174.149 ▼ | 🟢 | **0%** |
 | 2026-12-02 10:15 | 174.568 ▲ | 🟢 | **0%** |
