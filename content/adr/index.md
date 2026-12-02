@@ -1,10 +1,10 @@
 ---
 title: "🗽 Ações que foram para Nova York"
-date: 2026-12-01
-pregao: 2026-11-30
+date: 2026-12-02
+pregao: 2026-12-01
 ---
 
-*Dados da B3 de 30/11/2026 · atualizado em 01/12/2026 19:05*
+*Dados da B3 de 01/12/2026 · atualizado em 02/12/2026 06:42*
 
 
 <!-- NOTAS-INICIO -->
@@ -31,9 +31,9 @@ Quando **cai**, o caminho é o inverso: recibos sendo cancelados e ações volta
 É contagem de ações.
 
 > [!abstract] O programa de ADR hoje
-> **84 linhas** de empresa e classe, somando **10.036 milhões de ações** depositadas.
+> **86 linhas** de empresa e classe, somando **10.197 milhões de ações** depositadas.
 > 
-> Nos 31 pregões guardados, **27 delas** se moveram mais de 2%. 34 aparecem em todos os dias.
+> Nos 32 pregões guardados, **24 delas** se moveram mais de 2%. 32 aparecem em todos os dias.
 
 
 ## Entrando: ação saindo daqui para virar ADR
@@ -41,29 +41,27 @@ Variação da quantidade depositada ao longo dos pregões guardados. **Só movim
 
 | # | Papel | Empresa | Classe | Ações em ADR (mi) | % da classe | No período | Na semana | Ações a mais |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **MGLU3** | Magazine Luiza S.A. | ON       | 0,94 | 0,1% | **+184,7%** | +38,0% | 612.400 |
-| 2 | **CYRE3** | Cyrela Brazil Realty S.A | ON       | 17,99 | 5,0% | **+15,1%** | +0,1% | 2.360.567 |
-| 3 | **BBAS3** | Banco Do Brasil S/A | ON       | 156,77 | 2,7% | **+14,8%** | +0,3% | 20.176.926 |
-| 4 | **TOTS3** | Totvs S.A. | ON       | 9,91 | 1,7% | **+12,0%** | -1,7% | 1.061.500 |
+| 1 | **CYRE3** | Cyrela Brazil Realty S.A | ON       | 17,99 | 5,0% | **+15,1%** | +0,1% | 2.360.567 |
+| 2 | **BBAS3** | Banco Do Brasil S/A | ON       | 156,77 | 2,7% | **+14,8%** | 0,0% | 20.176.926 |
+| 3 | **TOTS3** | Totvs S.A. | ON       | 9,91 | 1,7% | **+12,0%** | -1,1% | 1.061.500 |
+| 4 | **PRIO3** | Prio S.A. | ON       | 4,78 | 0,5% | **+11,7%** | — | 501.819 |
 | 5 | **SUZB3** | Suzano S.A. | ON       | 104,99 | 8,3% | **+6,1%** | — | 6.009.600 |
-| 6 | **EQTL3** | Equatorial S.A. | ON       | 0,52 | 0,0% | **+6,0%** | +0,7% | 29.703 |
+| 6 | **EQTL3** | Equatorial S.A. | ON       | 0,52 | 0,0% | **+6,0%** | 0,0% | 29.703 |
 | 7 | **TIMS3** | Tim S.A. | ON       | 105,50 | 4,4% | **+4,0%** | 0,0% | 4.041.600 |
 | 8 | **EGIE3** | Engie Brasil Energia S.A | ON       | 12,57 | 0,9% | **+3,3%** | 0,0% | 406.359 |
 | 9 | **GGBR4** | Gerdau S.A. | PN       | 448,21 | 35,5% | **+2,9%** | 0,0% | 12.600.000 |
-| 10 | **RADL3** | Raia Drogasil S.A. | ON       | 1,17 | 0,1% | **+2,9%** | -1,0% | 32.907 |
-| 11 | **CSNA3** | Cia Siderurgica Nacional | ON | 345,36 | 26,0% | **+2,4%** | -0,2% | 8.060.100 |
-| 12 | **CSAN3** | Cosan Sa | ON       | 204,98 | 5,2% | **+2,3%** | +0,1% | 4.615.692 |
+| 10 | **CSAN3** | Cosan Sa | ON       | 205,24 | 5,2% | **+2,4%** | +0,2% | 4.875.692 |
 
 
 ## Saindo: ADR cancelado, ação voltando para o mercado local
 
 | # | Papel | Empresa | Classe | Ações em ADR (mi) | % da classe | No período | Na semana | Ações a menos |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **SLCE3** | Slc Agricola S.A. | ON       | 3,27 | 0,7% | **-5,5%** | -1,9% | -189.536 |
-| 2 | **ASAI3** | Sendas Distribuidora Sa | ON       | 46,66 | 3,4% | **-4,0%** | -0,1% | -1.963.000 |
+| 1 | **SLCE3** | Slc Agricola S.A. | ON       | 3,27 | 0,7% | **-5,5%** | -0,8% | -189.536 |
+| 2 | **ASAI3** | Sendas Distribuidora Sa | ON       | 46,63 | 3,4% | **-4,1%** | -0,1% | -1.998.500 |
 | 3 | **SBSP3** | Companhia De Saneamento  | ON       | 342,02 | 9,7% | **-3,9%** | 0,0% | -13.989.474 |
-| 4 | **BRKM5** | Braskem S.A | PNA      | 105,87 | 30,6% | **-3,2%** | -1,0% | -3.543.904 |
-| 5 | **MBRF3** | Marfrig Global Foods S.A | ON       | 39,02 | 2,8% | **-2,8%** | -0,8% | -1.135.495 |
+| 4 | **BRKM5** | Braskem S.A | PNA      | 105,87 | 30,6% | **-3,2%** | -0,3% | -3.543.904 |
+| 5 | **MBRF3** | Marfrig Global Foods S.A | ON       | 38,92 | 2,8% | **-3,1%** | -1,1% | -1.227.795 |
 
 
 ## As maiores posições
@@ -79,13 +77,13 @@ Em quantidade absoluta de ações dentro do programa. Empresa grande com ADR ant
 | 6 | **PETR4** | Petroleo Brasileiro S/A Pe | PN       | **769,37** | **14,1%** | 5.447 | +1,0% |
 | 7 | **GGBR4** | Gerdau S.A. | PN       | **448,21** | **35,5%** | 1.261 | +2,9% |
 | 8 | **AZUL3** | Azul S.A | ON       | **387,96** | **96,4%** | 402 | +8,9% |
-| 9 | **CSNA3** | Cia Siderurgica Nacional | ON | **345,36** | **26,0%** | 1.326 | +2,4% |
+| 9 | **CSNA3** | Cia Siderurgica Nacional | ON  ATZ | **345,36** | **26,0%** | 1.326 | 0,0% |
 | 10 | **SBSP3** | Companhia De Saneamento Ba | ON       | **342,02** | **9,7%** | 3.534 | -3,9% |
 | 11 | **EMBJ3** | Embraer S.A. | ON       | **337,90** | **45,6%** | 740 | -2,0% |
-| 12 | **CSAN3** | Cosan Sa | ON       | **204,98** | **5,2%** | 3.967 | +2,3% |
-| 13 | **BBAS3** | Banco Do Brasil S/A | ON       | **156,77** | **2,7%** | 5.731 | +14,8% |
-| 14 | **LIGT3** | Light S.A. | ON       | **130,59** | **8,1%** | 1.611 | +0,2% |
-| 15 | **VIVT3** | Telefonica Brasil S.A. | ON | **129,26** | **4,0%** | 3.227 | 0,0% |
+| 12 | **CMIG4** | Cia. Energetica De Minas G | PN       | **205,44** | **10,8%** | 1.905 | -0,1% |
+| 13 | **CSAN3** | Cosan Sa | ON       | **205,24** | **5,2%** | 3.967 | +2,4% |
+| 14 | **BBAS3** | Banco Do Brasil S/A | ON       | **156,77** | **2,7%** | 5.731 | +14,8% |
+| 15 | **LIGT3** | Light S.A. | ON       | **130,59** | **8,1%** | 1.611 | +0,2% |
 
 
 ## Quando quase toda a classe está lá fora
@@ -136,15 +134,15 @@ quando é mudança de cadastro. Ficam aqui, visíveis e nomeadas pelo que são:
 | **BRBI11** | Br Advisory Partners Par | UNT      | 2,57 | 1,02 | -60,4% | mudança de patamar |
 | **BRAV3** | Brava Energia S.A. | ON       | 0,06 | 0,09 | +37,8% | mudança de patamar |
 | **CASH3** | Méliuz S.A. | ON       | 0,03 | 0,04 | +36,0% | mudança de patamar |
-| **B3SA3** | B3 S.A. - Brasil, Bolsa, | ON       | 56,54 | 66,54 | +17,7% | mudança de patamar |
-| **PRIO3** | Prio S.A. | ON       | 4,28 | 4,67 | +9,3% | mudança de patamar |
+| **B3SA3** | B3 S.A. - Brasil, Bolsa, | ON       | 56,54 | 66,57 | +17,7% | mudança de patamar |
 | **AZUL3** | Azul S.A | ON       | 356,30 | 387,96 | +8,9% | mudança de patamar |
 | **BEEF3** | Minerva S.A. | ON       | 4,80 | 5,22 | +8,8% | mudança de patamar |
-| **VBBR3** | Vibra Energia S.A. | ON       | 15,08 | 16,27 | +7,8% | mudança de patamar |
-| **COGN3** | Cogna Educacao S.A | ON       | 5,58 | 5,89 | +5,6% | mudança de patamar |
+| **VBBR3** | Vibra Energia S.A. | ON       | 15,08 | 16,26 | +7,8% | mudança de patamar |
+| **COGN3** | Cogna Educacao S.A | ON       | 5,58 | 5,86 | +5,1% | mudança de patamar |
 | **HYPE3** | Hypera S.A. | ON       | 1,14 | 1,09 | -3,8% | mudança de patamar |
 | **AXIA7** | Axia Energia S.A. | PNC P    | 0,92 | — | — | mudança de patamar |
 | **AXIA7** | Axia Energia S.A. | PNC ATZ  | 4,35 | — | — | mudança de patamar |
+| **BBDC3** | Banco Bradesco S/A | ON  EJ   | 8,23 | — | — | mudança de patamar |
 
 
 ## Como usar esta página
@@ -177,8 +175,8 @@ antecipa preço está vendendo o que ela não tem.
 Semanas de conversão numa direção só são desequilíbrio que não se fechou — a série mostra
 quantas vezes ele precisou agir para dar conta.
 
-No pregão de hoje, o caso mais persistente é **MGLU3**: +184,7% de custódia ao longo dos
-31 pregões guardados, sem salto — subindo aos poucos. Isso é demanda lá fora
+No pregão de hoje, o caso mais persistente é **CYRE3**: +15,1% de custódia ao longo dos
+32 pregões guardados, sem salto — subindo aos poucos. Isso é demanda lá fora
 sendo atendida por conversão daqui, repetidamente.
 
 ### A vantagem que já existe, e não depende de estatística
@@ -202,7 +200,7 @@ o que o preço já fez. É plausível pelo mecanismo — demanda que não se esg
 —, e é igualmente plausível que não: o arbitrador reage ao prêmio, não o prevê, e o prêmio já
 está no preço quando ele age.
 
-**Não vou fingir que sei.** São 31 pregões de histórico. Qualquer número que
+**Não vou fingir que sei.** São 32 pregões de histórico. Qualquer número que
 esta página desse sobre isso seria inventado. O arquivo cresce todo dia útil; com alguns meses
 dá para responder com teste de verdade, comparando o retorno depois de entradas persistentes
 com o retorno de um dia qualquer. Até lá, é hipótese, e está escrito que é.
@@ -237,7 +235,7 @@ esse operador a direção do papel é irrelevante. O número é o mesmo; a inten
 > é de quem opera, e o risco também.
 
 > [!abstract] Confira a conta você mesmo
-> <a href="adr.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar adr.xlsx</a> — as 84 linhas com todas as medidas, mais a série pregão a pregão de cada uma.
+> <a href="adr.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar adr.xlsx</a> — as 86 linhas com todas as medidas, mais a série pregão a pregão de cada uma.
 > 
-> Fonte: Boletim Diário do Mercado da B3, tabelas *Ações custodiadas — programa de ADR* e *Cadastro de instrumentos*, esta última para o capital social de cada classe. Esta página usa os **31 pregões** da janela; a B3 mantém só os últimos 21 no ar, e o que passa disso vem do que já foi arquivado aqui.
+> Fonte: Boletim Diário do Mercado da B3, tabelas *Ações custodiadas — programa de ADR* e *Cadastro de instrumentos*, esta última para o capital social de cada classe. Esta página usa os **32 pregões** da janela; a B3 mantém só os últimos 21 no ar, e o que passa disso vem do que já foi arquivado aqui.
 
