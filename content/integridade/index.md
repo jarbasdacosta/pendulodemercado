@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 10:45*
+*Pregão conferido: **01/12/2026**, com 61 tabelas no acervo · página gerada em 02/12/2026 10:52*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
