@@ -5,7 +5,7 @@ date: 2026-12-02
 
 <p style="margin:.4rem 0 0"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">bolha</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">antibolha</span></span></p>
 
-**Leitura de 01/12/2026** · página gerada em 02/12/2026 16:15 BRT
+**Leitura de 01/12/2026** · página gerada em 02/12/2026 16:23 BRT
 
 O LPPL **não** decide o semáforo do site — veja a nota no fim. Sobre o que conta como sinal, leia a seção *O único episódio* antes de tratar qualquer número daqui como alto: a referência de 30% que esta página usava perdeu o lastro na remedição de 25/11/2026.
 
@@ -112,3 +112,35 @@ Detecção de queda que não dispara num circuit breaker tem duas explicações 
 **O que mudou em 25/11/2026.** A busca do tempo critico procurava numa região mais larga do que a que o filtro de validade aprova, então ajustes bons eram achados fora da área válida e descartados. Corrigido, e as 274 datas do cache foram recalculadas. Os números desta página mudaram por isso, não porque o mercado mudou: o pico foi de 57,78% para 62,22% e as datas acima de zero de 96 para 133. A antibolha continuou em **zero nas 274 datas**, inclusive no circuit breaker — ou seja, o defeito corrigido não era a causa disso, e a pendencia abaixo segue aberta.
 
 Metodo: Prof. Didier Sornette (ETH-Zurich), LPPL DS-Confidence. Medição de **25/11/2026** com `medir_lppl.py`, `medir_lppl_cache.py` e `medir_lppl_desfecho.py`, sobre o cache `lppl_v6_cache.json`.
+
+
+## O LPPL papel a papel
+
+<p style="margin:.2rem 0 .1rem"><span style="font-size:3.2rem;font-weight:800;line-height:1">40%</span><span style="font-size:1.5rem;font-weight:700;margin-left:.6rem">CXSE3</span></p>
+
+É a maior leitura de bolha entre os **120 papéis** acompanhados, no pregão de **01/12/2026** (cálculo das 15:55 BRT); o papel subiu +32,4% em doze meses. **109 papéis estão em zero**, e é esse contraste que dá sentido ao número: sozinha, uma leitura de 40% não diria nada.
+
+| Papel | Bolha: janelas que concordam | Antibolha | Dias até o `tc` | 12 meses | 1 mês |
+|---|---|---|---|---|---|
+| **CXSE3** | 40,0% | 0,0% | 0 | +32,4% | -5,2% |
+| **GGBR3** | 15,6% | 0,0% | 0 | +42,6% | +3,2% |
+| **PRIO3** | 13,3% | 0,0% | 48 | +66,0% | -9,2% |
+| **PETR3** | 11,1% | 0,0% | 120 | +49,3% | -20,1% |
+| **PETR4** | 11,1% | 0,0% | 120 | +40,9% | -19,9% |
+| **GOAU4** | 8,9% | 0,0% | 82 | +50,4% | +7,4% |
+| **CMIG3** | 6,7% | 0,0% | 62 | +36,2% | +4,6% |
+| **GGBR4** | 6,7% | 0,0% | 0 | +44,6% | +4,6% |
+| **BBSE3** | 2,2% | 0,0% | 76 | +23,8% | -12,5% |
+| **UGPA3** | 2,2% | 0,0% | 71 | +54,2% | +1,5% |
+| **VIVT3** | 2,2% | 0,0% | 4 | +6,6% | +12,2% |
+
+A coluna **Bolha** não é probabilidade de queda: é a fração das 45 janelas examinadas em que o ajuste LPPL passou em todos os filtros. O **`tc`** é o ponto crítico estimado pelo modelo; zero dia quer dizer que ele caiu no fim da própria janela, ou seja, agora.
+
+> [!warning] O lado, e o que NÃO fazer
+> **Onde pode estar a vantagem:** o padrão que acende aqui é o de papel que subiu muito em doze meses e parou de subir no último mês — aceleração exponencial perdendo fôlego. Quem está comprado nesses papéis tem motivo para rever o tamanho da posição e onde está o stop, não para dobrar a aposta.
+> 
+> **O que NÃO fazer:** vender a descoberto porque o indicador acendeu. Este mesmo indicador já errou feio — na medição de 25/11/2026, a BBAS3 marcou zero num topo que foi seguido de queda de 37%. E o LPPL tem peso **0,00** no semáforo do site, por calibração: ele descreve, não decide.
+> 
+> **O que ainda falta, dito claramente:** cada papel tem UMA leitura — a de hoje. Sem o histórico por papel não dá para dizer há quantos dias um papel está aceso, e é isso que separa sinal de ruído. O histórico está sendo preenchido.
+
+[**Baixar as leituras de todos os 120 papéis**](lppl-acoes.csv) (7 KB · abre no Excel e no LibreOffice)
