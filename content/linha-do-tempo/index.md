@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 02/12/2026 11:15 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 02/12/2026 13:42 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · qua, 02/12/2026 · 30 eventos
+### Hoje · qua, 02/12/2026 · 31 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **13:42** | IMA · 15 min | 🔪 ζ Fundo entrou em nível EXTREMO | Risco 1% · ζ Topo 1% · ζ Fundo 91% · LPPL 0% | ✅ |
 | **11:15** | Auditoria · Páginas sem data no cabeçalho | 🔎 divergência em: diario/index.md, historico.md, intraday/index.md → divergência em: diario/index.md ⏱ | 42 páginas vivas examinadas · 7 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) | — |
 | **10:52** | Auditoria · Páginas sem data no cabeçalho | 🔎 divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md → divergência em: diario/index.md, historico.md, intraday/index.md ⏱ | 42 páginas vivas examinadas · 9 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) | — |
 | **10:35** | Auditoria · Páginas declarando pregão que não existiu | 🔎 divergência em: espectro/grandes-tombos.md → sem divergência ⏱ | 42 páginas vivas examinadas · data declarada contra o calendário de pregões | — |
@@ -86,7 +87,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 197 | 20 | 30 | 34 | 39 |
+| **[2026](linha-do-tempo/2026)** | 198 | 20 | 30 | 34 | 39 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
