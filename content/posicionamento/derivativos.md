@@ -4,7 +4,7 @@ date: 2026-12-02
 pregao: 2026-12-01
 ---
 
-*Dados da B3 de 01/12/2026 · atualizado em 02/12/2026 06:42*
+*Dados da B3 de 01/12/2026 · atualizado em 02/12/2026 09:49*
 
 **Volume conta quem passou. Posição em aberto conta quem ficou.**
 
@@ -45,6 +45,18 @@ limite. O gráfico é idêntico nos dois casos.
 | **BGI** | Boi Gordo | 405,75 | -0,70% | +1,23% | 39.406 | **Dinheiro novo vendendo** |
 | **CCM** | Milho | 70,31 | +0,36% | +0,38% | 152.125 | **Dinheiro novo comprando** |
 | **EUP** | Dólar dos Estados Unidos da Am | 1.086,99 | -0,23% | +2,61% | 36.855 | **Dinheiro novo vendendo** |
+| **ICF** | Café Arábica 4/5 | 329,00 | -1,85% | +0,15% | 7.919 | **Sem direção** |
+| **GLD** | FUTURO OURO FINO | 3.644,25 | -1,17% | -0,39% | 153.612 | **Liquidação** |
+| **PETRP** | Contrato Futuro de PETR4 | 42,04 | -0,19% | +0,33% | 9.755.800 | **Sem direção** |
+| **ETR** | Futuro de Ethereum | 1.686,43 | +3,38% | -1,23% | 3.214 | **Vendido recomprando** |
+| **ETH** | Etanol Hidratado | 3.165,00 | -0,06% | +1,21% | 18.951 | **Sem direção** |
+| **SJC** | Minicontrato de Soja do CME Gr | 28,10 | +0,57% | +1,88% | 4.226 | **Dinheiro novo comprando** |
+| **VALEO** | Contrato Futuro de VALE3 | 57,47 | -0,93% | -1,22% | 2.432.200 | **Liquidação** |
+
+Esta tabela mostra os **21 ativos acompanhados** — os maiores
+em tamanho financeiro, mais os que entram sempre por lista declarada no alto do gerador: café,
+ouro, os futuros de PETR4 e VALE3, etanol, soja e ethereum. **Há outros contratos com posição em
+aberto no boletim**, e a lista inteira está no `derivativos.xlsx`.
 
 O **ajuste** é o preço contra o qual a posição é marcada, e a variação sai
 de dentro do contrato de maior posição em aberto do dia — o mesmo contrato comparado consigo
@@ -72,6 +84,13 @@ a mesma leitura semanas a fio está num regime; um que alterna não está.
 | **BGI** | 5 | 3 | 12 | 2 | 9 | Dinheiro novo vendendo |
 | **CCM** | 6 | 3 | 10 | 3 | 9 | Dinheiro novo comprando |
 | **EUP** | 3 | 4 | 5 | 9 | 10 | Dinheiro novo vendendo |
+| **ICF** | 7 | 2 | 5 | 10 | 7 | Sem direção |
+| **GLD** | 4 | 4 | 3 | 11 | 9 | Liquidação |
+| **PETRP** | 4 | 3 | 10 | 4 | 10 | Sem direção |
+| **ETR** | 5 | 4 | 6 | 10 | 6 | Vendido recomprando |
+| **ETH** | 7 | 4 | 6 | 0 | 14 | Sem direção |
+| **SJC** | 4 | 3 | 6 | 8 | 10 | Dinheiro novo comprando |
+| **VALEO** | 6 | 0 | 6 | 5 | 14 | Liquidação |
 
 A coluna **Sem direção** está aí para as contas fecharem: são os pregões em que o preço ou a posição andaram menos que o normal daquele contrato. O corte é calibrado por contrato, não é um número fixo — com limiar único, o DI ficaria mudo (o PU dele anda centésimos por cento) e o índice classificaria ruído como regime.
 
