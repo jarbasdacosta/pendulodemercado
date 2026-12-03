@@ -89,7 +89,7 @@ pregao: 2026-12-03
 
 ## Monitor Multi-Ativo
 
-**33% dos ativos em tensão** (9 de 27 · 2🔪 5🔵 2🟡) · leitura de 03/12 10:15 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
+**33% dos ativos em tensão** (9 de 27 · 2🔪 5🔵 2🟡) · leitura de 03/12 10:16 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
 
 *Origem do preço: 25 da corretora, em tempo real · 2 da reserva, com cerca de 45 min de atraso (COPASA, USD/BRL).*
 
@@ -121,7 +121,7 @@ pregao: 2026-12-03
 | 🟢 | **BTGP BANCO** `BPAC11` | Financeiro | 59,22 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 24.2% | +4,8% (p69) |
 | 🟢 | **AMBEV S/A** `ABEV3` | Consumo | 15,87 <span style="color:#f85149" title="caiu">▼</span> | 23.4% | 0.8% | 🔵 −1,2% (p8) |
 | 🟢 | **SABESP** `SBSP3` | Saneamento | 29,16 <span style="color:#f85149" title="caiu">▼</span> | 0.8% | 22.7% | 🔵 −0,4% (p1) |
-| 🟢 | **USD/BRL** `USDBRL=X` | Câmbio | 5,62 <span style="color:#3fb950" title="subiu">▲</span> | 22.7% | 1.6% | −1,6% (p31) |
+| 🟢 | **USD/BRL** `USDBRL=X` | Câmbio | 5,61 <span style="color:#f85149" title="caiu">▼</span> | 22.7% | 1.6% | −1,7% (p31) |
 | 🟢 | **VIBRA** `VBBR3` | Energia | 32,12 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 18.0% | 🔵 −2,4% (p0) |
 | 🟢 | **COPASA** `CSMG3` | Saneamento | 64,53 <span style="color:#f85149" title="caiu">▼</span> | 0.8% | 11.7% | +6,0% (p47) |
 | 🟢 | **PETROBRAS** `PETR3` | Petróleo | 46,80 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 7.0% | −1,1% (p67) |
@@ -132,7 +132,7 @@ pregao: 2026-12-03
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 03/12/2026 10:15 BRT (leitura da barra de 2026-12-03 10:00 BRT · preço da corretora, tempo real).*
+*Página atualizada em 03/12/2026 10:16 BRT (leitura da barra de 2026-12-03 10:00 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
