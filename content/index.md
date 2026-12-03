@@ -1,18 +1,18 @@
 ---
 title: Pêndulo de Mercado
 date: 2026-12-03
-pregao: 2026-12-02
+pregao: 2026-12-03
 tags: [home]
 ---
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 03/12/2026 18:30 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 03/12/2026 19:04 BRT · Diário D1 · fonte do preço: Yahoo, fechamento ajustado*
 
-> [!success] Onde o mercado está agora (03/12 18:00, candles de 15 min): **🟢 Sem esticamento**
-> `Pânico ◀─────●───────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **48%** · régua = ζ Topo − ζ Fundo = **−48 p.p.**
+> [!success] Onde o mercado está no fechamento de 03/12: **🟢 Sem esticamento**
+> `Pânico ◀──────●──────────────▶ Euforia` · ζ Topo **10%** · ζ Fundo **52%** · régua = ζ Topo − ζ Fundo = **−41 p.p.**
 >
-> **O Ibovespa cai 1,11% agora, aos 170.703 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa caiu 1,11% hoje, aos 170.703 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -20,14 +20,14 @@ tags: [home]
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 0% | [relatório](intraday/2026-12-03) |
-| 📈 **Tendência MME9** | Diário ⚡ saiu hoje às 10:00 a 172.622 (confirma às 19h)<br>Semanal — fora | [abrir](operacoes/tendencia) |
+| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 10% | [relatório](diario/2026-12-03) |
+| 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
-| 🧪 **Placar ao vivo** | 1 operação(ões), 0 com lucro, soma -0,8% | [abrir](operacoes/) |
+| 🧪 **Placar ao vivo** | 2 operação(ões), 0 com lucro, soma -3,3% | [abrir](operacoes/) |
 
 > [!tip] 🎯 Operações — último candle
-> - ⚠️ Tendência Diário: sinal de saída — zera abaixo de 172.625
+> - ⚪ Tendência Diário: **saída** (-2,5%)
 >
 > [Ver operações](operacoes/)
 
@@ -43,28 +43,41 @@ tags: [home]
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
+> [!note] 🧭 IMA Diário · situação: 🌱 **Fundo se desfazendo**
+> 📚 só contexto: o pânico passou; sem vantagem estatística confirmada para comprar só por isso
+>
+> Eventos recentes: 🌱 10/11 Fundo se desfazendo · 🔪 03/11 Queda forte em curso · 📉 28/10 Esticamento desinflando · 📉 16/09 Esticamento desinflando
+>
+> *Leitura educacional baseada em 26 anos de dados, não recomendação. [Como usar](metodologia/crise#3-como-usar-na-prática).*
+
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (03/12 18:00): 🟢 **VERDE** — ζ Topo **0%** · ＝ +0 p.p. vs leitura anterior
-> > `░░░░░░░░░░░░░░░░░░░░` **0%**
+> > [!success] IMA Diário (03/12): 🟢 **VERDE** — ζ Topo **10%** · ▼ -1 p.p. vs leitura anterior
+> > `██░░░░░░░░░░░░░░░░░░` **10%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (03/12 18:00) | Valor |
+> | Indicador — IMA Diário (03/12) | Valor |
 > |---|---|
-> | ζ Topo — preço esticado acima da tendência | **0%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 48% |
+> | ζ Topo — preço esticado acima da tendência | **10%** |
+> | ζ Fundo — preço esticado abaixo da tendência | 52% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 170.703 pts <span style="color:#f85149" title="caiu">▼</span> (−0,08%) |
-> | 📏 Distância da média | −1,3% (p28) |
-> | 🛰️ Fonte do preço | preço da corretora, tempo real |
+> | 📊 Ibovespa | 170.703 pts <span style="color:#f85149" title="caiu">▼</span> (−1,11%) |
+> | 📏 Distância da média | 🔵 −4,1% (p6) |
+> | 🛰️ Fonte do preço | Yahoo, fechamento ajustado |
 >
-> **Multi-ativo:** 4% em tensão (0🔴 2🟡 de 27 ativos)
+> **Multi-ativo:** 11% em tensão (1🔴 2🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [03/12/2026](intraday/2026-12-03) | 170.703 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **48%** | −1,3% (p28) |
+> | [03/12/2026](diario/2026-12-03) | 170.703 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **10%** | **52%** | 🔵 −4,1% (p6) |
+> | [02/12/2026](diario/2026-12-02) | 172.625 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **11%** | **52%** | 🔵 −3,0% (p10) |
+> | [01/12/2026](diario/2026-12-01) | 174.631 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **8%** | **54%** | −1,8% (p14) |
+> | [30/11/2026](diario/2026-11-30) | 178.348 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **2%** | **55%** | +0,3% (p21) |
+> | [27/11/2026](diario/2026-11-27) | 176.573 <span style="color:#f85149" title="caiu">▼</span> | 🔵 | **1%** | 🔵 **62%** | −0,6% (p17) |
+> | [26/11/2026](diario/2026-11-26) | 176.800 <span style="color:#3fb950" title="subiu">▲</span> | 🔵 | **0%** | 🔵 **66%** | −0,5% (p17) |
+> | [25/11/2026](diario/2026-11-25) | 166.685 <span style="color:#3fb950" title="subiu">▲</span> | 🔵 | **0%** | 🔵 **66%** | 🔵 −6,1% (p3) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 >

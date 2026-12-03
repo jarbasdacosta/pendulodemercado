@@ -1,7 +1,7 @@
 ---
 title: "📋 Últimas operações"
 date: 2026-12-03
-pregao: 2026-12-02
+pregao: 2026-12-03
 tags: [operacoes]
 description: "Operações recentes de todas as regras de compra"
 ---
@@ -60,6 +60,7 @@ Operações recentes de todas as regras. 🧪 = operação do teste ao vivo (des
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
+| Tendência MME9 · Diário 🧪 | 27/11/26 a 177.025 | 03/12/26 a 172.622 | **-2,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência MME9 · Semanal | 31/08/26 a 176.421 | 03/11/26 a 167.008 | **-5,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | H4 · Semáforo N2 🧪 | 28/10/26 14h a 170.947 | 29/10/26 10h a 169.516 | **-0,8%** | stop |
 | Tendência MME9 · Diário | 02/10/26 a 187.835 | 29/10/26 a 169.052 | **-10,0%** | stop de segurança (−10%) |
@@ -78,7 +79,6 @@ Operações recentes de todas as regras. 🧪 = operação do teste ao vivo (des
 | H4 · Semáforo N2 | 12/06/26 14h a 171.134 | 15/06/26 14h a 171.134 | **+0,0%** | stop no preço de entrada |
 | H4 · Semáforo N2 | 05/05/26 10h a 186.583 | 07/05/26 10h a 186.583 | **+0,0%** | stop no preço de entrada |
 | Tendência MME9 · Semanal | 31/03/26 a 186.401 | 07/05/26 a 184.504 | **-1,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
-| Tendência MME9 · Diário | 25/03/26 a 182.973 | 23/04/26 a 192.687 | **+5,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Semanal · Semáforo N2 | semana de 17/02/25 a 127.128 | semana de 13/04/26 a 195.734 | **+54,0%** | limite de 60 candles |
 | Tendência MME9 · Semanal | 12/08/25 a 137.007 | 19/03/26 a 177.322 | **+29,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 20/10/25 a 144.509 | 19/01/26 a 164.849 | **+14,1%** | limite de 60 candles |

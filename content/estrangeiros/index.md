@@ -6,7 +6,7 @@ description: "Compras e vendas dos investidores estrangeiros no mercado à vista
 tags: [estrangeiros]
 ---
 
-*Dado da B3 até **01/12/2026** (a B3 publica dois pregões depois) · página atualizada 03/12/2026 05:10. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
+*Dado da B3 até **01/12/2026** (a B3 publica dois pregões depois) · página atualizada 03/12/2026 19:04. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
 
 > [!danger] 01/12/2026: **−R\$ 708 mi**
 > 2 pregões seguidos de saída, de 30/11/2026 a 01/12/2026, somando **−R\$ 1,1 bi** — média de **−R\$ 570 mi** por pregão.
@@ -191,7 +191,7 @@ Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **
 | Ano até 01/12 (bolsa): resumo/gráfico × B3 | +R\$ 25,9 bi | +R\$ 25,9 bi | ✅ |
 | Ano até 01/12 com ofertas: total × B3 (A+C−B) | +R\$ 30,6 bi | +R\$ 30,6 bi | ✅ |
 | Meses fechados de 2026: soma dos dias × mês oficial | 11 de 11 batem | — | ✅ |
-| Ano até 30/11: nosso × publicado pelo Pai Rico | +R\$ 26,6 bi | +R\$ 26,6 bi | ✅ |
+| Ano até 01/12: nosso × publicado pelo Pai Rico | +R\$ 25,9 bi | +R\$ 25,9 bi | ✅ |
 | Tabela dos 5 tipos (até 01/12): estrangeiro no ano × série principal na MESMA data | +R\$ 25,9 bi | +R\$ 25,9 bi | ✅ |
 | Tabela dos 5 tipos: os 5 saldos de 01/12 somam zero | +R\$ 0 mi | zero | ✅ |
 

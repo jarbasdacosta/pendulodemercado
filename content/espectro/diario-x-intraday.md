@@ -1,11 +1,11 @@
 ---
 title: "🔀 O ζ diário e o ζ intraday concordam — e daí?"
-date: 2026-12-02
+date: 2026-12-03
 description: "As 13 vezes em 5 anos em que os dois IMAs apontaram topo ao mesmo tempo, o que veio depois, e por que no lado do fundo não há nada"
 tags: [espectro]
 ---
 
-*Página refeita em 02/12/2026 18:45 · medição de 02/12/2026 às 18:45 · **dados do ζ até 02/12/2026 13:30**.*
+*Página refeita em 03/12/2026 18:45 · medição de 03/12/2026 às 18:45 · **dados do ζ até 02/12/2026 17:30**.*
 
 > [!info] O dado não vai até hoje
 > 
@@ -15,7 +15,7 @@ tags: [espectro]
 
 O sistema calcula o ζ em duas frequências: no **diário**, com janela de 252 pregões, e no **intraday**, em velas de 15 minutos. Os dois nunca tinham sido cruzados. A pergunta é direta: *houve momentos em que os dois apontaram topo ao mesmo tempo? E fundo? O que veio depois?*
 
-Resposta: sim, e é raro. No período de **12/11/2021 a 02/12/2026** (1.261 pregões, 18.467 leituras de 30 em 30 minutos), os dois concordaram em **13 episódios de topo** e **8 de fundo** — menos de 1% do tempo.
+Resposta: sim, e é raro. No período de **12/11/2021 a 02/12/2026** (1.261 pregões, 18.475 leituras de 30 em 30 minutos), os dois concordaram em **13 episódios de topo** e **8 de fundo** — menos de 1% do tempo.
 
 > [!warning] O que esta página NÃO diz
 > 
@@ -32,7 +32,7 @@ Resposta: sim, e é raro. No período de **12/11/2021 a 02/12/2026** (1.261 preg
 | 1 pregão | **10 de 13** (77%) | 49% | -0,86% | +0,03% | 0,041 |
 | 5 pregões | **11 de 13** (85%) | 48% | -1,00% | +0,14% | 0,007 |
 | 20 pregões | **9 de 13** (69%) | 44% | -1,40% | +0,98% | 0,065 |
-| 60 pregões | **9 de 13** (69%) | 42% | -0,94% | +2,10% | 0,046 |
+| 60 pregões | **9 de 13** (69%) | 42% | -1,61% | +2,10% | 0,046 |
 
 A coluna *o normal seria* é a taxa base: de todos os pregões do período, quantos teriam dado negativo naquele horizonte. O Ibovespa sobe mais do que cai, então essa taxa **não é 50%** — comparar com 50% inflaria o resultado a favor do sinal.
 
@@ -56,7 +56,7 @@ O corte que define "ζ alto" saiu do quantil 0,90 medido **só na primeira metad
 | 1 pregão | **6 de 7** (86%) | 49% | -1,00% | +0,03% | 0,058 |
 | 5 pregões | **6 de 7** (86%) | 48% | -1,05% | +0,14% | 0,049 |
 | 20 pregões | **6 de 7** (86%) | 44% | -1,40% | +0,98% | 0,034 |
-| 60 pregões | **5 de 7** (71%) | 42% | -0,94% | +2,10% | 0,119 |
+| 60 pregões | **5 de 7** (71%) | 42% | -1,61% | +2,10% | 0,119 |
 
 A segunda metade saiu **igual ou mais forte** que a primeira. Sinal que melhora fora da amostra onde foi calibrado não tem cara de ajuste forçado. Mas são seis e sete episódios: a consistência entre as duas metades vale mais do que qualquer um dos números isolados.
 
@@ -111,7 +111,7 @@ No cruzamento das duas listas: **6 coincidem**, **7 só a concordância enxerga*
 | 26/11/2025 a 04/12/2025 | 3 | -4,23% | -3,03% | -1,40% | +8,86% |
 | 03/02/2026 a 11/02/2026 | 2 | -1,00% | +0,27% | -6,61% | -6,80% |
 | 04/03/2026 a 05/03/2026 | 2 | -0,86% | -0,67% | +4,05% | -3,45% |
-| 27/10/2026 | 1 | -2,71% | -4,66% | -0,12% | -0,94% |
+| 27/10/2026 | 1 | -2,71% | -4,66% | -0,12% | -1,61% |
 
 ## Lado do fundo: não serve
 

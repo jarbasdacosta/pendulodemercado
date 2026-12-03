@@ -1,7 +1,7 @@
 ---
 title: "🎯 Operações"
 date: 2026-12-03
-pregao: 2026-12-02
+pregao: 2026-12-03
 tags: [operacoes]
 description: "Regras de compra testadas no Ibovespa, com placar ao vivo desde 23/10/2026"
 ---
@@ -59,29 +59,23 @@ description: "Regras de compra testadas no Ibovespa, com placar ao vivo desde 23
 Regras de **compra** testadas no Ibovespa 2000–2026 e **congeladas em 23/10/2026**. Daqui para frente cada operação entra no **placar ao vivo**, o único resultado sem nenhum ajuste ao histórico. Nenhuma regra de venda passou nos testes ([por quê](metodologia/o-que-nao-passou)).
 
 > [!tip] 🎯 Operações — último candle
-> - ⚠️ Tendência Diário: sinal de saída — zera abaixo de 172.625
+> - ⚪ Tendência Diário: **saída** (-2,5%)
 >
 > [Ver operações](operacoes/)
 
 ## 🟢 Posições em aberto
 
-| Regra | Entrada | Stop | Agora | Candles | Sai quando | |
-|---|---|---|---|---|---|---|
-| [Tendência MME9 · Diário](operacoes/tendencia) | 27/11/26 a 177.025 | ⚡ 159.322 | **-2,6%** | 3 | ⚡ **saiu hoje às 10:00 a 172.622** (-2,5%; confirma às 19h) | 🧪 ao vivo |
-
-> [!warning] ⚡ = vale **durante o pregão** (ordem stop: deixe a ordem na plataforma; o sistema confere a cada 15 min, avisa 🚨 a 0,5% do nível e avisa quando executar) · ⏱️ = só no **fechamento** do candle
-
-*Resultado até o último fechamento. Posições abertas antes de 23/10/2026 são simuladas no histórico e não entram no placar ao vivo.*
+_Nenhuma posição aberta agora._
 
 > [!info] 🌊 Contexto do IMA para compras
-> 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 11% · ζ Fundo 52% em 02/12
+> 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 10% · ζ Fundo 52% em 03/12
 > Informa, não filtra: veja como as compras se saíram em cada contexto no [🏆 Ranking](operacoes/ranking#contexto-do-ima).
 
 ## Agora
 
 | Regra | Situação | Nota | Validação ao vivo |
 |---|---|---|---|
-| [📈 Tendência MME9 · Diário](operacoes/tendencia) | Diário ⚡ saiu hoje às 10:00 a 172.622 (confirma às 19h) | 🧪 em teste ao vivo | 0 de 10 operações ao vivo |
+| [📈 Tendência MME9 · Diário](operacoes/tendencia) | Diário — fora | 🧪 em teste ao vivo | 🧪 1 de 10 operações ao vivo · média -2,5% · dentro do esperado |
 | [📈 Tendência MME9 · Semanal](operacoes/tendencia) | Semanal — fora | 🧪 em teste ao vivo | 0 de 10 operações ao vivo |
 | [🎯 Diário · Nadaraya](operacoes/entradas) | — sem setup | ✅ passou fora da amostra | 0 de 10 operações ao vivo |
 | [🎯 Semanal · Semáforo N2](operacoes/entradas) | — sem setup | ✅ o ganho vem do setup | 0 de 10 operações ao vivo |
@@ -91,9 +85,10 @@ Regras de **compra** testadas no Ibovespa 2000–2026 e **congeladas em 23/10/20
 
 | Regra | Entrada | Saída | Resultado |
 |---|---|---|---|
+| Tendência MME9 · Diário | 27/11/26 a 177.025 | 03/12/26 a 172.622 | **-2,5%** |
 | H4 · Semáforo N2 | 28/10/26 a 170.947 | 29/10/26 a 169.516 | **-0,8%** |
 
-**Total:** 1 operação(ões), 0 com lucro, soma -0,8%
+**Total:** 2 operação(ões), 0 com lucro, soma -3,3%
 > [!note]- 📘 Como ler esta página (posições, placar e stops)
 > - **🟢 Posições em aberto:** cada compra que está aberta agora, com preço de entrada, stop, resultado até o último fechamento, há quantos candles está aberta e **quando sai**. *Simulada* = começou antes de 23/10/2026 (mesmas regras, mas não conta no placar); **🧪 ao vivo** = começou depois.
 > - **Agora:** a situação de cada regra — comprada, aguardando o gatilho (já houve o setup) ou sem setup.

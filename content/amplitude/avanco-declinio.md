@@ -1,19 +1,19 @@
 ---
 title: "📈 Avanço e declínio"
-date: 2026-12-02
-pregao: 2026-12-02
+date: 2026-12-03
+pregao: 2026-12-03
 description: "Linha de avanço e declínio do Ibovespa: ações que subiram menos as que caíram, acumulado"
 tags: [amplitude]
 ---
 
-*Atualizado 02/12/2026 19:05 · fechamento de 02/12/2026 · Ibovespa: Yahoo (^BVSP).*
+*Atualizado 03/12/2026 19:03 · fechamento de 03/12/2026 · Ibovespa: Yahoo (^BVSP).*
 
 Em cada pregão, conta quantas ações da carteira do Ibovespa **subiram** e quantas **caíram**. O saldo do dia (subiram − caíram) é somado dia após dia: essa é a **linha de avanço e declínio**. Ela mostra se a alta do índice é de muitas ações ou só de algumas grandes. **Divergência:** o Ibovespa faz um **topo maior** que o topo anterior e a linha, nesse topo, fica **abaixo** do pico que tinha no topo anterior — a alta está ficando estreita.
 
 > [!danger] ⚠ **Divergência confirmada em 26/10/2026** — topo de 209.067 (09/10) acima do topo de 14/04, com a linha 188 abaixo.
-> 02/12/2026: 12 subiram · 61 caíram · saldo **-49**
+> 03/12/2026: 12 subiram · 62 caíram · saldo **-50**
 
-![Linha de avanço e declínio](graficos/linha_ad_20261202.png)
+![Linha de avanço e declínio](graficos/linha_ad_20261203.png)
 
 ## Topos maiores e a linha
 
@@ -42,16 +42,16 @@ Desde 2001: **42** topos maiores confirmados · **15** com divergência.
 
 | Data | Subiram | Caíram | Saldo | Linha | Ibovespa |
 |---|---|---|---|---|---|
-| 02/12/2026 | 12 | 61 | **-49** | 1.021 | 172.625 |
-| 01/12/2026 | 5 | 71 | **-66** | 1.070 | 174.631 |
-| 30/11/2026 | 55 | 21 | **+34** | 1.136 | 178.348 |
-| 27/11/2026 | 45 | 29 | **+16** | 1.102 | 176.573 |
-| 26/11/2026 | 75 | 1 | **+74** | 1.086 | 176.800 |
-| 25/11/2026 | 60 | 14 | **+46** | 1.012 | 166.685 |
-| 24/11/2026 | 42 | 34 | **+8** | 966 | 164.090 |
-| 23/11/2026 | 23 | 53 | **-30** | 958 | 164.796 |
+| 03/12/2026 | 12 | 62 | **-50** | 968 | 170.703 |
+| 02/12/2026 | 12 | 62 | **-50** | 1.018 | 172.625 |
+| 01/12/2026 | 5 | 71 | **-66** | 1.068 | 174.631 |
+| 30/11/2026 | 55 | 21 | **+34** | 1.134 | 178.348 |
+| 27/11/2026 | 45 | 29 | **+16** | 1.100 | 176.573 |
+| 26/11/2026 | 75 | 1 | **+74** | 1.084 | 176.800 |
+| 25/11/2026 | 60 | 14 | **+46** | 1.010 | 166.685 |
+| 24/11/2026 | 42 | 34 | **+8** | 964 | 164.090 |
+| 23/11/2026 | 22 | 54 | **-32** | 956 | 164.796 |
 | 19/11/2026 | 19 | 56 | **-37** | 988 | 166.376 |
-| 18/11/2026 | 20 | 55 | **-35** | 1.025 | 167.538 |
 
 ## 📦 OBV — o volume (só informação)
 
@@ -60,7 +60,7 @@ O **OBV** (*On-Balance Volume*) soma o volume financeiro das ações da carteira
 > [!note] **OBV do índice:** sem topo maior em formação · **OBV agregado** (ação por ação): sem topo maior em formação
 > **No teste a divergência do OBV funcionou AO CONTRÁRIO da teoria** — não use como sinal (detalhes abaixo).
 
-![OBV do Ibovespa](graficos/linha_ad_obv_20261202.png)
+![OBV do Ibovespa](graficos/linha_ad_obv_20261203.png)
 
 | OBV no teste (23/10/2026, topo/fundo confirmado por 5%) | O que aconteceu depois | Leitura |
 |---|---|---|

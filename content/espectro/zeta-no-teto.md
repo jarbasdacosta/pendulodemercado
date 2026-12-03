@@ -1,11 +1,11 @@
 ---
 title: "⚠ O ζ no teto da escala — o que realmente acontece depois"
-date: 2026-12-02
+date: 2026-12-03
 description: "O ζ Fundo no máximo não marca o fundo: marca o começo da queda. 26 anos, com 2008 e 2020 dentro"
 tags: [espectro]
 ---
 
-*Página refeita em 02/12/2026 18:45 · medição de 02/12/2026 às 18:45 · **dados de 03/01/2000 a 02/12/2026**.*
+*Página refeita em 03/12/2026 18:45 · medição de 03/12/2026 às 18:45 · **dados de 03/01/2000 a 02/12/2026**.*
 
 ## O que aconteceu em novembro
 

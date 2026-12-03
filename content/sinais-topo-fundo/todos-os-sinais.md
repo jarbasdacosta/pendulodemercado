@@ -1,9 +1,9 @@
 ---
 title: Todos os sinais
-date: 2026-12-02
+date: 2026-12-03
 tags: [sinais]
 description: Histórico dos sinais de topo e fundo por tempo gráfico
-pregao: 2026-12-02
+pregao: 2026-12-03
 ---
 
 Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas com 🔥 = sinal **forte**. [← Voltar aos sinais de hoje](sinais-topo-fundo/)
@@ -70,7 +70,7 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 
 ## H4
 
-Últimos 120 candles: 15 sinais, **0 fortes**.
+Últimos 120 candles: 14 sinais, **0 fortes**.
 
 | Candle | Tipo | Sinal | Força | Acerto (n) | vs. acaso |
 |---|---|---|---|---|---|
@@ -88,8 +88,7 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 | 17/09/2026 10h | 🟢 FUNDO | **[BT+BB](sinais-topo-fundo/todos-os-sinais#h4)** — Bottom tail tocando a BB inferior | moderado | 53% <small>(23 casos)</small> | 3,1× |
 | 09/09/2026 10h | 🟠 TOPO (proteção) | **[MV-](sinais-topo-fundo/todos-os-sinais#h4)** — MACD-V vira verde sem brilho acima do limiar | moderado | 62% <small>(14 casos)</small> <small>⚠ não validado</small> | 3,8× |
 | 08/09/2026 10h | 🟠 TOPO (proteção) | **[RSI75+MV](sinais-topo-fundo/todos-os-sinais#h4)** — RSI≥75 e MACD-V≥130 | moderado | 80% <small>(13 casos)</small> <small>⚠ não validado</small> | 2,5× |
-| 04/09/2026 14h | 🟠 TOPO (proteção) | **[MV-](sinais-topo-fundo/todos-os-sinais#h4)** — MACD-V vira verde sem brilho acima do limiar | moderado | 62% <small>(14 casos)</small> <small>⚠ não validado</small> | 3,8× |
 
 *⚠ **não validado**: o sinal não passou no teste de robustez — exige lift ≥ 1,3 em cada metade da história e percentil ≥ 90 contra 300 deslocamentos aleatórios do próprio sinal. Continua publicado por transparência, com a ressalva.*
 
-*Atualizado em 02/12/2026 19:01 BRT.*
+*Atualizado em 03/12/2026 19:01 BRT.*
