@@ -1,6 +1,6 @@
 ---
 title: "🔎 Auditoria · o que mudou e quando"
-date: 2026-12-02
+date: 2026-12-03
 description: "Cada mudança de situação das conferências da auditoria, com data e hora"
 tags: [integridade]
 ---
@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*10 mudança(s) registrada(s) · página escrita em 02/12/2026 19:06*
+*11 mudança(s) registrada(s) · página escrita em 03/12/2026 06:30*
 
-<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (2 KB)</a>
+<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (3 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 03/12/2026 06:30 | Conteúdo fora da curva | divergência em: Renewals → sem divergência | pregão 02/12/2026 · comparação com a mediana dos pregões de referência |
 | 02/12/2026 19:06 | Páginas sem data no cabeçalho | divergência em: diario/index.md → sem divergência | 43 páginas vivas examinadas · 6 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) |
 | 02/12/2026 11:15 | Páginas sem data no cabeçalho | divergência em: diario/index.md, historico.md, intraday/index.md → divergência em: diario/index.md | 42 páginas vivas examinadas · 7 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) |
 | 02/12/2026 10:52 | Páginas sem data no cabeçalho | divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md → divergência em: diario/index.md, historico.md, intraday/index.md | 42 páginas vivas examinadas · 9 sem data, das quais 6 são dispensadas declaradas (hub, aviso, tutorial, estudo) |

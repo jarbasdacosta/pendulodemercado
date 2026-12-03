@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 03/12/2026 05:10 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 03/12/2026 06:31 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,9 +18,25 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · qui, 03/12/2026
+### Hoje · qui, 03/12/2026 · 15 eventos
 
-*Nenhum evento hoje até agora.*
+| Hora | Módulo | Evento | Detalhe | 📲 |
+|---|---|---|---|---|
+| **06:30** | Derivativos · WDO | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 02/12/2026 · 835.001 contratos em aberto · ajuste 5.605,02 (-0,1% no dia) · preço cai com posição nova entrando | — |
+| **06:30** | Derivativos · DOL | 📊 Vendido recomprando → Sem direção ⏱ | Dólar Comercial · fechamento do pregão de 02/12/2026 · 773.227 contratos em aberto · ajuste 5.605,02 (-0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:30** | Derivativos · DI1 | 📊 Vendido recomprando → Sem direção ⏱ | Taxa Média de Depósitos Interfinanceiros de Um Dia · fechamento do pregão de 02/12/2026 · 43.358.108 contratos em aberto · ajuste 98.938,01 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:30** | Derivativos · DAP | 📊 Sem direção → Vendido recomprando ⏱ | Cupom de IPCA · fechamento do pregão de 02/12/2026 · 3.505.980 contratos em aberto · ajuste 89.104,86 (+0,1% no dia) · preço sobe com posição sendo desmontada | — |
+| **06:30** | Derivativos · WSP | 📊 Vendido recomprando → Sem direção ⏱ | Microcontrato de Índice S&P500 · fechamento do pregão de 02/12/2026 · 107.649 contratos em aberto · ajuste 7.417,75 (+0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:30** | Derivativos · BIT | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Futuro de Bitcoin · fechamento do pregão de 02/12/2026 · 26.561 contratos em aberto · ajuste 336.018,37 (-1,4% no dia) · preço cai com posição nova entrando | — |
+| **06:30** | Derivativos · BGI | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Boi Gordo · fechamento do pregão de 02/12/2026 · 38.924 contratos em aberto · ajuste 403,95 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
+| **06:30** | Derivativos · ISP | 📊 Dinheiro novo comprando → Sem direção ⏱ | BVMF de Índice S&P500 · fechamento do pregão de 02/12/2026 · 10.876 contratos em aberto · ajuste 7.417,75 (+0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:30** | Derivativos · EUR | 📊 Passou a ser acompanhado: Sem direção ⏱ | Euro · fechamento do pregão de 02/12/2026 · 265 contratos em aberto · ajuste 6.066,86 (-0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:30** | Derivativos · CCM | 📊 Dinheiro novo comprando → Liquidação ⏱ | Milho · fechamento do pregão de 02/12/2026 · 150.912 contratos em aberto · ajuste 70,00 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
+| **06:30** | Derivativos · GLD | 📊 Liquidação → Vendido recomprando ⏱ | FUTURO OURO FINO · fechamento do pregão de 02/12/2026 · 152.336 contratos em aberto · ajuste 3.696,25 (+1,4% no dia) · preço sobe com posição sendo desmontada | — |
+| **06:30** | Derivativos · ICF | 📊 Sem direção → Vendido recomprando ⏱ | Café Arábica 4/5 · fechamento do pregão de 02/12/2026 · 7.852 contratos em aberto · ajuste 332,40 (+1,0% no dia) · preço sobe com posição sendo desmontada | — |
+| **06:30** | Derivativos · SJC | 📊 Dinheiro novo comprando → Vendido recomprando ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 02/12/2026 · 4.171 contratos em aberto · ajuste 28,20 (+0,4% no dia) · preço sobe com posição sendo desmontada | — |
+| **06:30** | Derivativos · VALEO | 📊 Liquidação → Sem direção ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 02/12/2026 · 2.406.700 contratos em aberto · ajuste 57,60 (+0,2% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:30** | Derivativos · ETR | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Futuro de Ethereum · fechamento do pregão de 02/12/2026 · 3.324 contratos em aberto · ajuste 1.675,56 (-0,6% no dia) · preço cai com posição nova entrando | — |
 
 ### qua, 02/12/2026 · 23 eventos
 
@@ -77,7 +93,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 194 | 20 | 30 | 35 | 38 |
+| **[2026](linha-do-tempo/2026)** | 209 | 20 | 30 | 35 | 38 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
