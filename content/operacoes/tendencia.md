@@ -1,6 +1,6 @@
 ---
 title: "📈 Tendência MME9"
-date: 2026-12-02
+date: 2026-12-03
 pregao: 2026-12-02
 tags: [operacoes]
 description: "Só compra, diário e semanal: rompimento do candle que fecha acima da MME9"
@@ -66,7 +66,7 @@ description: "Só compra, diário e semanal: rompimento do candle que fecha acim
 >
 > | Tempo | Situação | Próximo passo | Histórico (ao ano · maior queda) |
 > |---|---|---|---|
-> | **Diário** | 🟢 **comprado** desde 27/11 a 177.025 · agora **-2,5%**<br><small>fechou abaixo da MME9 (172.625 × 172.778)</small> | ⚡ ⚠️ zera se passar abaixo de **172.625** *(ordem stop, vale durante o pregão)* em até 3 pregões · ⚡ stop 159.322 | +12,9% · 35% <small>(comprar e segurar: +8,8% · 60%)</small> |
+> | **Diário** | 🟢 **comprado** desde 27/11 a 177.025 · agora **-2,6%**<br><small>fechou abaixo da MME9 (172.625 × 172.778)</small> | ⚡ **saiu hoje às 10:00 a 172.622** (ordem stop no pregão; confirma às 19h) · ⚡ ⚠️ zera se passar abaixo de **172.625** *(ordem stop, vale durante o pregão)* em até 3 pregões · ⚡ stop 159.322 | +12,9% · 35% <small>(comprar e segurar: +8,8% · 60%)</small> |
 > | **Semanal** | — fora<br><small>fechou abaixo da MME9 (176.573 × 178.644)</small> | espera fechar acima da MME9 | +8,4% · 29% <small>(comprar e segurar: +9,0% · 57%)</small> |
 >
 > **Últimas operações** (antes do teste ao vivo = simuladas no histórico)

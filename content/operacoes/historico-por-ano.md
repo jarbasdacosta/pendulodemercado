@@ -1,6 +1,6 @@
 ---
 title: "📅 Histórico por ano"
-date: 2026-12-02
+date: 2026-12-03
 pregao: 2026-12-02
 tags: [operacoes]
 description: "Todas as operações de cada regra, ano a ano, desde 2000"
@@ -75,7 +75,7 @@ Todas as operações de cada regra de compra, **simuladas no histórico com as m
 
 | Regra | Entrada | Stop | Agora | Candles | Sai quando | |
 |---|---|---|---|---|---|---|
-| [Tendência MME9 · Diário](operacoes/tendencia) | 27/11/26 a 177.025 | ⚡ 159.322 | **-2,5%** | 3 | ⚡ **zera abaixo de 172.625** — ordem stop, vale durante o pregão (por mais 3 candles) | 🧪 ao vivo |
+| [Tendência MME9 · Diário](operacoes/tendencia) | 27/11/26 a 177.025 | ⚡ 159.322 | **-2,6%** | 3 | ⚡ **saiu hoje às 10:00 a 172.622** (-2,5%; confirma às 19h) | 🧪 ao vivo |
 
 > [!warning] ⚡ = vale **durante o pregão** (ordem stop: deixe a ordem na plataforma; o sistema confere a cada 15 min, avisa 🚨 a 0,5% do nível e avisa quando executar) · ⏱️ = só no **fechamento** do candle
 

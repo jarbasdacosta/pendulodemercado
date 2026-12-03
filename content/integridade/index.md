@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **02/12/2026**, com 58 tabelas no acervo · página gerada em 03/12/2026 06:30*
+*Pregão conferido: **02/12/2026**, com 58 tabelas no acervo · página gerada em 03/12/2026 10:15*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
-| Páginas publicadas | 382 |
+| Páginas publicadas | 383 |
 | Conferências cruzadas das páginas | 74 certas, nenhuma divergência |
-| Página escrita mais recentemente | 03/12 06:30 |
+| Página escrita mais recentemente | 03/12 10:15 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -112,15 +112,15 @@ Nenhuma tabela do pregão conferido ficou abaixo da metade do seu próprio norma
 
 Duas medidas diferentes, que antes eram confundidas numa só. O **mtime** diz quando o gerador escreveu o arquivo e pega gerador que parou de rodar. A **data declarada** diz a que pregão o conteúdo se refere e pega gerador que roda mas cujo dado não anda — que foi o defeito do agro em 16/11.
 
-Pregão mais recente declarado por alguma página: **02/12/2026**.
+Pregão mais recente declarado por alguma página: **03/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `por-onde-comecar.md` | 16/11 15:20 | 16.6 |
-| `autopsias/index.md` | 19/11 14:39 | 13.7 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 10.5 |
-| `espectro/index.md` | 27/11 21:22 | 5.4 |
-| `ofertas.md` | 28/11 07:15 | 5.0 |
+| `por-onde-comecar.md` | 16/11 15:20 | 16.8 |
+| `autopsias/index.md` | 19/11 14:39 | 13.8 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 10.7 |
+| `espectro/index.md` | 27/11 21:22 | 5.5 |
+| `ofertas.md` | 28/11 07:15 | 5.1 |
 
 ### Página sem data de dado declarada
 
@@ -182,8 +182,8 @@ Barras de 1 minuto dos contratos de índice, montadas dos negócios individuais 
 
 | o que | situação |
 |---|---|
-| Pregões arquivados | **29**, de 19/10/2026 a 01/12/2026 |
-| Tamanho | 606 KB |
+| Pregões arquivados | **30**, de 19/10/2026 a 02/12/2026 |
+| Tamanho | 628 KB |
 | Pregões parciais | **4** |
 | Dias úteis sem arquivo na faixa | **1** |
 
@@ -208,14 +208,14 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 
 | conferência | situação agora | desde |
 |---|---|---|
-| Conteúdo fora da curva | divergência em: Renewals | 02/12/2026 10:23 |
+| Conteúdo fora da curva | sem divergência | 03/12/2026 06:30 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
 | Sinal de que o pregão aconteceu | sem divergência | 02/12/2026 10:23 |
 | Tabelas incompletas | sem divergência | 02/12/2026 10:23 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 02/12/2026 10:23 |
 
-**10 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**11 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 
