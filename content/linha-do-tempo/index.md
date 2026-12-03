@@ -1,11 +1,11 @@
 ---
 title: "🔔 Linha do tempo"
-date: 2026-12-02
+date: 2026-12-03
 description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais recente para o mais antigo"
 tags: [eventos]
 ---
 
-*Atualizada 02/12/2026 22:13 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 03/12/2026 05:10 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,7 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · qua, 02/12/2026 · 23 eventos
+### Hoje · qui, 03/12/2026
+
+*Nenhum evento hoje até agora.*
+
+### qua, 02/12/2026 · 23 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -66,12 +70,6 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **15:15** | IMA · 15 min | 🟢 Zona mudou: AMARELO → VERDE | Risco 31% · ζ Topo 31% · ζ Fundo 28% · LPPL 0% | — |
 | **14:00** | IMA · 15 min | 🟡 Zona mudou: VERMELHO → AMARELO | Risco 73% · ζ Topo 73% · ζ Fundo 13% · LPPL 0% | — |
 | **10:00** | Tendência · Diário | 🟢 Comprou durante o pregão ⚡ | ⚡ O preço passou de 177.024 às 10:00: pela regra a ordem stop de compra executa ali (preço considerado 177.024). | ✅ |
-
-### qui, 26/11/2026 · 1 evento
-
-| Hora | Módulo | Evento | Detalhe | 📲 |
-|---|---|---|---|---|
-| **19:04** | Tendência · Diário | 📌 Ordem de compra armada (candle fechou acima da MME9) ⚡ | compra se passar de 177.024 em até 3 pregões · stop se entrar 159.322 | ✅ |
 
 ## Histórico por ano
 
