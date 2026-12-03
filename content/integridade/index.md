@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **02/12/2026**, com 58 tabelas no acervo · página gerada em 03/12/2026 11:00*
+*Pregão conferido: **02/12/2026**, com 58 tabelas no acervo · página gerada em 03/12/2026 11:15*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 383 |
 | Conferências cruzadas das páginas | 72 certas, nenhuma divergência |
-| Página escrita mais recentemente | 03/12 11:00 |
+| Página escrita mais recentemente | 03/12 11:15 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -117,7 +117,7 @@ Pregão mais recente declarado por alguma página: **03/12/2026**.
 | página | escrita em | dias parada |
 |---|---|---:|
 | `por-onde-comecar.md` | 16/11 15:20 | 16.8 |
-| `autopsias/index.md` | 19/11 14:39 | 13.8 |
+| `autopsias/index.md` | 19/11 14:39 | 13.9 |
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 10.7 |
 | `espectro/index.md` | 27/11 21:22 | 5.6 |
 | `ofertas.md` | 28/11 07:15 | 5.2 |
@@ -138,7 +138,7 @@ Outras **14** estão **dispensadas** de declarar `pregao:` por não se referirem
 
 Cada página do safecluster é conferida contra as operações do motor. Isso não basta: em 17/11/2026 a página de operações mostrava o pregão do dia e o extrato da carteira parava no dia anterior — **as duas corretas em relação à própria fonte, e contraditórias entre si**. A auditoria passou com "68 certas, 0 erradas" porque ninguém comparava as duas versões do mesmo fato. Desde 18/11/2026 ela também compara.
 
-*Última auditoria: 2026-12-03 às 10:55:42 · 72 conferências, 0 divergência(s).*
+*Última auditoria: 2026-12-03 às 11:14:15 · 72 conferências, 0 divergência(s).*
 
 Nenhuma divergência entre páginas nesta rodada.
 
