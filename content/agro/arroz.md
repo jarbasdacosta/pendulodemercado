@@ -1,0 +1,254 @@
+---
+title: "🍚 Arroz"
+date: 2026-12-04
+---
+
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+
+Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
+frequência diferente, e cada medida é lida contra o próprio histórico.
+
+## Leitura de hoje
+
+**Mundo.** Para 2026/27 o USDA estima produção de **533.185** mil t (beneficiado) (−2,28% contra 2025/26) e consumo de **535.905** (+1,02%). O estoque final, 199.819, cobre **37,3% do consumo de um ano**; 89% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+
+**Brasil.** A CONAB estima **11.076 mil t** em 2025/26, −13,17% contra 2024/25.
+
+**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+4.163 contratos**, 27,43% da posição aberta. Nas últimas 156 semanas, 90% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
+
+> [!note] Esta página não dá compra, venda ou fora
+> Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
+
+## Fora do comum
+
+- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor).
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; revisão de safra da CONAB maior que 2,46%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,05%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Mundo — USDA
+
+Estimativa do USDA datada de **11/2026**, em mil t (beneficiado). É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+
+![Arroz: produção, consumo e estoque/uso no mundo](graficos/agro_arroz_mundo_20261124.png)
+
+### As 10 últimas safras
+
+| Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
+|---|---|---|---|---|---|
+| 2026/27 | 533.185 | 535.905 | 60.232 | 199.819 | 37,3% |
+| 2025/26 | 545.653 | 530.506 | 58.198 | 204.836 | 38,6% |
+| 2024/25 | 542.078 | 527.393 | 61.431 | 191.864 | 36,4% |
+| 2023/24 | 523.604 | 521.621 | 56.831 | 180.600 | 34,6% |
+| 2022/23 | 516.927 | 523.239 | 55.270 | 181.656 | 34,7% |
+| 2021/22 | 514.186 | 516.551 | 57.812 | 185.715 | 36,0% |
+| 2020/21 | 509.416 | 498.391 | 51.992 | 190.180 | 38,2% |
+| 2019/20 | 498.691 | 491.938 | 43.566 | 184.036 | 37,4% |
+| 2018/19 | 498.328 | 485.221 | 44.248 | 178.241 | 36,7% |
+| 2017/18 | 495.231 | 481.322 | 47.885 | 165.056 | 34,3% |
+
+
+### Quem pesa em 2026/27
+
+**Produção**
+
+| País | Mil t (beneficiado) | Parte do mundo |
+|---|---|---|
+| China | 147.000 | 27,6% |
+| Índia | 147.000 | 27,6% |
+| Bangladesh | 36.900 | 6,9% |
+| Indonésia | 33.600 | 6,3% |
+| Vietnã | 26.100 | 4,9% |
+| Tailândia | 20.300 | 3,8% |
+
+
+**Exportação**
+
+| País | Mil t (beneficiado) | Parte do mundo |
+|---|---|---|
+| Índia | 23.000 | 38,2% |
+| Vietnã | 8.100 | 13,4% |
+| Tailândia | 7.300 | 12,1% |
+| Paquistão | 4.800 | 8,0% |
+| Camboja | 3.600 | 6,0% |
+| Estados Unidos | 2.477 | 4,1% |
+
+
+**Consumo**
+
+| País | Mil t (beneficiado) | Parte do mundo |
+|---|---|---|
+| China | 147.300 | 27,5% |
+| Índia | 125.000 | 23,3% |
+| Bangladesh | 38.600 | 7,2% |
+| Indonésia | 35.000 | 6,5% |
+| Vietnã | 22.100 | 4,1% |
+| Filipinas | 17.800 | 3,3% |
+
+
+**Estoque final**
+
+| País | Mil t (beneficiado) | Parte do mundo |
+|---|---|---|
+| China | 106.500 | 53,3% |
+| Índia | 58.000 | 29,0% |
+| Tailândia | 3.947 | 2,0% |
+| Indonésia | 3.575 | 1,8% |
+| Filipinas | 2.598 | 1,3% |
+| Paquistão | 2.563 | 1,3% |
+
+
+### O Brasil nas contas do USDA
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2026/27 | 7.400 | 7.300 | 1.400 | 689 |
+| 2025/26 | 7.600 | 7.350 | 1.400 | 1.039 |
+| 2024/25 | 8.675 | 7.400 | 1.370 | 1.189 |
+| 2023/24 | 7.199 | 7.200 | 969 | 336 |
+| 2022/23 | 6.822 | 7.125 | 1.146 | 342 |
+| 2021/22 | 7.337 | 7.200 | 1.381 | 751 |
+
+
+Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
+
+## Brasil — CONAB
+
+Safra 2025/26: **11.076 mil t**, −13,17% contra 2024/25 (12.757 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
+
+![Arroz: produção e produtividade no Brasil](graficos/agro_arroz_brasil_20261124.png)
+
+### Cada levantamento da safra 2025/26
+
+É aqui que a revisão aparece: o mesmo número, estimado de novo a cada mês.
+
+| Levantamento | Produção (mil t) | Contra o anterior |
+|---|---|---|
+| 12º LEV | 11.076 | −0,05% |
+| 11º LEV | 11.082 | −0,05% |
+| 10º LEV | 11.088 | +0,08% |
+| 9º LEV | 11.079 | −0,03% |
+| 8º LEV | 11.083 | −0,31% |
+| 7º LEV | 11.117 | −0,54% |
+| 6º LEV | 11.177 | +2,41% |
+| 5º LEV | 10.915 | −1,33% |
+| 4º LEV | 11.061 | −0,97% |
+| 3º LEV | 11.170 | −1,08% |
+| 2º LEV | 11.292 | −1,51% |
+| 1º LEV | 11.465 | — |
+
+
+### As 10 últimas safras no Brasil
+
+| Safra | Produção (mil t) | Produtividade (t/ha) |
+|---|---|---|
+| 2025/26 | 11.076 | 7,30 |
+| 2024/25 | 12.757 | 7,23 |
+| 2023/24 | 10.585 | 6,59 |
+| 2022/23 | 10.033 | 6,78 |
+| 2021/22 | 10.781 | 6,66 |
+| 2020/21 | 11.745 | 7,00 |
+| 2019/20 | 11.181 | 6,72 |
+| 2018/19 | 10.446 | 6,16 |
+| 2017/18 | 12.071 | 6,12 |
+| 2016/17 | 12.328 | 6,22 |
+
+
+### Oferta e demanda
+
+Em mil t, como a CONAB publica.
+
+| Safra | Estoque inicial | Produção | Importação | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|---|---|
+| 2026/27 | 1.811 | 10.752 | 1.300 | 10.800 | 1.664 | 1.400 |
+| 2024/25 | 497 | 12.758 | 1.318 | 10.500 | 1.884 | 2.188 |
+| 2023/24 | 408 | 10.577 | 1.422 | 10.547 | 1.362 | 497 |
+| 2022/23 | 847 | 10.032 | 1.550 | 10.324 | 1.697 | 408 |
+| 2021/22 | 1.302 | 10.780 | 1.337 | 10.506 | 2.067 | 847 |
+| 2020/21 | 754 | 11.766 | 895 | 10.802 | 1.311 | 1.302 |
+| 2019/20 | 188 | 11.183 | 1.351 | 10.206 | 1.762 | 754 |
+| 2018/19 | 812 | 10.484 | 1.038 | 10.780 | 1.366 | 188 |
+
+
+> [!warning] A fonte pula de 2024/25 para 2026/27
+> O quadro da CONAB não traz a safra do meio, e o estoque inicial de 2026/27 não é o final de 2024/25. Nada foi preenchido no lugar.
+
+Fonte: **CONAB**, Portal de Informações Agropecuárias.
+
+## Compradores e vendedores — CFTC
+
+Arroz em casca em Chicago, relatório de 24/11/2026.
+
+| Medida | Contratos | Na semana |
+|---|---|---|
+| Posição aberta total | 15.175 | — |
+| Fundos comprados | 5.457 | +498 |
+| Fundos vendidos | 1.294 | −53 |
+| Fundos, líquido | +4.163 | — |
+| Comerciais, líquido | −6.104 | — |
+
+Em toda a série do acervo (1068 semanas, desde 13/06/2006), 96% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+
+![Arroz: líquido dos fundos em % da posição aberta](graficos/agro_arroz_fundos_20261124.png)
+
+![Arroz: fundos comprados e vendidos, e posição aberta](graficos/agro_arroz_lados_20261124.png)
+
+### As 12 últimas semanas
+
+| Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
+|---|---|---|---|---|---|---|
+| 24/11/2026 | 15.175 | 5.457 | 1.294 | +4.163 | 27,43% | −6.104 |
+| 17/11/2026 | 14.711 | 4.959 | 1.347 | +3.612 | 24,55% | −5.900 |
+| 10/11/2026 | 14.515 | 4.917 | 1.212 | +3.705 | 25,53% | −5.838 |
+| 03/11/2026 | 14.335 | 4.582 | 965 | +3.617 | 25,23% | −5.908 |
+| 27/10/2026 | 15.016 | 4.423 | 939 | +3.484 | 23,20% | −5.125 |
+| 20/10/2026 | 14.686 | 4.282 | 1.127 | +3.155 | 21,48% | −5.323 |
+| 13/10/2026 | 14.709 | 3.947 | 1.326 | +2.621 | 17,82% | −5.189 |
+| 06/10/2026 | 14.403 | 3.817 | 1.637 | +2.180 | 15,14% | −4.546 |
+| 29/09/2026 | 13.869 | 3.616 | 1.497 | +2.119 | 15,28% | −4.616 |
+| 22/09/2026 | 13.288 | 3.612 | 1.772 | +1.840 | 13,85% | −4.382 |
+| 15/09/2026 | 13.164 | 3.669 | 1.677 | +1.992 | 15,13% | −4.419 |
+| 08/09/2026 | 12.959 | 3.525 | 1.726 | +1.799 | 13,88% | −4.284 |
+
+
+### Extremos do líquido dos fundos, em % da posição aberta
+
+| Período | Menor | Maior | Média |
+|---|---|---|---|
+| Últimas 156 semanas | −54,28% em 12/08/2025 | 39,61% em 27/02/2024 | −16,73% |
+| Série inteira (1068 semanas) | −55,99% em 05/03/2019 | 39,61% em 27/02/2024 | −0,28% |
+
+Pelos cortes da janela de hoje, a posição está nesta faixa há **9 semanas seguidas**.
+
+### Ano a ano
+
+Líquido dos fundos em % da posição aberta.
+
+| Ano | Semanas | Menor | Média | Maior | Última do ano |
+|---|---|---|---|---|---|
+| 2026 | 47 | −46,28% | −6,83% | 27,43% | 27,43% |
+| 2025 | 52 | −54,28% | −46,25% | −30,10% | −47,46% |
+| 2024 | 53 | −37,44% | −0,18% | 39,61% | −37,44% |
+| 2023 | 52 | −30,78% | 7,16% | 32,94% | 32,94% |
+| 2022 | 52 | −24,35% | 6,64% | 22,79% | −5,29% |
+| 2021 | 52 | −21,00% | 4,31% | 22,83% | −4,55% |
+| 2020 | 52 | 8,05% | 19,70% | 36,09% | 13,49% |
+| 2019 | 52 | −55,99% | −12,20% | 31,44% | 31,44% |
+| 2018 | 53 | −42,24% | −15,20% | 10,07% | −42,24% |
+| 2017 | 52 | −23,65% | 1,66% | 28,35% | −2,04% |
+| 2016 | 52 | −19,38% | −5,59% | 9,79% | −14,58% |
+| 2015 | 52 | −14,80% | −6,34% | 2,16% | −2,07% |
+| 2014 | 52 | −10,52% | −5,28% | 4,26% | −8,73% |
+| 2013 | 52 | −14,92% | −3,01% | 11,66% | −5,27% |
+| 2012 | 53 | −18,14% | −7,30% | 11,68% | −5,83% |
+| 2011 | 52 | −12,78% | 8,16% | 21,27% | −12,78% |
+| 2010 | 52 | −9,18% | 3,04% | 24,77% | 7,55% |
+| 2009 | 52 | −5,35% | 10,86% | 27,99% | 22,57% |
+| 2008 | 52 | 4,53% | 15,31% | 30,97% | 13,94% |
+| 2007 | 53 | 7,48% | 17,45% | 29,69% | 29,69% |
+| 2006 | 29 | 8,69% | 13,65% | 21,41% | 13,79% |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.

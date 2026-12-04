@@ -1,0 +1,177 @@
+---
+title: "🐂 Boi e carne bovina"
+date: 2026-12-04
+---
+
+*USDA de 10/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+
+Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
+frequência diferente, e cada medida é lida contra o próprio histórico.
+
+## Leitura de hoje
+
+**Mundo.** Para 2027 o USDA estima produção de **60.031** mil t em equivalente-carcaça (−0,32% contra 2026) e consumo de **58.583** (−0,11%).
+
+**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+45.958 contratos**, 15,62% da posição aberta. Nas últimas 156 semanas, 15% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
+
+> [!note] Esta página não dá compra, venda ou fora
+> Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
+
+## Fora do comum
+
+- **Fundos num extremo**: fundos no quinto menos comprado de 3 anos (15% das últimas 156 semanas tiveram posição igual ou menor).
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Mundo — USDA
+
+Estimativa do USDA datada de **10/2026**, em mil t em equivalente-carcaça. É a soma dos países do arquivo do USDA, de 2000 em diante.
+
+![Carne bovina: produção, consumo e estoque/uso no mundo](graficos/agro_boi_mundo_20261124.png)
+
+### As 10 últimas safras
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2027 | 60.031 | 58.583 | 13.885 | 491 |
+| 2026 | 60.223 | 58.649 | 13.968 | 503 |
+| 2025 | 62.315 | 60.353 | 13.913 | 496 |
+| 2024 | 61.895 | 60.344 | 12.986 | 502 |
+| 2023 | 60.162 | 58.531 | 12.037 | 503 |
+| 2022 | 59.512 | 57.768 | 11.920 | 583 |
+| 2021 | 58.562 | 57.124 | 11.349 | 532 |
+| 2020 | 57.758 | 56.197 | 11.197 | 538 |
+| 2019 | 58.538 | 56.260 | 11.370 | 490 |
+| 2018 | 57.787 | 55.476 | 10.629 | 509 |
+
+
+### Quem pesa em 2027
+
+**Produção**
+
+| País | Mil t em equivalente-carcaça | Parte do mundo |
+|---|---|---|
+| Brasil | 11.950 | 19,9% |
+| Estados Unidos | 11.235 | 18,7% |
+| China | 6.750 | 11,2% |
+| União Europeia | 6.300 | 10,5% |
+| Índia | 5.000 | 8,3% |
+| Argentina | 3.140 | 5,2% |
+
+
+**Exportação**
+
+| País | Mil t em equivalente-carcaça | Parte do mundo |
+|---|---|---|
+| Brasil | 4.100 | 29,5% |
+| Austrália | 2.240 | 16,1% |
+| Índia | 1.950 | 14,0% |
+| Estados Unidos | 1.055 | 7,6% |
+| Argentina | 800 | 5,8% |
+| Nova Zelândia | 655 | 4,7% |
+
+
+**Consumo**
+
+| País | Mil t em equivalente-carcaça | Parte do mundo |
+|---|---|---|
+| Estados Unidos | 12.983 | 22,2% |
+| China | 10.374 | 17,7% |
+| Brasil | 7.885 | 13,5% |
+| União Europeia | 6.170 | 10,5% |
+| Índia | 3.050 | 5,2% |
+| Argentina | 2.390 | 4,1% |
+
+
+### O Brasil nas contas do USDA
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2027 | 11.950 | 7.885 | 4.100 | 0 |
+| 2026 | 12.150 | 8.030 | 4.150 | 0 |
+| 2025 | 12.605 | 8.269 | 4.380 | 0 |
+| 2024 | 11.850 | 8.267 | 3.638 | 0 |
+| 2023 | 10.950 | 8.108 | 2.897 | 0 |
+| 2022 | 10.350 | 7.524 | 2.898 | 0 |
+
+
+Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
+
+## Compradores e vendedores — CFTC
+
+Boi gordo em Chicago (Live Cattle), relatório de 24/11/2026.
+
+| Medida | Contratos | Na semana |
+|---|---|---|
+| Posição aberta total | 294.287 | — |
+| Fundos comprados | 71.941 | +440 |
+| Fundos vendidos | 25.983 | −3.321 |
+| Fundos, líquido | +45.958 | — |
+| Comerciais, líquido | −86.345 | — |
+
+Em toda a série do acervo (1068 semanas, desde 13/06/2006), 41% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+
+![Carne bovina: líquido dos fundos em % da posição aberta](graficos/agro_boi_fundos_20261124.png)
+
+![Carne bovina: fundos comprados e vendidos, e posição aberta](graficos/agro_boi_lados_20261124.png)
+
+### As 12 últimas semanas
+
+| Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
+|---|---|---|---|---|---|---|
+| 24/11/2026 | 294.287 | 71.941 | 25.983 | +45.958 | 15,62% | −86.345 |
+| 17/11/2026 | 293.453 | 71.501 | 29.304 | +42.197 | 14,38% | −81.736 |
+| 10/11/2026 | 289.777 | 63.030 | 29.834 | +33.196 | 11,46% | −83.625 |
+| 03/11/2026 | 287.478 | 72.793 | 23.102 | +49.691 | 17,29% | −95.127 |
+| 27/10/2026 | 288.757 | 77.397 | 20.824 | +56.573 | 19,59% | −100.686 |
+| 20/10/2026 | 289.575 | 74.450 | 23.348 | +51.102 | 17,65% | −95.279 |
+| 13/10/2026 | 293.427 | 75.178 | 26.960 | +48.218 | 16,43% | −91.927 |
+| 06/10/2026 | 293.647 | 80.017 | 29.322 | +50.695 | 17,26% | −90.608 |
+| 29/09/2026 | 293.639 | 81.722 | 28.529 | +53.193 | 18,12% | −95.274 |
+| 22/09/2026 | 284.889 | 80.270 | 31.180 | +49.090 | 17,23% | −87.543 |
+| 15/09/2026 | 282.118 | 80.686 | 32.990 | +47.696 | 16,91% | −86.328 |
+| 08/09/2026 | 294.350 | 82.287 | 33.382 | +48.905 | 16,61% | −86.862 |
+
+
+### Extremos do líquido dos fundos, em % da posição aberta
+
+| Período | Menor | Maior | Média |
+|---|---|---|---|
+| Últimas 156 semanas | 4,95% em 16/01/2024 | 40,46% em 14/01/2025 | 26,44% |
+| Série inteira (1068 semanas) | −3,13% em 17/09/2019 | 40,46% em 14/01/2025 | 19,03% |
+
+Pelos cortes da janela de hoje, a posição está nesta faixa há **3 semanas seguidas**.
+
+### Ano a ano
+
+Líquido dos fundos em % da posição aberta.
+
+| Ano | Semanas | Menor | Média | Maior | Última do ano |
+|---|---|---|---|---|---|
+| 2026 | 47 | 11,46% | 28,02% | 39,18% | 15,62% |
+| 2025 | 52 | 24,71% | 32,40% | 40,46% | 28,19% |
+| 2024 | 53 | 4,95% | 20,59% | 38,93% | 37,43% |
+| 2023 | 52 | 6,36% | 26,46% | 35,19% | 6,36% |
+| 2022 | 52 | 3,24% | 15,71% | 25,61% | 25,61% |
+| 2021 | 52 | 7,51% | 19,10% | 28,37% | 20,94% |
+| 2020 | 52 | −1,94% | 10,22% | 21,32% | 16,14% |
+| 2019 | 52 | −3,13% | 17,26% | 34,37% | 21,07% |
+| 2018 | 53 | 1,98% | 16,72% | 27,57% | 24,71% |
+| 2017 | 52 | 23,69% | 29,31% | 34,40% | 24,93% |
+| 2016 | 52 | 4,20% | 11,56% | 28,66% | 28,66% |
+| 2015 | 52 | 0,46% | 16,56% | 31,09% | 5,18% |
+| 2014 | 52 | 29,21% | 34,06% | 39,01% | 30,74% |
+| 2013 | 52 | −0,95% | 13,05% | 28,69% | 28,04% |
+| 2012 | 53 | 4,86% | 13,57% | 24,29% | 16,18% |
+| 2011 | 52 | 13,49% | 21,67% | 29,40% | 19,81% |
+| 2010 | 52 | 18,20% | 29,61% | 36,45% | 29,19% |
+| 2009 | 52 | −1,23% | 6,42% | 15,63% | 15,63% |
+| 2008 | 52 | 0,36% | 9,96% | 20,58% | 7,60% |
+| 2007 | 53 | −0,26% | 11,89% | 19,17% | 1,80% |
+| 2006 | 29 | 10,15% | 14,71% | 19,96% | 11,67% |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.

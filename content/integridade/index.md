@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **03/12/2026**, com 59 tabelas no acervo · página gerada em 04/12/2026 15:30*
+*Pregão conferido: **03/12/2026**, com 59 tabelas no acervo · página gerada em 04/12/2026 15:45*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
-| Páginas publicadas | 386 |
+| Páginas publicadas | 397 |
 | Conferências cruzadas das páginas | 72 certas, nenhuma divergência |
-| Página escrita mais recentemente | 04/12 15:30 |
+| Página escrita mais recentemente | 04/12 15:45 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -130,7 +130,7 @@ Pregão mais recente declarado por alguma página: **04/12/2026**.
 | `autopsias/index.md` | 19/11 14:39 | 15.0 |
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 11.9 |
 | `espectro/index.md` | 27/11 21:22 | 6.8 |
-| `ofertas.md` | 28/11 07:15 | 6.3 |
+| `ofertas.md` | 28/11 07:15 | 6.4 |
 
 ### Página sem data de dado declarada
 
@@ -142,7 +142,7 @@ Quem não declara `pregao:` fica fora da conta do pregão mais recente declarado
 - `espectro/zeta-no-teto.md`
 - `lppl.md`
 
-Outras **14** estão **dispensadas** de declarar `pregao:` por não se referirem a pregão nenhum — texto de método, e dado de fonte que não é a B3. O motivo de cada uma está no `SEM_PREGAO` do `integridade.py`, escrito à mão de propósito: adivinhar isso por heurística já tirou desta conferência duas páginas que eram geradas todo dia.
+Outras **25** estão **dispensadas** de declarar `pregao:` por não se referirem a pregão nenhum — texto de método, e dado de fonte que não é a B3. O motivo de cada uma está no `SEM_PREGAO` do `integridade.py`, escrito à mão de propósito: adivinhar isso por heurística já tirou desta conferência duas páginas que eram geradas todo dia.
 
 ### As páginas concordam entre si?
 

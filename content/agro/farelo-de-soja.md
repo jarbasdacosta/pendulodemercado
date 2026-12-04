@@ -1,0 +1,189 @@
+---
+title: "🌱 Farelo de soja"
+date: 2026-12-04
+---
+
+*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+
+Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
+frequência diferente, e cada medida é lida contra o próprio histórico.
+
+## Leitura de hoje
+
+**Mundo.** Para 2026/27 o USDA estima produção de **302.609** mil t (+2,91% contra 2025/26) e consumo de **298.159** (+3,30%). O estoque final, 20.008, cobre **6,7% do consumo de um ano**; 78% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+
+**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+110.001 contratos**, 19,01% da posição aberta. Nas últimas 156 semanas, 83% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
+
+> [!note] Esta página não dá compra, venda ou fora
+> Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
+
+## Fora do comum
+
+- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (83% das últimas 156 semanas tiveram posição igual ou menor).
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Mundo — USDA
+
+Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+
+![Farelo de soja: produção, consumo e estoque/uso no mundo](graficos/agro_farelo-de-soja_mundo_20261124.png)
+
+### As 10 últimas safras
+
+| Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
+|---|---|---|---|---|---|
+| 2026/27 | 302.609 | 298.159 | 90.108 | 20.008 | 6,7% |
+| 2025/26 | 294.055 | 288.627 | 86.616 | 19.490 | 6,8% |
+| 2024/25 | 281.809 | 272.946 | 82.888 | 18.019 | 6,6% |
+| 2023/24 | 259.875 | 255.039 | 74.223 | 14.311 | 5,6% |
+| 2022/23 | 248.440 | 247.012 | 67.066 | 14.157 | 5,7% |
+| 2021/22 | 247.994 | 245.810 | 68.840 | 16.523 | 6,7% |
+| 2020/21 | 249.747 | 245.639 | 69.792 | 16.071 | 6,5% |
+| 2019/20 | 245.308 | 240.384 | 68.247 | 16.097 | 6,7% |
+| 2018/19 | 234.004 | 230.486 | 68.056 | 15.131 | 6,6% |
+| 2017/18 | 232.781 | 228.925 | 65.795 | 16.184 | 7,1% |
+
+
+### Quem pesa em 2026/27
+
+**Produção**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| China | 87.912 | 29,1% |
+| Estados Unidos | 59.693 | 19,7% |
+| Brasil | 50.011 | 16,5% |
+| Argentina | 33.495 | 11,1% |
+| União Europeia | 11.730 | 3,9% |
+| Índia | 8.080 | 2,7% |
+
+
+**Exportação**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| Argentina | 30.000 | 33,3% |
+| Brasil | 27.300 | 30,3% |
+| Estados Unidos | 20.593 | 22,9% |
+| Bolívia | 2.025 | 2,2% |
+| Paraguai | 2.000 | 2,2% |
+| Turquia | 1.350 | 1,5% |
+
+
+**Consumo**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| China | 86.850 | 29,1% |
+| Estados Unidos | 39.946 | 13,4% |
+| União Europeia | 31.567 | 10,6% |
+| Brasil | 23.000 | 7,7% |
+| México | 8.745 | 2,9% |
+| Vietnã | 8.250 | 2,8% |
+
+
+**Estoque final**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| Brasil | 3.949 | 19,7% |
+| Argentina | 3.074 | 15,4% |
+| União Europeia | 1.588 | 7,9% |
+| China | 1.255 | 6,3% |
+| Turquia | 717 | 3,6% |
+| Vietnã | 615 | 3,1% |
+
+
+### O Brasil nas contas do USDA
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2026/27 | 50.011 | 23.000 | 27.300 | 3.949 |
+| 2025/26 | 47.875 | 21.800 | 25.321 | 4.228 |
+| 2024/25 | 44.383 | 20.500 | 23.390 | 3.470 |
+| 2023/24 | 41.859 | 20.000 | 22.722 | 2.972 |
+| 2022/23 | 41.488 | 20.000 | 21.334 | 3.817 |
+| 2021/22 | 39.091 | 19.700 | 20.207 | 3.657 |
+
+
+Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
+
+## Compradores e vendedores — CFTC
+
+Farelo de soja em Chicago, relatório de 24/11/2026.
+
+| Medida | Contratos | Na semana |
+|---|---|---|
+| Posição aberta total | 578.743 | — |
+| Fundos comprados | 136.147 | +15.104 |
+| Fundos vendidos | 26.146 | −14.287 |
+| Fundos, líquido | +110.001 | — |
+| Comerciais, líquido | −264.625 | — |
+
+Em toda a série do acervo (1068 semanas, desde 13/06/2006), 72% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+
+![Farelo de soja: líquido dos fundos em % da posição aberta](graficos/agro_farelo-de-soja_fundos_20261124.png)
+
+![Farelo de soja: fundos comprados e vendidos, e posição aberta](graficos/agro_farelo-de-soja_lados_20261124.png)
+
+### As 12 últimas semanas
+
+| Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
+|---|---|---|---|---|---|---|
+| 24/11/2026 | 578.743 | 136.147 | 26.146 | +110.001 | 19,01% | −264.625 |
+| 17/11/2026 | 586.450 | 121.043 | 40.433 | +80.610 | 13,75% | −246.569 |
+| 10/11/2026 | 576.238 | 116.511 | 49.858 | +66.653 | 11,57% | −240.156 |
+| 03/11/2026 | 577.046 | 132.789 | 24.422 | +108.367 | 18,78% | −265.080 |
+| 27/10/2026 | 609.960 | 184.371 | 15.657 | +168.714 | 27,66% | −317.977 |
+| 20/10/2026 | 635.401 | 213.717 | 12.839 | +200.878 | 31,61% | −348.018 |
+| 13/10/2026 | 644.308 | 213.072 | 8.429 | +204.643 | 31,76% | −354.743 |
+| 06/10/2026 | 632.133 | 213.268 | 7.967 | +205.301 | 32,48% | −361.335 |
+| 29/09/2026 | 629.109 | 215.318 | 7.740 | +207.578 | 33,00% | −356.039 |
+| 22/09/2026 | 657.637 | 202.722 | 11.635 | +191.087 | 29,06% | −350.359 |
+| 15/09/2026 | 683.474 | 195.227 | 12.116 | +183.111 | 26,79% | −351.266 |
+| 08/09/2026 | 667.618 | 173.079 | 15.390 | +157.689 | 23,62% | −318.954 |
+
+
+### Extremos do líquido dos fundos, em % da posição aberta
+
+| Período | Menor | Maior | Média |
+|---|---|---|---|
+| Últimas 156 semanas | −19,65% em 01/07/2025 | 33,00% em 29/09/2026 | 2,03% |
+| Série inteira (1068 semanas) | −22,23% em 12/09/2006 | 38,30% em 08/05/2012 | 10,13% |
+
+Pelos cortes da janela de hoje, a posição está nesta faixa há **1 semana seguida**.
+
+### Ano a ano
+
+Líquido dos fundos em % da posição aberta.
+
+| Ano | Semanas | Menor | Média | Maior | Última do ano |
+|---|---|---|---|---|---|
+| 2026 | 47 | −8,14% | 13,93% | 33,00% | 19,01% |
+| 2025 | 52 | −19,65% | −11,23% | 10,19% | −2,70% |
+| 2024 | 53 | −15,77% | 3,22% | 25,33% | −11,35% |
+| 2023 | 52 | 7,41% | 19,91% | 36,80% | 14,45% |
+| 2022 | 52 | 9,92% | 20,65% | 32,45% | 32,45% |
+| 2021 | 52 | −9,49% | 8,13% | 20,09% | 15,64% |
+| 2020 | 52 | −15,00% | 2,33% | 21,29% | 21,29% |
+| 2019 | 52 | −11,91% | −5,28% | 6,08% | −5,79% |
+| 2018 | 53 | −1,46% | 11,23% | 25,45% | 1,41% |
+| 2017 | 52 | −13,83% | 2,80% | 18,97% | 8,17% |
+| 2016 | 52 | −12,06% | 5,25% | 19,62% | 5,75% |
+| 2015 | 52 | −9,02% | 4,61% | 15,41% | −9,02% |
+| 2014 | 52 | 7,70% | 17,54% | 24,06% | 17,24% |
+| 2013 | 52 | 7,63% | 17,72% | 25,41% | 22,11% |
+| 2012 | 53 | −7,61% | 21,82% | 38,30% | 19,35% |
+| 2011 | 52 | −12,04% | 9,37% | 29,00% | −7,43% |
+| 2010 | 52 | 4,94% | 21,10% | 33,44% | 21,48% |
+| 2009 | 52 | 3,01% | 19,61% | 29,63% | 21,11% |
+| 2008 | 52 | −0,77% | 12,48% | 25,30% | 4,92% |
+| 2007 | 53 | 2,84% | 17,42% | 27,99% | 24,26% |
+| 2006 | 29 | −22,23% | −7,49% | 11,05% | 3,99% |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.

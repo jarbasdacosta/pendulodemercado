@@ -1,0 +1,211 @@
+---
+title: "🍬 Açúcar"
+date: 2026-12-04
+---
+
+*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+
+Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
+frequência diferente, e cada medida é lida contra o próprio histórico.
+
+## Leitura de hoje
+
+**Mundo.** Para 2026/27 o USDA estima produção de **178.083** mil t (valor bruto) (−4,83% contra 2025/26) e consumo de **176.436** (−0,01%). O estoque final, 39.789, cobre **22,6% do consumo de um ano**; 22% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+
+**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+154.600 contratos**, 13,79% da posição aberta. Nas últimas 156 semanas, 89% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
+
+> [!note] Esta página não dá compra, venda ou fora
+> Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
+
+## Fora do comum
+
+- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (89% das últimas 156 semanas tiveram posição igual ou menor).
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Mundo — USDA
+
+Estimativa do USDA datada de **11/2026**, em mil t (valor bruto). É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+
+![Açúcar: produção, consumo e estoque/uso no mundo](graficos/agro_acucar_mundo_20261124.png)
+
+### As 10 últimas safras
+
+| Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
+|---|---|---|---|---|---|
+| 2026/27 | 178.083 | 176.436 | 61.489 | 39.789 | 22,6% |
+| 2025/26 | 187.118 | 176.446 | 64.756 | 45.042 | 25,5% |
+| 2024/25 | 181.183 | 175.107 | 65.627 | 42.208 | 24,1% |
+| 2023/24 | 179.599 | 177.865 | 62.694 | 44.391 | 25,0% |
+| 2022/23 | 178.757 | 176.456 | 61.678 | 45.721 | 25,9% |
+| 2021/22 | 180.601 | 174.103 | 64.773 | 46.993 | 27,0% |
+| 2020/21 | 180.262 | 171.014 | 64.326 | 49.589 | 29,0% |
+| 2019/20 | 166.555 | 171.467 | 53.524 | 47.177 | 27,5% |
+| 2018/19 | 179.131 | 171.979 | 58.284 | 52.191 | 30,3% |
+| 2017/18 | 194.206 | 173.287 | 65.868 | 50.936 | 29,4% |
+
+
+### Quem pesa em 2026/27
+
+**Produção**
+
+| País | Mil t (valor bruto) | Parte do mundo |
+|---|---|---|
+| Brasil | 40.500 | 22,7% |
+| Índia | 29.500 | 16,6% |
+| China | 13.370 | 7,5% |
+| União Europeia | 13.154 | 7,4% |
+| Tailândia | 9.500 | 5,3% |
+| Estados Unidos | 7.729 | 4,3% |
+
+
+**Exportação**
+
+| País | Mil t (valor bruto) | Parte do mundo |
+|---|---|---|
+| Brasil | 31.721 | 51,6% |
+| Tailândia | 7.000 | 11,4% |
+| Austrália | 3.506 | 5,7% |
+| Índia | 3.100 | 5,0% |
+| Guatemala | 1.685 | 2,7% |
+| México | 1.160 | 1,9% |
+
+
+**Consumo**
+
+| País | Mil t (valor bruto) | Parte do mundo |
+|---|---|---|
+| Índia | 30.830 | 17,5% |
+| União Europeia | 15.600 | 8,8% |
+| China | 15.500 | 8,8% |
+| Estados Unidos | 11.155 | 6,3% |
+| Brasil | 8.800 | 5,0% |
+| Indonésia | 7.000 | 4,0% |
+
+
+**Estoque final**
+
+| País | Mil t (valor bruto) | Parte do mundo |
+|---|---|---|
+| Tailândia | 11.416 | 28,7% |
+| China | 4.504 | 11,3% |
+| Índia | 4.326 | 10,9% |
+| Paquistão | 2.072 | 5,2% |
+| Estados Unidos | 1.563 | 3,9% |
+| México | 1.223 | 3,1% |
+
+
+### O Brasil nas contas do USDA
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2026/27 | 40.500 | 8.800 | 31.721 | 300 |
+| 2025/26 | 43.295 | 9.492 | 34.052 | 321 |
+| 2024/25 | 43.700 | 8.800 | 35.090 | 570 |
+| 2023/24 | 45.544 | 10.634 | 35.134 | 760 |
+| 2022/23 | 38.050 | 9.700 | 27.740 | 984 |
+| 2021/22 | 35.450 | 9.300 | 26.190 | 374 |
+
+
+Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
+
+## Brasil — CONAB
+
+### Cana, açúcar e etanol
+
+Soma das unidades da federação.
+
+| Safra | Cana (mil t) | Açúcar (mil t) | Etanol (milhões de litros) |
+|---|---|---|---|
+| 2026/27 | 705.233 | 42.887 | 29.976 |
+| 2025/26 | 673.284 | 44.179 | 27.331 |
+| 2024/25 | 687.059 | 44.854 | 29.336 |
+| 2023/24 | 713.214 | 45.679 | 29.690 |
+| 2022/23 | 610.131 | 37.036 | 27.366 |
+| 2021/22 | 585.209 | 35.049 | 26.786 |
+| 2020/21 | 652.326 | 41.254 | 29.746 |
+| 2019/20 | 642.718 | 29.796 | 34.002 |
+| 2018/19 | 620.435 | 29.038 | 32.352 |
+| 2017/18 | 633.262 | 37.866 | 27.238 |
+
+
+Fonte: **CONAB**, Portal de Informações Agropecuárias.
+
+## Compradores e vendedores — CFTC
+
+Açúcar nº 11 em Nova York, relatório de 24/11/2026.
+
+| Medida | Contratos | Na semana |
+|---|---|---|
+| Posição aberta total | 1.121.092 | — |
+| Fundos comprados | 247.456 | −28.628 |
+| Fundos vendidos | 92.856 | +3.815 |
+| Fundos, líquido | +154.600 | — |
+| Comerciais, líquido | −264.321 | — |
+
+Em toda a série do acervo (1068 semanas, desde 13/06/2006), 63% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+
+![Açúcar: líquido dos fundos em % da posição aberta](graficos/agro_acucar_fundos_20261124.png)
+
+![Açúcar: fundos comprados e vendidos, e posição aberta](graficos/agro_acucar_lados_20261124.png)
+
+### As 12 últimas semanas
+
+| Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
+|---|---|---|---|---|---|---|
+| 24/11/2026 | 1.121.092 | 247.456 | 92.856 | +154.600 | 13,79% | −264.321 |
+| 17/11/2026 | 1.144.499 | 276.084 | 89.041 | +187.043 | 16,34% | −302.937 |
+| 10/11/2026 | 1.145.979 | 282.239 | 86.438 | +195.801 | 17,09% | −315.705 |
+| 03/11/2026 | 1.191.088 | 317.360 | 93.576 | +223.784 | 18,79% | −343.227 |
+| 27/10/2026 | 1.205.131 | 328.318 | 90.607 | +237.711 | 19,72% | −356.955 |
+| 20/10/2026 | 1.210.639 | 355.665 | 91.135 | +264.530 | 21,85% | −391.175 |
+| 13/10/2026 | 1.179.144 | 352.283 | 92.734 | +259.549 | 22,01% | −385.991 |
+| 06/10/2026 | 1.158.944 | 345.661 | 93.147 | +252.514 | 21,79% | −375.370 |
+| 29/09/2026 | 1.099.176 | 314.903 | 96.567 | +218.336 | 19,86% | −345.358 |
+| 22/09/2026 | 1.147.767 | 313.924 | 97.295 | +216.629 | 18,87% | −340.141 |
+| 15/09/2026 | 1.219.523 | 321.368 | 95.938 | +225.430 | 18,49% | −345.092 |
+| 08/09/2026 | 1.276.579 | 331.765 | 93.081 | +238.684 | 18,70% | −312.352 |
+
+
+### Extremos do líquido dos fundos, em % da posição aberta
+
+| Período | Menor | Maior | Média |
+|---|---|---|---|
+| Últimas 156 semanas | −22,72% em 03/03/2026 | 22,01% em 13/10/2026 | −1,32% |
+| Série inteira (1068 semanas) | −23,53% em 17/09/2019 | 32,30% em 04/10/2016 | 6,77% |
+
+Pelos cortes da janela de hoje, a posição está nesta faixa há **15 semanas seguidas**.
+
+### Ano a ano
+
+Líquido dos fundos em % da posição aberta.
+
+| Ano | Semanas | Menor | Média | Maior | Última do ano |
+|---|---|---|---|---|---|
+| 2026 | 47 | −22,72% | −3,23% | 22,01% | 13,79% |
+| 2025 | 52 | −22,03% | −7,09% | 10,90% | −14,18% |
+| 2024 | 53 | −4,87% | 5,40% | 16,89% | 5,16% |
+| 2023 | 52 | 3,45% | 19,83% | 25,99% | 3,45% |
+| 2022 | 52 | −2,64% | 12,97% | 27,65% | 27,65% |
+| 2021 | 52 | 15,41% | 21,26% | 26,43% | 16,72% |
+| 2020 | 52 | −6,74% | 10,81% | 25,27% | 19,14% |
+| 2019 | 52 | −23,53% | −10,79% | 2,91% | 2,35% |
+| 2018 | 53 | −17,00% | −8,31% | 10,83% | −6,19% |
+| 2017 | 52 | −16,22% | −2,20% | 18,55% | −10,00% |
+| 2016 | 52 | −1,17% | 20,23% | 32,30% | 16,21% |
+| 2015 | 52 | −12,40% | −0,67% | 18,09% | 16,77% |
+| 2014 | 52 | −7,64% | 3,06% | 17,37% | −7,57% |
+| 2013 | 52 | −7,95% | 0,96% | 21,93% | −3,06% |
+| 2012 | 53 | 1,88% | 9,88% | 20,40% | 4,01% |
+| 2011 | 52 | 8,59% | 18,97% | 26,16% | 8,59% |
+| 2010 | 52 | 11,71% | 16,62% | 21,36% | 21,36% |
+| 2009 | 52 | 8,72% | 15,92% | 23,33% | 15,95% |
+| 2008 | 52 | 6,75% | 11,80% | 17,67% | 6,75% |
+| 2007 | 53 | −5,75% | 0,62% | 11,37% | 11,37% |
+| 2006 | 29 | 0,78% | 4,54% | 9,28% | 2,61% |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.

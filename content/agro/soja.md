@@ -1,0 +1,252 @@
+---
+title: "🌱 Soja"
+date: 2026-12-04
+---
+
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+
+Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
+frequência diferente, e cada medida é lida contra o próprio histórico.
+
+## Leitura de hoje
+
+**Mundo.** Para 2026/27 o USDA estima produção de **442.496** mil t (+3,08% contra 2025/26) e consumo de **442.802** (+2,25%). O estoque final, 123.503, cobre **27,9% do consumo de um ano**; 70% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+
+**Brasil.** A CONAB estima **180.407 mil t** em 2025/26, +5,21% contra 2024/25.
+
+**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+127.690 contratos**, 12,64% da posição aberta. Nas últimas 156 semanas, 75% tiveram posição igual ou menor: **fundos acima do meio da faixa de 3 anos**.
+
+> [!note] Esta página não dá compra, venda ou fora
+> Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
+
+## Fora do comum
+
+Nada fora do comum pelos critérios abaixo.
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Mundo — USDA
+
+Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+
+![Soja: produção, consumo e estoque/uso no mundo](graficos/agro_soja_mundo_20261124.png)
+
+### As 10 últimas safras
+
+| Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
+|---|---|---|---|---|---|
+| 2026/27 | 442.496 | 442.802 | 192.551 | 123.503 | 27,9% |
+| 2025/26 | 429.260 | 433.053 | 186.628 | 124.982 | 28,9% |
+| 2024/25 | 428.232 | 412.128 | 184.330 | 126.013 | 30,6% |
+| 2023/24 | 396.536 | 383.864 | 177.845 | 115.094 | 30,0% |
+| 2022/23 | 378.210 | 366.880 | 171.761 | 101.768 | 27,7% |
+| 2021/22 | 360.631 | 366.118 | 154.421 | 93.698 | 25,6% |
+| 2020/21 | 369.626 | 367.134 | 165.176 | 98.839 | 26,9% |
+| 2019/20 | 341.728 | 360.259 | 165.823 | 95.214 | 26,4% |
+| 2018/19 | 363.451 | 345.646 | 149.222 | 114.250 | 33,1% |
+| 2017/18 | 343.632 | 340.282 | 153.403 | 99.744 | 29,3% |
+
+
+### Quem pesa em 2026/27
+
+**Produção**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| Brasil | 186.000 | 42,0% |
+| Estados Unidos | 124.478 | 28,1% |
+| Argentina | 50.000 | 11,3% |
+| China | 21.000 | 4,7% |
+| Paraguai | 11.100 | 2,5% |
+| Índia | 10.700 | 2,4% |
+
+
+**Exportação**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| Brasil | 118.000 | 61,3% |
+| Estados Unidos | 46.811 | 24,3% |
+| Paraguai | 7.350 | 3,8% |
+| Argentina | 6.750 | 3,5% |
+| Canadá | 5.700 | 3,0% |
+| Uruguai | 2.800 | 1,5% |
+
+
+**Consumo**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| China | 136.000 | 30,7% |
+| Estados Unidos | 78.758 | 17,8% |
+| Brasil | 69.600 | 15,7% |
+| Argentina | 49.650 | 11,2% |
+| União Europeia | 16.370 | 3,7% |
+| Índia | 11.850 | 2,7% |
+
+
+**Estoque final**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| China | 44.258 | 35,8% |
+| Brasil | 37.281 | 30,2% |
+| Argentina | 23.741 | 19,2% |
+| Estados Unidos | 8.166 | 6,6% |
+| União Europeia | 1.300 | 1,1% |
+| México | 724 | 0,6% |
+
+
+### O Brasil nas contas do USDA
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2026/27 | 186.000 | 69.600 | 118.000 | 37.281 |
+| 2025/26 | 180.500 | 66.900 | 114.460 | 37.881 |
+| 2024/25 | 172.500 | 62.162 | 103.142 | 37.688 |
+| 2023/24 | 154.500 | 58.255 | 104.170 | 29.761 |
+| 2022/23 | 162.000 | 57.209 | 95.504 | 36.819 |
+| 2021/22 | 130.500 | 54.017 | 79.063 | 27.378 |
+
+
+Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
+
+## Brasil — CONAB
+
+Safra 2025/26: **180.407 mil t**, +5,21% contra 2024/25 (171.472 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
+
+![Soja: produção e produtividade no Brasil](graficos/agro_soja_brasil_20261124.png)
+
+### Cada levantamento da safra 2025/26
+
+É aqui que a revisão aparece: o mesmo número, estimado de novo a cada mês.
+
+| Levantamento | Produção (mil t) | Contra o anterior |
+|---|---|---|
+| 12º LEV | 180.407 | −0,03% |
+| 11º LEV | 180.463 | −0,06% |
+| 10º LEV | 180.568 | +0,17% |
+| 9º LEV | 180.253 | +0,07% |
+| 8º LEV | 180.130 | +0,55% |
+| 7º LEV | 179.152 | +0,73% |
+| 6º LEV | 177.847 | −0,08% |
+| 5º LEV | 177.985 | +1,06% |
+| 4º LEV | 176.124 | −0,56% |
+| 3º LEV | 177.124 | −0,27% |
+| 2º LEV | 177.602 | −0,02% |
+| 1º LEV | 177.639 | — |
+
+
+### As 10 últimas safras no Brasil
+
+| Safra | Produção (mil t) | Produtividade (t/ha) |
+|---|---|---|
+| 2025/26 | 180.407 | 3,71 |
+| 2024/25 | 171.472 | 3,62 |
+| 2023/24 | 151.283 | 3,28 |
+| 2022/23 | 159.154 | 3,58 |
+| 2021/22 | 130.829 | 3,13 |
+| 2020/21 | 139.385 | 3,53 |
+| 2019/20 | 124.845 | 3,38 |
+| 2018/19 | 119.718 | 3,34 |
+| 2017/18 | 123.259 | 3,51 |
+| 2016/17 | 115.026 | 3,39 |
+
+
+### Oferta e demanda
+
+Em mil t, como a CONAB publica.
+
+| Safra | Estoque inicial | Produção | Importação | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|---|---|
+| 2026/27 | 9.530 | 181.617 | 900 | 67.542 | 117.966 | 6.538 |
+| 2024/25 | 7.231 | 171.480 | 969 | 61.525 | 108.181 | 9.975 |
+| 2023/24 | 11.034 | 151.283 | 821 | 57.092 | 98.815 | 7.231 |
+| 2022/23 | 9.549 | 159.154 | 181 | 55.980 | 101.870 | 11.034 |
+| 2021/22 | 9.362 | 130.829 | 419 | 52.330 | 78.730 | 9.549 |
+| 2020/21 | 5.260 | 140.179 | 864 | 50.832 | 86.110 | 9.362 |
+
+
+> [!warning] A fonte pula de 2024/25 para 2026/27
+> O quadro da CONAB não traz a safra do meio, e o estoque inicial de 2026/27 não é o final de 2024/25. Nada foi preenchido no lugar.
+
+Fonte: **CONAB**, Portal de Informações Agropecuárias.
+
+## Compradores e vendedores — CFTC
+
+Soja em Chicago, relatório de 24/11/2026.
+
+| Medida | Contratos | Na semana |
+|---|---|---|
+| Posição aberta total | 1.010.173 | — |
+| Fundos comprados | 169.684 | −638 |
+| Fundos vendidos | 41.994 | −14.698 |
+| Fundos, líquido | +127.690 | — |
+| Comerciais, líquido | −223.059 | — |
+
+Em toda a série do acervo (1068 semanas, desde 13/06/2006), 52% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+
+![Soja: líquido dos fundos em % da posição aberta](graficos/agro_soja_fundos_20261124.png)
+
+![Soja: fundos comprados e vendidos, e posição aberta](graficos/agro_soja_lados_20261124.png)
+
+### As 12 últimas semanas
+
+| Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
+|---|---|---|---|---|---|---|
+| 24/11/2026 | 1.010.173 | 169.684 | 41.994 | +127.690 | 12,64% | −223.059 |
+| 17/11/2026 | 997.948 | 170.322 | 56.692 | +113.630 | 11,39% | −213.425 |
+| 10/11/2026 | 973.693 | 181.446 | 63.860 | +117.586 | 12,08% | −205.699 |
+| 03/11/2026 | 959.576 | 187.713 | 44.986 | +142.727 | 14,87% | −221.446 |
+| 27/10/2026 | 979.414 | 226.215 | 32.434 | +193.781 | 19,79% | −255.393 |
+| 20/10/2026 | 1.093.612 | 259.970 | 38.645 | +221.325 | 20,24% | −287.435 |
+| 13/10/2026 | 1.072.235 | 285.231 | 35.424 | +249.807 | 23,30% | −302.978 |
+| 06/10/2026 | 1.121.298 | 289.942 | 31.876 | +258.066 | 23,01% | −311.767 |
+| 29/09/2026 | 1.090.227 | 280.875 | 34.317 | +246.558 | 22,62% | −291.145 |
+| 22/09/2026 | 1.114.328 | 300.742 | 35.583 | +265.159 | 23,80% | −322.240 |
+| 15/09/2026 | 1.104.880 | 282.581 | 41.080 | +241.501 | 21,86% | −312.329 |
+| 08/09/2026 | 1.070.401 | 293.215 | 35.957 | +257.258 | 24,03% | −342.895 |
+
+
+### Extremos do líquido dos fundos, em % da posição aberta
+
+| Período | Menor | Maior | Média |
+|---|---|---|---|
+| Últimas 156 semanas | −22,26% em 05/03/2024 | 24,17% em 18/11/2025 | 2,32% |
+| Série inteira (1068 semanas) | −22,61% em 14/05/2019 | 30,84% em 21/08/2012 | 9,73% |
+
+Pelos cortes da janela de hoje, a posição está nesta faixa há **4 semanas seguidas**.
+
+### Ano a ano
+
+Líquido dos fundos em % da posição aberta.
+
+| Ano | Semanas | Menor | Média | Maior | Última do ano |
+|---|---|---|---|---|---|
+| 2026 | 47 | 1,75% | 15,15% | 24,03% | 12,64% |
+| 2025 | 52 | −6,29% | 5,20% | 24,17% | 11,59% |
+| 2024 | 53 | −22,26% | −11,94% | −0,19% | −3,11% |
+| 2023 | 52 | −0,41% | 11,75% | 25,85% | 1,80% |
+| 2022 | 52 | 9,34% | 17,83% | 22,94% | 21,70% |
+| 2021 | 52 | 1,43% | 12,38% | 20,65% | 15,31% |
+| 2020 | 52 | −11,15% | 7,91% | 23,11% | 20,03% |
+| 2019 | 52 | −22,61% | −6,96% | 9,22% | −1,05% |
+| 2018 | 53 | −13,79% | 0,91% | 23,63% | −2,15% |
+| 2017 | 52 | −18,38% | 2,60% | 25,53% | −9,58% |
+| 2016 | 52 | −10,60% | 11,48% | 23,08% | 15,83% |
+| 2015 | 52 | −12,66% | −0,63% | 12,12% | −8,73% |
+| 2014 | 52 | 1,45% | 14,70% | 29,78% | 8,66% |
+| 2013 | 52 | 11,58% | 20,75% | 27,85% | 26,07% |
+| 2012 | 53 | 5,94% | 23,36% | 30,84% | 20,24% |
+| 2011 | 52 | −1,04% | 14,84% | 27,12% | 4,46% |
+| 2010 | 52 | −1,40% | 14,51% | 25,70% | 23,39% |
+| 2009 | 52 | 4,70% | 16,72% | 24,23% | 18,47% |
+| 2008 | 52 | 5,72% | 15,19% | 21,94% | 10,39% |
+| 2007 | 53 | 7,75% | 15,84% | 21,99% | 20,64% |
+| 2006 | 29 | −11,89% | −1,67% | 10,42% | 10,34% |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.

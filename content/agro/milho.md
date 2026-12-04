@@ -1,0 +1,256 @@
+---
+title: "🌽 Milho"
+date: 2026-12-04
+---
+
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+
+Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
+frequência diferente, e cada medida é lida contra o próprio histórico.
+
+## Leitura de hoje
+
+**Mundo.** Para 2026/27 o USDA estima produção de **1.291.550** mil t (−3,23% contra 2025/26) e consumo de **1.309.964** (+0,28%). O estoque final, 281.938, cobre **21,5% do consumo de um ano**; 44% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+
+**Brasil.** A CONAB estima **144.010 mil t** em 2025/26, +3,09% contra 2024/25.
+
+**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **−72.837 contratos**, −3,95% da posição aberta. Nas últimas 156 semanas, 49% tiveram posição igual ou menor: **fundos no meio da faixa de 3 anos**.
+
+> [!note] Esta página não dá compra, venda ou fora
+> Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
+
+## Fora do comum
+
+Nada fora do comum pelos critérios abaixo.
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; revisão de safra da CONAB maior que 2,90%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de +0,74%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Mundo — USDA
+
+Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+
+![Milho: produção, consumo e estoque/uso no mundo](graficos/agro_milho_mundo_20261124.png)
+
+### As 10 últimas safras
+
+| Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
+|---|---|---|---|---|---|
+| 2026/27 | 1.291.550 | 1.309.964 | 209.384 | 281.938 | 21,5% |
+| 2025/26 | 1.334.715 | 1.306.348 | 215.361 | 308.310 | 23,6% |
+| 2024/25 | 1.234.962 | 1.252.159 | 187.583 | 295.690 | 23,6% |
+| 2023/24 | 1.232.123 | 1.227.039 | 192.745 | 313.914 | 25,6% |
+| 2022/23 | 1.166.063 | 1.168.596 | 180.393 | 303.820 | 26,0% |
+| 2021/22 | 1.220.810 | 1.181.920 | 206.985 | 313.328 | 26,5% |
+| 2020/21 | 1.134.099 | 1.154.115 | 182.979 | 296.910 | 25,7% |
+| 2019/20 | 1.127.939 | 1.135.661 | 172.770 | 314.965 | 27,7% |
+| 2018/19 | 1.132.824 | 1.129.254 | 182.771 | 328.069 | 29,1% |
+| 2017/18 | 1.086.929 | 1.096.830 | 149.508 | 340.892 | 31,1% |
+
+
+### Quem pesa em 2026/27
+
+**Produção**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| Estados Unidos | 403.711 | 31,3% |
+| China | 307.000 | 23,8% |
+| Brasil | 141.000 | 10,9% |
+| Argentina | 57.000 | 4,4% |
+| Índia | 50.000 | 3,9% |
+| União Europeia | 47.500 | 3,7% |
+
+
+**Exportação**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| Estados Unidos | 83.189 | 39,7% |
+| Brasil | 43.000 | 20,5% |
+| Argentina | 40.000 | 19,1% |
+| Ucrânia | 20.000 | 9,6% |
+| Rússia | 3.500 | 1,7% |
+| Canadá | 3.000 | 1,4% |
+
+
+**Consumo**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| Estados Unidos | 329.707 | 25,2% |
+| China | 322.000 | 24,6% |
+| Brasil | 104.000 | 7,9% |
+| União Europeia | 69.500 | 5,3% |
+| Índia | 52.200 | 4,0% |
+| México | 51.700 | 3,9% |
+
+
+**Estoque final**
+
+| País | Mil t | Parte do mundo |
+|---|---|---|
+| China | 166.951 | 59,2% |
+| Estados Unidos | 44.667 | 15,8% |
+| Brasil | 11.104 | 3,9% |
+| Ucrânia | 7.526 | 2,7% |
+| União Europeia | 5.049 | 1,8% |
+| Argentina | 5.012 | 1,8% |
+
+
+### O Brasil nas contas do USDA
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2026/27 | 141.000 | 104.000 | 43.000 | 11.104 |
+| 2025/26 | 144.500 | 103.500 | 38.000 | 15.304 |
+| 2024/25 | 136.000 | 92.500 | 42.011 | 10.604 |
+| 2023/24 | 119.000 | 84.500 | 38.240 | 7.354 |
+| 2022/23 | 137.000 | 79.500 | 54.196 | 9.377 |
+| 2021/22 | 116.000 | 72.000 | 48.183 | 4.742 |
+
+
+Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
+
+## Brasil — CONAB
+
+Safra 2025/26: **144.010 mil t**, +3,09% contra 2024/25 (139.696 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
+
+![Milho: produção e produtividade no Brasil](graficos/agro_milho_brasil_20261124.png)
+
+### Cada levantamento da safra 2025/26
+
+É aqui que a revisão aparece: o mesmo número, estimado de novo a cada mês.
+
+| Levantamento | Produção (mil t) | Contra o anterior |
+|---|---|---|
+| 12º LEV | 144.010 | +0,74% |
+| 11º LEV | 142.955 | +0,86% |
+| 10º LEV | 141.729 | +0,90% |
+| 9º LEV | 140.463 | +0,21% |
+| 8º LEV | 140.172 | +0,43% |
+| 7º LEV | 139.572 | +0,94% |
+| 6º LEV | 138.270 | −0,13% |
+| 5º LEV | 138.448 | −0,30% |
+| 4º LEV | 138.867 | −0,01% |
+| 3º LEV | 138.879 | +0,03% |
+| 2º LEV | 138.837 | +0,17% |
+| 1º LEV | 138.604 | — |
+
+
+### As 10 últimas safras no Brasil
+
+| Safra | Produção (mil t) | Produtividade (t/ha) |
+|---|---|---|
+| 2025/26 | 144.010 | 6,37 |
+| 2024/25 | 139.696 | 6,39 |
+| 2023/24 | 115.723 | 5,50 |
+| 2022/23 | 131.866 | 5,92 |
+| 2021/22 | 113.272 | 5,25 |
+| 2020/21 | 87.020 | 4,38 |
+| 2019/20 | 102.501 | 5,53 |
+| 2018/19 | 100.043 | 5,72 |
+| 2017/18 | 80.710 | 4,86 |
+| 2016/17 | 97.843 | 5,56 |
+
+
+### Oferta e demanda
+
+Em mil t, como a CONAB publica.
+
+| Safra | Estoque inicial | Produção | Importação | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|---|---|
+| 2026/27 | 16.044 | 148.016 | 1.700 | 104.811 | 46.017 | 14.932 |
+| 2024/25 | 1.774 | 141.158 | 1.846 | 90.677 | 41.632 | 12.469 |
+| 2023/24 | 7.201 | 115.535 | 1.645 | 84.106 | 38.501 | 1.774 |
+| 2022/23 | 8.096 | 131.893 | 1.313 | 79.466 | 54.634 | 7.201 |
+| 2021/22 | 13.515 | 113.130 | 2.615 | 74.535 | 46.630 | 8.096 |
+| 2020/21 | 15.312 | 87.097 | 3.091 | 71.169 | 20.816 | 13.515 |
+| 2019/20 | 13.187 | 102.586 | 1.453 | 67.021 | 34.893 | 15.312 |
+| 2018/19 | 14.559 | 100.043 | 1.596 | 61.937 | 41.074 | 13.187 |
+| 2017/18 | 15.739 | 80.710 | 901 | 59.048 | 23.742 | 14.559 |
+| 2016/17 | 5.305 | 97.843 | 952 | 57.548 | 30.813 | 15.739 |
+
+
+> [!warning] A fonte pula de 2024/25 para 2026/27
+> O quadro da CONAB não traz a safra do meio, e o estoque inicial de 2026/27 não é o final de 2024/25. Nada foi preenchido no lugar.
+
+Fonte: **CONAB**, Portal de Informações Agropecuárias.
+
+## Compradores e vendedores — CFTC
+
+Milho em Chicago, relatório de 24/11/2026.
+
+| Medida | Contratos | Na semana |
+|---|---|---|
+| Posição aberta total | 1.843.184 | — |
+| Fundos comprados | 227.399 | −16.778 |
+| Fundos vendidos | 300.236 | +22.197 |
+| Fundos, líquido | −72.837 | — |
+| Comerciais, líquido | −332.753 | — |
+
+Em toda a série do acervo (1068 semanas, desde 13/06/2006), 26% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+
+![Milho: líquido dos fundos em % da posição aberta](graficos/agro_milho_fundos_20261124.png)
+
+![Milho: fundos comprados e vendidos, e posição aberta](graficos/agro_milho_lados_20261124.png)
+
+### As 12 últimas semanas
+
+| Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
+|---|---|---|---|---|---|---|
+| 24/11/2026 | 1.843.184 | 227.399 | 300.236 | −72.837 | −3,95% | −332.753 |
+| 17/11/2026 | 1.954.229 | 244.177 | 278.039 | −33.862 | −1,73% | −372.059 |
+| 10/11/2026 | 1.979.758 | 243.161 | 265.789 | −22.628 | −1,14% | −399.128 |
+| 03/11/2026 | 1.918.622 | 229.341 | 220.546 | +8.795 | 0,46% | −411.258 |
+| 27/10/2026 | 1.859.085 | 249.351 | 168.238 | +81.113 | 4,36% | −462.345 |
+| 20/10/2026 | 1.835.658 | 297.797 | 133.374 | +164.423 | 8,96% | −528.744 |
+| 13/10/2026 | 1.845.260 | 330.244 | 83.819 | +246.425 | 13,35% | −600.489 |
+| 06/10/2026 | 1.859.993 | 393.249 | 63.410 | +329.839 | 17,73% | −688.377 |
+| 29/09/2026 | 1.857.317 | 439.843 | 58.623 | +381.220 | 20,53% | −732.985 |
+| 22/09/2026 | 1.854.505 | 471.466 | 67.369 | +404.097 | 21,79% | −773.483 |
+| 15/09/2026 | 1.843.824 | 483.738 | 69.278 | +414.460 | 22,48% | −770.306 |
+| 08/09/2026 | 1.803.323 | 491.034 | 76.575 | +414.459 | 22,98% | −780.916 |
+
+
+### Extremos do líquido dos fundos, em % da posição aberta
+
+| Período | Menor | Maior | Média |
+|---|---|---|---|
+| Últimas 156 semanas | −22,82% em 09/07/2024 | 22,98% em 08/09/2026 | −1,93% |
+| Série inteira (1068 semanas) | −22,82% em 09/07/2024 | 26,74% em 04/09/2012 | 5,57% |
+
+Pelos cortes da janela de hoje, a posição está nesta faixa há **3 semanas seguidas**.
+
+### Ano a ano
+
+Líquido dos fundos em % da posição aberta.
+
+| Ano | Semanas | Menor | Média | Maior | Última do ano |
+|---|---|---|---|---|---|
+| 2026 | 47 | −5,75% | 7,11% | 22,98% | −3,95% |
+| 2025 | 52 | −12,65% | −0,32% | 17,90% | −1,47% |
+| 2024 | 53 | −22,82% | −10,69% | 13,56% | 13,56% |
+| 2023 | 52 | −16,43% | −2,38% | 17,00% | −13,43% |
+| 2022 | 52 | 7,90% | 17,18% | 24,37% | 13,79% |
+| 2021 | 52 | 13,71% | 18,30% | 23,81% | 23,81% |
+| 2020 | 52 | −19,67% | −2,55% | 17,95% | 17,95% |
+| 2019 | 52 | −19,49% | −4,92% | 10,14% | −5,78% |
+| 2018 | 53 | −13,75% | −0,02% | 12,78% | 3,09% |
+| 2017 | 52 | −15,02% | −5,79% | 8,38% | −12,85% |
+| 2016 | 52 | −17,42% | −5,03% | 18,13% | −8,90% |
+| 2015 | 52 | −11,10% | 1,37% | 17,88% | −10,68% |
+| 2014 | 52 | −7,05% | 10,65% | 20,77% | 18,81% |
+| 2013 | 52 | −9,72% | 3,00% | 17,23% | −7,55% |
+| 2012 | 53 | 4,14% | 17,38% | 26,74% | 14,54% |
+| 2011 | 52 | 9,93% | 19,71% | 24,85% | 11,41% |
+| 2010 | 52 | −2,81% | 12,37% | 25,97% | 23,94% |
+| 2009 | 52 | −2,05% | 10,00% | 21,84% | 20,63% |
+| 2008 | 52 | 1,50% | 11,84% | 18,46% | 5,12% |
+| 2007 | 53 | 7,29% | 11,56% | 17,55% | 17,43% |
+| 2006 | 29 | 3,87% | 10,66% | 15,90% | 15,54% |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
