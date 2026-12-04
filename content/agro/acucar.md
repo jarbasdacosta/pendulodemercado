@@ -3,7 +3,7 @@ title: "🍬 Açúcar"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 17:13*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 04/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -12,14 +12,14 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Mundo.** Para 2026/27 o USDA estima produção de **178.083** (−4,83% contra 2025/26) e consumo de **176.436** (−0,01%), em mil t (valor bruto). O estoque final, 39.789, cobre **22,6% do consumo de um ano**; 22% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
-**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+154.600 contratos**, 13,79% da posição aberta. Nas últimas 156 semanas, 89% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+162.051 contratos**, 14,38% da posição aberta. Nas últimas 156 semanas, 90% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
 
 ## Fora do comum
 
-- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (89% das últimas 156 semanas tiveram posição igual ou menor).
+- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
@@ -30,7 +30,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **11/2026**, em mil t (valor bruto). É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Açúcar: produção, consumo e estoque/uso no mundo](graficos/agro_acucar_mundo_20261124.png)
+![Açúcar: produção, consumo e estoque/uso no mundo](graficos/agro_acucar_mundo_20261201.png)
 
 ### As 10 últimas safras
 
@@ -136,26 +136,27 @@ Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Compradores e vendedores — CFTC
 
-Açúcar nº 11 em Nova York, relatório de 24/11/2026.
+Açúcar nº 11 em Nova York, relatório de 01/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 1.121.092 | — |
-| Fundos comprados | 247.456 | −28.628 |
-| Fundos vendidos | 92.856 | +3.815 |
-| Fundos, líquido | +154.600 | — |
-| Comerciais, líquido | −264.321 | — |
+| Posição aberta total | 1.126.900 | — |
+| Fundos comprados | 247.772 | +316 |
+| Fundos vendidos | 85.721 | −7.135 |
+| Fundos, líquido | +162.051 | — |
+| Comerciais, líquido | −269.069 | — |
 
-Em toda a série do acervo (1068 semanas, desde 13/06/2006), 63% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 64% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
 
-![Açúcar: líquido dos fundos em % da posição aberta](graficos/agro_acucar_fundos_20261124.png)
+![Açúcar: líquido dos fundos em % da posição aberta](graficos/agro_acucar_fundos_20261201.png)
 
-![Açúcar: fundos comprados e vendidos, e posição aberta](graficos/agro_acucar_lados_20261124.png)
+![Açúcar: fundos comprados e vendidos, e posição aberta](graficos/agro_acucar_lados_20261201.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 01/12/2026 | 1.126.900 | 247.772 | 85.721 | +162.051 | 14,38% | −269.069 |
 | 24/11/2026 | 1.121.092 | 247.456 | 92.856 | +154.600 | 13,79% | −264.321 |
 | 17/11/2026 | 1.144.499 | 276.084 | 89.041 | +187.043 | 16,34% | −302.937 |
 | 10/11/2026 | 1.145.979 | 282.239 | 86.438 | +195.801 | 17,09% | −315.705 |
@@ -167,17 +168,16 @@ Em toda a série do acervo (1068 semanas, desde 13/06/2006), 63% das semanas tiv
 | 29/09/2026 | 1.099.176 | 314.903 | 96.567 | +218.336 | 19,86% | −345.358 |
 | 22/09/2026 | 1.147.767 | 313.924 | 97.295 | +216.629 | 18,87% | −340.141 |
 | 15/09/2026 | 1.219.523 | 321.368 | 95.938 | +225.430 | 18,49% | −345.092 |
-| 08/09/2026 | 1.276.579 | 331.765 | 93.081 | +238.684 | 18,70% | −312.352 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −22,72% em 03/03/2026 | 22,01% em 13/10/2026 | −1,32% |
-| Série inteira (1068 semanas) | −23,53% em 17/09/2019 | 32,30% em 04/10/2016 | 6,77% |
+| Últimas 156 semanas | −22,72% em 03/03/2026 | 22,01% em 13/10/2026 | −1,31% |
+| Série inteira (1069 semanas) | −23,53% em 17/09/2019 | 32,30% em 04/10/2016 | 6,78% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **15 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **16 semanas seguidas**.
 
 ### Ano a ano
 
@@ -185,7 +185,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 47 | −22,72% | −3,23% | 22,01% | 13,79% |
+| 2026 | 48 | −22,72% | −2,87% | 22,01% | 14,38% |
 | 2025 | 52 | −22,03% | −7,09% | 10,90% | −14,18% |
 | 2024 | 53 | −4,87% | 5,40% | 16,89% | 5,16% |
 | 2023 | 52 | 3,45% | 19,83% | 25,99% | 3,45% |
@@ -212,17 +212,18 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Açúcar nº 11 em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+113.555 contratos**, os comerciais com **−151.698** e os pequenos com +38.143: **grandes acima dos comerciais**, há 16 semanas seguidas, desde o relatório de 11/08/2026.
+Açúcar nº 11 em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+120.380 contratos**, os comerciais com **−170.843** e os pequenos com +50.463: **grandes acima dos comerciais**, há 17 semanas seguidas, desde o relatório de 11/08/2026.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
 
-![Açúcar nº 11 em Nova York: comerciais, grandes e pequenos](graficos/agro_acucar_cot_20261124.png)
+![Açúcar nº 11 em Nova York: comerciais, grandes e pequenos](graficos/agro_acucar_cot_20261201.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 01/12/2026 | +120.380 | −170.843 | +50.463 | +291.223 |
 | 24/11/2026 | +113.555 | −151.698 | +38.143 | +265.253 |
 | 17/11/2026 | +148.296 | −193.604 | +45.308 | +341.900 |
 | 10/11/2026 | +157.548 | −200.267 | +42.719 | +357.815 |
@@ -234,7 +235,6 @@ Açúcar nº 11 em Nova York, relatório de 24/11/2026. Os grandes especuladores
 | 29/09/2026 | +168.442 | −222.921 | +54.479 | +391.363 |
 | 22/09/2026 | +164.404 | −217.097 | +52.693 | +381.501 |
 | 15/09/2026 | +182.515 | −238.046 | +55.531 | +420.561 |
-| 08/09/2026 | +158.186 | −213.029 | +54.843 | +371.215 |
 
 
 ### As últimas trocas de lado

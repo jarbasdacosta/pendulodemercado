@@ -1,12 +1,12 @@
 ---
 title: "☕ Café"
 date: 2026-12-04
-pregao: 2026-12-03
+pregao: 2026-12-04
 aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 03/12/2026 · ICO de 03/12/2026 · CFTC de 24/11/2026 · coletado em 04/12/2026 11:07 · página gerada em 04/12/2026 17:13*
+*CEPEA de 04/12/2026 · ICO de 03/12/2026 · CFTC de 01/12/2026 · coletado em 04/12/2026 19:04 · página gerada em 04/12/2026 19:06*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -15,9 +15,9 @@ próprio histórico, nunca uma contra a outra.
 
 ## Leitura de hoje
 
-No relatório de 24/11/2026, os fundos (*managed money*) estavam
-com posição líquida de **+5.690 contratos** de Coffee C na ICE de Nova York,
-**4,07% da posição aberta** de 139.904 contratos. Nas últimas
+No relatório de 01/12/2026, os fundos (*managed money*) estavam
+com posição líquida de **+4.358 contratos** de Coffee C na ICE de Nova York,
+**3,12% da posição aberta** de 139.594 contratos. Nas últimas
 156 semanas, 1% tiveram posição líquida igual ou menor
 que essa: **fundos no quinto menos comprado de 3 anos**.
 
@@ -26,9 +26,9 @@ que essa: **fundos no quinto menos comprado de 3 anos**.
 > dias de atraso por construção. Fundos pouco comprados podem continuar reduzindo por meses. A faixa diz quanto espaço eles têm para voltar a comprar, não quando o preço vira.
 
 > [!note] Esta página ainda não dá compra, venda ou fora
-> O acervo tem 15 dias de CEPEA, 262 de ICO e 800 semanas de
+> O acervo tem 16 dias de CEPEA, 262 de ICO e 801 semanas de
 > CFTC. A regra que junta as três numa posição ainda não foi definida, e
-> 15 dias de preço físico não sustentam percentil. Até lá a página
+> 16 dias de preço físico não sustentam percentil. Até lá a página
 > mostra as medidas e o histórico, sem opinar.
 
 ## Físico no Brasil — CEPEA/ESALQ
@@ -38,17 +38,18 @@ cotação convertida pelo câmbio do dia, não um preço internacional.
 
 | Indicador | Data | R$ por saca | No dia | No mês |
 |---|---|---|---|---|
-| Arábica | 03/12/2026 | 1.625,26 | −0,06% | −1,82% |
-| Robusta (conilon) | 03/12/2026 | 874,66 | +0,31% | −0,15% |
+| Arábica | 04/12/2026 | 1.616,84 | −0,52% | −2,33% |
+| Robusta (conilon) | 04/12/2026 | 871,58 | −0,35% | −0,50% |
 
-Em 03/12/2026 a saca de arábica valia **1,86 vezes** a de robusta.
+Em 04/12/2026 a saca de arábica valia **1,86 vezes** a de robusta.
 
-![Indicadores CEPEA de arábica e robusta](graficos/cafe_cepea_20261203.png)
+![Indicadores CEPEA de arábica e robusta](graficos/cafe_cepea_20261204.png)
 
-### Todos os 15 dias do acervo
+### Todos os 16 dias do acervo
 
 | Data | Arábica (R$) | No dia | Robusta (R$) | No dia |
 |---|---|---|---|---|
+| 04/12/2026 | 1.616,84 | −0,52% | 871,58 | −0,35% |
 | 03/12/2026 | 1.625,26 | −0,06% | 874,66 | +0,31% |
 | 02/12/2026 | 1.626,26 | −0,62% | 871,97 | −0,26% |
 | 01/12/2026 | 1.636,34 | −1,15% | 874,27 | −0,19% |
@@ -68,8 +69,8 @@ Em 03/12/2026 a saca de arábica valia **1,86 vezes** a de robusta.
 
 | Indicador | Menor | Maior | No período |
 |---|---|---|---|
-| Arábica | 1.619,43 em 12/11/2026 | 1.709,06 em 19/11/2026 | +0,36% |
-| Robusta (conilon) | 870,08 em 26/11/2026 | 972,99 em 13/11/2026 | −9,76% |
+| Arábica | 1.616,84 em 04/12/2026 | 1.709,06 em 19/11/2026 | −0,16% |
+| Robusta (conilon) | 870,08 em 26/11/2026 | 972,99 em 13/11/2026 | −10,08% |
 
 - *ARÁBICA: Reais por saca de 60 kg líquido, bica corrida, tipo 6, bebida dura para melhor, valor descontado o Prazo de Pagamento pela taxa CDI, posto na cidade de São Paulo.*
 - *ROBUSTA: Reais por saca de 60 kg líquido, à vista, tipo 6, peneira 13 acima, com 86 defeitos, valor descontado o Prazo de Pagamento pela taxa CDI, a retirar na origem (ES).*
@@ -90,7 +91,7 @@ Indicadores da Organização Internacional do Café de 03/12/2026, em centavos d
 
 Os naturais brasileiros valiam **1,94 vezes** os robustas. O acervo tem 262 dias desta série.
 
-![Indicadores do ICO e relação naturais/robustas](graficos/cafe_ico_20261203.png)
+![Indicadores do ICO e relação naturais/robustas](graficos/cafe_ico_20261204.png)
 
 ### Mês a mês
 
@@ -132,7 +133,7 @@ Para 2026/27 o USDA estima produção mundial de **189.667 mil sacas** (+6,06% c
 
 Estimativa do USDA datada de **07/2026**, em mil sacas de 60 kg. É a soma dos países do arquivo do USDA, de 2002/03 em diante.
 
-![Café: produção, consumo e estoque/uso no mundo](graficos/cafe_mundo_20261203.png)
+![Café: produção, consumo e estoque/uso no mundo](graficos/cafe_mundo_20261204.png)
 
 ### As 10 últimas safras
 
@@ -221,7 +222,7 @@ Safra 2026: **67.606 mil sacas** (48.213 de arábica e 19.393 de conilon), +19,5
 > [!warning] USDA e CONAB não dão o mesmo número
 > Para a safra colhida em 2026 o USDA estima **71.900 mil sacas** (2026/27 na conta dele) e a CONAB, **67.606**: +6,35% de diferença. São dois órgãos, com método e calendário próprios. A página mostra os dois e não escolhe.
 
-![Café: produção e produtividade no Brasil](graficos/cafe_brasil_20261203.png)
+![Café: produção e produtividade no Brasil](graficos/cafe_brasil_20261204.png)
 
 ### Cada levantamento da safra 2026
 
@@ -252,26 +253,27 @@ Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Posição dos fundos — CFTC
 
-Coffee C na ICE de Nova York, relatório de 24/11/2026. Contratos de 37.500 libras.
+Coffee C na ICE de Nova York, relatório de 01/12/2026. Contratos de 37.500 libras.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 139.904 | — |
-| Fundos comprados | 28.915 | −1.067 |
-| Fundos vendidos | 23.225 | +2.266 |
-| Fundos, líquido | +5.690 | — |
-| Comerciais, líquido | −17.075 | — |
+| Posição aberta total | 139.594 | — |
+| Fundos comprados | 27.344 | −1.571 |
+| Fundos vendidos | 22.986 | −239 |
+| Fundos, líquido | +4.358 | — |
+| Comerciais, líquido | −15.772 | — |
 
-Em toda a série do acervo (800 semanas, desde 02/08/2011), 46% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (801 semanas, desde 02/08/2011), 45% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
 
-![Líquido dos fundos em % da posição aberta](graficos/cafe_fundos_20261203.png)
+![Líquido dos fundos em % da posição aberta](graficos/cafe_fundos_20261204.png)
 
-![Fundos comprados e vendidos, e posição aberta](graficos/cafe_lados_20261203.png)
+![Fundos comprados e vendidos, e posição aberta](graficos/cafe_lados_20261204.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 01/12/2026 | 139.594 | 27.344 | 22.986 | +4.358 | 3,12% | −15.772 |
 | 24/11/2026 | 139.904 | 28.915 | 23.225 | +5.690 | 4,07% | −17.075 |
 | 17/11/2026 | 140.012 | 29.982 | 20.959 | +9.023 | 6,44% | −19.387 |
 | 10/11/2026 | 154.019 | 32.213 | 21.281 | +10.932 | 7,10% | −18.422 |
@@ -283,17 +285,16 @@ Em toda a série do acervo (800 semanas, desde 02/08/2011), 46% das semanas tive
 | 29/09/2026 | 154.908 | 34.571 | 18.365 | +16.206 | 10,46% | −16.027 |
 | 22/09/2026 | 153.035 | 33.136 | 17.330 | +15.806 | 10,33% | −12.534 |
 | 15/09/2026 | 150.458 | 35.227 | 14.566 | +20.661 | 13,73% | −20.446 |
-| 08/09/2026 | 152.136 | 37.050 | 14.941 | +22.109 | 14,53% | −22.668 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | 4,07% em 24/11/2026 | 37,45% em 18/02/2025 | 22,09% |
-| Série inteira (800 semanas) | −34,71% em 21/08/2018 | 37,45% em 18/02/2025 | 3,97% |
+| Últimas 156 semanas | 3,12% em 01/12/2026 | 37,45% em 18/02/2025 | 22,00% |
+| Série inteira (801 semanas) | −34,71% em 21/08/2018 | 37,45% em 18/02/2025 | 3,97% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **12 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **13 semanas seguidas**.
 
 ### Ano a ano
 
@@ -301,7 +302,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 47 | 4,07% | 14,28% | 20,65% | 4,07% |
+| 2026 | 48 | 3,12% | 14,05% | 20,65% | 3,12% |
 | 2025 | 52 | 16,12% | 25,20% | 37,45% | 18,48% |
 | 2024 | 53 | 20,40% | 26,24% | 31,32% | 29,62% |
 | 2023 | 52 | −18,19% | 1,66% | 20,00% | 20,00% |
@@ -323,17 +324,18 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Coffee C em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+7.476 contratos**, os comerciais com **−6.405** e os pequenos com −1.071: **grandes acima dos comerciais**, há 163 semanas seguidas, desde o relatório de 17/10/2023.
+Coffee C em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+5.977 contratos**, os comerciais com **−5.029** e os pequenos com −948: **grandes acima dos comerciais**, há 164 semanas seguidas, desde o relatório de 17/10/2023.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
 
-![Coffee C em Nova York: comerciais, grandes e pequenos](graficos/cafe_cot_20261203.png)
+![Coffee C em Nova York: comerciais, grandes e pequenos](graficos/cafe_cot_20261204.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 01/12/2026 | +5.977 | −5.029 | −948 | +11.006 |
 | 24/11/2026 | +7.476 | −6.405 | −1.071 | +13.881 |
 | 17/11/2026 | +9.050 | −8.987 | −63 | +18.037 |
 | 10/11/2026 | +7.987 | −9.259 | +1.272 | +17.246 |
@@ -345,7 +347,6 @@ Coffee C em Nova York, relatório de 24/11/2026. Os grandes especuladores estão
 | 29/09/2026 | +13.492 | −14.532 | +1.040 | +28.024 |
 | 22/09/2026 | +10.273 | −11.375 | +1.102 | +21.648 |
 | 15/09/2026 | +15.470 | −16.878 | +1.408 | +32.348 |
-| 08/09/2026 | +18.001 | −19.640 | +1.639 | +37.641 |
 
 
 ### As últimas trocas de lado

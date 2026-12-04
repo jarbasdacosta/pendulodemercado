@@ -3,7 +3,7 @@ title: "🌽 Milho"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 17:13*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 04/12/2026 19:06*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -14,7 +14,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Brasil.** A CONAB estima **144.010 mil t** em 2025/26, +3,09% contra 2024/25.
 
-**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **−72.837 contratos**, −3,95% da posição aberta. Nas últimas 156 semanas, 49% tiveram posição igual ou menor: **fundos no meio da faixa de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−85.425 contratos**, −4,74% da posição aberta. Nas últimas 156 semanas, 46% tiveram posição igual ou menor: **fundos no meio da faixa de 3 anos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -32,7 +32,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Milho: produção, consumo e estoque/uso no mundo](graficos/agro_milho_mundo_20261124.png)
+![Milho: produção, consumo e estoque/uso no mundo](graficos/agro_milho_mundo_20261201.png)
 
 ### As 10 últimas safras
 
@@ -118,7 +118,7 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 Safra 2025/26: **144.010 mil t**, +3,09% contra 2024/25 (139.696 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
 
-![Milho: produção e produtividade no Brasil](graficos/agro_milho_brasil_20261124.png)
+![Milho: produção e produtividade no Brasil](graficos/agro_milho_brasil_20261201.png)
 
 ### Cada levantamento da safra 2025/26
 
@@ -181,26 +181,27 @@ Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Compradores e vendedores — CFTC
 
-Milho em Chicago, relatório de 24/11/2026.
+Milho em Chicago, relatório de 01/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 1.843.184 | — |
-| Fundos comprados | 227.399 | −16.778 |
-| Fundos vendidos | 300.236 | +22.197 |
-| Fundos, líquido | −72.837 | — |
-| Comerciais, líquido | −332.753 | — |
+| Posição aberta total | 1.804.092 | — |
+| Fundos comprados | 228.657 | +1.258 |
+| Fundos vendidos | 314.082 | +13.846 |
+| Fundos, líquido | −85.425 | — |
+| Comerciais, líquido | −340.793 | — |
 
-Em toda a série do acervo (1068 semanas, desde 13/06/2006), 26% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 25% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
 
-![Milho: líquido dos fundos em % da posição aberta](graficos/agro_milho_fundos_20261124.png)
+![Milho: líquido dos fundos em % da posição aberta](graficos/agro_milho_fundos_20261201.png)
 
-![Milho: fundos comprados e vendidos, e posição aberta](graficos/agro_milho_lados_20261124.png)
+![Milho: fundos comprados e vendidos, e posição aberta](graficos/agro_milho_lados_20261201.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 01/12/2026 | 1.804.092 | 228.657 | 314.082 | −85.425 | −4,74% | −340.793 |
 | 24/11/2026 | 1.843.184 | 227.399 | 300.236 | −72.837 | −3,95% | −332.753 |
 | 17/11/2026 | 1.954.229 | 244.177 | 278.039 | −33.862 | −1,73% | −372.059 |
 | 10/11/2026 | 1.979.758 | 243.161 | 265.789 | −22.628 | −1,14% | −399.128 |
@@ -212,17 +213,16 @@ Em toda a série do acervo (1068 semanas, desde 13/06/2006), 26% das semanas tiv
 | 29/09/2026 | 1.857.317 | 439.843 | 58.623 | +381.220 | 20,53% | −732.985 |
 | 22/09/2026 | 1.854.505 | 471.466 | 67.369 | +404.097 | 21,79% | −773.483 |
 | 15/09/2026 | 1.843.824 | 483.738 | 69.278 | +414.460 | 22,48% | −770.306 |
-| 08/09/2026 | 1.803.323 | 491.034 | 76.575 | +414.459 | 22,98% | −780.916 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −22,82% em 09/07/2024 | 22,98% em 08/09/2026 | −1,93% |
-| Série inteira (1068 semanas) | −22,82% em 09/07/2024 | 26,74% em 04/09/2012 | 5,57% |
+| Últimas 156 semanas | −22,82% em 09/07/2024 | 22,98% em 08/09/2026 | −1,88% |
+| Série inteira (1069 semanas) | −22,82% em 09/07/2024 | 26,74% em 04/09/2012 | 5,56% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **3 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **4 semanas seguidas**.
 
 ### Ano a ano
 
@@ -230,7 +230,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 47 | −5,75% | 7,11% | 22,98% | −3,95% |
+| 2026 | 48 | −5,75% | 6,87% | 22,98% | −4,74% |
 | 2025 | 52 | −12,65% | −0,32% | 17,90% | −1,47% |
 | 2024 | 53 | −22,82% | −10,69% | 13,56% | 13,56% |
 | 2023 | 52 | −16,43% | −2,38% | 17,00% | −13,43% |
@@ -257,17 +257,18 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Milho em Chicago, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+5.291 contratos**, os comerciais com **−29.334** e os pequenos com +24.043: **grandes acima dos comerciais**, há 39 semanas seguidas, desde o relatório de 03/03/2026.
+Milho em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+21.981 contratos**, os comerciais com **−41.871** e os pequenos com +19.890: **grandes acima dos comerciais**, há 40 semanas seguidas, desde o relatório de 03/03/2026.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
 
-![Milho em Chicago: comerciais, grandes e pequenos](graficos/agro_milho_cot_20261124.png)
+![Milho em Chicago: comerciais, grandes e pequenos](graficos/agro_milho_cot_20261201.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 01/12/2026 | +21.981 | −41.871 | +19.890 | +63.852 |
 | 24/11/2026 | +5.291 | −29.334 | +24.043 | +34.625 |
 | 17/11/2026 | +79.790 | −97.425 | +17.635 | +177.215 |
 | 10/11/2026 | +109.075 | −123.627 | +14.552 | +232.702 |
@@ -279,7 +280,6 @@ Milho em Chicago, relatório de 24/11/2026. Os grandes especuladores estão com 
 | 29/09/2026 | +509.501 | −448.508 | −60.993 | +958.009 |
 | 22/09/2026 | +535.801 | −474.811 | −60.990 | +1.010.612 |
 | 15/09/2026 | +542.384 | −476.845 | −65.539 | +1.019.229 |
-| 08/09/2026 | +542.999 | −470.605 | −72.394 | +1.013.604 |
 
 
 ### As últimas trocas de lado

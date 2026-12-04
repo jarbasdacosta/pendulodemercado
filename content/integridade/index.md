@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **03/12/2026**, com 59 tabelas no acervo · página gerada em 04/12/2026 18:30*
+*Pregão conferido: **03/12/2026**, com 59 tabelas no acervo · página gerada em 04/12/2026 19:07*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
-| Páginas publicadas | 397 |
+| Páginas publicadas | 398 |
 | Conferências cruzadas das páginas | 72 certas, nenhuma divergência |
-| Página escrita mais recentemente | 04/12 18:30 |
+| Página escrita mais recentemente | 04/12 19:07 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -126,9 +126,9 @@ Pregão mais recente declarado por alguma página: **04/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `por-onde-comecar.md` | 16/11 15:20 | 18.1 |
+| `por-onde-comecar.md` | 16/11 15:20 | 18.2 |
 | `autopsias/index.md` | 19/11 14:39 | 15.2 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 12.0 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 12.1 |
 | `espectro/index.md` | 27/11 21:22 | 6.9 |
 | `ofertas.md` | 28/11 07:15 | 6.5 |
 
@@ -148,7 +148,7 @@ Outras **25** estão **dispensadas** de declarar `pregao:` por não se referirem
 
 Cada página do safecluster é conferida contra as operações do motor. Isso não basta: em 17/11/2026 a página de operações mostrava o pregão do dia e o extrato da carteira parava no dia anterior — **as duas corretas em relação à própria fonte, e contraditórias entre si**. A auditoria passou com "68 certas, 0 erradas" porque ninguém comparava as duas versões do mesmo fato. Desde 18/11/2026 ela também compara.
 
-*Última auditoria: 2026-12-03 às 20:20:26 · 72 conferências, 0 divergência(s).*
+*Última auditoria: 2026-12-04 às 18:48:00 · 72 conferências, 0 divergência(s).*
 
 Nenhuma divergência entre páginas nesta rodada.
 

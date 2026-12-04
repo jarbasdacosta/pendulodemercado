@@ -3,7 +3,7 @@ title: "🍊 Suco de laranja"
 date: 2026-12-04
 ---
 
-*USDA de 01/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 17:13*
+*USDA de 01/2026 · CFTC de 01/12/2026 · página gerada em 04/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -12,14 +12,14 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Mundo.** Para 2025/26 o USDA estima produção de **1.351.218** (+0,81% contra 2024/25) e consumo de **1.168.392** (+3,95%), em t. O estoque final, 249.515, cobre **21,4% do consumo de um ano**; 36% das 25 safras desde 2001/02 tiveram relação igual ou menor.
 
-**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **−2.129 contratos**, −20,47% da posição aberta. Nas últimas 156 semanas, 7% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−2.534 contratos**, −23,55% da posição aberta. Nas últimas 156 semanas, 6% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
 
 ## Fora do comum
 
-- **Fundos num extremo**: fundos no quinto menos comprado de 3 anos (7% das últimas 156 semanas tiveram posição igual ou menor).
+- **Fundos num extremo**: fundos no quinto menos comprado de 3 anos (6% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
@@ -30,7 +30,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 25 
 
 Estimativa do USDA datada de **01/2026**, em t. É a soma dos países do arquivo do USDA, de 2001/02 em diante.
 
-![Suco de laranja: produção, consumo e estoque/uso no mundo](graficos/agro_suco-de-laranja_mundo_20261124.png)
+![Suco de laranja: produção, consumo e estoque/uso no mundo](graficos/agro_suco-de-laranja_mundo_20261201.png)
 
 ### As 10 últimas safras
 
@@ -114,26 +114,27 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ## Compradores e vendedores — CFTC
 
-Suco de laranja concentrado em Nova York, relatório de 24/11/2026.
+Suco de laranja concentrado em Nova York, relatório de 01/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 10.399 | — |
-| Fundos comprados | 2.311 | −94 |
-| Fundos vendidos | 4.440 | +441 |
-| Fundos, líquido | −2.129 | — |
-| Comerciais, líquido | +524 | — |
+| Posição aberta total | 10.759 | — |
+| Fundos comprados | 2.257 | −54 |
+| Fundos vendidos | 4.791 | +351 |
+| Fundos, líquido | −2.534 | — |
+| Comerciais, líquido | +894 | — |
 
-Em toda a série do acervo (1068 semanas, desde 13/06/2006), 13% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 11% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
 
-![Suco de laranja: líquido dos fundos em % da posição aberta](graficos/agro_suco-de-laranja_fundos_20261124.png)
+![Suco de laranja: líquido dos fundos em % da posição aberta](graficos/agro_suco-de-laranja_fundos_20261201.png)
 
-![Suco de laranja: fundos comprados e vendidos, e posição aberta](graficos/agro_suco-de-laranja_lados_20261124.png)
+![Suco de laranja: fundos comprados e vendidos, e posição aberta](graficos/agro_suco-de-laranja_lados_20261201.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 01/12/2026 | 10.759 | 2.257 | 4.791 | −2.534 | −23,55% | +894 |
 | 24/11/2026 | 10.399 | 2.311 | 4.440 | −2.129 | −20,47% | +524 |
 | 17/11/2026 | 10.635 | 2.405 | 3.999 | −1.594 | −14,99% | −251 |
 | 10/11/2026 | 10.249 | 2.484 | 3.754 | −1.270 | −12,39% | −852 |
@@ -145,17 +146,16 @@ Em toda a série do acervo (1068 semanas, desde 13/06/2006), 13% das semanas tiv
 | 29/09/2026 | 9.471 | 2.206 | 3.483 | −1.277 | −13,48% | −1.411 |
 | 22/09/2026 | 9.571 | 2.335 | 3.696 | −1.361 | −14,22% | −1.575 |
 | 15/09/2026 | 9.475 | 2.554 | 3.687 | −1.133 | −11,96% | −1.847 |
-| 08/09/2026 | 9.558 | 2.589 | 3.798 | −1.209 | −12,65% | −1.757 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −38,26% em 16/12/2025 | 52,30% em 31/12/2024 | 11,52% |
-| Série inteira (1068 semanas) | −44,53% em 29/01/2019 | 57,73% em 12/07/2011 | 11,82% |
+| Últimas 156 semanas | −38,26% em 16/12/2025 | 52,30% em 31/12/2024 | 11,16% |
+| Série inteira (1069 semanas) | −44,53% em 29/01/2019 | 57,73% em 12/07/2011 | 11,79% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **5 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **6 semanas seguidas**.
 
 ### Ano a ano
 
@@ -163,7 +163,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 47 | −27,57% | −4,69% | 21,21% | −20,47% |
+| 2026 | 48 | −27,57% | −5,08% | 21,21% | −23,55% |
 | 2025 | 52 | −38,26% | 8,25% | 50,77% | −28,37% |
 | 2024 | 53 | 5,83% | 27,92% | 52,30% | 52,30% |
 | 2023 | 52 | 20,47% | 39,70% | 51,74% | 20,47% |
@@ -190,17 +190,18 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Suco de laranja concentrado em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **−1.262 contratos**, os comerciais com **+1.354** e os pequenos com −92: **grandes abaixo dos comerciais**, há 5 semanas seguidas, desde o relatório de 27/10/2026.
+Suco de laranja concentrado em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **−1.681 contratos**, os comerciais com **+1.679** e os pequenos com +2: **grandes abaixo dos comerciais**, há 6 semanas seguidas, desde o relatório de 27/10/2026.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
 
-![Suco de laranja concentrado em Nova York: comerciais, grandes e pequenos](graficos/agro_suco-de-laranja_cot_20261124.png)
+![Suco de laranja concentrado em Nova York: comerciais, grandes e pequenos](graficos/agro_suco-de-laranja_cot_20261201.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 01/12/2026 | −1.681 | +1.679 | +2 | −3.360 |
 | 24/11/2026 | −1.262 | +1.354 | −92 | −2.616 |
 | 17/11/2026 | −582 | +598 | −16 | −1.180 |
 | 10/11/2026 | −178 | −78 | +256 | −100 |
@@ -212,7 +213,6 @@ Suco de laranja concentrado em Nova York, relatório de 24/11/2026. Os grandes e
 | 29/09/2026 | +630 | −870 | +240 | +1.500 |
 | 22/09/2026 | +700 | −870 | +170 | +1.570 |
 | 15/09/2026 | +948 | −1.186 | +238 | +2.134 |
-| 08/09/2026 | +972 | −1.090 | +118 | +2.062 |
 
 
 ### As últimas trocas de lado

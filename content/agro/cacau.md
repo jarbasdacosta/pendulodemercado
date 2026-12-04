@@ -3,14 +3,14 @@ title: "🍫 Cacau"
 date: 2026-12-04
 ---
 
-*CFTC de 24/11/2026 · página gerada em 04/12/2026 17:13*
+*CFTC de 01/12/2026 · página gerada em 04/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **−15.974 contratos**, −9,89% da posição aberta. Nas últimas 156 semanas, 4% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−16.431 contratos**, −10,21% da posição aberta. Nas últimas 156 semanas, 4% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -30,26 +30,27 @@ Critérios desta página: fundos no quinto mais comprado ou menos comprado de 15
 
 ## Compradores e vendedores — CFTC
 
-Cacau em Nova York, relatório de 24/11/2026.
+Cacau em Nova York, relatório de 01/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 161.527 | — |
-| Fundos comprados | 17.139 | +1.227 |
-| Fundos vendidos | 33.113 | −2.012 |
-| Fundos, líquido | −15.974 | — |
-| Comerciais, líquido | −18.731 | — |
+| Posição aberta total | 161.000 | — |
+| Fundos comprados | 16.750 | −389 |
+| Fundos vendidos | 33.181 | +68 |
+| Fundos, líquido | −16.431 | — |
+| Comerciais, líquido | −18.838 | — |
 
-Em toda a série do acervo (1068 semanas, desde 13/06/2006), 7% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 7% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
 
-![Cacau: líquido dos fundos em % da posição aberta](graficos/agro_cacau_fundos_20261124.png)
+![Cacau: líquido dos fundos em % da posição aberta](graficos/agro_cacau_fundos_20261201.png)
 
-![Cacau: fundos comprados e vendidos, e posição aberta](graficos/agro_cacau_lados_20261124.png)
+![Cacau: fundos comprados e vendidos, e posição aberta](graficos/agro_cacau_lados_20261201.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 01/12/2026 | 161.000 | 16.750 | 33.181 | −16.431 | −10,21% | −18.838 |
 | 24/11/2026 | 161.527 | 17.139 | 33.113 | −15.974 | −9,89% | −18.731 |
 | 17/11/2026 | 170.032 | 15.912 | 35.125 | −19.213 | −11,30% | −15.699 |
 | 10/11/2026 | 182.266 | 16.617 | 35.462 | −18.845 | −10,34% | −15.638 |
@@ -61,17 +62,16 @@ Em toda a série do acervo (1068 semanas, desde 13/06/2006), 7% das semanas tive
 | 29/09/2026 | 183.888 | 18.590 | 34.612 | −16.022 | −8,71% | −13.483 |
 | 22/09/2026 | 178.964 | 17.515 | 33.921 | −16.406 | −9,17% | −14.481 |
 | 15/09/2026 | 182.691 | 22.660 | 32.199 | −9.539 | −5,22% | −23.740 |
-| 08/09/2026 | 178.092 | 24.036 | 32.793 | −8.757 | −4,92% | −24.558 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −11,36% em 09/06/2026 | 31,77% em 26/11/2024 | 10,13% |
-| Série inteira (1068 semanas) | −20,95% em 22/08/2017 | 38,91% em 12/11/2013 | 11,05% |
+| Últimas 156 semanas | −11,36% em 09/06/2026 | 31,77% em 26/11/2024 | 9,90% |
+| Série inteira (1069 semanas) | −20,95% em 22/08/2017 | 38,91% em 12/11/2013 | 11,03% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **5 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **6 semanas seguidas**.
 
 ### Ano a ano
 
@@ -79,7 +79,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 47 | −11,36% | −6,10% | 0,11% | −9,89% |
+| 2026 | 48 | −11,36% | −6,19% | 0,11% | −10,21% |
 | 2025 | 52 | −10,63% | 11,88% | 28,57% | −1,38% |
 | 2024 | 53 | 11,45% | 21,71% | 31,77% | 30,24% |
 | 2023 | 52 | 0,85% | 17,69% | 28,19% | 23,68% |
@@ -106,17 +106,18 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Cacau em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **−13.831 contratos**, os comerciais com **+12.803** e os pequenos com +1.028: **grandes abaixo dos comerciais**, há 12 semanas seguidas, desde o relatório de 08/09/2026.
+Cacau em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **−14.371 contratos**, os comerciais com **+13.766** e os pequenos com +605: **grandes abaixo dos comerciais**, há 13 semanas seguidas, desde o relatório de 08/09/2026.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
 
-![Cacau em Nova York: comerciais, grandes e pequenos](graficos/agro_cacau_cot_20261124.png)
+![Cacau em Nova York: comerciais, grandes e pequenos](graficos/agro_cacau_cot_20261201.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 01/12/2026 | −14.371 | +13.766 | +605 | −28.137 |
 | 24/11/2026 | −13.831 | +12.803 | +1.028 | −26.634 |
 | 17/11/2026 | −17.653 | +17.844 | −191 | −35.497 |
 | 10/11/2026 | −16.863 | +17.280 | −417 | −34.143 |
@@ -128,7 +129,6 @@ Cacau em Nova York, relatório de 24/11/2026. Os grandes especuladores estão co
 | 29/09/2026 | −14.119 | +12.806 | +1.313 | −26.925 |
 | 22/09/2026 | −15.050 | +13.275 | +1.775 | −28.325 |
 | 15/09/2026 | −6.938 | +3.397 | +3.541 | −10.335 |
-| 08/09/2026 | −6.517 | +3.206 | +3.311 | −9.723 |
 
 
 ### As últimas trocas de lado

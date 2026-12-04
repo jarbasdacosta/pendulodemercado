@@ -3,7 +3,7 @@ title: "🧵 Algodão"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 17:13*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 04/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -14,14 +14,14 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Brasil.** A CONAB estima **4.144 mil t** em 2025/26, +2,04% contra 2024/25.
 
-**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+43.343 contratos**, 13,96% da posição aberta. Nas últimas 156 semanas, 81% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+57.314 contratos**, 17,05% da posição aberta. Nas últimas 156 semanas, 87% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
 
 ## Fora do comum
 
-- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (81% das últimas 156 semanas tiveram posição igual ou menor).
+- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (87% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
@@ -32,7 +32,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **11/2026**, em mil fardos de 480 libras. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Algodão: produção, consumo e estoque/uso no mundo](graficos/agro_algodao_mundo_20261124.png)
+![Algodão: produção, consumo e estoque/uso no mundo](graficos/agro_algodao_mundo_20261201.png)
 
 ### As 10 últimas safras
 
@@ -118,7 +118,7 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 Safra 2025/26: **4.144 mil t**, +2,04% contra 2024/25 (4.061 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
 
-![Algodão: produção e produtividade no Brasil](graficos/agro_algodao_brasil_20261124.png)
+![Algodão: produção e produtividade no Brasil](graficos/agro_algodao_brasil_20261201.png)
 
 ### Cada levantamento da safra 2025/26
 
@@ -178,26 +178,27 @@ Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Compradores e vendedores — CFTC
 
-Algodão nº 2 em Nova York, relatório de 24/11/2026.
+Algodão nº 2 em Nova York, relatório de 01/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 310.435 | — |
-| Fundos comprados | 56.755 | −4.121 |
-| Fundos vendidos | 13.412 | −1.674 |
-| Fundos, líquido | +43.343 | — |
-| Comerciais, líquido | −115.736 | — |
+| Posição aberta total | 336.116 | — |
+| Fundos comprados | 69.298 | +12.543 |
+| Fundos vendidos | 11.984 | −1.428 |
+| Fundos, líquido | +57.314 | — |
+| Comerciais, líquido | −129.770 | — |
 
-Em toda a série do acervo (1068 semanas, desde 13/06/2006), 49% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 59% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
 
-![Algodão: líquido dos fundos em % da posição aberta](graficos/agro_algodao_fundos_20261124.png)
+![Algodão: líquido dos fundos em % da posição aberta](graficos/agro_algodao_fundos_20261201.png)
 
-![Algodão: fundos comprados e vendidos, e posição aberta](graficos/agro_algodao_lados_20261124.png)
+![Algodão: fundos comprados e vendidos, e posição aberta](graficos/agro_algodao_lados_20261201.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 01/12/2026 | 336.116 | 69.298 | 11.984 | +57.314 | 17,05% | −129.770 |
 | 24/11/2026 | 310.435 | 56.755 | 13.412 | +43.343 | 13,96% | −115.736 |
 | 17/11/2026 | 340.663 | 60.876 | 15.086 | +45.790 | 13,44% | −125.262 |
 | 10/11/2026 | 358.337 | 65.955 | 19.573 | +46.382 | 12,94% | −119.559 |
@@ -209,17 +210,16 @@ Em toda a série do acervo (1068 semanas, desde 13/06/2006), 49% das semanas tiv
 | 29/09/2026 | 389.494 | 84.353 | 16.516 | +67.837 | 17,42% | −148.114 |
 | 22/09/2026 | 384.016 | 88.885 | 12.703 | +76.182 | 19,84% | −154.611 |
 | 15/09/2026 | 380.206 | 104.258 | 12.323 | +91.935 | 24,18% | −166.403 |
-| 08/09/2026 | 380.405 | 108.667 | 13.300 | +95.367 | 25,07% | −174.281 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −29,05% em 04/03/2025 | 35,52% em 05/03/2024 | −6,08% |
-| Série inteira (1068 semanas) | −29,05% em 04/03/2025 | 40,28% em 16/05/2017 | 10,78% |
+| Últimas 156 semanas | −29,05% em 04/03/2025 | 35,52% em 05/03/2024 | −5,98% |
+| Série inteira (1069 semanas) | −29,05% em 04/03/2025 | 40,28% em 16/05/2017 | 10,79% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **1 semana seguida**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **2 semanas seguidas**.
 
 ### Ano a ano
 
@@ -227,7 +227,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 47 | −23,83% | 6,14% | 26,31% | 13,96% |
+| 2026 | 48 | −23,83% | 6,36% | 26,31% | 17,05% |
 | 2025 | 52 | −29,05% | −21,69% | −10,92% | −16,13% |
 | 2024 | 53 | −22,94% | −2,15% | 35,52% | −17,38% |
 | 2023 | 52 | −13,12% | 2,57% | 22,50% | −1,63% |
@@ -254,17 +254,18 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Algodão nº 2 em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+69.262 contratos**, os comerciais com **−72.332** e os pequenos com +3.070: **grandes acima dos comerciais**, há 37 semanas seguidas, desde o relatório de 17/03/2026.
+Algodão nº 2 em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+75.864 contratos**, os comerciais com **−82.015** e os pequenos com +6.151: **grandes acima dos comerciais**, há 38 semanas seguidas, desde o relatório de 17/03/2026.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
 
-![Algodão nº 2 em Nova York: comerciais, grandes e pequenos](graficos/agro_algodao_cot_20261124.png)
+![Algodão nº 2 em Nova York: comerciais, grandes e pequenos](graficos/agro_algodao_cot_20261201.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 01/12/2026 | +75.864 | −82.015 | +6.151 | +157.879 |
 | 24/11/2026 | +69.262 | −72.332 | +3.070 | +141.594 |
 | 17/11/2026 | +68.565 | −73.051 | +4.486 | +141.616 |
 | 10/11/2026 | +78.084 | −83.348 | +5.264 | +161.432 |
@@ -276,7 +277,6 @@ Algodão nº 2 em Nova York, relatório de 24/11/2026. Os grandes especuladores 
 | 29/09/2026 | +96.613 | −104.441 | +7.828 | +201.054 |
 | 22/09/2026 | +103.028 | −112.810 | +9.782 | +215.838 |
 | 15/09/2026 | +116.773 | −125.686 | +8.913 | +242.459 |
-| 08/09/2026 | +122.751 | −133.254 | +10.503 | +256.005 |
 
 
 ### As últimas trocas de lado

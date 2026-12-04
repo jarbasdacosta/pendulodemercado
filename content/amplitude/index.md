@@ -1,24 +1,24 @@
 ---
 title: "📊 Amplitude (Market Breadth)"
-date: 2026-12-03
-pregao: 2026-12-03
+date: 2026-12-04
+pregao: 2026-12-04
 description: "Porcentagem das ações do Ibovespa acima das médias de 20, 50 e 200 pregões"
 tags: [amplitude]
 ---
 
-*Atualizado 03/12/2026 19:03 · fechamento de 03/12/2026.*
+*Atualizado 04/12/2026 19:04 · fechamento de 04/12/2026.*
 
 A **amplitude** mostra quantas ações do Ibovespa estão acompanhando o movimento do índice: a porcentagem das ações da carteira que estão **acima das suas médias** de 20, 50 e 200 pregões. O **sentimento** é a média das três. **Abaixo de 20**: quase todas as ações caindo — exaustão vendedora, região de fundos. **Acima de 80**: quase todas subindo — força generalizada (no teste, **não** aumentou o risco de queda).
 
-> [!note] Sentimento **36%** ▼ · neutra
-> Acima da MM 20: **52%** · MM 50: **25%** · MM 200: **32%** <small>(75 de 76 ações com dados)</small>
+> [!note] Sentimento **33%** ▼ · neutra
+> Acima da MM 20: **49%** · MM 50: **21%** · MM 200: **29%** <small>(75 de 76 ações com dados)</small>
 
-<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261203" title="Amplitude do Ibovespa — interativo" style="width:100%;height:640px;border:0;border-radius:8px" loading="lazy"></iframe>
+<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261204" title="Amplitude do Ibovespa — interativo" style="width:100%;height:640px;border:0;border-radius:8px" loading="lazy"></iframe>
 
-*Gráfico interativo: clique na legenda para ligar/desligar cada linha, arraste ou use a rodinha para zoom, botões 3m · 6m · 1a · 3a · 5a · tudo. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261203" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
+*Gráfico interativo: clique na legenda para ligar/desligar cada linha, arraste ou use a rodinha para zoom, botões 3m · 6m · 1a · 3a · 5a · tudo. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/amplitude_grafico.html?v=20261204" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
 
 > [!note]- Imagem estática (últimos 3 anos)
-> ![Amplitude do Ibovespa](graficos/amplitude_20261203.png)
+> ![Amplitude do Ibovespa](graficos/amplitude_20261204.png)
 
 📈 Veja também a **[linha de avanço e declínio](amplitude/avanco-declinio)** — quantas ações do Ibovespa subiram menos quantas caíram, dia a dia, e se ela acompanha os topos do índice.
 
@@ -26,7 +26,8 @@ A **amplitude** mostra quantas ações do Ibovespa estão acompanhando o movimen
 
 | Data | Sentimento | MM 20 | MM 50 | MM 200 |
 |---|---|---|---|---|
-| 03/12/2026 | **36%**  | 52% | 25% | 32% |
+| 04/12/2026 | **33%**  | 49% | 21% | 29% |
+| 03/12/2026 | **36%**  | 53% | 24% | 33% |
 | 02/12/2026 | **46%**  | 68% | 28% | 43% |
 | 01/12/2026 | **52%**  | 76% | 34% | 45% |
 | 30/11/2026 | **63%**  | 87% | 49% | 53% |
@@ -35,7 +36,6 @@ A **amplitude** mostra quantas ações do Ibovespa estão acompanhando o movimen
 | 25/11/2026 | **33%**  | 57% | 17% | 26% |
 | 24/11/2026 | **29%**  | 45% | 18% | 22% |
 | 23/11/2026 | **25%**  | 34% | 18% | 24% |
-| 19/11/2026 | **24%**  | 32% | 16% | 24% |
 
 ## Quando entrou nas zonas
 

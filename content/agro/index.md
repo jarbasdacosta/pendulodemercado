@@ -4,7 +4,7 @@ date: 2026-12-04
 pregao: 2026-12-03
 ---
 
-*Dados da B3 de 03/12/2026 · atualizado em 04/12/2026 06:31*
+*Dados da B3 de 03/12/2026 · atualizado em 04/12/2026 19:06*
 
 
 <!-- NOTAS-INICIO -->
@@ -30,6 +30,12 @@ há aperto imediato, e quem precisa da mercadoria agora paga prêmio para não e
 
 Esta página mostra a curva de cada commodity negociada na B3, com a posição em aberto de cada
 vencimento ao lado — porque vencimento sem posição tem preço publicado e não tem mercado.
+
+> [!tip] Produção, estoque, consumo e fundos: uma página por commodity
+> A curva daqui é o preço na B3. O que está por trás dele fica numa página por commodity, com
+> o mundo pelo USDA, a safra do Brasil pela CONAB e a posição dos fundos pela CFTC:
+>
+> ☕ [Café](cafe) · 🌱 [Soja](soja) · 🌱 [Farelo de soja](farelo-de-soja) · 🌱 [Óleo de soja](oleo-de-soja) · 🌽 [Milho](milho) · 🌾 [Trigo](trigo) · 🍚 [Arroz](arroz) · 🍬 [Açúcar](acucar) · 🧵 [Algodão](algodao) · 🐂 [Boi](boi) · 🍊 [Suco de laranja](suco-de-laranja) · 🍫 [Cacau](cacau)
 
 > [!abstract] O agro na B3 hoje
 > **5 commodities** com mercado ativo, somando **37 vencimentos** com posição acima de 100 contratos.

@@ -3,7 +3,7 @@ title: "🌱 Farelo de soja"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 17:13*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 04/12/2026 19:06*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -12,14 +12,14 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Mundo.** Para 2026/27 o USDA estima produção de **302.609** (+2,91% contra 2025/26) e consumo de **298.159** (+3,30%), em mil t. O estoque final, 20.008, cobre **6,7% do consumo de um ano**; 78% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
-**Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+110.001 contratos**, 19,01% da posição aberta. Nas últimas 156 semanas, 83% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+149.044 contratos**, 25,75% da posição aberta. Nas últimas 156 semanas, 96% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
 
 ## Fora do comum
 
-- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (83% das últimas 156 semanas tiveram posição igual ou menor).
+- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (96% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
@@ -30,7 +30,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Farelo de soja: produção, consumo e estoque/uso no mundo](graficos/agro_farelo-de-soja_mundo_20261124.png)
+![Farelo de soja: produção, consumo e estoque/uso no mundo](graficos/agro_farelo-de-soja_mundo_20261201.png)
 
 ### As 10 últimas safras
 
@@ -114,26 +114,27 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ## Compradores e vendedores — CFTC
 
-Farelo de soja em Chicago, relatório de 24/11/2026.
+Farelo de soja em Chicago, relatório de 01/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 578.743 | — |
-| Fundos comprados | 136.147 | +15.104 |
-| Fundos vendidos | 26.146 | −14.287 |
-| Fundos, líquido | +110.001 | — |
-| Comerciais, líquido | −264.625 | — |
+| Posição aberta total | 578.873 | — |
+| Fundos comprados | 166.578 | +30.431 |
+| Fundos vendidos | 17.534 | −8.612 |
+| Fundos, líquido | +149.044 | — |
+| Comerciais, líquido | −290.424 | — |
 
-Em toda a série do acervo (1068 semanas, desde 13/06/2006), 72% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 93% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
 
-![Farelo de soja: líquido dos fundos em % da posição aberta](graficos/agro_farelo-de-soja_fundos_20261124.png)
+![Farelo de soja: líquido dos fundos em % da posição aberta](graficos/agro_farelo-de-soja_fundos_20261201.png)
 
-![Farelo de soja: fundos comprados e vendidos, e posição aberta](graficos/agro_farelo-de-soja_lados_20261124.png)
+![Farelo de soja: fundos comprados e vendidos, e posição aberta](graficos/agro_farelo-de-soja_lados_20261201.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 01/12/2026 | 578.873 | 166.578 | 17.534 | +149.044 | 25,75% | −290.424 |
 | 24/11/2026 | 578.743 | 136.147 | 26.146 | +110.001 | 19,01% | −264.625 |
 | 17/11/2026 | 586.450 | 121.043 | 40.433 | +80.610 | 13,75% | −246.569 |
 | 10/11/2026 | 576.238 | 116.511 | 49.858 | +66.653 | 11,57% | −240.156 |
@@ -145,17 +146,16 @@ Em toda a série do acervo (1068 semanas, desde 13/06/2006), 72% das semanas tiv
 | 29/09/2026 | 629.109 | 215.318 | 7.740 | +207.578 | 33,00% | −356.039 |
 | 22/09/2026 | 657.637 | 202.722 | 11.635 | +191.087 | 29,06% | −350.359 |
 | 15/09/2026 | 683.474 | 195.227 | 12.116 | +183.111 | 26,79% | −351.266 |
-| 08/09/2026 | 667.618 | 173.079 | 15.390 | +157.689 | 23,62% | −318.954 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −19,65% em 01/07/2025 | 33,00% em 29/09/2026 | 2,03% |
-| Série inteira (1068 semanas) | −22,23% em 12/09/2006 | 38,30% em 08/05/2012 | 10,13% |
+| Últimas 156 semanas | −19,65% em 01/07/2025 | 33,00% em 29/09/2026 | 2,04% |
+| Série inteira (1069 semanas) | −22,23% em 12/09/2006 | 38,30% em 08/05/2012 | 10,15% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **1 semana seguida**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **2 semanas seguidas**.
 
 ### Ano a ano
 
@@ -163,7 +163,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 47 | −8,14% | 13,93% | 33,00% | 19,01% |
+| 2026 | 48 | −8,14% | 14,18% | 33,00% | 25,75% |
 | 2025 | 52 | −19,65% | −11,23% | 10,19% | −2,70% |
 | 2024 | 53 | −15,77% | 3,22% | 25,33% | −11,35% |
 | 2023 | 52 | 7,41% | 19,91% | 36,80% | 14,45% |
@@ -190,17 +190,18 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Farelo de soja em Chicago, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+145.227 contratos**, os comerciais com **−163.442** e os pequenos com +18.215: **grandes acima dos comerciais**, há 43 semanas seguidas, desde o relatório de 03/02/2026.
+Farelo de soja em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+170.272 contratos**, os comerciais com **−189.683** e os pequenos com +19.411: **grandes acima dos comerciais**, há 44 semanas seguidas, desde o relatório de 03/02/2026.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
 
-![Farelo de soja em Chicago: comerciais, grandes e pequenos](graficos/agro_farelo-de-soja_cot_20261124.png)
+![Farelo de soja em Chicago: comerciais, grandes e pequenos](graficos/agro_farelo-de-soja_cot_20261201.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 01/12/2026 | +170.272 | −189.683 | +19.411 | +359.955 |
 | 24/11/2026 | +145.227 | −163.442 | +18.215 | +308.669 |
 | 17/11/2026 | +117.800 | −137.553 | +19.753 | +255.353 |
 | 10/11/2026 | +110.103 | −129.083 | +18.980 | +239.186 |
@@ -212,7 +213,6 @@ Farelo de soja em Chicago, relatório de 24/11/2026. Os grandes especuladores es
 | 29/09/2026 | +216.481 | −236.376 | +19.895 | +452.857 |
 | 22/09/2026 | +208.361 | −231.969 | +23.608 | +440.330 |
 | 15/09/2026 | +207.751 | −232.519 | +24.768 | +440.270 |
-| 08/09/2026 | +176.561 | −200.522 | +23.961 | +377.083 |
 
 
 ### As últimas trocas de lado

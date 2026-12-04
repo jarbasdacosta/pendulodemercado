@@ -1,7 +1,7 @@
 ---
 title: "🎯 Operações"
 date: 2026-12-04
-pregao: 2026-12-03
+pregao: 2026-12-04
 tags: [operacoes]
 description: "Regras de compra testadas no Ibovespa, com placar ao vivo desde 23/10/2026"
 ---
@@ -58,17 +58,12 @@ description: "Regras de compra testadas no Ibovespa, com placar ao vivo desde 23
 
 Regras de **compra** testadas no Ibovespa 2000–2026 e **congeladas em 23/10/2026**. Daqui para frente cada operação entra no **placar ao vivo**, o único resultado sem nenhum ajuste ao histórico. Nenhuma regra de venda passou nos testes ([por quê](metodologia/o-que-nao-passou)).
 
-> [!tip] 🎯 Operações — último candle
-> - ⚪ Tendência Diário: **saída** (-2,5%)
->
-> [Ver operações](operacoes/)
-
 ## 🟢 Posições em aberto
 
 _Nenhuma posição aberta agora._
 
 > [!info] 🌊 Contexto do IMA para compras
-> 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 10% · ζ Fundo 52% em 03/12
+> 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 8% · ζ Fundo 50% em 04/12
 > Informa, não filtra: veja como as compras se saíram em cada contexto no [🏆 Ranking](operacoes/ranking#contexto-do-ima).
 
 ## Agora
