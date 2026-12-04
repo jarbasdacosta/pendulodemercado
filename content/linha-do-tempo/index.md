@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 04/12/2026 13:20 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 04/12/2026 13:30 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 04/12/2026 · 14 eventos
+### Hoje · sex, 04/12/2026 · 15 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **13:27** | Café · Posição dos fundos no Coffee C | ☕ Passou a ser acompanhado: fundos no quinto menos comprado de 3 anos ⏱ | Coffee C na ICE de Nova York · relatório da CFTC de 24/11/2026 · fundos com líquido de +5.690 contratos (4,07% da posição aberta) · 1% das últimas 156 semanas tiveram posição igual ou menor | — |
 | **06:31** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 03/12/2026 · 1.344.573 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
 | **06:31** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 03/12/2026 · 927.995 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
 | **06:31** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 03/12/2026 · 787.706 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
@@ -105,7 +106,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 218 | 20 | 31 | 35 | 37 |
+| **[2026](linha-do-tempo/2026)** | 219 | 20 | 31 | 35 | 37 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |

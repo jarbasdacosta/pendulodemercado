@@ -31,6 +31,8 @@ As páginas daqui saem todas de registros públicos da B3, não de opinião:
 - **[Contratos em aberto](derivativos)** — quanta posição está montada em cada futuro e em
   cada opção, quanto do mercado a termo está em pé, e de que lado a posição está entrando ou
   sendo desmontada.
+- **[Café](cafe)** — o preço físico no Brasil (CEPEA), o indicador internacional (ICO) e a
+  posição dos fundos em Nova York (CFTC), cada um com a data do próprio dado.
 
 **Como ler as duas juntas.** O aluguel mostra aposta contra uma ação específica, com custo
 diário de carregamento — posição que dói enquanto existe. Os contratos em aberto mostram
