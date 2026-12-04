@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 04/12/2026 05:10 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 04/12/2026 06:32 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,9 +18,24 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 04/12/2026
+### Hoje · sex, 04/12/2026 · 14 eventos
 
-*Nenhum evento hoje até agora.*
+| Hora | Módulo | Evento | Detalhe | 📲 |
+|---|---|---|---|---|
+| **06:31** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 03/12/2026 · 1.344.573 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
+| **06:31** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 03/12/2026 · 927.995 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
+| **06:31** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 03/12/2026 · 787.706 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
+| **06:31** | Derivativos · IND | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Ibovespa · fechamento do pregão de 03/12/2026 · 210.370 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
+| **06:31** | Derivativos · DAP | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Cupom de IPCA · fechamento do pregão de 03/12/2026 · 3.528.019 contratos em aberto · ajuste 89.107,83 (0,0% no dia) · preço cai com posição nova entrando | — |
+| **06:31** | Derivativos · BGI | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Boi Gordo · fechamento do pregão de 03/12/2026 · 39.014 contratos em aberto · ajuste 401,35 (-0,6% no dia) · preço cai com posição nova entrando | — |
+| **06:31** | Derivativos · CCM | 📊 Liquidação → Sem direção ⏱ | Milho · fechamento do pregão de 03/12/2026 · 150.763 contratos em aberto · ajuste 69,61 (-0,6% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:31** | Derivativos · T10 | 📊 Dinheiro novo vendendo → Sem direção ⏱ | US Treasury Note de 10 Anos · fechamento do pregão de 03/12/2026 · 3.796 contratos em aberto · ajuste 105,50 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:31** | Derivativos · SOL | 📊 Passou a ser acompanhado: Dinheiro novo vendendo ⏱ | Futuro de Solana · fechamento do pregão de 03/12/2026 · 1.139 contratos em aberto · ajuste 68,11 (-6,1% no dia) · preço cai com posição nova entrando | — |
+| **06:31** | Derivativos · GLD | 📊 Vendido recomprando → Sem direção ⏱ | FUTURO OURO FINO · fechamento do pregão de 03/12/2026 · 152.134 contratos em aberto · ajuste 3.789,00 (+2,5% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **06:31** | Derivativos · ETH | 📊 Sem direção → Dinheiro novo comprando ⏱ | Etanol Hidratado · fechamento do pregão de 03/12/2026 · 19.197 contratos em aberto · ajuste 3.192,50 (+0,5% no dia) · preço sobe com posição nova entrando | — |
+| **06:31** | Derivativos · PETRP | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Contrato Futuro de PETR4 · fechamento do pregão de 03/12/2026 · 10.106.100 contratos em aberto · ajuste 41,62 (-1,0% no dia) · preço cai com posição nova entrando | — |
+| **06:31** | Derivativos · VALEO | 📊 Sem direção → Vendido recomprando ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 03/12/2026 · 2.372.300 contratos em aberto · ajuste 58,07 (+0,8% no dia) · preço sobe com posição sendo desmontada | — |
+| **06:31** | Derivativos · SJC | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 03/12/2026 · 4.225 contratos em aberto · ajuste 28,00 (-0,7% no dia) · preço cai com posição nova entrando | — |
 
 ### qui, 03/12/2026 · 16 eventos
 
@@ -90,7 +105,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 209 | 20 | 31 | 35 | 37 |
+| **[2026](linha-do-tempo/2026)** | 223 | 20 | 31 | 35 | 37 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |

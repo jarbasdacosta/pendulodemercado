@@ -1,12 +1,12 @@
 ---
 title: "🔎 Auditoria"
-date: 2026-12-03
-pregao: 2026-12-02
+date: 2026-12-04
+pregao: 2026-12-03
 description: "O que foi conferido, contra qual fonte e quando — medido na hora, tabela por tabela e página por página"
 tags: [integridade]
 ---
 
-*Pregão conferido: **02/12/2026**, com 58 tabelas no acervo · página gerada em 03/12/2026 19:04*
+*Pregão conferido: **03/12/2026**, com 59 tabelas no acervo · página gerada em 04/12/2026 06:31*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -16,14 +16,14 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 
 | o que | situação |
 |---|---|
-| Tabelas do boletim conferidas | **52** de 58 guardadas |
-| Tabelas incompletas | **nenhuma** |
+| Tabelas do boletim conferidas | **53** de 59 guardadas |
+| Tabelas **incompletas** | **3** — veja abaixo |
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
-| Tabelas com conteúdo fora da curva | nenhuma |
+| Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
 | Páginas publicadas | 384 |
 | Conferências cruzadas das páginas | 72 certas, nenhuma divergência |
-| Página escrita mais recentemente | 03/12 19:04 |
+| Página escrita mais recentemente | 04/12 06:31 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -32,38 +32,47 @@ A B3 publica, no próprio boletim, a lista de tickers de cada tabela. Essa lista
 
 A conferência é por **conjunto**, não por contagem de linhas: várias tabelas trazem muitas linhas para o mesmo ticker. Ticker faltando é fatia da tabela que nunca chegou — foi assim que a tabela de negócios de ações ficou semanas com 22 mil tickers ausentes sem ninguém notar. O que isto **não** prova é que todas as linhas de cada ticker vieram: com o que a B3 publica, cobertura de conjunto é o teto do que dá para afirmar.
 
-### Completas (52)
+### Incompletas
+
+| tabela | declarado pela B3 | obtido | completude |
+|---|---:|---:|---:|
+| `Renewals` | 525 | 347 | **66,1%** |
+| `ConsolidatedTradesDerivatives` | 7.398 | 7.000 | **94,6%** |
+| `MarginScenarios` | 7.063 | 6.904 | **97,7%** |
+
+**O que isso significa para quem opera.** Número calculado sobre tabela incompleta é número sobre amostra, não sobre o mercado. Onde a completude estiver abaixo de 100%, trate o que vier dessa tabela como indicativo e confira na fonte antes de decidir. A avaliação é leitura de risco; o risco é de quem opera.
+
+### Completas (50)
 
 Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repetem aqui.
 
 | tabela | linhas | tickers obtidos | declarados pela B3 |
 |---|---:|---:|---:|
-| `AnalyticalFramework2` | 460 | 460 | 460 |
-| `BTBLendingOpenPosition` | 2.917 | 1.024 | 1.024 |
-| `BTBLoanBalance` | 4.754 | 1.660 | 1.660 |
-| `BTBTrade` | 58.628 | 538 | 538 |
+| `AnalyticalFramework2` | 1 | 1 | 1 |
+| `BTBLendingOpenPosition` | 2.972 | 1.048 | 1.048 |
+| `BTBLoanBalance` | 4.757 | 1.661 | 1.661 |
+| `BTBTrade` | 43.713 | 603 | 603 |
 | `CNLDistrionCoffeLocation` | 1 | 1 | 1 |
 | `CNLHarvestCoffeApprov` | 1 | 1 | 1 |
 | `CNLValidLotsSettle` | 1 | 1 | 1 |
 | `COEInventory` | 1 | 1 | 1 |
 | `COERegistration` | 1 | 1 | 1 |
-| `ConsolidatedTradesDerivatives` | 7.361 | 7.361 | 7.361 |
 | `ConsolidatedTradesDerivativesAfter` | 53 | 53 | 53 |
-| `ConsolidatedTradesEquities` | 64.711 | 64.711 | 64.711 |
-| `ConsolidatedTradesRVAfter` | 25 | 25 | 25 |
+| `ConsolidatedTradesEquities` | 64.980 | 64.980 | 64.980 |
+| `ConsolidatedTradesRVAfter` | 27 | 27 | 27 |
 | `Custody` | 57 | 57 | 57 |
 | `DailyAverageDerivatives2` | 9 | 9 | 9 |
 | `DailyAverageStocks` | 9 | 9 | 9 |
-| `DeadlineDepositSecurities` | 26 | 26 | 26 |
+| `DeadlineDepositSecurities` | 43 | 43 | 43 |
 | `DebenturesBusiness` | 80 | 80 | 80 |
 | `DerivativesMtM` | 4 | 4 | 4 |
 | `DerivativesOperation2` | 87 | 87 | 87 |
 | `DistrionCoffeLocation` | 17 | 17 | 17 |
-| `EconomicIndicators` | 442 | 64 | 64 |
+| `EconomicIndicators` | 443 | 64 | 64 |
 | `EletronicTerm` | 1 | 1 | 1 |
-| `FlexibleOptions` | 866 | 106 | 106 |
+| `FlexibleOptions` | 884 | 116 | 116 |
 | `Forward` | 5 | 5 | 5 |
-| `ForwardMarket` | 135 | 80 | 80 |
+| `ForwardMarket` | 192 | 104 | 104 |
 | `FugibleCustody` | 6 | 6 | 6 |
 | `HarvestCoffeApprov` | 2 | 2 | 2 |
 | `HistoricalExchange` | 1 | 1 | 1 |
@@ -73,22 +82,21 @@ Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repet
 | `InCash` | 5 | 5 | 5 |
 | `InCashMarketBiggestHighs` | 10 | 10 | 10 |
 | `InCashMarketBiggestLow` | 10 | 10 | 10 |
-| `InstrumentsDerivatives` | 9.414 | 9.414 | 9.414 |
-| `MarginScenarios` | 136.878 | 7.062 | 7.062 |
-| `NegotiStrategi` | 151 | 12 | 12 |
+| `InstrumentsDerivatives` | 9.290 | 9.290 | 9.290 |
+| `NegotiStrategi` | 114 | 17 | 17 |
 | `OTCInventoryCCP` | 3 | 3 | 3 |
 | `OTCInventoryWCCP` | 4 | 4 | 4 |
 | `OTCRegistrationCCP` | 3 | 3 | 3 |
 | `OTCRegistrationWCCP` | 4 | 4 | 4 |
-| `OpenPositionsEquities` | 38.886 | 38.886 | 38.886 |
-| `ProventionCreditVariable` | 1 | 1 | 1 |
-| `Register` | 17 | 17 | 17 |
-| `Renewals` | 138.574 | 712 | 712 |
+| `OpenPositionsEquities` | 39.309 | 39.309 | 39.309 |
+| `ProventionCreditVariable` | 15 | 15 | 15 |
+| `Register` | 19 | 19 | 19 |
 | `SaleOff` | 12 | 12 | 12 |
 | `SharesInvesVolum` | 5 | 5 | 5 |
+| `SharesInvesVolumMonthly` | 5 | 5 | 5 |
 | `Stock` | 43 | 43 | 43 |
 | `StocksOperationSummary` | 57 | 57 | 57 |
-| `SwapFlex` | 2 | 2 | 2 |
+| `SwapFlex` | 1 | 1 | 1 |
 | `ValidLotsSettle` | 1 | 1 | 1 |
 
 ### O pregão realmente aconteceu?
@@ -97,8 +105,8 @@ A conferência acima compara o arquivo com a lista de tickers que o próprio arq
 
 | tabela | linhas no dia | referência | linhas | piso (70%) | |
 |---|---:|---|---:|---:|---|
-| `OpenPositionsEquities` | 38.886 | 01/12/2026 | 38.434 | 26.903 | ok |
-| `ConsolidatedTradesDerivatives` | 742 | 01/12/2026 | 769 | 538 | ok |
+| `OpenPositionsEquities` | 39.309 | 02/12/2026 | 38.886 | 27.220 | ok |
+| `ConsolidatedTradesDerivatives` | 769 | 02/12/2026 | 742 | 519 | ok |
 
 ### Alguma tabela veio magra demais?
 
@@ -106,7 +114,9 @@ As duas conferências acima têm pontos cegos: a primeira compara o arquivo com 
 
 Esta terceira pergunta não precisa saber nada sobre cada tabela: compara o volume do dia com a **mediana dos últimos dez dias dela mesma**, e acusa quem ficou abaixo de metade. Vale para todas, inclusive as que ainda não deram problema.
 
-Nenhuma tabela do pregão conferido ficou abaixo da metade do seu próprio normal.
+| tabela | linhas no dia | linhas no pregão anterior | do normal |
+|---|---:|---:|---:|
+| `AnalyticalFramework2` | 1 | 460 | 8% |
 
 ## 2 · Páginas publicadas
 
@@ -116,11 +126,11 @@ Pregão mais recente declarado por alguma página: **03/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `por-onde-comecar.md` | 16/11 15:20 | 17.2 |
-| `autopsias/index.md` | 19/11 14:39 | 14.2 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 11.1 |
-| `espectro/index.md` | 27/11 21:22 | 5.9 |
-| `ofertas.md` | 28/11 07:15 | 5.5 |
+| `por-onde-comecar.md` | 16/11 15:20 | 17.6 |
+| `autopsias/index.md` | 19/11 14:39 | 14.7 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 11.5 |
+| `espectro/index.md` | 27/11 21:22 | 6.4 |
+| `ofertas.md` | 28/11 07:15 | 6.0 |
 
 ### Página sem data de dado declarada
 
@@ -138,7 +148,7 @@ Outras **14** estão **dispensadas** de declarar `pregao:` por não se referirem
 
 Cada página do safecluster é conferida contra as operações do motor. Isso não basta: em 17/11/2026 a página de operações mostrava o pregão do dia e o extrato da carteira parava no dia anterior — **as duas corretas em relação à própria fonte, e contraditórias entre si**. A auditoria passou com "68 certas, 0 erradas" porque ninguém comparava as duas versões do mesmo fato. Desde 18/11/2026 ela também compara.
 
-*Última auditoria: 2026-12-03 às 17:40:47 · 72 conferências, 0 divergência(s).*
+*Última auditoria: 2026-12-03 às 20:20:26 · 72 conferências, 0 divergência(s).*
 
 Nenhuma divergência entre páginas nesta rodada.
 
