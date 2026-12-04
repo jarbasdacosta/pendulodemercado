@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **03/12/2026**, com 59 tabelas no acervo · página gerada em 04/12/2026 13:15*
+*Pregão conferido: **03/12/2026**, com 59 tabelas no acervo · página gerada em 04/12/2026 13:20*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
 | Páginas publicadas | 385 |
 | Conferências cruzadas das páginas | 72 certas, nenhuma divergência |
-| Página escrita mais recentemente | 04/12 13:15 |
+| Página escrita mais recentemente | 04/12 13:20 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
