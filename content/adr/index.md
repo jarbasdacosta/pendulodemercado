@@ -4,17 +4,7 @@ date: 2026-12-04
 pregao: 2026-12-03
 ---
 
-*Dados da B3 de 03/12/2026 · atualizado em 04/12/2026 06:31*
-
-
-<!-- NOTAS-INICIO -->
-> [!warning]- 2 pontos de atenção nesta página
-> **⚠️ O casamento entre empresa e código é por nome, e falha em alguns** — A B3 publica a custódia em ADR por razão social, sem o código do papel. O cruzamento é feito por semelhança de nome e acerta em torno de 97% das linhas; as que não casam aparecem sem código em vez de receber um palpite.
->
-> **ℹ️ O percentual da classe depende do capital social cadastrado** — Só uma fração dos instrumentos tem capital social preenchido no cadastro da B3. Onde falta, o percentual não é calculado — e onde o resultado passaria de 100%, ele é suprimido, porque indica cadastro desatualizado e não concentração real.
->
-> *Todos os pontos de atenção do site estão juntos em [Avisos](/avisos/).*
-<!-- NOTAS-FIM -->
+*Dados da B3 de 03/12/2026 · atualizado em 04/12/2026 09:24*
 
 Um estrangeiro que quer comprar ação brasileira tem dois caminhos: comprar aqui, em reais, ou
 comprar o **ADR** — um recibo negociado nos Estados Unidos que representa a ação. O recibo não
@@ -58,7 +48,7 @@ Variação da quantidade depositada ao longo dos pregões guardados. **Só movim
 
 | # | Papel | Empresa | Classe | Ações em ADR (mi) | % da classe | No período | Na semana | Ações a menos |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **SLCE3** | Slc Agricola S.A. | ON       | 3,23 | 0,6% | **-6,7%** | -1,3% | -232.936 |
+| 1 | **SLCE3** | Slc Agrícola S.A. | ON       | 3,23 | 0,6% | **-6,7%** | -1,3% | -232.936 |
 | 2 | **ASAI3** | Sendas Distribuidora Sa | ON       | 46,63 | 3,4% | **-4,1%** | -0,2% | -1.998.500 |
 | 3 | **SBSP3** | Companhia De Saneamento  | ON       | 342,02 | 9,7% | **-3,9%** | 0,0% | -13.989.474 |
 | 4 | **BRKM5** | Braskem S.A | PNA      | 105,87 | 30,6% | **-3,2%** | +0,1% | -3.543.904 |
@@ -71,7 +61,7 @@ Em quantidade absoluta de ações dentro do programa. Empresa grande com ADR ant
 
 | # | Papel | Empresa | Classe | Ações em ADR (mi) | % da classe | Ações da classe (mi) | No período |
 |---|---|---|---|---|---|---|---|
-| 1 | **PETR3** | Petroleo Brasileiro S/A Pe | ON       | **1.989,35** | **26,7%** | 7.442 | -1,3% |
+| 1 | **PETR3** | Petróleo Brasileiro S/A Pe | ON       | **1.989,35** | **26,7%** | 7.442 | -1,3% |
 | 2 | **SANB11** | Banco Santander (Brasil) S | UNT | **1.290,78** | **89,2%** | 1.447 | 0,0% |
 | 3 | **ITUB4** | Itau Unibanco Holding S/A | PN  EJ   | **1.265,16** | **23,4%** | 5.409 | 0,0% |
 | 4 | **VALE3** | Vale S.A. | ON       | **1.261,79** | **28,4%** | 4.439 | 0,0% |
@@ -79,10 +69,10 @@ Em quantidade absoluta de ações dentro do programa. Empresa grande com ADR ant
 | 6 | **ABEV3** | Ambev S.A. | ON | **902,81** | **5,8%** | 15.485 | -0,2% |
 | 7 | **GGBR4** | Gerdau S.A. | PN       | **448,21** | **35,5%** | 1.261 | +2,9% |
 | 8 | **AZUL3** | Azul S.A | ON       | **387,96** | **96,4%** | 402 | +8,9% |
-| 9 | **CSNA3** | Cia Siderurgica Nacional | ON  ATZ | **343,55** | **25,9%** | 1.326 | -0,5% |
-| 10 | **SBSP3** | Companhia De Saneamento Ba | ON       | **342,02** | **9,7%** | 3.534 | -3,9% |
+| 9 | **CSNA3** | Cia. Siderúrgica Nacional | ON  ATZ | **343,55** | **25,9%** | 1.326 | -0,5% |
+| 10 | **SBSP3** | Companhia De Saneamento Bá | ON       | **342,02** | **9,7%** | 3.534 | -3,9% |
 | 11 | **EMBJ3** | Embraer S.A. | ON       | **337,90** | **45,6%** | 740 | -2,0% |
-| 12 | **CMIG4** | Cia. Energetica De Minas G | PN       | **205,44** | **10,8%** | 1.905 | -0,1% |
+| 12 | **CMIG4** | Cia. Energética De Minas G | PN       | **205,44** | **10,8%** | 1.905 | -0,1% |
 | 13 | **CSAN3** | Cosan Sa | ON       | **204,78** | **5,2%** | 3.967 | +2,2% |
 | 14 | **BBAS3** | Banco Do Brasil S/A | ON       | **156,77** | **2,7%** | 5.731 | +14,8% |
 | 15 | **LIGT3** | Light S.A. | ON       | **130,59** | **8,1%** | 1.611 | +0,2% |
@@ -137,12 +127,12 @@ quando é mudança de cadastro. Ficam aqui, visíveis e nomeadas pelo que são:
 | **BRAV3** | Brava Energia S.A. | ON       | 0,06 | 0,09 | +37,8% | mudança de patamar |
 | **CASH3** | Méliuz S.A. | ON       | 0,03 | 0,04 | +36,0% | mudança de patamar |
 | **B3SA3** | B3 S.A. - Brasil, Bolsa, | ON       | 56,54 | 66,68 | +17,9% | mudança de patamar |
-| **UGPA3** | Ultrapar Participacoes S | ON       | 70,31 | 79,28 | +12,8% | mudança de patamar |
+| **UGPA3** | Ultrapar Participações S | ON       | 70,31 | 79,28 | +12,8% | mudança de patamar |
 | **AZUL3** | Azul S.A | ON       | 356,30 | 387,96 | +8,9% | mudança de patamar |
 | **BEEF3** | Minerva S.A. | ON       | 4,80 | 5,22 | +8,8% | mudança de patamar |
 | **CYRE4** | Cyrela Brazil Realty S.A | PN       | 2,65 | 2,86 | +8,1% | mudança de patamar |
 | **VBBR3** | Vibra Energia S.A. | ON       | 15,08 | 16,26 | +7,8% | mudança de patamar |
-| **COGN3** | Cogna Educacao S.A | ON       | 5,58 | 5,86 | +5,1% | mudança de patamar |
+| **COGN3** | Cogna Educação S.A | ON       | 5,58 | 5,86 | +5,1% | mudança de patamar |
 | **HYPE3** | Hypera S.A. | ON       | 1,14 | 1,09 | -3,8% | mudança de patamar |
 | **AXIA7** | Axia Energia S.A. | PNC P    | 0,92 | — | — | mudança de patamar |
 
