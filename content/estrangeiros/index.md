@@ -6,7 +6,7 @@ description: "Compras e vendas dos investidores estrangeiros no mercado à vista
 tags: [estrangeiros]
 ---
 
-*Dado da B3 até **02/12/2026** (a B3 publica dois pregões depois) · página atualizada 04/12/2026 05:10. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
+*Dado da B3 até **02/12/2026** (a B3 publica dois pregões depois) · página atualizada 04/12/2026 07:10. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
 
 > [!danger] 02/12/2026: **−R\$ 1,3 bi**
 > 3 pregões seguidos de saída, de 30/11/2026 a 02/12/2026, somando **−R\$ 2,4 bi** — média de **−R\$ 810 mi** por pregão.
@@ -167,7 +167,7 @@ Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **
 
 | Mês | Estrangeiros | Institucionais | Pessoas físicas | Inst. financeiras | Outros |
 |---|---|---|---|---|---|
-| dez/2026 | **60,4%** | 22,1% | 13,7% | 3,1% | 0,7% |
+| dez/2026 | **59,2%** | 23,4% | 13,3% | 3,2% | 0,8% |
 | nov/2026 | **62,5%** | 24,6% | 9,9% | 2,3% | 0,7% |
 | out/2026 | **62,0%** | 25,9% | 9,5% | 2,0% | 0,6% |
 | set/2026 | **61,8%** | 24,2% | 10,5% | 3,0% | 0,5% |
@@ -187,18 +187,18 @@ Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **
 
 | O que | Por aqui | Pela outra fonte | |
 |---|---|---|---|
-| Mês até 01/12: soma dos dias × relatório da B3 | −R\$ 708 mi | −R\$ 708 mi | ✅ |
-| Ano até 01/12 (bolsa): resumo/gráfico × B3 | +R\$ 25,9 bi | +R\$ 25,9 bi | ✅ |
-| Ano até 01/12 com ofertas: total × B3 (A+C−B) | +R\$ 30,6 bi | +R\$ 30,6 bi | ✅ |
+| Mês até 02/12: soma dos dias × relatório da B3 | −R\$ 2,0 bi | −R\$ 2,0 bi | ✅ |
+| Ano até 02/12 (bolsa): resumo/gráfico × B3 | +R\$ 24,6 bi | +R\$ 24,6 bi | ✅ |
+| Ano até 02/12 com ofertas: total × B3 (A+C−B) | +R\$ 29,3 bi | +R\$ 29,3 bi | ✅ |
 | Meses fechados de 2026: soma dos dias × mês oficial | 11 de 11 batem | — | ✅ |
-| Ano até 01/12: nosso × publicado pelo Pai Rico | +R\$ 25,9 bi | +R\$ 25,9 bi | ✅ |
+| Ano até 02/12: nosso × publicado pelo Pai Rico | +R\$ 24,6 bi | +R\$ 24,6 bi | ✅ |
 | Tabela dos 5 tipos (até 02/12): estrangeiro no ano × série principal na MESMA data | +R\$ 24,6 bi | +R\$ 24,6 bi | ✅ |
 | Tabela dos 5 tipos: os 5 saldos de 02/12 somam zero | −R\$ 0 mi | zero | ✅ |
 
 > [!info]- Como funciona (fontes e horários)
 > - **B3, direto:** todo dia útil das 5h40 às 8h40 o servidor baixa o relatório *Dados de mercado* da B3 (1 download por tentativa). A B3 publica a movimentação dos estrangeiros em **D+2** — o pregão de segunda sai na quarta de manhã. A diferença entre o relatório de hoje e o anterior é o saldo do pregão novo (compras, vendas e ofertas separados).
 > - **Histórico antes do download diário:** postagens do Clube do Pai Rico (dado da B3 desde 2009) e o arquivo do Dados de Mercado — conferidos dia a dia contra a B3.
-> - Relatórios da B3 guardados: 24 (o mais recente com dado até 01/12/2026).
+> - Relatórios da B3 guardados: 25 (o mais recente com dado até 02/12/2026).
 > - Se a B3 corrigir um mês, o relatório seguinte já traz o valor novo e a conferência mostra.
 
 > [!info]- De onde vêm os 5 tipos de investidor
