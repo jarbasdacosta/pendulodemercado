@@ -3,7 +3,7 @@ title: "🍬 Açúcar"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:53*
+*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 17:13*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -24,7 +24,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; produção mundial (USDA) variando de uma safra para a outra mais que 11,90%, que é o corte abaixo do qual ficaram 90% das 25 variações anteriores da própria série (a última foi de −4,83%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −4,83%, com 4 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, −0,84%, com 6 quedas maiores entre as 23 variações anteriores. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
