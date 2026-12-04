@@ -6,7 +6,7 @@ tags: [historico]
 
 # 📜 Histórico de leituras (v5)
 
-**2.815 leituras** desde 2026-07-03. Na página ficam os últimos 3 dias leitura por leitura e o resumo de cada dia anterior; o registro inteiro está no arquivo para baixar.
+**2.816 leituras** desde 2026-07-03. Na página ficam os últimos 3 dias leitura por leitura e o resumo de cada dia anterior; o registro inteiro está no arquivo para baixar.
 
 <a href="historico-completo.csv" target="_blank" download type="text/csv">⬇ Baixar o histórico completo (148 KB)</a>
 
@@ -19,6 +19,7 @@ tags: [historico]
 
 | Data | Fechamento | Zona | ζ Topo |
 |---|---:|---|---|
+| 2026-12-04 11:00 | 171.307 ▲ | 🟢 | **0%** |
 | 2026-12-04 10:45 | 170.969 ▼ | 🟢 | **0%** |
 | 2026-12-04 10:30 | 171.264 ▲ | 🟢 | **0%** |
 | 2026-12-04 10:15 | 170.645 ▼ | 🟢 | **0%** |
