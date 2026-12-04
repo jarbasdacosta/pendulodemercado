@@ -1,45 +1,46 @@
 ---
 title: "🌎 Capital estrangeiro"
-date: 2026-12-03
-pregao: 2026-12-01
+date: 2026-12-04
+pregao: 2026-12-02
 description: "Compras e vendas dos investidores estrangeiros no mercado à vista da B3"
 tags: [estrangeiros]
 ---
 
-*Dado da B3 até **01/12/2026** (a B3 publica dois pregões depois) · página atualizada 03/12/2026 19:04. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
+*Dado da B3 até **02/12/2026** (a B3 publica dois pregões depois) · página atualizada 04/12/2026 05:10. Atualiza sozinha nos dias úteis de manhã (5h40 a 8h40), assim que a B3 publica.*
 
-> [!danger] 01/12/2026: **−R\$ 708 mi**
-> 2 pregões seguidos de saída, de 30/11/2026 a 01/12/2026, somando **−R\$ 1,1 bi** — média de **−R\$ 570 mi** por pregão.
-> No ano: **+R\$ 25,9 bi** negociados na bolsa · **+R\$ 4,6 bi** em IPOs/follow-ons · total **+R\$ 30,6 bi**
+> [!danger] 02/12/2026: **−R\$ 1,3 bi**
+> 3 pregões seguidos de saída, de 30/11/2026 a 02/12/2026, somando **−R\$ 2,4 bi** — média de **−R\$ 810 mi** por pregão.
+> No ano: **+R\$ 24,6 bi** negociados na bolsa · **+R\$ 4,6 bi** em IPOs/follow-ons · total **+R\$ 29,3 bi**
 
 ## Resumo
 
 | | Dia | Semana | Mês | Ano | 12 meses | Geral¹ |
 |---|---|---|---|---|---|---|
-| **Bolsa** (compras − vendas) | −R\$ 708 mi | −R\$ 1,1 bi | −R\$ 708 mi | +R\$ 25,9 bi | +R\$ 25,9 bi | +R\$ 163,9 bi |
+| **Bolsa** (compras − vendas) | −R\$ 1,3 bi | −R\$ 2,4 bi | −R\$ 2,0 bi | +R\$ 24,6 bi | +R\$ 24,6 bi | +R\$ 162,6 bi |
 | IPOs/follow-ons | +R\$ 0 mi | +R\$ 0 mi | +R\$ 0 mi | +R\$ 4,6 bi | +R\$ 4,6 bi | +R\$ 208,2 bi |
-| **Total** | **−R\$ 708 mi** | **−R\$ 1,1 bi** | **−R\$ 708 mi** | **+R\$ 30,6 bi** | **+R\$ 30,6 bi** | **+R\$ 372,1 bi** |
+| **Total** | **−R\$ 1,3 bi** | **−R\$ 2,4 bi** | **−R\$ 2,0 bi** | **+R\$ 29,3 bi** | **+R\$ 29,3 bi** | **+R\$ 370,8 bi** |
 
 *Semana = desde segunda-feira · 12 meses = o mês até o dia + os 11 anteriores · ¹ Geral = bolsa desde 05/02/2009; ofertas desde 2016 (quando a B3 começou a somar). **Bolsa** é o número que a B3 divulga todo dia (e os sites publicam de manhã); **ofertas** são os IPOs e follow-ons que a B3 soma no total do mês; **total** = os dois (o total mensal oficial da B3). Dia e semana das ofertas só aparecem a partir do download diário (antes disso a B3 só dá o mês).*
 
-<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_ano.html?v=20261203" title="Capital estrangeiro — acumulado do ano" loading="lazy" style="width:100%;height:520px;border:0;border-radius:8px"></iframe>
+<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_ano.html?v=20261204" title="Capital estrangeiro — acumulado do ano" loading="lazy" style="width:100%;height:520px;border:0;border-radius:8px"></iframe>
 
-*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_ano.html?v=20261203" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
+*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_ano.html?v=20261204" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
 
 > [!note]- Imagem estática
-> ![Acumulado do ano, pregão a pregão](graficos/estrangeirosano_20261201.png)
+> ![Acumulado do ano, pregão a pregão](graficos/estrangeirosano_20261202.png)
 
 ## Dia a dia
 
-<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_dia.html?v=20261203" title="Capital estrangeiro — dia a dia" loading="lazy" style="width:100%;height:460px;border:0;border-radius:8px"></iframe>
+<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_dia.html?v=20261204" title="Capital estrangeiro — dia a dia" loading="lazy" style="width:100%;height:460px;border:0;border-radius:8px"></iframe>
 
-*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_dia.html?v=20261203" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
+*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_dia.html?v=20261204" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
 
 > [!note]- Imagem estática
-> ![Capital estrangeiro dia a dia](graficos/estrangeirosdia_20261201.png)
+> ![Capital estrangeiro dia a dia](graficos/estrangeirosdia_20261202.png)
 
 | Dia | Saldo do dia | Semana | Mês | Ano | 12 meses | Geral | IPO/follow-on |
 |---|---|---|---|---|---|---|---|
+| 02/12/2026 | **−R\$ 1,3 bi** | −R\$ 2,4 bi | −R\$ 2,0 bi | +R\$ 24,6 bi | +R\$ 24,6 bi | +R\$ 162,6 bi | — |
 | 01/12/2026 | **−R\$ 708 mi** | −R\$ 1,1 bi | −R\$ 708 mi | +R\$ 25,9 bi | +R\$ 25,9 bi | +R\$ 163,9 bi | — |
 | 30/11/2026 | **−R\$ 431 mi** | −R\$ 431 mi | −R\$ 8,9 bi | +R\$ 26,6 bi | +R\$ 24,8 bi | +R\$ 164,6 bi | — |
 | 27/11/2026 | **+R\$ 1,7 bi** | −R\$ 4,1 bi | −R\$ 8,5 bi | +R\$ 27,1 bi | +R\$ 25,2 bi | +R\$ 165,1 bi | — |
@@ -54,7 +55,6 @@ tags: [estrangeiros]
 | 13/11/2026 | **−R\$ 85 mi** | −R\$ 1,3 bi | −R\$ 5,6 bi | +R\$ 30,0 bi | +R\$ 28,1 bi | +R\$ 168,0 bi | — |
 | 12/11/2026 | **−R\$ 91 mi** | −R\$ 1,2 bi | −R\$ 5,5 bi | +R\$ 30,1 bi | +R\$ 28,2 bi | +R\$ 168,1 bi | — |
 | 11/11/2026 | **−R\$ 370 mi** | −R\$ 1,2 bi | −R\$ 5,4 bi | +R\$ 30,2 bi | +R\$ 28,3 bi | +R\$ 168,1 bi | — |
-| 10/11/2026 | **−R\$ 697 mi** | −R\$ 783 mi | −R\$ 5,0 bi | +R\$ 30,5 bi | +R\$ 28,7 bi | +R\$ 168,5 bi | — |
 
 *Saldo negociado na bolsa (sem ofertas). Fonte do dia: relatório da B3 baixado todo dia; antes do download diário, Dados de Mercado e Clube do Pai Rico (os mesmos números da B3).*
 
@@ -64,26 +64,27 @@ tags: [estrangeiros]
 
 Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **quem está do outro lado** dos estrangeiros (saldo negociado na bolsa, sem ofertas).
 
-<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_tipos.html?v=20261203" title="Saldo acumulado por tipo de investidor" loading="lazy" style="width:100%;height:480px;border:0;border-radius:8px"></iframe>
+<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_tipos.html?v=20261204" title="Saldo acumulado por tipo de investidor" loading="lazy" style="width:100%;height:480px;border:0;border-radius:8px"></iframe>
 
-*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_tipos.html?v=20261203" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
+*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_tipos.html?v=20261204" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
 
 > [!note]- Imagem estática
-> ![Saldo acumulado por tipo de investidor](graficos/investidores_20261201.png)
+> ![Saldo acumulado por tipo de investidor](graficos/investidores_20261202.png)
 
-| Tipo | 01/12 | Semana (30/11–01/12) | Mês (1–01/12) | Ano (até 01/12) | 12 meses (desde 01/2026) | Geral (desde 24/10/2025) |
+| Tipo | 02/12 | Semana (30/11–02/12) | Mês (1–02/12) | Ano (até 02/12) | 12 meses (desde 01/2026) | Geral (desde 24/10/2025) |
 |---|---|---|---|---|---|---|
-| Estrangeiro | **−R$ 708 mi** | −R$ 1,1 bi | −R$ 708 mi | +R$ 25,9 bi | +R$ 25,9 bi | +R$ 28,6 bi |
-| Institucional | **−R$ 603 mi** | +R$ 148 mi | −R$ 603 mi | −R$ 47,9 bi | −R$ 47,9 bi | −R$ 54,3 bi |
-| Pessoa física | **+R$ 665 mi** | +R$ 695 mi | +R$ 665 mi | +R$ 19,2 bi | +R$ 19,2 bi | +R$ 18,7 bi |
-| Inst. financeiras | **+R$ 496 mi** | +R$ 80 mi | +R$ 496 mi | +R$ 3,2 bi | +R$ 3,2 bi | +R$ 3,0 bi |
-| Outros | **+R$ 150 mi** | +R$ 217 mi | +R$ 150 mi | −R$ 431 mi | −R$ 431 mi | +R$ 4,0 bi |
+| Estrangeiro | **−R$ 1,3 bi** | −R$ 2,4 bi | −R$ 2,0 bi | +R$ 24,6 bi | +R$ 24,6 bi | +R$ 27,3 bi |
+| Institucional | **−R$ 385 mi** | −R$ 237 mi | −R$ 988 mi | −R$ 48,3 bi | −R$ 48,3 bi | −R$ 54,7 bi |
+| Pessoa física | **+R$ 436 mi** | +R$ 1,1 bi | +R$ 1,1 bi | +R$ 19,7 bi | +R$ 19,7 bi | +R$ 19,1 bi |
+| Inst. financeiras | **+R$ 999 mi** | +R$ 1,1 bi | +R$ 1,5 bi | +R$ 4,2 bi | +R$ 4,2 bi | +R$ 4,0 bi |
+| Outros | **+R$ 239 mi** | +R$ 456 mi | +R$ 389 mi | −R$ 191 mi | −R$ 191 mi | +R$ 4,2 bi |
 
-*Dados até 01/12/2026 · 42 pregões vindos direto da B3 (Boletim Diário do Mercado). Cada coluna é um acumulado DESTA tabela, nas datas do cabeçalho. Conferência do dia: os 5 tipos somam +R$ 0 mi (zero, como tem de ser).*
+*Dados até 02/12/2026 · 43 pregões vindos direto da B3 (Boletim Diário do Mercado). Cada coluna é um acumulado DESTA tabela, nas datas do cabeçalho. Conferência do dia: os 5 tipos somam −R$ 0 mi (zero, como tem de ser).*
 
 > [!note]- Últimos 15 pregões
 > | Dia | Estrangeiro | Institucional | Pessoa física | Inst. financeiras | Outros |
 > |---|---|---|---|---|---|
+> | 02/12 | −R$ 1,3 bi | −R$ 385 mi | +R$ 436 mi | +R$ 999 mi | +R$ 239 mi |
 > | 01/12 | −R$ 708 mi | −R$ 603 mi | +R$ 665 mi | +R$ 496 mi | +R$ 150 mi |
 > | 30/11 | −R$ 431 mi | +R$ 751 mi | +R$ 30 mi | −R$ 417 mi | +R$ 67 mi |
 > | 27/11 | +R$ 1,7 bi | +R$ 971 mi | −R$ 716 mi | +R$ 122 mi | −R$ 2,1 bi |
@@ -98,22 +99,21 @@ Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **
 > | 13/11 | −R$ 85 mi | −R$ 15 mi | +R$ 6 mi | +R$ 28 mi | +R$ 66 mi |
 > | 12/11 | −R$ 91 mi | −R$ 881 mi | +R$ 518 mi | +R$ 210 mi | +R$ 244 mi |
 > | 11/11 | −R$ 370 mi | +R$ 228 mi | +R$ 57 mi | +R$ 127 mi | −R$ 42 mi |
-> | 10/11 | −R$ 697 mi | −R$ 14 mi | +R$ 328 mi | +R$ 269 mi | +R$ 114 mi |
 
 *Fonte: B3 — Boletim Diário do Mercado › Renda Variável › Indicadores e Informativos › Participação dos Investidores (compras e vendas de cada tipo, acumuladas no mês; o saldo do dia sai da diferença entre dois pregões). Baixado sozinho todo dia útil de manhã.*
 
 ## Mês a mês
 
-<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_mes.html?v=20261203" title="Capital estrangeiro — mês a mês" loading="lazy" style="width:100%;height:520px;border:0;border-radius:8px"></iframe>
+<iframe src="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_mes.html?v=20261204" title="Capital estrangeiro — mês a mês" loading="lazy" style="width:100%;height:520px;border:0;border-radius:8px"></iframe>
 
-*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_mes.html?v=20261203" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
+*Passe o cursor para ler data e valor · arraste ou use a rodinha para dar zoom · clique na legenda para ligar e desligar séries. <a href="https://jarbasdacosta.github.io/pendulodemercado/static/estrangeiros_mes.html?v=20261204" target="_blank" rel="noopener" data-router-ignore>Abrir em tela cheia ↗</a>*
 
 > [!note]- Imagem estática
-> ![Capital estrangeiro na B3 — mensal](graficos/estrangeiros_20261201.png)
+> ![Capital estrangeiro na B3 — mensal](graficos/estrangeiros_20261202.png)
 
 | Mês | Bolsa | IPO/follow-on | Total | | Ano (bolsa) | Ano (total) | 12 meses (total) |
 |---|---|---|---|---|---|---|---|
-| dez/2026 *(até 01)* | **−R\$ 708 mi** | — | −R\$ 708 mi | 🟥 | +R\$ 25,9 bi | +R\$ 30,6 bi | +R\$ 30,6 bi |
+| dez/2026 *(até 02)* | **−R\$ 2,0 bi** | — | −R\$ 2,0 bi | 🟥 | +R\$ 24,6 bi | +R\$ 29,3 bi | +R\$ 29,3 bi |
 | nov/2026 | **−R\$ 8,9 bi** | — | −R\$ 8,9 bi | 🟥🟥🟥 | +R\$ 26,6 bi | +R\$ 31,3 bi | +R\$ 29,6 bi |
 | out/2026 | **+R\$ 8,2 bi** | — | +R\$ 8,2 bi | 🟩🟩🟩 | +R\$ 35,6 bi | +R\$ 40,2 bi | +R\$ 41,1 bi |
 | set/2026 | **+R\$ 9,1 bi** | — | +R\$ 9,1 bi | 🟩🟩🟩 | +R\$ 27,4 bi | +R\$ 32,0 bi | +R\$ 31,8 bi |
@@ -142,7 +142,7 @@ Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **
 
 | Ano | Bolsa | IPO/follow-on | Total | Geral (bolsa) |
 |---|---|---|---|---|
-| 2026 *(até 01/12)* | **+R\$ 25,9 bi** | +R\$ 4,6 bi | +R\$ 30,6 bi | +R\$ 163,9 bi |
+| 2026 *(até 02/12)* | **+R\$ 24,6 bi** | +R\$ 4,6 bi | +R\$ 29,3 bi | +R\$ 162,6 bi |
 | 2025 | **+R\$ 25,5 bi** | +R\$ 1,4 bi | +R\$ 26,9 bi | +R\$ 138,0 bi |
 | 2024 | **−R\$ 32,1 bi** | +R\$ 7,9 bi | −R\$ 24,2 bi | +R\$ 112,5 bi |
 | 2023 | **+R\$ 44,9 bi** | +R\$ 11,1 bi | +R\$ 56,0 bi | +R\$ 144,6 bi |
@@ -192,8 +192,8 @@ Para cada comprador há um vendedor: os 5 saldos de um dia somam zero. Mostra **
 | Ano até 01/12 com ofertas: total × B3 (A+C−B) | +R\$ 30,6 bi | +R\$ 30,6 bi | ✅ |
 | Meses fechados de 2026: soma dos dias × mês oficial | 11 de 11 batem | — | ✅ |
 | Ano até 01/12: nosso × publicado pelo Pai Rico | +R\$ 25,9 bi | +R\$ 25,9 bi | ✅ |
-| Tabela dos 5 tipos (até 01/12): estrangeiro no ano × série principal na MESMA data | +R\$ 25,9 bi | +R\$ 25,9 bi | ✅ |
-| Tabela dos 5 tipos: os 5 saldos de 01/12 somam zero | +R\$ 0 mi | zero | ✅ |
+| Tabela dos 5 tipos (até 02/12): estrangeiro no ano × série principal na MESMA data | +R\$ 24,6 bi | +R\$ 24,6 bi | ✅ |
+| Tabela dos 5 tipos: os 5 saldos de 02/12 somam zero | −R\$ 0 mi | zero | ✅ |
 
 > [!info]- Como funciona (fontes e horários)
 > - **B3, direto:** todo dia útil das 5h40 às 8h40 o servidor baixa o relatório *Dados de mercado* da B3 (1 download por tentativa). A B3 publica a movimentação dos estrangeiros em **D+2** — o pregão de segunda sai na quarta de manhã. A diferença entre o relatório de hoje e o anterior é o saldo do pregão novo (compras, vendas e ofertas separados).
