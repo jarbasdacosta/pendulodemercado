@@ -3,7 +3,7 @@ title: "🍬 Açúcar"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:21*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -24,7 +24,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -209,3 +209,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Açúcar nº 11 em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+113.555 contratos**, os comerciais com **−151.698** e os pequenos com +38.143: **grandes acima dos comerciais**, há 16 semanas seguidas, desde o relatório de 11/08/2026.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Açúcar nº 11 em Nova York: comerciais, grandes e pequenos](graficos/agro_acucar_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | +113.555 | −151.698 | +38.143 | +265.253 |
+| 17/11/2026 | +148.296 | −193.604 | +45.308 | +341.900 |
+| 10/11/2026 | +157.548 | −200.267 | +42.719 | +357.815 |
+| 03/11/2026 | +185.473 | −229.348 | +43.875 | +414.821 |
+| 27/10/2026 | +201.596 | −253.544 | +51.948 | +455.140 |
+| 20/10/2026 | +228.816 | −286.564 | +57.748 | +515.380 |
+| 13/10/2026 | +226.974 | −287.190 | +60.216 | +514.164 |
+| 06/10/2026 | +217.275 | −277.344 | +60.069 | +494.619 |
+| 29/09/2026 | +168.442 | −222.921 | +54.479 | +391.363 |
+| 22/09/2026 | +164.404 | −217.097 | +52.693 | +381.501 |
+| 15/09/2026 | +182.515 | −238.046 | +55.531 | +420.561 |
+| 08/09/2026 | +158.186 | −213.029 | +54.843 | +371.215 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 11/08/2026 | grandes passaram ACIMA dos comerciais |
+| 03/06/2025 | grandes voltaram para baixo dos comerciais |
+| 25/02/2025 | grandes passaram ACIMA dos comerciais |
+| 21/01/2025 | grandes voltaram para baixo dos comerciais |
+| 11/06/2024 | grandes passaram ACIMA dos comerciais |
+| 28/05/2024 | grandes voltaram para baixo dos comerciais |
+| 10/12/2019 | grandes passaram ACIMA dos comerciais |
+| 16/07/2019 | grandes voltaram para baixo dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

@@ -3,7 +3,7 @@ title: "🐂 Boi e carne bovina"
 date: 2026-12-04
 ---
 
-*USDA de 10/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 10/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:22*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -24,7 +24,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -175,3 +175,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Boi gordo em Chicago (Live Cattle), relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+30.548 contratos**, os comerciais com **−21.975** e os pequenos com −8.573: **grandes acima dos comerciais**, há 561 semanas seguidas, desde o relatório de 01/03/2016.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Boi gordo em Chicago (Live Cattle): comerciais, grandes e pequenos](graficos/agro_boi_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | +30.548 | −21.975 | −8.573 | +52.523 |
+| 17/11/2026 | +26.401 | −17.175 | −9.226 | +43.576 |
+| 10/11/2026 | +17.125 | −9.902 | −7.223 | +27.027 |
+| 03/11/2026 | +30.841 | −23.839 | −7.002 | +54.680 |
+| 27/10/2026 | +34.885 | −28.090 | −6.795 | +62.975 |
+| 20/10/2026 | +30.730 | −22.995 | −7.735 | +53.725 |
+| 13/10/2026 | +26.326 | −19.565 | −6.761 | +45.891 |
+| 06/10/2026 | +29.392 | −22.901 | −6.491 | +52.293 |
+| 29/09/2026 | +35.168 | −29.993 | −5.175 | +65.161 |
+| 22/09/2026 | +28.312 | −23.227 | −5.085 | +51.539 |
+| 15/09/2026 | +28.768 | −21.104 | −7.664 | +49.872 |
+| 08/09/2026 | +29.023 | −21.629 | −7.394 | +50.652 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 01/03/2016 | grandes passaram ACIMA dos comerciais |
+| 01/09/2015 | grandes voltaram para baixo dos comerciais |
+| 30/04/2013 | grandes passaram ACIMA dos comerciais |
+| 23/04/2013 | grandes voltaram para baixo dos comerciais |
+| 16/04/2013 | grandes passaram ACIMA dos comerciais |
+| 12/02/2013 | grandes voltaram para baixo dos comerciais |
+| 27/11/2012 | grandes passaram ACIMA dos comerciais |
+| 20/11/2012 | grandes voltaram para baixo dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

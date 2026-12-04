@@ -3,7 +3,7 @@ title: "🍊 Suco de laranja"
 date: 2026-12-04
 ---
 
-*USDA de 01/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 01/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:22*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -24,7 +24,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 25 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 25 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -187,3 +187,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Suco de laranja concentrado em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **−1.262 contratos**, os comerciais com **+1.354** e os pequenos com −92: **grandes abaixo dos comerciais**, há 5 semanas seguidas, desde o relatório de 27/10/2026.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Suco de laranja concentrado em Nova York: comerciais, grandes e pequenos](graficos/agro_suco-de-laranja_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | −1.262 | +1.354 | −92 | −2.616 |
+| 17/11/2026 | −582 | +598 | −16 | −1.180 |
+| 10/11/2026 | −178 | −78 | +256 | −100 |
+| 03/11/2026 | −697 | +418 | +279 | −1.115 |
+| 27/10/2026 | −283 | −190 | +473 | −93 |
+| 20/10/2026 | +237 | −388 | +151 | +625 |
+| 13/10/2026 | +472 | −497 | +25 | +969 |
+| 06/10/2026 | +439 | −575 | +136 | +1.014 |
+| 29/09/2026 | +630 | −870 | +240 | +1.500 |
+| 22/09/2026 | +700 | −870 | +170 | +1.570 |
+| 15/09/2026 | +948 | −1.186 | +238 | +2.134 |
+| 08/09/2026 | +972 | −1.090 | +118 | +2.062 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 27/10/2026 | grandes voltaram para baixo dos comerciais |
+| 13/01/2026 | grandes passaram ACIMA dos comerciais |
+| 04/11/2025 | grandes voltaram para baixo dos comerciais |
+| 14/12/2021 | grandes passaram ACIMA dos comerciais |
+| 07/12/2021 | grandes voltaram para baixo dos comerciais |
+| 18/05/2021 | grandes passaram ACIMA dos comerciais |
+| 04/05/2021 | grandes voltaram para baixo dos comerciais |
+| 20/04/2021 | grandes passaram ACIMA dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

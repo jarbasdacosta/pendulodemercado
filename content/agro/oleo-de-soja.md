@@ -3,7 +3,7 @@ title: "🌱 Óleo de soja"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:21*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -24,7 +24,7 @@ Nada fora do comum pelos critérios abaixo.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -187,3 +187,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Óleo de soja em Chicago, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+13.467 contratos**, os comerciais com **−13.848** e os pequenos com +381: **grandes acima dos comerciais**, há 45 semanas seguidas, desde o relatório de 20/01/2026.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Óleo de soja em Chicago: comerciais, grandes e pequenos](graficos/agro_oleo-de-soja_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | +13.467 | −13.848 | +381 | +27.315 |
+| 17/11/2026 | +27.100 | −27.134 | +34 | +54.234 |
+| 10/11/2026 | +31.901 | −34.846 | +2.945 | +66.747 |
+| 03/11/2026 | +52.538 | −58.545 | +6.007 | +111.083 |
+| 27/10/2026 | +62.305 | −74.235 | +11.930 | +136.540 |
+| 20/10/2026 | +81.627 | −93.393 | +11.766 | +175.020 |
+| 13/10/2026 | +109.323 | −124.167 | +14.844 | +233.490 |
+| 06/10/2026 | +111.279 | −125.188 | +13.909 | +236.467 |
+| 29/09/2026 | +101.866 | −114.914 | +13.048 | +216.780 |
+| 22/09/2026 | +110.200 | −122.586 | +12.386 | +232.786 |
+| 15/09/2026 | +124.778 | −138.429 | +13.651 | +263.207 |
+| 08/09/2026 | +116.982 | −129.453 | +12.471 | +246.435 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 20/01/2026 | grandes passaram ACIMA dos comerciais |
+| 16/12/2025 | grandes voltaram para baixo dos comerciais |
+| 02/12/2025 | grandes passaram ACIMA dos comerciais |
+| 25/11/2025 | grandes voltaram para baixo dos comerciais |
+| 01/04/2025 | grandes passaram ACIMA dos comerciais |
+| 11/03/2025 | grandes voltaram para baixo dos comerciais |
+| 24/09/2024 | grandes passaram ACIMA dos comerciais |
+| 23/07/2024 | grandes voltaram para baixo dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

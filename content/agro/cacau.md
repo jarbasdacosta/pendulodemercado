@@ -3,7 +3,7 @@ title: "🍫 Cacau"
 date: 2026-12-04
 ---
 
-*CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*CFTC de 24/11/2026 · página gerada em 04/12/2026 16:22*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -22,7 +22,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: fundos no quinto mais comprado ou menos comprado de 156 semanas. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -103,3 +103,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Cacau em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **−13.831 contratos**, os comerciais com **+12.803** e os pequenos com +1.028: **grandes abaixo dos comerciais**, há 12 semanas seguidas, desde o relatório de 08/09/2026.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Cacau em Nova York: comerciais, grandes e pequenos](graficos/agro_cacau_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | −13.831 | +12.803 | +1.028 | −26.634 |
+| 17/11/2026 | −17.653 | +17.844 | −191 | −35.497 |
+| 10/11/2026 | −16.863 | +17.280 | −417 | −34.143 |
+| 03/11/2026 | −9.267 | +8.124 | +1.143 | −17.391 |
+| 27/10/2026 | −7.842 | +6.070 | +1.772 | −13.912 |
+| 20/10/2026 | −7.077 | +5.363 | +1.714 | −12.440 |
+| 13/10/2026 | −8.736 | +7.056 | +1.680 | −15.792 |
+| 06/10/2026 | −10.648 | +9.663 | +985 | −20.311 |
+| 29/09/2026 | −14.119 | +12.806 | +1.313 | −26.925 |
+| 22/09/2026 | −15.050 | +13.275 | +1.775 | −28.325 |
+| 15/09/2026 | −6.938 | +3.397 | +3.541 | −10.335 |
+| 08/09/2026 | −6.517 | +3.206 | +3.311 | −9.723 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 08/09/2026 | grandes voltaram para baixo dos comerciais |
+| 01/09/2026 | grandes passaram ACIMA dos comerciais |
+| 13/01/2026 | grandes voltaram para baixo dos comerciais |
+| 16/12/2025 | grandes passaram ACIMA dos comerciais |
+| 18/11/2025 | grandes voltaram para baixo dos comerciais |
+| 08/11/2022 | grandes passaram ACIMA dos comerciais |
+| 25/10/2022 | grandes voltaram para baixo dos comerciais |
+| 04/10/2022 | grandes passaram ACIMA dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

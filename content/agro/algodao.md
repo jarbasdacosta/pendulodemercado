@@ -3,7 +3,7 @@ title: "🧵 Algodão"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:22*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -26,7 +26,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; revisão de safra da CONAB maior que 3,94%, que é o corte abaixo do qual ficaram 90% das 44 revisões desde 2017 (a última foi de +1,45%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; revisão de safra da CONAB maior que 3,94%, que é o corte abaixo do qual ficaram 90% das 44 revisões desde 2017 (a última foi de +1,45%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -251,3 +251,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Algodão nº 2 em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+69.262 contratos**, os comerciais com **−72.332** e os pequenos com +3.070: **grandes acima dos comerciais**, há 37 semanas seguidas, desde o relatório de 17/03/2026.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Algodão nº 2 em Nova York: comerciais, grandes e pequenos](graficos/agro_algodao_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | +69.262 | −72.332 | +3.070 | +141.594 |
+| 17/11/2026 | +68.565 | −73.051 | +4.486 | +141.616 |
+| 10/11/2026 | +78.084 | −83.348 | +5.264 | +161.432 |
+| 03/11/2026 | +76.198 | −77.366 | +1.168 | +153.564 |
+| 27/10/2026 | +82.478 | −85.918 | +3.440 | +168.396 |
+| 20/10/2026 | +94.521 | −100.837 | +6.316 | +195.358 |
+| 13/10/2026 | +94.307 | −101.446 | +7.139 | +195.753 |
+| 06/10/2026 | +96.358 | −103.505 | +7.147 | +199.863 |
+| 29/09/2026 | +96.613 | −104.441 | +7.828 | +201.054 |
+| 22/09/2026 | +103.028 | −112.810 | +9.782 | +215.838 |
+| 15/09/2026 | +116.773 | −125.686 | +8.913 | +242.459 |
+| 08/09/2026 | +122.751 | −133.254 | +10.503 | +256.005 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 17/03/2026 | grandes passaram ACIMA dos comerciais |
+| 04/06/2024 | grandes voltaram para baixo dos comerciais |
+| 28/05/2024 | grandes passaram ACIMA dos comerciais |
+| 21/05/2024 | grandes voltaram para baixo dos comerciais |
+| 03/07/2023 | grandes passaram ACIMA dos comerciais |
+| 27/06/2023 | grandes voltaram para baixo dos comerciais |
+| 09/05/2023 | grandes passaram ACIMA dos comerciais |
+| 25/04/2023 | grandes voltaram para baixo dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

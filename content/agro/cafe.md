@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 03/12/2026 · ICO de 03/12/2026 · CFTC de 24/11/2026 · coletado em 04/12/2026 11:07 · página gerada em 04/12/2026 16:02*
+*CEPEA de 03/12/2026 · ICO de 03/12/2026 · CFTC de 24/11/2026 · coletado em 04/12/2026 11:07 · página gerada em 04/12/2026 16:21*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -320,3 +320,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Coffee C em Nova York, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+7.476 contratos**, os comerciais com **−6.405** e os pequenos com −1.071: **grandes acima dos comerciais**, há 163 semanas seguidas, desde o relatório de 17/10/2023.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Coffee C em Nova York: comerciais, grandes e pequenos](graficos/cafe_cot_20261203.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | +7.476 | −6.405 | −1.071 | +13.881 |
+| 17/11/2026 | +9.050 | −8.987 | −63 | +18.037 |
+| 10/11/2026 | +7.987 | −9.259 | +1.272 | +17.246 |
+| 03/11/2026 | +11.956 | −13.915 | +1.959 | +25.871 |
+| 27/10/2026 | +16.549 | −17.821 | +1.272 | +34.370 |
+| 20/10/2026 | +20.132 | −21.763 | +1.631 | +41.895 |
+| 13/10/2026 | +13.536 | −14.252 | +716 | +27.788 |
+| 06/10/2026 | +16.213 | −17.512 | +1.299 | +33.725 |
+| 29/09/2026 | +13.492 | −14.532 | +1.040 | +28.024 |
+| 22/09/2026 | +10.273 | −11.375 | +1.102 | +21.648 |
+| 15/09/2026 | +15.470 | −16.878 | +1.408 | +32.348 |
+| 08/09/2026 | +18.001 | −19.640 | +1.639 | +37.641 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 17/10/2023 | grandes passaram ACIMA dos comerciais |
+| 11/07/2023 | grandes voltaram para baixo dos comerciais |
+| 07/02/2023 | grandes passaram ACIMA dos comerciais |
+| 08/11/2022 | grandes voltaram para baixo dos comerciais |
+| 07/07/2020 | grandes passaram ACIMA dos comerciais |
+| 16/06/2020 | grandes voltaram para baixo dos comerciais |
+| 19/11/2019 | grandes passaram ACIMA dos comerciais |
+| 30/07/2019 | grandes voltaram para baixo dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

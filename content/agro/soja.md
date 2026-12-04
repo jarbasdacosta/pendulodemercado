@@ -3,7 +3,7 @@ title: "🌱 Soja"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:21*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -26,7 +26,7 @@ Nada fora do comum pelos critérios abaixo.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -250,3 +250,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Soja em Chicago, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+155.702 contratos**, os comerciais com **−135.966** e os pequenos com −19.736: **grandes acima dos comerciais**, há 60 semanas seguidas, desde o relatório de 07/10/2025.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Soja em Chicago: comerciais, grandes e pequenos](graficos/agro_soja_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | +155.702 | −135.966 | −19.736 | +291.668 |
+| 17/11/2026 | +145.816 | −126.147 | −19.669 | +271.963 |
+| 10/11/2026 | +146.550 | −124.819 | −21.731 | +271.369 |
+| 03/11/2026 | +163.618 | −143.478 | −20.140 | +307.096 |
+| 27/10/2026 | +204.119 | −181.053 | −23.066 | +385.172 |
+| 20/10/2026 | +246.596 | −221.638 | −24.958 | +468.234 |
+| 13/10/2026 | +271.099 | −245.739 | −25.360 | +516.838 |
+| 06/10/2026 | +273.896 | −249.997 | −23.899 | +523.893 |
+| 29/09/2026 | +256.872 | −232.975 | −23.897 | +489.847 |
+| 22/09/2026 | +281.581 | −257.544 | −24.037 | +539.125 |
+| 15/09/2026 | +261.183 | −238.575 | −22.608 | +499.758 |
+| 08/09/2026 | +273.424 | −251.550 | −21.874 | +524.974 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 07/10/2025 | grandes passaram ACIMA dos comerciais |
+| 23/09/2025 | grandes voltaram para baixo dos comerciais |
+| 19/08/2025 | grandes passaram ACIMA dos comerciais |
+| 29/07/2025 | grandes voltaram para baixo dos comerciais |
+| 15/04/2025 | grandes passaram ACIMA dos comerciais |
+| 11/02/2025 | grandes voltaram para baixo dos comerciais |
+| 21/01/2025 | grandes passaram ACIMA dos comerciais |
+| 19/12/2023 | grandes voltaram para baixo dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

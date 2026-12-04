@@ -3,7 +3,7 @@ title: "🌾 Trigo"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 11/2026 · CONAB, safra 2025 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:21*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -26,7 +26,7 @@ Nada fora do comum pelos critérios abaixo.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; revisão de safra da CONAB maior que 9,24%, que é o corte abaixo do qual ficaram 90% das 98 revisões desde 2017 (a última foi de −1,26%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; revisão de safra da CONAB maior que 9,24%, que é o corte abaixo do qual ficaram 90% das 98 revisões desde 2017 (a última foi de −1,26%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -255,3 +255,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Trigo SRW em Chicago, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **−64.619 contratos**, os comerciais com **+63.089** e os pequenos com +1.530: **grandes abaixo dos comerciais**, há 10 semanas seguidas, desde o relatório de 22/09/2026.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Trigo SRW em Chicago: comerciais, grandes e pequenos](graficos/agro_trigo_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | −64.619 | +63.089 | +1.530 | −127.708 |
+| 17/11/2026 | −59.540 | +59.326 | +214 | −118.866 |
+| 10/11/2026 | −60.040 | +62.629 | −2.589 | −122.669 |
+| 03/11/2026 | −62.538 | +64.325 | −1.787 | −126.863 |
+| 27/10/2026 | −50.762 | +51.028 | −266 | −101.790 |
+| 20/10/2026 | −29.270 | +29.782 | −512 | −59.052 |
+| 13/10/2026 | −17.606 | +14.876 | +2.730 | −32.482 |
+| 06/10/2026 | −16.048 | +13.670 | +2.378 | −29.718 |
+| 29/09/2026 | −16.462 | +13.451 | +3.011 | −29.913 |
+| 22/09/2026 | −7.360 | +2.978 | +4.382 | −10.338 |
+| 15/09/2026 | +1.228 | −4.799 | +3.571 | +6.027 |
+| 08/09/2026 | +10.470 | −12.548 | +2.078 | +23.018 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 22/09/2026 | grandes voltaram para baixo dos comerciais |
+| 01/09/2026 | grandes passaram ACIMA dos comerciais |
+| 26/05/2026 | grandes voltaram para baixo dos comerciais |
+| 19/05/2026 | grandes passaram ACIMA dos comerciais |
+| 05/05/2026 | grandes voltaram para baixo dos comerciais |
+| 28/04/2026 | grandes passaram ACIMA dos comerciais |
+| 11/10/2022 | grandes voltaram para baixo dos comerciais |
+| 04/10/2022 | grandes passaram ACIMA dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.

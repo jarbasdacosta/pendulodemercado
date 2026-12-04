@@ -3,7 +3,7 @@ title: "🍚 Arroz"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:21*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -26,7 +26,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; revisão de safra da CONAB maior que 2,46%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,05%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; revisão de safra da CONAB maior que 2,46%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,05%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
@@ -252,3 +252,46 @@ Líquido dos fundos em % da posição aberta.
 
 
 Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
+
+## Comerciais, grandes e pequenos — CFTC
+
+Arroz em casca em Chicago, relatório de 24/11/2026. Os grandes especuladores estão com líquido de **+5.095 contratos**, os comerciais com **−6.165** e os pequenos com +1.070: **grandes acima dos comerciais**, há 22 semanas seguidas, desde o relatório de 30/06/2026.
+
+> [!note] Este é outro recorte da mesma CFTC
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+
+![Arroz em casca em Chicago: comerciais, grandes e pequenos](graficos/agro_arroz_cot_20261124.png)
+
+### As 12 últimas semanas do relatório legado
+
+| Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
+|---|---|---|---|---|
+| 24/11/2026 | +5.095 | −6.165 | +1.070 | +11.260 |
+| 17/11/2026 | +4.624 | −5.961 | +1.337 | +10.585 |
+| 10/11/2026 | +4.486 | −5.975 | +1.489 | +10.461 |
+| 03/11/2026 | +4.337 | −5.800 | +1.463 | +10.137 |
+| 27/10/2026 | +3.833 | −5.011 | +1.178 | +8.844 |
+| 20/10/2026 | +3.636 | −5.286 | +1.650 | +8.922 |
+| 13/10/2026 | +3.496 | −5.152 | +1.656 | +8.648 |
+| 06/10/2026 | +3.009 | −4.492 | +1.483 | +7.501 |
+| 29/09/2026 | +2.735 | −4.494 | +1.759 | +7.229 |
+| 22/09/2026 | +2.245 | −4.123 | +1.878 | +6.368 |
+| 15/09/2026 | +2.370 | −4.160 | +1.790 | +6.530 |
+| 08/09/2026 | +2.174 | −4.025 | +1.851 | +6.199 |
+
+
+### As últimas trocas de lado
+
+| Relatório | O que aconteceu |
+|---|---|
+| 30/06/2026 | grandes passaram ACIMA dos comerciais |
+| 23/06/2026 | grandes voltaram para baixo dos comerciais |
+| 19/05/2026 | grandes passaram ACIMA dos comerciais |
+| 05/11/2024 | grandes voltaram para baixo dos comerciais |
+| 17/09/2024 | grandes passaram ACIMA dos comerciais |
+| 27/08/2024 | grandes voltaram para baixo dos comerciais |
+| 30/07/2024 | grandes passaram ACIMA dos comerciais |
+| 23/07/2024 | grandes voltaram para baixo dos comerciais |
+
+
+Fonte: **CFTC**, Commitments of Traders, relatório legado, só futuros.
