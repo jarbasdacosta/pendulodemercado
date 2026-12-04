@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 03/12/2026 · ICO de 03/12/2026 · CFTC de 24/11/2026 · coletado em 04/12/2026 11:07 · página gerada em 04/12/2026 15:55*
+*CEPEA de 03/12/2026 · ICO de 03/12/2026 · CFTC de 24/11/2026 · coletado em 04/12/2026 11:07 · página gerada em 04/12/2026 16:02*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -217,6 +217,9 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 ## Brasil — CONAB
 
 Safra 2026: **67.606 mil sacas** (48.213 de arábica e 19.393 de conilon), +19,58% contra 2025 e +24,70% contra 2024. O arábica alterna safra alta e baixa, por isso as duas comparações.
+
+> [!warning] USDA e CONAB não dão o mesmo número
+> Para a safra colhida em 2026 o USDA estima **71.900 mil sacas** (2026/27 na conta dele) e a CONAB, **67.606**: +6,35% de diferença. São dois órgãos, com método e calendário próprios. A página mostra os dois e não escolhe.
 
 ![Café: produção e produtividade no Brasil](graficos/cafe_brasil_20261203.png)
 
