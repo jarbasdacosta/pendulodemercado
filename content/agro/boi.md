@@ -3,7 +3,7 @@ title: "🐂 Boi e carne bovina"
 date: 2026-12-04
 ---
 
-*USDA de 10/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:22*
+*USDA de 10/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 16:53*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -24,7 +24,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; produção mundial (USDA) variando de uma safra para a outra mais que 3,22%, que é o corte abaixo do qual ficaram 90% das 26 variações anteriores da própria série (a última foi de −0,32%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
