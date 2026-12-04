@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 04/12/2026 13:45 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 04/12/2026 14:00 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,16 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 04/12/2026 · 15 eventos
+### Hoje · sex, 04/12/2026 · 21 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **13:57** | LPPL papel a papel · Bolha em nível alto | 🫧 Passou a ser acompanhado: bolha em nível alto: CXSE3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 12 acima de zero · maior leitura: CXSE3 com 33% · nível alto a partir de 30% das janelas, a régua do índice | — |
+| **13:57** | LPPL papel a papel · Antibolha em nível alto | 🫧 Passou a ser acompanhado: antibolha em nível alto: BRAP3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 13 acima de zero · maior leitura: BRAP3 com 31% · nível alto a partir de 30% das janelas, a régua do índice | — |
+| **13:51** | Fluxo de mercados · Papéis líquidos barrados | 🌊 Passou a ser acompanhado: barrados: AZUL53, BEEF1, M1RN34, RCSL4 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 17/11/2026 · 95 bloqueados no total · líquidos entre eles: 4 | — |
+| **13:51** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 Passou a ser acompanhado: salto de taxa em: BEEF3, CSMG3, PCAR3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · BEEF3: 3,3% → 38,8% a.a. (11,7× em 12 pregões) · CSMG3: 0,5% → 21,9% a.a. (48,8× em 12 pregões) · PCAR3: 4,5% → 24,8% a.a. (5,5× em 12 pregões) | — |
+| **13:48** | Selo de série · Séries viciadas | 🏷️ Passou a ser acompanhado: viciadas: BBDC3, BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, IRBR3, ITSA4, ITUB4, KLBN11, LREN3, MRVE3, PETR3, RENT3, SANB11, TOTS3, UGPA3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.858 papéis catalogados · 18 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 6 confiáveis com referência externa · 16 não conferidas | — |
+| **13:48** | Selo de série · Séries confiáveis | 🏷️ Passou a ser acompanhado: confiáveis: ABEV3, B3SA3, BBAS3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, MGLU3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.858 papéis catalogados · 18 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 6 confiáveis com referência externa · 16 não conferidas | — |
 | **13:27** | Café · Posição dos fundos no Coffee C | ☕ Passou a ser acompanhado: fundos no quinto menos comprado de 3 anos ⏱ | Coffee C na ICE de Nova York · relatório da CFTC de 24/11/2026 · fundos com líquido de +5.690 contratos (4,07% da posição aberta) · 1% das últimas 156 semanas tiveram posição igual ou menor | — |
 | **06:31** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 03/12/2026 · 1.344.573 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
 | **06:31** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 03/12/2026 · 927.995 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
@@ -106,7 +112,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 219 | 20 | 31 | 35 | 37 |
+| **[2026](linha-do-tempo/2026)** | 225 | 20 | 31 | 35 | 37 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |

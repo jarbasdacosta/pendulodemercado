@@ -7,12 +7,12 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 04/12/2026 13:45 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 04/12/2026 14:00 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está agora (04/12 13:30, candles de 15 min): **🟢 Sem esticamento**
-> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 16%, Fundo 0%). A régua mede ζ Topo − ζ Fundo, hoje +16 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
+> [!success] Onde o mercado está agora (04/12 13:45, candles de 15 min): **🟢 Sem esticamento**
+> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 17%, Fundo 0%). A régua mede ζ Topo − ζ Fundo, hoje +17 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
 >
-> **O Ibovespa está praticamente de lado agora, aos 171.468 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa sobe 0,51% agora, aos 171.574 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -20,7 +20,7 @@ tags: [home]
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 16% | [relatório](intraday/2026-12-04) |
+| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 17% | [relatório](intraday/2026-12-04) |
 | 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
@@ -35,27 +35,27 @@ tags: [home]
 
 | Data e hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
-| **04/12/2026 13:27** | Café · Posição dos fundos no Coffee C | ☕ Passou a ser acompanhado: fundos no quinto menos comprado de 3 anos ⏱ | Coffee C na ICE de Nova York · relatório da CFTC de 24/11/2026 · fundos com líquido de +5.690 contratos (4,07% da posição aberta) · 1% das últimas 156 semanas tiveram posição igual ou menor | — |
-| **04/12/2026 06:31** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 03/12/2026 · 1.344.573 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
-| **04/12/2026 06:31** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 03/12/2026 · 927.995 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
-| **04/12/2026 06:31** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 03/12/2026 · 787.706 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
-| **04/12/2026 06:31** | Derivativos · IND | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Ibovespa · fechamento do pregão de 03/12/2026 · 210.370 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
+| **04/12/2026 13:57** | LPPL papel a papel · Bolha em nível alto | 🫧 Passou a ser acompanhado: bolha em nível alto: CXSE3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 12 acima de zero · maior leitura: CXSE3 com 33% · nível alto a partir de 30% das janelas, a régua do índice | — |
+| **04/12/2026 13:57** | LPPL papel a papel · Antibolha em nível alto | 🫧 Passou a ser acompanhado: antibolha em nível alto: BRAP3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 13 acima de zero · maior leitura: BRAP3 com 31% · nível alto a partir de 30% das janelas, a régua do índice | — |
+| **04/12/2026 13:51** | Fluxo de mercados · Papéis líquidos barrados | 🌊 Passou a ser acompanhado: barrados: AZUL53, BEEF1, M1RN34, RCSL4 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 17/11/2026 · 95 bloqueados no total · líquidos entre eles: 4 | — |
+| **04/12/2026 13:51** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 Passou a ser acompanhado: salto de taxa em: BEEF3, CSMG3, PCAR3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · BEEF3: 3,3% → 38,8% a.a. (11,7× em 12 pregões) · CSMG3: 0,5% → 21,9% a.a. (48,8× em 12 pregões) · PCAR3: 4,5% → 24,8% a.a. (5,5× em 12 pregões) | — |
+| **04/12/2026 13:48** | Selo de série · Séries viciadas | 🏷️ Passou a ser acompanhado: viciadas: BBDC3, BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, IRBR3, ITSA4, ITUB4, KLBN11, LREN3, MRVE3, PETR3, RENT3, SANB11, TOTS3, UGPA3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.858 papéis catalogados · 18 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 6 confiáveis com referência externa · 16 não conferidas | — |
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (04/12 13:30): 🟢 **VERDE** — ζ Topo **16%** · ▲ +2 p.p. vs leitura anterior
-> > `███░░░░░░░░░░░░░░░░░` **16%**
+> > [!success] IMA Intraday · 15 min (04/12 13:45): 🟢 **VERDE** — ζ Topo **17%** · ▲ +2 p.p. vs leitura anterior
+> > `███░░░░░░░░░░░░░░░░░` **17%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (04/12 13:30) | Valor |
+> | Indicador — IMA Intraday · 15 min (04/12 13:45) | Valor |
 > |---|---|
-> | ζ Topo — preço esticado acima da tendência | **16%** |
+> | ζ Topo — preço esticado acima da tendência | **17%** |
 > | ζ Fundo — preço esticado abaixo da tendência | 0% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 171.468 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,01%) |
-> | 📏 Distância da média | −1,1% (p33) |
+> | 📊 Ibovespa | 171.574 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,06%) |
+> | 📏 Distância da média | −1,1% (p34) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
 > **Multi-ativo:** 11% em tensão (1🔴 2🟡 de 27 ativos)
@@ -64,7 +64,7 @@ tags: [home]
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [04/12/2026](intraday/2026-12-04) | 171.468 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **16%** | **0%** | −1,1% (p33) |
+> | [04/12/2026](intraday/2026-12-04) | 171.574 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **17%** | **0%** | −1,1% (p34) |
 > | [03/12/2026](intraday/2026-12-03) | 170.703 <span style="opacity:.45" title="estável">▬</span> | 🟢 | **0%** | **48%** | −1,3% (p28) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
