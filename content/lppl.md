@@ -1,11 +1,11 @@
 ---
 title: "LPPL — bolha e antibolha"
-date: 2026-12-03
+date: 2026-12-04
 ---
 
 <p style="margin:.4rem 0 0"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">bolha</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">antibolha</span></span></p>
 
-**Leitura de 03/12/2026** · página gerada em 03/12/2026 19:04 BRT
+**Leitura de 03/12/2026** · página gerada em 04/12/2026 09:16 BRT
 
 O LPPL **não** decide o semáforo do site — veja a nota no fim. Sobre o que conta como sinal, leia a seção *O único episódio* antes de tratar qualquer número daqui como alto: a referência de 30% que esta página usava perdeu o lastro na remedição de 25/11/2026.
 
@@ -99,40 +99,41 @@ Acima de 30%, o LPPL marcou bolha em **32 pregões, entre 05/02 e 27/03 de 2026*
 
 *Leitura educacional baseada no histórico medido. O risco é de quem opera.*
 
-## Pendencia aberta: a antibolha nunca falou
+## Pendência aberta: a antibolha nunca falou
 
 A antibolha detecta **queda** super-exponencial. Em **272 datas de cache** ela nunca saiu de zero — nem em **26/10/2026**, dia do circuit breaker, com o Ibovespa caindo 10% no pregão.
 
-Detecção de queda que não dispara num circuit breaker tem duas explicações possíveis, e nenhuma delas é "não houve sinal": ou o critério de validade é inalcançável na prática, ou o ramo da antibolha esta com defeito. Fica registrado como **pendencia a investigar**.
+Detecção de queda que não dispara num circuit breaker tem duas explicações possíveis, e nenhuma delas é "não houve sinal": ou o critério de validade é inalcançável na prática, ou o ramo da antibolha está com defeito. Fica registrado como **pendência a investigar**.
 
 ---
 
 **Nota sobre o peso no semáforo.** A calibração do site dá ao LPPL **peso 0,00** (`peso_ima: 1.00, peso_lppl: 0.00`): o semáforo VERDE/AMARELO/VERMELHO é decidido **só pelo ζ Topo**. O LPPL é leitura paralela — informa, não decide.
 
-**O que mudou em 25/11/2026.** A busca do tempo critico procurava numa região mais larga do que a que o filtro de validade aprova, então ajustes bons eram achados fora da área válida e descartados. Corrigido, e as 274 datas do cache foram recalculadas. Os números desta página mudaram por isso, não porque o mercado mudou: o pico foi de 57,78% para 62,22% e as datas acima de zero de 96 para 133. A antibolha continuou em **zero nas 274 datas**, inclusive no circuit breaker — ou seja, o defeito corrigido não era a causa disso, e a pendencia abaixo segue aberta.
+**O que mudou em 25/11/2026.** A busca do tempo crítico procurava numa região mais larga do que a que o filtro de validade aprova, então ajustes bons eram achados fora da área válida e descartados. Corrigido, e as 274 datas do cache foram recalculadas. Os números desta página mudaram por isso, não porque o mercado mudou: o pico foi de 57,78% para 62,22% e as datas acima de zero de 96 para 133. A antibolha continuou em **zero nas 274 datas**, inclusive no circuit breaker — ou seja, o defeito corrigido não era a causa disso, e a pendência abaixo segue aberta.
 
-Metodo: Prof. Didier Sornette (ETH-Zurich), LPPL DS-Confidence. Medição de **25/11/2026** com `medir_lppl.py`, `medir_lppl_cache.py` e `medir_lppl_desfecho.py`, sobre o cache `lppl_v6_cache.json`.
+Método: Prof. Didier Sornette (ETH-Zurich), LPPL DS-Confidence. Medição de **25/11/2026** com `medir_lppl.py`, `medir_lppl_cache.py` e `medir_lppl_desfecho.py`, sobre o cache `lppl_v6_cache.json`.
 
 
 ## O LPPL papel a papel
 
-<p style="margin:.2rem 0 .1rem"><span style="font-size:3.2rem;font-weight:800;line-height:1">40%</span><span style="font-size:1.5rem;font-weight:700;margin-left:.6rem">CXSE3</span></p>
+<p style="margin:.2rem 0 .1rem"><span style="font-size:3.2rem;font-weight:800;line-height:1">33%</span><span style="font-size:1.5rem;font-weight:700;margin-left:.6rem">CXSE3</span></p>
 
-É a maior leitura de bolha entre os **120 papéis** acompanhados, no pregão de **01/12/2026** (cálculo das 15:55 BRT); o papel subiu +22,3% em doze meses. **109 papéis estão em zero**, e é esse contraste que dá sentido ao número: sozinha, uma leitura de 40% não diria nada.
+É a maior leitura de bolha entre os **120 papéis** acompanhados, no pregão de **03/12/2026** (cálculo das 08:59 BRT); o papel subiu +22,3% em doze meses. **108 papéis estão em zero**, e é esse contraste que dá sentido ao número: sozinha, uma leitura de 33% não diria nada.
 
 | Papel | Bolha: janelas que concordam | Antibolha | Dias até o `tc` | 12 meses | 1 mês |
 |---|---|---|---|---|---|
-| **CXSE3** | 40,0% | 0,0% | 0 | +22,3% | -7,9% |
+| **CXSE3** | 33,3% | 0,0% | 0 | +22,3% | -7,9% |
 | **GGBR3** | 15,6% | 0,0% | 0 | +32,2% | +0,5% |
-| **PRIO3** | 13,3% | 0,0% | 48 | +62,0% | -9,6% |
-| **PETR3** | 11,1% | 0,0% | 120 | +49,3% | -19,4% |
 | **PETR4** | 11,1% | 0,0% | 120 | +40,9% | -18,4% |
-| **GOAU4** | 8,9% | 0,0% | 82 | +38,8% | +1,3% |
-| **CMIG3** | 6,7% | 0,0% | 62 | +32,5% | +8,3% |
+| **PRIO3** | 11,1% | 0,0% | 44 | +62,0% | -9,6% |
+| **PETR3** | 8,9% | 0,0% | 99 | +49,3% | -19,4% |
+| **CMIG3** | 6,7% | 0,0% | 63 | +32,5% | +8,3% |
 | **GGBR4** | 6,7% | 0,0% | 0 | +34,5% | -0,0% |
-| **BBSE3** | 2,2% | 0,0% | 76 | +17,0% | -12,1% |
-| **UGPA3** | 2,2% | 0,0% | 71 | +47,9% | +0,5% |
-| **VIVT3** | 2,2% | 0,0% | 4 | +5,9% | +15,6% |
+| **GOAU4** | 6,7% | 0,0% | 93 | +38,8% | +1,3% |
+| **BBSE3** | 2,2% | 0,0% | 77 | +17,0% | -12,1% |
+| **RAIZ4** | 2,2% | 0,0% | 6 | +1992,6% | +5550,0% |
+| **UGPA3** | 2,2% | 0,0% | 76 | +47,9% | +0,5% |
+| **VIVT3** | 2,2% | 0,0% | 7 | +5,9% | +15,6% |
 
 A coluna **Bolha** não é probabilidade de queda: é a fração das 45 janelas examinadas em que o ajuste LPPL passou em todos os filtros. O **`tc`** é o ponto crítico estimado pelo modelo; zero dia quer dizer que ele caiu no fim da própria janela, ou seja, agora.
 
@@ -143,4 +144,7 @@ A coluna **Bolha** não é probabilidade de queda: é a fração das 45 janelas 
 > 
 > **O que ainda falta, dito claramente:** cada papel tem UMA leitura — a de hoje. Sem o histórico por papel não dá para dizer há quantos dias um papel está aceso, e é isso que separa sinal de ruído. O histórico está sendo preenchido.
 
-<a href="lppl-acoes.csv" target="_blank" download type="text/csv">⬇ Baixar as leituras de todos os 120 papéis (7 KB)</a>
+<a href="lppl-acoes.csv" target="_blank" download type="text/csv">⬇ Baixar as leituras de todos os 120 papéis (14 KB)</a>
+
+
+*A leitura papel a papel tem rodada própria nos dias úteis, depois do fechamento e das rodadas principais, porque leva cerca de 25 minutos. O horário está na página de horários do site; o pregão e a hora do cálculo estão no início desta seção.*
