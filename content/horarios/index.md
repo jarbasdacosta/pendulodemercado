@@ -2,7 +2,7 @@
 title: "🕐 Quando este site atualiza"
 ---
 
-*Lido do agendamento do próprio servidor em 04/12/2026 09:54.*
+*Lido do agendamento do próprio servidor em 04/12/2026 09:58.*
 
 
 Esta página não é escrita à mão. Ela é **lida do agendamento do servidor** toda vez que o
@@ -36,7 +36,7 @@ O que acontece em todo dia útil, sempre no mesmo horário. É daqui que vem o n
 | dias úteis, 19h30 | **Resumo do dia** — Fecha o resumo e envia. |
 | dias úteis, 19h40 | **Varredura de omissões** — Compara o que cada rodada escreveu com o que ela sempre escreve, e avisa quando alguma coisa deixa de sair sem dar erro. |
 | dias úteis, 19h50 | **Série do Ibovespa** — Estende a série diária do Ibovespa com o pregão que acabou de fechar, vindo da corretora. É a série que os estudos leem. Confere antes se as duas fontes ainda batem e não grava nada se divergirem: série contaminada não se percebe, série atrasada sim. |
-| dias úteis, 20h15 | **Setups** — Testa e republica as páginas dos setups. |
+| dias úteis, 20h20 | **Setups** — Testa e republica as páginas dos setups. |
 | dias úteis, 21h15 | **Velas de uma hora** — Monta as velas de uma hora a partir das de um minuto que a corretora entrega. A conferência ignora a última vela, que é parcial por construção — era isso que fazia esta rotina parecer parada. |
 
 
@@ -60,8 +60,10 @@ Estas não têm hora de entrega — têm hora de tentativa. Dependem de um dado 
 | dias úteis, a cada 30 min, das 05h10 às 08h40 | **Capital estrangeiro** — Busca o relatório de fluxo da B3, que sai com dois dias de atraso, e republica a página de capital estrangeiro quando há dado novo. Sem dado novo, não publica nada. |
 | dias úteis, a cada 15 min, das 09h00 às 18h45 | **Vigia do feed de preços** — Confere se o feed está chegando. |
 | dias úteis, 12h10 | **Capital estrangeiro** — Busca o relatório de fluxo da B3, que sai com dois dias de atraso, e republica a página de capital estrangeiro quando há dado novo. Sem dado novo, não publica nada. |
+| dias úteis, a cada 2 min, das 18h00 às 19h58 | **vigia_serie_setups_v1.py** — Dispara a rodada dos setups assim que a série de 1 minuto do pregão chega do MT5. |
 | dias úteis, 18h50 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
 | dias úteis, a cada 30 min, das 19h10 às 23h40 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
+| dias úteis, a cada 2 min, das 20h00 às 20h18 | **vigia_serie_setups_v1.py** — Dispara a rodada dos setups assim que a série de 1 minuto do pregão chega do MT5. |
 
 
 ## Todos os dias, fim de semana incluído
