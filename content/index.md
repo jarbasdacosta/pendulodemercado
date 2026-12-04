@@ -1,18 +1,18 @@
 ---
 title: Pêndulo de Mercado
-date: 2026-12-03
+date: 2026-12-04
 pregao: 2026-12-03
 tags: [home]
 ---
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 03/12/2026 19:04 BRT · Diário D1 · fonte do preço: Yahoo, fechamento ajustado*
+*Última atualização: 04/12/2026 10:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está no fechamento de 03/12: **🟢 Sem esticamento**
-> `Pânico ◀──────●──────────────▶ Euforia` · ζ Topo **10%** · ζ Fundo **52%** · régua = ζ Topo − ζ Fundo = **−41 p.p.**
+> [!success] Onde o mercado está agora (04/12 10:00, candles de 15 min): **🟢 Sem esticamento**
+> `Pânico ◀─────●───────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **46%** · régua = ζ Topo − ζ Fundo = **−46 p.p.**
 >
-> **O Ibovespa caiu 1,11% hoje, aos 170.703 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa está praticamente de lado agora, aos 170.839 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -20,7 +20,7 @@ tags: [home]
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 10% | [relatório](diario/2026-12-03) |
+| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 0% | [relatório](intraday/2026-12-04) |
 | 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
@@ -35,49 +35,37 @@ tags: [home]
 
 | Data e hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
-| **03/12/2026 10:00** | Tendência · Diário | 🔴 Saiu durante o pregão ⚡ | ⚡ O preço tocou 172.625 às 10:00: pela regra a ordem stop de venda executa ali (preço considerado 172.622). | ✅ |
-| **03/12/2026 06:30** | Derivativos · WDO | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 02/12/2026 · 835.001 contratos em aberto · ajuste 5.605,02 (-0,1% no dia) · preço cai com posição nova entrando | — |
-| **03/12/2026 06:30** | Derivativos · DOL | 📊 Vendido recomprando → Sem direção ⏱ | Dólar Comercial · fechamento do pregão de 02/12/2026 · 773.227 contratos em aberto · ajuste 5.605,02 (-0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
-| **03/12/2026 06:30** | Derivativos · DI1 | 📊 Vendido recomprando → Sem direção ⏱ | Taxa Média de Depósitos Interfinanceiros de Um Dia · fechamento do pregão de 02/12/2026 · 43.358.108 contratos em aberto · ajuste 98.938,01 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
-| **03/12/2026 06:30** | Derivativos · DAP | 📊 Sem direção → Vendido recomprando ⏱ | Cupom de IPCA · fechamento do pregão de 02/12/2026 · 3.505.980 contratos em aberto · ajuste 89.104,86 (+0,1% no dia) · preço sobe com posição sendo desmontada | — |
+| **04/12/2026 06:31** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 03/12/2026 · 1.344.573 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
+| **04/12/2026 06:31** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 03/12/2026 · 927.995 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
+| **04/12/2026 06:31** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 03/12/2026 · 787.706 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
+| **04/12/2026 06:31** | Derivativos · IND | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Ibovespa · fechamento do pregão de 03/12/2026 · 210.370 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
+| **04/12/2026 06:31** | Derivativos · DAP | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Cupom de IPCA · fechamento do pregão de 03/12/2026 · 3.528.019 contratos em aberto · ajuste 89.107,83 (0,0% no dia) · preço cai com posição nova entrando | — |
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
-> [!note] 🧭 IMA Diário · situação: 🌱 **Fundo se desfazendo**
-> 📚 só contexto: o pânico passou; sem vantagem estatística confirmada para comprar só por isso
->
-> Eventos recentes: 🌱 10/11 Fundo se desfazendo · 🔪 03/11 Queda forte em curso · 📉 28/10 Esticamento desinflando · 📉 16/09 Esticamento desinflando
->
-> *Leitura educacional baseada em 26 anos de dados, não recomendação. [Como usar](metodologia/crise#3-como-usar-na-prática).*
-
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Diário (03/12): 🟢 **VERDE** — ζ Topo **10%** · ▼ -1 p.p. vs leitura anterior
-> > `██░░░░░░░░░░░░░░░░░░` **10%**
+> > [!success] IMA Intraday · 15 min (04/12 10:00): 🟢 **VERDE** — ζ Topo **0%** · ＝ +0 p.p. vs leitura anterior
+> > `░░░░░░░░░░░░░░░░░░░░` **0%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Diário (03/12) | Valor |
+> | Indicador — IMA Intraday · 15 min (04/12 10:00) | Valor |
 > |---|---|
-> | ζ Topo — preço esticado acima da tendência | **10%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 52% |
+> | ζ Topo — preço esticado acima da tendência | **0%** |
+> | ζ Fundo — preço esticado abaixo da tendência | 46% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 170.703 pts <span style="color:#f85149" title="caiu">▼</span> (−1,11%) |
-> | 📏 Distância da média | 🔵 −4,1% (p6) |
-> | 🛰️ Fonte do preço | Yahoo, fechamento ajustado |
+> | 📊 Ibovespa | 170.839 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,08%) |
+> | 📏 Distância da média | −1,3% (p29) |
+> | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
-> **Multi-ativo:** 11% em tensão (1🔴 2🟡 de 27 ativos)
+> **Multi-ativo:** 4% em tensão (0🔴 2🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [03/12/2026](diario/2026-12-03) | 170.703 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **10%** | **52%** | 🔵 −4,1% (p6) |
-> | [02/12/2026](diario/2026-12-02) | 172.625 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **11%** | **52%** | 🔵 −3,0% (p10) |
-> | [01/12/2026](diario/2026-12-01) | 174.631 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **8%** | **54%** | −1,8% (p14) |
-> | [30/11/2026](diario/2026-11-30) | 178.348 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **2%** | **55%** | +0,3% (p21) |
-> | [27/11/2026](diario/2026-11-27) | 176.573 <span style="color:#f85149" title="caiu">▼</span> | 🔵 | **1%** | 🔵 **62%** | −0,6% (p17) |
-> | [26/11/2026](diario/2026-11-26) | 176.800 <span style="color:#3fb950" title="subiu">▲</span> | 🔵 | **0%** | 🔵 **66%** | −0,5% (p17) |
-> | [25/11/2026](diario/2026-11-25) | 166.685 <span style="color:#3fb950" title="subiu">▲</span> | 🔵 | **0%** | 🔵 **66%** | 🔵 −6,1% (p3) |
+> | [04/12/2026](intraday/2026-12-04) | 170.839 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **0%** | **46%** | −1,3% (p29) |
+> | [03/12/2026](intraday/2026-12-03) | 170.703 <span style="opacity:.45" title="estável">▬</span> | 🟢 | **0%** | **48%** | −1,3% (p28) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 >

@@ -1,6 +1,6 @@
 ---
 title: "🎯 Entradas do método"
-date: 2026-12-03
+date: 2026-12-04
 pregao: 2026-12-03
 tags: [operacoes]
 description: "Compra depois de um sinal de fundo: Nadaraya no diário, semáforo no semanal e H4"
