@@ -3,14 +3,14 @@ title: "🌱 Soja"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **442.496** mil t (+3,08% contra 2025/26) e consumo de **442.802** (+2,25%). O estoque final, 123.503, cobre **27,9% do consumo de um ano**; 70% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **442.496** (+3,08% contra 2025/26) e consumo de **442.802** (+2,25%), em mil t. O estoque final, 123.503, cobre **27,9% do consumo de um ano**; 70% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **180.407 mil t** em 2025/26, +5,21% contra 2024/25.
 

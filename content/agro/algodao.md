@@ -3,14 +3,14 @@ title: "🧵 Algodão"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **117.479** mil fardos de 480 libras (−3,73% contra 2025/26) e consumo de **122.746** (+1,65%). O estoque final, 70.567, cobre **57,5% do consumo de um ano**; 41% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **117.479** (−3,73% contra 2025/26) e consumo de **122.746** (+1,65%), em mil fardos de 480 libras. O estoque final, 70.567, cobre **57,5% do consumo de um ano**; 41% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **4.144 mil t** em 2025/26, +2,04% contra 2024/25.
 

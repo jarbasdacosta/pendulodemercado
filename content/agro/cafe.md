@@ -2,9 +2,11 @@
 title: "☕ Café"
 date: 2026-12-04
 pregao: 2026-12-03
+aliases:
+  - ../posicionamento/cafe
 ---
 
-*CEPEA de 03/12/2026 · ICO de 03/12/2026 · CFTC de 24/11/2026 · coletado em 04/12/2026 11:07 · página gerada em 04/12/2026 14:49*
+*CEPEA de 03/12/2026 · ICO de 03/12/2026 · CFTC de 24/11/2026 · coletado em 04/12/2026 11:07 · página gerada em 04/12/2026 15:55*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -121,6 +123,129 @@ Média dos dias de cada mês que estão no acervo.
 
 
 Fonte: **International Coffee Organization**, I-CIP.
+
+## Produção, consumo e estoque
+
+Para 2026/27 o USDA estima produção mundial de **189.667 mil sacas** (+6,06% contra 2025/26) e consumo de **179.736** (+3,62%). O estoque final, 26.283, cobre **14,6% do consumo de um ano**; 16% das 25 safras desde 2002/03 tiveram relação igual ou menor.
+
+## Mundo — USDA
+
+Estimativa do USDA datada de **07/2026**, em mil sacas de 60 kg. É a soma dos países do arquivo do USDA, de 2002/03 em diante.
+
+![Café: produção, consumo e estoque/uso no mundo](graficos/cafe_mundo_20261203.png)
+
+### As 10 últimas safras
+
+| Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
+|---|---|---|---|---|---|
+| 2026/27 | 189.667 | 179.736 | 158.874 | 26.283 | 14,6% |
+| 2025/26 | 178.830 | 173.459 | 145.942 | 24.370 | 14,0% |
+| 2024/25 | 176.816 | 171.761 | 147.746 | 22.010 | 12,8% |
+| 2023/24 | 169.335 | 163.944 | 143.474 | 23.121 | 14,1% |
+| 2022/23 | 164.529 | 168.754 | 134.699 | 26.934 | 16,0% |
+| 2021/22 | 165.044 | 167.876 | 143.583 | 31.940 | 19,0% |
+| 2020/21 | 176.594 | 162.093 | 144.941 | 37.494 | 23,1% |
+| 2019/20 | 169.030 | 162.355 | 139.001 | 35.808 | 22,1% |
+| 2018/19 | 175.856 | 166.003 | 143.364 | 36.946 | 22,3% |
+| 2017/18 | 159.814 | 160.627 | 134.174 | 31.951 | 19,9% |
+
+
+### Quem pesa em 2026/27
+
+**Produção**
+
+| País | Mil sacas de 60 kg | Parte do mundo |
+|---|---|---|
+| Brasil | 71.900 | 37,9% |
+| Vietnã | 32.500 | 17,1% |
+| Colômbia | 13.400 | 7,1% |
+| Etiópia | 12.100 | 6,4% |
+| Indonésia | 11.380 | 6,0% |
+| Uganda | 7.160 | 3,8% |
+
+
+**Exportação**
+
+| País | Mil sacas de 60 kg | Parte do mundo |
+|---|---|---|
+| Brasil | 49.070 | 30,9% |
+| Vietnã | 28.950 | 18,2% |
+| Colômbia | 13.400 | 8,4% |
+| Indonésia | 8.050 | 5,1% |
+| Etiópia | 7.130 | 4,5% |
+| Uganda | 6.830 | 4,3% |
+
+
+**Consumo**
+
+| País | Mil sacas de 60 kg | Parte do mundo |
+|---|---|---|
+| União Europeia | 42.500 | 23,6% |
+| Estados Unidos | 26.950 | 15,0% |
+| Brasil | 22.390 | 12,5% |
+| Japão | 6.900 | 3,8% |
+| China | 6.750 | 3,8% |
+| Filipinas | 6.725 | 3,7% |
+
+
+**Estoque final**
+
+| País | Mil sacas de 60 kg | Parte do mundo |
+|---|---|---|
+| União Europeia | 9.300 | 35,4% |
+| Estados Unidos | 5.700 | 21,7% |
+| Brasil | 4.425 | 16,8% |
+| Japão | 2.300 | 8,8% |
+| Honduras | 707 | 2,7% |
+| Indonésia | 671 | 2,6% |
+
+
+### O Brasil nas contas do USDA
+
+| Safra | Produção | Consumo | Exportação | Estoque final |
+|---|---|---|---|---|
+| 2026/27 | 71.900 | 22.390 | 49.070 | 4.425 |
+| 2025/26 | 63.000 | 22.280 | 37.870 | 3.895 |
+| 2024/25 | 65.500 | 21.970 | 44.750 | 955 |
+| 2023/24 | 66.300 | 22.160 | 46.750 | 2.085 |
+| 2022/23 | 62.600 | 22.450 | 36.145 | 4.620 |
+| 2021/22 | 58.100 | 22.340 | 39.685 | 540 |
+
+
+Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
+
+## Brasil — CONAB
+
+Safra 2026: **67.606 mil sacas** (48.213 de arábica e 19.393 de conilon), +19,58% contra 2025 e +24,70% contra 2024. O arábica alterna safra alta e baixa, por isso as duas comparações.
+
+![Café: produção e produtividade no Brasil](graficos/cafe_brasil_20261203.png)
+
+### Cada levantamento da safra 2026
+
+| Levantamento | Produção (mil sacas) | Contra o anterior |
+|---|---|---|
+| 3º LEV | 67.606 | +1,36% |
+| 2º LEV | 66.701 | +0,78% |
+| 1º LEV | 66.186 | — |
+
+
+### As 10 últimas safras no Brasil
+
+| Safra | Arábica | Conilon | Total (mil sacas) | Sacas por hectare |
+|---|---|---|---|---|
+| 2026 | 48.213 | 19.393 | 67.606 | 34,6 |
+| 2025 | 35.763 | 20.772 | 56.535 | 30,4 |
+| 2024 | 39.598 | 14.617 | 54.215 | 28,8 |
+| 2023 | 38.905 | 16.167 | 55.072 | 29,4 |
+| 2022 | 32.721 | 18.199 | 50.920 | 27,7 |
+| 2021 | 31.424 | 16.293 | 47.716 | 26,4 |
+| 2020 | 48.768 | 14.311 | 63.079 | 33,5 |
+| 2019 | 34.297 | 15.013 | 49.310 | 27,2 |
+| 2018 | 47.490 | 14.166 | 61.656 | 33,1 |
+| 2017 | 34.257 | 10.721 | 44.978 | 24,1 |
+
+
+Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Posição dos fundos — CFTC
 

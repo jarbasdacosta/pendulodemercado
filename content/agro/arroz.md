@@ -3,14 +3,14 @@ title: "🍚 Arroz"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **533.185** mil t (beneficiado) (−2,28% contra 2025/26) e consumo de **535.905** (+1,02%). O estoque final, 199.819, cobre **37,3% do consumo de um ano**; 89% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **533.185** (−2,28% contra 2025/26) e consumo de **535.905** (+1,02%), em mil t (beneficiado). O estoque final, 199.819, cobre **37,3% do consumo de um ano**; 89% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **11.076 mil t** em 2025/26, −13,17% contra 2024/25.
 

@@ -3,14 +3,14 @@ title: "🍊 Suco de laranja"
 date: 2026-12-04
 ---
 
-*USDA de 01/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+*USDA de 01/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2025/26 o USDA estima produção de **1.351.218** t (+0,81% contra 2024/25) e consumo de **1.168.392** (+3,95%). O estoque final, 249.515, cobre **21,4% do consumo de um ano**; 36% das 25 safras desde 2001/02 tiveram relação igual ou menor.
+**Mundo.** Para 2025/26 o USDA estima produção de **1.351.218** (+0,81% contra 2024/25) e consumo de **1.168.392** (+3,95%), em t. O estoque final, 249.515, cobre **21,4% do consumo de um ano**; 36% das 25 safras desde 2001/02 tiveram relação igual ou menor.
 
 **Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **−2.129 contratos**, −20,47% da posição aberta. Nas últimas 156 semanas, 7% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
 

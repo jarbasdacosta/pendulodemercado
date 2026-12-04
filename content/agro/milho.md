@@ -3,14 +3,14 @@ title: "🌽 Milho"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **1.291.550** mil t (−3,23% contra 2025/26) e consumo de **1.309.964** (+0,28%). O estoque final, 281.938, cobre **21,5% do consumo de um ano**; 44% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **1.291.550** (−3,23% contra 2025/26) e consumo de **1.309.964** (+0,28%), em mil t. O estoque final, 281.938, cobre **21,5% do consumo de um ano**; 44% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **144.010 mil t** em 2025/26, +3,09% contra 2024/25.
 

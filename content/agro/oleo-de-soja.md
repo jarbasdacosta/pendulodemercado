@@ -3,14 +3,14 @@ title: "🌱 Óleo de soja"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+*USDA de 11/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **75.286** mil t (+2,27% contra 2025/26) e consumo de **73.604** (+1,98%). O estoque final, 6.528, cobre **8,9% do consumo de um ano**; 22% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **75.286** (+2,27% contra 2025/26) e consumo de **73.604** (+1,98%), em mil t. O estoque final, 6.528, cobre **8,9% do consumo de um ano**; 22% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **−3.632 contratos**, −0,62% da posição aberta. Nas últimas 156 semanas, 38% tiveram posição igual ou menor: **fundos abaixo do meio da faixa de 3 anos**.
 

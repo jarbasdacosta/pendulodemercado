@@ -3,14 +3,14 @@ title: "🐂 Boi e carne bovina"
 date: 2026-12-04
 ---
 
-*USDA de 10/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:44*
+*USDA de 10/2026 · CFTC de 24/11/2026 · página gerada em 04/12/2026 15:55*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2027 o USDA estima produção de **60.031** mil t em equivalente-carcaça (−0,32% contra 2026) e consumo de **58.583** (−0,11%).
+**Mundo.** Para 2027 o USDA estima produção de **60.031** (−0,32% contra 2026) e consumo de **58.583** (−0,11%), em mil t em equivalente-carcaça.
 
 **Fundos.** No relatório de 24/11/2026 os fundos estavam com líquido de **+45.958 contratos**, 15,62% da posição aberta. Nas últimas 156 semanas, 15% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
 
