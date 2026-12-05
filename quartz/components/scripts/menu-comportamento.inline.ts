@@ -9,17 +9,24 @@ function menuDaEsquerda(): HTMLElement | null {
   if (!sb || getComputedStyle(sb).position !== "sticky") return null
   const secao = sb.querySelector<HTMLElement>(".explorer.desktop-only")
   if (!secao || secao.offsetParent === null) return null
+  // o menu rola sozinho e, chegando ao fim, NAO passa a rolar a pagina
+  sb.style.overscrollBehaviorY = "contain"
   return sb
 }
 
+// so para quando o script precisa rolar por conta propria (fora do menu e em cima da
+// coluna da direita): passo parecido com o do navegador
 function pixels(e: WheelEvent, altura: number): number {
-  if (e.deltaMode === 1) return e.deltaY * 16
+  if (e.deltaMode === 1) return e.deltaY * 40
   if (e.deltaMode === 2) return e.deltaY * altura
   return e.deltaY
 }
 
-// 2) roda do mouse: a esquerda (da borda ate o fim do menu) rola so o menu; a direita
-// rola so a pagina. Ficam com a roda deles: o grafo (zoom), a previa de link e a busca.
+// 2) roda do mouse (v2, 05/12/2026): onde o navegador ja faz o certo, ele faz, com o
+// passo dele: em cima do menu rola o menu (sem passar para a pagina) e em cima do texto
+// rola a pagina. O script so rola por conta propria em dois lugares: na faixa da
+// esquerda fora do menu (rola o menu) e em cima da coluna da direita (rola a pagina,
+// em vez do sumario). Ficam com a roda deles: o grafo (zoom), a previa de link e a busca.
 window.addEventListener(
   "wheel",
   (e: WheelEvent) => {
@@ -29,11 +36,19 @@ window.addEventListener(
     const alvo = e.target as Element | null
     if (alvo && alvo.closest && alvo.closest(".graph, .popover, .search-container")) return
     if (e.clientX <= sb.getBoundingClientRect().right) {
+      if (alvo && sb.contains(alvo)) {
+        // menu curto (cabe na tela): nao rola nada, e a pagina tambem nao
+        if (sb.scrollHeight <= sb.clientHeight + 1) e.preventDefault()
+        return
+      }
       sb.scrollTop += pixels(e, sb.clientHeight)
-    } else {
-      window.scrollBy(0, pixels(e, window.innerHeight))
+      e.preventDefault()
+      return
     }
-    e.preventDefault()
+    if (alvo && alvo.closest && alvo.closest(".sidebar.right")) {
+      window.scrollBy(0, pixels(e, window.innerHeight))
+      e.preventDefault()
+    }
   },
   { passive: false },
 )
