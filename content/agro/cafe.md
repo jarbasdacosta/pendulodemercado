@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 04/12/2026 · ICO de 03/12/2026 · CFTC de 01/12/2026 · coletado em 04/12/2026 19:04 · página gerada em 05/12/2026 13:46*
+*CEPEA de 04/12/2026 · ICO de 03/12/2026 · CFTC de 01/12/2026 · coletado em 04/12/2026 19:04 · página gerada em 05/12/2026 14:05*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -407,6 +407,8 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 ## Comerciais, grandes e pequenos — CFTC
 
 Coffee C em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+5.977 contratos**, os comerciais com **−5.029** e os pequenos com −948: **grandes acima dos comerciais**, há 164 semanas seguidas, desde o relatório de 17/10/2023.
+
+Contra a série inteira do legado (1943 semanas, desde 15/01/1986), 39% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.

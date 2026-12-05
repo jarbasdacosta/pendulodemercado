@@ -3,7 +3,7 @@ title: "🌽 Milho"
 date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:46*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 14:05*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -297,6 +297,8 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 ## Comerciais, grandes e pequenos — CFTC
 
 Milho em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+21.981 contratos**, os comerciais com **−41.871** e os pequenos com +19.890: **grandes acima dos comerciais**, há 40 semanas seguidas, desde o relatório de 03/03/2026.
+
+Contra a série inteira do legado (1509 semanas, desde 06/01/1998), 33% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.

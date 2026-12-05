@@ -4,7 +4,7 @@ date: 2026-12-05
 pregao: 2026-12-04
 ---
 
-*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:46*
+*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 14:05*
 
 <!-- NOTAS-INICIO -->
 > [!danger]- 3 pontos de atenção nesta página
@@ -48,21 +48,23 @@ Nível histórico: a posição líquida dos fundos, em % da posição aberta, co
 
 Relatório legado, só futuros: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A semana em que os grandes passam para cima ou para baixo dos comerciais entra no diário e no aviso do Telegram. Dado semanal, retrato da terça; não é recomendação.
 
-| Commodity | Relatório | Grandes | Comerciais | Grandes − comerciais | Grandes contra comerciais | Há quanto tempo | Grandes na semana |
-|---|---|---|---|---|---|---|---|
-| [☕ Café](cafe) | 01/12/2026 | +5.977 | −5.029 | +11.006 | **acima** | 164 semanas (desde 17/10/2023) | −1.499 |
-| [🌱 Soja](soja) | 01/12/2026 | +167.992 | −149.181 | +317.173 | **acima** | 61 semanas (desde 07/10/2025) | +12.290 |
-| [🌱 Farelo de soja](farelo-de-soja) | 01/12/2026 | +170.272 | −189.683 | +359.955 | **acima** | 44 semanas (desde 03/02/2026) | +25.045 |
-| [🌱 Óleo de soja](oleo-de-soja) | 01/12/2026 | +20.081 | −16.950 | +37.031 | **acima** | 46 semanas (desde 20/01/2026) | +6.614 |
-| [🌽 Milho](milho) | 01/12/2026 | +21.981 | −41.871 | +63.852 | **acima** | 40 semanas (desde 03/03/2026) | +16.690 |
-| [🌾 Trigo](trigo) | 01/12/2026 | −58.384 | +57.786 | −116.170 | abaixo | 11 semanas (desde 22/09/2026) | +6.235 |
-| [🍚 Arroz](arroz) | 01/12/2026 | +4.798 | −5.892 | +10.690 | **acima** | 23 semanas (desde 30/06/2026) | −297 |
-| [🍬 Açúcar](acucar) | 01/12/2026 | +120.380 | −170.843 | +291.223 | **acima** | 17 semanas (desde 11/08/2026) | +6.825 |
-| [🧵 Algodão](algodao) | 01/12/2026 | +75.864 | −82.015 | +157.879 | **acima** | 38 semanas (desde 17/03/2026) | +6.602 |
-| [🐂 Boi e carne bovina](boi) | 01/12/2026 | +28.285 | −19.541 | +47.826 | **acima** | 562 semanas (desde 01/03/2016) | −2.263 |
-| [🍊 Suco de laranja](suco-de-laranja) | 01/12/2026 | −1.681 | +1.679 | −3.360 | abaixo | 6 semanas (desde 27/10/2026) | −419 |
-| [🍫 Cacau](cacau) | 01/12/2026 | −14.371 | +13.766 | −28.137 | abaixo | 13 semanas (desde 08/09/2026) | −540 |
+| Commodity | Relatório | Grandes | Nível histórico dos grandes | Comerciais | Grandes − comerciais | Grandes contra comerciais | Há quanto tempo | Grandes na semana |
+|---|---|---|---|---|---|---|---|---|
+| [☕ Café](cafe) | 01/12/2026 | +5.977 | **neutros** · 39% | −5.029 | +11.006 | **acima** | 164 semanas (desde 17/10/2023) | −1.499 |
+| [🌱 Soja](soja) | 01/12/2026 | +167.992 | **neutros** · 61% | −149.181 | +317.173 | **acima** | 61 semanas (desde 07/10/2025) | +12.290 |
+| [🌱 Farelo de soja](farelo-de-soja) | 01/12/2026 | +170.272 | **muito comprados** · 96% | −189.683 | +359.955 | **acima** | 44 semanas (desde 03/02/2026) | +25.045 |
+| [🌱 Óleo de soja](oleo-de-soja) | 01/12/2026 | +20.081 | **neutros** · 39% | −16.950 | +37.031 | **acima** | 46 semanas (desde 20/01/2026) | +6.614 |
+| [🌽 Milho](milho) | 01/12/2026 | +21.981 | **vendidos** · 33% | −41.871 | +63.852 | **acima** | 40 semanas (desde 03/03/2026) | +16.690 |
+| [🌾 Trigo](trigo) | 01/12/2026 | −58.384 | **vendidos** · 21% | +57.786 | −116.170 | abaixo | 11 semanas (desde 22/09/2026) | +6.235 |
+| [🍚 Arroz](arroz) | 01/12/2026 | +4.798 | **muito comprados** · 94% | −5.892 | +10.690 | **acima** | 23 semanas (desde 30/06/2026) | −297 |
+| [🍬 Açúcar](acucar) | 01/12/2026 | +120.380 | **neutros** · 48% | −170.843 | +291.223 | **acima** | 17 semanas (desde 11/08/2026) | +6.825 |
+| [🧵 Algodão](algodao) | 01/12/2026 | +75.864 | **comprados** · 75% | −82.015 | +157.879 | **acima** | 38 semanas (desde 17/03/2026) | +6.602 |
+| [🐂 Boi e carne bovina](boi) | 01/12/2026 | +28.285 | **neutros** · 36% | −19.541 | +47.826 | **acima** | 562 semanas (desde 01/03/2016) | −2.263 |
+| [🍊 Suco de laranja](suco-de-laranja) | 01/12/2026 | −1.681 | **vendidos** · 12% | +1.679 | −3.360 | abaixo | 6 semanas (desde 27/10/2026) | −419 |
+| [🍫 Cacau](cacau) | 01/12/2026 | −14.371 | **vendidos** · 12% | +13.766 | −28.137 | abaixo | 13 semanas (desde 08/09/2026) | −540 |
 
+
+Nível histórico dos grandes: o líquido dos grandes especuladores, em % da posição aberta, contra todas as semanas do relatório legado no acervo, com os mesmos cortes do nível dos fundos (até 10% muito vendidos, até 35% vendidos, até 65% neutros, até 90% comprados, acima disso muito comprados). Os grandes incluem os fundos e outros especuladores grandes; quando os dois níveis discordam, quem pesa são os outros.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela resume onde cada commodity está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
