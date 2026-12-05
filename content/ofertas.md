@@ -1,18 +1,18 @@
 ---
 title: "💰 Ofertas de ações"
-date: 2026-11-28
+date: 2026-12-05
 description: "Quanto as empresas captaram em IPOs e follow-ons na B3, ano a ano"
 tags: [ofertas]
 ---
 
-*Dinheiro novo que as empresas levantaram na bolsa, por ano. Fonte: CVM, dados abertos · página atualizada 28/11/2026.*
+*Dinheiro novo que as empresas levantaram na bolsa, por ano. Fonte: CVM, dados abertos · página atualizada 05/12/2026.*
 
 > [!info] Isto não é fluxo estrangeiro
 > Esta página mede o **mercado inteiro**: tudo o que as empresas captaram, somando todos os investidores. O quanto disso veio de fora está em [Capital estrangeiro](estrangeiros/), que é outra conta.
 
 | Ano | Ofertas | IPOs | Follow-ons | Total |
 |---|---|---|---|---|
-| 2026 | 13 | R\$ 3,4 bi <small>(2 empresas)</small> | R\$ 34,4 bi | **R\$ 37,8 bi** |
+| 2026 | 14 | R\$ 3,4 bi <small>(2 empresas)</small> | R\$ 34,8 bi | **R\$ 38,2 bi** |
 | 2025 | 10 | — | R\$ 15,5 bi | **R\$ 15,5 bi** |
 | 2024 | 9 | — | R\$ 25,0 bi | **R\$ 25,0 bi** |
 | 2023 | 20 | — | R\$ 31,1 bi | **R\$ 31,1 bi** |
@@ -71,7 +71,7 @@ tags: [ofertas]
 
 Repare na seca de **2022 a 2025**: nenhuma empresa estreou na B3 nesses anos. As listadas continuaram captando em follow-ons, mas a porta de entrada ficou fechada — juro alto em casa e apetite curto lá fora.
 
-Sobre a separação entre IPO e follow-on: ela vem do campo da própria CVM, que tem duas limitações. Em **59 das 640 ofertas** o campo vem vazio, e elas entram aqui como follow-on. E ele marca follow-on quando a empresa já tinha registro anterior, mesmo sendo a estreia daquele nome em bolsa — é o caso do Santander Brasil em 2009, que herdou o registro do Banespa.
+Sobre a separação entre IPO e follow-on: ela vem do campo da própria CVM, que tem duas limitações. Em **60 das 641 ofertas** o campo vem vazio, e elas entram aqui como follow-on. E ele marca follow-on quando a empresa já tinha registro anterior, mesmo sendo a estreia daquele nome em bolsa — é o caso do Santander Brasil em 2009, que herdou o registro do Banespa.
 
 O ano é o do **registro da oferta na CVM**, não o do encerramento: no arquivo da CVM a data de encerramento é o prazo de validade do registro, seis meses depois, e usá-la jogaria a capitalização da Petrobras de 2010 para 2011.
 
