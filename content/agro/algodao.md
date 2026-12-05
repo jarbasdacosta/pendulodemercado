@@ -1,9 +1,9 @@
 ---
 title: "🧵 Algodão"
-date: 2026-12-04
+date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 04/12/2026 22:46*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 08:20*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -21,12 +21,12 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Fora do comum
 
-- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (87% das últimas 156 semanas tiveram posição igual ou menor).
+Nada fora do comum pelos critérios abaixo.
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no quinto mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,73%, com 7 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,51%, com 10 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +2,04%, com 28 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +31,55%, com 12 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 3,94%, que é o corte abaixo do qual ficaram 90% das 44 revisões desde 2017 (a última foi de +1,45%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,73%, com 7 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,51%, com 10 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +2,04%, com 28 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +31,55%, com 12 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 3,94%, que é o corte abaixo do qual ficaram 90% das 44 revisões desde 2017 (a última foi de +1,45%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 

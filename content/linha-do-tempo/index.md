@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 05/12/2026 02:16 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 05/12/2026 09:00 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,22 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sáb, 05/12/2026 · 13 eventos
+### Hoje · sáb, 05/12/2026 · 25 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **08:20** | Agro · Açúcar: fora do comum | ↩️ Açúcar: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
+| **08:20** | Agro · Algodão: fora do comum | ↩️ Algodão: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
+| **08:20** | Agro · Carne bovina: fora do comum | ↩️ Carne bovina: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
+| **08:08** | Agro · Arroz: fora do comum | 🔎 Arroz: produção mundial muito diferente da anterior | Produção mundial muito diferente da anterior: para 2026/27 o USDA estima −2,28% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior. | — |
+| **08:08** | Agro · Arroz: fora do comum | 🔎 Arroz: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **08:08** | Agro · Açúcar: fora do comum | 🔎 Açúcar: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **08:08** | Agro · Algodão: fora do comum | 🔎 Algodão: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (87% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **08:08** | Agro · Carne bovina: fora do comum | 🔎 Carne bovina: produção mundial muito diferente da de 3 safras antes | Produção mundial muito diferente da de 3 safras antes: para 2027 o USDA estima −3,01% contra 2024; das 24 variações anteriores da série em 3 safras, só 1 foi queda maior. | — |
+| **08:08** | Agro · Carne bovina: fora do comum | 🔎 Carne bovina: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (13% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **08:08** | Agro · Suco de laranja: fora do comum | 🔎 Suco de laranja: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (6% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **08:08** | Agro · Cacau: fora do comum | 🔎 Cacau: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (4% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **08:07** | Agro · Farelo de soja: fora do comum | 🔎 Farelo de soja: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (96% das últimas 156 semanas tiveram posição igual ou menor). | — |
 | **02:16** | Derivativos · WIN | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 04/12/2026 · 1.328.141 contratos em aberto · ajuste 170.810,00 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
 | **02:16** | Derivativos · IND | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Ibovespa · fechamento do pregão de 04/12/2026 · 209.340 contratos em aberto · ajuste 170.810,00 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
 | **02:16** | Derivativos · DAP | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Cupom de IPCA · fechamento do pregão de 04/12/2026 · 3.523.397 contratos em aberto · ajuste 89.096,86 (0,0% no dia) · preço cai com os dois lados desmontando | — |
@@ -142,7 +154,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 254 | 20 | 31 | 35 | 36 |
+| **[2026](linha-do-tempo/2026)** | 266 | 20 | 31 | 35 | 36 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
