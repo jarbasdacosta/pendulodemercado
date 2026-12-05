@@ -3,6 +3,9 @@ import * as Component from "./quartz/components"
 // v1 (25/11/2026): import direto, sem passar pelo components/index.ts —
 // um arquivo a menos no caminho do risco de um build que nao compila.
 import AtualizaIntraday from "./quartz/components/AtualizaIntraday"
+// v1 (05/12/2026): o comportamento do menu da esquerda (pasta aberta fecha no
+// clique; a roda do mouse rola o menu a esquerda e a pagina a direita)
+import MenuComportamento from "./quartz/components/MenuComportamento"
 import { FileTrieNode } from "./quartz/util/fileTrie"
 
 // ══════════════════════════════════════════════════════════════════════════════════════
@@ -333,6 +336,7 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
   afterBody: [
+    MenuComportamento(),
     // v1 (25/11/2026): a pagina do intraday se atualiza sozinha durante o
     // pregao. SO ela: o diario muda uma vez por dia e ninguem fica com ele
     // aberto esperando. O literal fica dentro da funcao por disciplina deste
