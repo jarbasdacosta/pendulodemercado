@@ -3,7 +3,7 @@ title: "🌽 Milho"
 date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 10:53*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:42*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -18,15 +18,6 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
-
-## Fora do comum
-
-Nada fora do comum pelos critérios abaixo.
-
-> [!warning] Extremo não é sinal
-> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
-
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,23%, com 3 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,82%, com 18 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +3,09%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +9,21%, com 25 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,90%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de +0,74%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Na B3 — Milho · CCM
 
@@ -57,6 +48,15 @@ A curva do milho **sobe 15,1%** ao longo de 12 meses: a entrega futura vale mais
 **Base: R\$ 1,91 (+2,8%)** — o vencimento mais curto está acima do físico (R\$ 67,23, *Cotação de Milho - Preço a vista R\$/60kg*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** milho, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 67,39 (*MILHO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
 O milho também é publicado em duas formas de pagamento: R\$ 67,23 à vista e R\$ 68,11 a prazo, com prazo médio de **25,6 dias**. A diferença é **+1,31% no período**, o que equivale a **+20,4% ao ano**. Esse é o juro que o mercado físico cobra embutido no preço, e quem vende a prazo está financiando o comprador a essa taxa. Comparar com o custo do próprio dinheiro — CDI, capital de giro, crédito rural — diz de que lado do balcão está a vantagem: quem consegue pagar à vista compra mais barato do que o dinheiro lhe custa, e quem vende a prazo só ganha se esse juro for maior que o que paga para se financiar.
+
+## Fora do comum
+
+Nada fora do comum pelos critérios abaixo.
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,23%, com 3 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,82%, com 18 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +3,09%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +9,21%, com 25 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,90%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de +0,74%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 

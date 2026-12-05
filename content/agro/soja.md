@@ -3,7 +3,7 @@ title: "🌱 Soja"
 date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 10:52*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:42*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -18,15 +18,6 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
-
-## Fora do comum
-
-Nada fora do comum pelos critérios abaixo.
-
-> [!warning] Extremo não é sinal
-> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
-
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, +3,08%, com 14 altas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +11,59%, com 11 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +5,21%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +13,35%, com 31 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Na B3 — Minicontrato de Soja do CME Group · SJC
 
@@ -68,6 +59,15 @@ O contrato daqui negocia com **desconto médio de 0,5%** contra a referência ex
 **É aqui que mora a informação.** Esse desconto é o preço que o mercado atribui à diferença entre o produto brasileiro e o padrão negociado lá fora: tipo, qualidade, local de entrega e custo de levar a mercadoria até o comprador internacional. Ele muda devagar, e é justamente por isso que serve de referência: quando se afasta do normal, ou mudou alguma coisa na oferta brasileira, ou alguém está pagando caro demais por um dos dois lados. Quem acompanha esse número ao longo do tempo tem uma régua; quem olha só o preço absoluto não tem.
 
 **Onde olhar primeiro:** 29/06/2027, o vencimento em que o produto daqui está mais barato contra o de fora (0,6% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
+
+## Fora do comum
+
+Nada fora do comum pelos critérios abaixo.
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, +3,08%, com 14 altas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +11,59%, com 11 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +5,21%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +13,35%, com 31 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 

@@ -3,7 +3,7 @@ title: "🐂 Boi e carne bovina"
 date: 2026-12-05
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 10:53*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:42*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -16,15 +16,6 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
-
-## Fora do comum
-
-- **Produção mundial muito diferente da de 3 safras antes**: para 2027 o USDA estima −3,01% contra 2024; das 24 variações anteriores da série em 3 safras, só 1 foi queda maior.
-
-> [!warning] Extremo não é sinal
-> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
-
-Critérios desta página: fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −0,32%, com 7 quedas maiores entre as 26 variações anteriores, e produção mundial (USDA) em 3 safras, −3,01%, com 1 queda maior entre as 24 variações anteriores. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Na B3 — Boi Gordo · BGI
 
@@ -53,6 +44,15 @@ o ajuste.
 A curva do boi Gordo **sobe 2,3%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
 **Base: R\$ 0,51 (+0,1%)** — o vencimento mais curto está acima do físico (R\$ 398,59, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 397,92 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
+
+## Fora do comum
+
+- **Produção mundial muito diferente da de 3 safras antes**: para 2027 o USDA estima −3,01% contra 2024; das 24 variações anteriores da série em 3 safras, só 1 foi queda maior.
+
+> [!warning] Extremo não é sinal
+> Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
+
+Critérios desta página: fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −0,32%, com 7 quedas maiores entre as 26 variações anteriores, e produção mundial (USDA) em 3 safras, −3,01%, com 1 queda maior entre as 24 variações anteriores. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
