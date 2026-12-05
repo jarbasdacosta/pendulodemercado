@@ -3,7 +3,7 @@ title: "🌽 Milho"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 04/12/2026 19:06*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 04/12/2026 22:45*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -114,9 +114,16 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
 
+### Revisões do USDA
+
+Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+
 ## Brasil — CONAB
 
 Safra 2025/26: **144.010 mil t**, +3,09% contra 2024/25 (139.696 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
+
+> [!note] USDA e CONAB quase iguais
+> Para a safra 2025/26 o USDA estima **144.500 mil t** e a CONAB, **144.010 mil t**: +0,34% de diferença. São dois levantamentos independentes, com métodos e calendários próprios; a CONAB vai a campo no Brasil e o USDA estima de fora. Quando a diferença é grande, o mercado costuma andar na direção de quem revisar primeiro.
 
 ![Milho: produção e produtividade no Brasil](graficos/agro_milho_brasil_20261201.png)
 

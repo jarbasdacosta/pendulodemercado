@@ -1,11 +1,11 @@
 ---
 title: "🔔 Linha do tempo"
-date: 2026-12-04
+date: 2026-12-05
 description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais recente para o mais antigo"
 tags: [eventos]
 ---
 
-*Atualizada 04/12/2026 21:10 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 05/12/2026 02:16 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,7 +18,25 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 04/12/2026 · 33 eventos
+### Hoje · sáb, 05/12/2026 · 13 eventos
+
+| Hora | Módulo | Evento | Detalhe | 📲 |
+|---|---|---|---|---|
+| **02:16** | Derivativos · WIN | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 04/12/2026 · 1.328.141 contratos em aberto · ajuste 170.810,00 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
+| **02:16** | Derivativos · IND | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Ibovespa · fechamento do pregão de 04/12/2026 · 209.340 contratos em aberto · ajuste 170.810,00 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
+| **02:16** | Derivativos · DAP | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Cupom de IPCA · fechamento do pregão de 04/12/2026 · 3.523.397 contratos em aberto · ajuste 89.096,86 (0,0% no dia) · preço cai com os dois lados desmontando | — |
+| **02:16** | Derivativos · WSP | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Microcontrato de Índice S&P500 · fechamento do pregão de 04/12/2026 · 107.351 contratos em aberto · ajuste 7.307,00 (-1,5% no dia) · preço cai com posição nova entrando | — |
+| **02:16** | Derivativos · T10 | 📊 Sem direção → Dinheiro novo comprando ⏱ | US Treasury Note de 10 Anos · fechamento do pregão de 04/12/2026 · 4.831 contratos em aberto · ajuste 105,88 (+0,4% no dia) · preço sobe com posição nova entrando | — |
+| **02:16** | Derivativos · ICF | 📊 Vendido recomprando → Liquidação ⏱ | Café Arábica 4/5 · fechamento do pregão de 04/12/2026 · 7.753 contratos em aberto · ajuste 334,70 (-1,4% no dia) · preço cai com os dois lados desmontando | — |
+| **02:16** | Derivativos · CCM | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Milho · fechamento do pregão de 04/12/2026 · 151.495 contratos em aberto · ajuste 69,14 (-0,7% no dia) · preço cai com posição nova entrando | — |
+| **02:16** | Derivativos · GLD | 📊 Sem direção → Dinheiro novo comprando ⏱ | FUTURO OURO FINO · fechamento do pregão de 04/12/2026 · 155.747 contratos em aberto · ajuste 3.799,00 (+0,3% no dia) · preço sobe com posição nova entrando | — |
+| **02:16** | Derivativos · PETRP | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Contrato Futuro de PETR4 · fechamento do pregão de 04/12/2026 · 10.301.000 contratos em aberto · ajuste 41,99 (+0,9% no dia) · preço sobe com posição nova entrando | — |
+| **02:16** | Derivativos · VALEO | 📊 Vendido recomprando → Dinheiro novo comprando ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 04/12/2026 · 2.380.500 contratos em aberto · ajuste 58,70 (+1,1% no dia) · preço sobe com posição nova entrando | — |
+| **02:16** | Derivativos · SJC | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 04/12/2026 · 4.202 contratos em aberto · ajuste 27,86 (-0,5% no dia) · preço cai com os dois lados desmontando | — |
+| **02:16** | Derivativos · ETH | 📊 Dinheiro novo comprando → Sem direção ⏱ | Etanol Hidratado · fechamento do pregão de 04/12/2026 · 19.197 contratos em aberto · ajuste 3.210,00 (+0,5% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **02:16** | Fluxo de mercados · Papéis líquidos barrados | 🌊 barrados: AZUL53, BEEF1, M1RN34, RCSL4 → barrados: AZUL53, M1RN34 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 04/12/2026 · 99 bloqueados no total · líquidos entre eles: 2 | — |
+
+### sex, 04/12/2026 · 33 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -124,7 +142,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 241 | 20 | 31 | 35 | 36 |
+| **[2026](linha-do-tempo/2026)** | 254 | 20 | 31 | 35 | 36 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |

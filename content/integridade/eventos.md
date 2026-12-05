@@ -1,6 +1,6 @@
 ---
 title: "🔎 Auditoria · o que mudou e quando"
-date: 2026-12-04
+date: 2026-12-05
 description: "Cada mudança de situação das conferências da auditoria, com data e hora"
 tags: [integridade]
 ---
@@ -9,12 +9,15 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*13 mudança(s) registrada(s) · página escrita em 04/12/2026 21:10*
+*16 mudança(s) registrada(s) · página escrita em 05/12/2026 02:16*
 
-<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (3 KB)</a>
+<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (4 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 05/12/2026 02:16 | Conteúdo fora da curva | divergência em: AnalyticalFramework2 → sem divergência | pregão 04/12/2026 · comparação com a mediana dos pregões de referência |
+| 05/12/2026 02:16 | Tabelas incompletas | divergência em: ConsolidatedTradesDerivatives, MarginScenarios, Renewals → sem divergência | pregão 04/12/2026 · 44 de 49 tabelas conferíveis · nenhuma incompleta |
+| 05/12/2026 02:16 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral → divergência em: AverageChart, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | pregão 04/12/2026 · sem alvo não há como conferir |
 | 04/12/2026 06:31 | Conteúdo fora da curva | sem divergência → divergência em: AnalyticalFramework2 | pregão 03/12/2026 · comparação com a mediana dos pregões de referência |
 | 04/12/2026 06:31 | Tabelas incompletas | sem divergência → divergência em: ConsolidatedTradesDerivatives, MarginScenarios, Renewals | pregão 03/12/2026 · 53 de 59 tabelas conferíveis · ConsolidatedTradesDerivatives com 7.000 de 7.398 linhas (94,6%); MarginScenarios com 6.904 de 7.063 linhas (97,7%); Renewals com 347 de 525 linhas (66,1%) |
 | 03/12/2026 06:30 | Conteúdo fora da curva | divergência em: Renewals → sem divergência | pregão 02/12/2026 · comparação com a mediana dos pregões de referência |

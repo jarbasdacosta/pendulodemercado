@@ -3,7 +3,7 @@ title: "🧵 Algodão"
 date: 2026-12-04
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 04/12/2026 19:07*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 04/12/2026 22:46*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -114,9 +114,16 @@ Estimativa do USDA datada de **11/2026**, em mil fardos de 480 libras. É a soma
 
 Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distribution (PSD).
 
+### Revisões do USDA
+
+Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+
 ## Brasil — CONAB
 
 Safra 2025/26: **4.144 mil t**, +2,04% contra 2024/25 (4.061 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
+
+> [!note] USDA e CONAB quase iguais
+> Para a safra 2025/26 o USDA estima **4.082 mil t** (convertido de fardos de 480 libras) e a CONAB, **4.144 mil t**: −1,48% de diferença. São dois levantamentos independentes, com métodos e calendários próprios; a CONAB vai a campo no Brasil e o USDA estima de fora. Quando a diferença é grande, o mercado costuma andar na direção de quem revisar primeiro.
 
 ![Algodão: produção e produtividade no Brasil](graficos/agro_algodao_brasil_20261201.png)
 

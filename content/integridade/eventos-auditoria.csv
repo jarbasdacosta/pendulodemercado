@@ -1,4 +1,7 @@
 quando;conferencia;o que mudou;detalhe
+"2026-12-05 02:16";"Conteúdo fora da curva";"divergência em: AnalyticalFramework2 → sem divergência";"pregão 04/12/2026 · comparação com a mediana dos pregões de referência"
+"2026-12-05 02:16";"Tabelas incompletas";"divergência em: ConsolidatedTradesDerivatives, MarginScenarios, Renewals → sem divergência";"pregão 04/12/2026 · 44 de 49 tabelas conferíveis · nenhuma incompleta"
+"2026-12-05 02:16";"Tabelas sem alvo publicado pela B3";"divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral → divergência em: AverageChart, INDEXES, IndicesB3, Previa, PreviaQuadrimestral";"pregão 04/12/2026 · sem alvo não há como conferir"
 "2026-12-04 06:31";"Conteúdo fora da curva";"sem divergência → divergência em: AnalyticalFramework2";"pregão 03/12/2026 · comparação com a mediana dos pregões de referência"
 "2026-12-04 06:31";"Tabelas incompletas";"sem divergência → divergência em: ConsolidatedTradesDerivatives, MarginScenarios, Renewals";"pregão 03/12/2026 · 53 de 59 tabelas conferíveis · ConsolidatedTradesDerivatives com 7.000 de 7.398 linhas (94,6%); MarginScenarios com 6.904 de 7.063 linhas (97,7%); Renewals com 347 de 525 linhas (66,1%)"
 "2026-12-03 06:30";"Conteúdo fora da curva";"divergência em: Renewals → sem divergência";"pregão 02/12/2026 · comparação com a mediana dos pregões de referência"

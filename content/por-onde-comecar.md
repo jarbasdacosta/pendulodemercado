@@ -165,6 +165,7 @@ menos que o longo, há produto disponível e quem compra para a frente paga arma
 embutidos. Quando o curto vale mais, há aperto imediato e quem precisa da mercadoria agora
 paga prêmio para não esperar.
 
+- 📊 Produção, estoque, consumo e quem está comprado, uma página por commodity: [Café](agro/cafe) · [Soja](agro/soja) · [Farelo de soja](agro/farelo-de-soja) · [Óleo de soja](agro/oleo-de-soja) · [Milho](agro/milho) · [Trigo](agro/trigo) · [Arroz](agro/arroz) · [Açúcar](agro/acucar) · [Algodão](agro/algodao) · [Boi e carne bovina](agro/boi) · [Suco de laranja](agro/suco-de-laranja) · [Cacau](agro/cacau). USDA para o mundo, CONAB para o Brasil, CFTC para fundos, comerciais e pequenos, e o que está fora do comum no histórico de cada uma
 - 🌾 [O que a curva está dizendo](agro/) — boi, milho, café, etanol e soja: a curva de cada
   um, a posição em aberto por vencimento, quanto vale um contrato e a **base** contra o preço
   físico
