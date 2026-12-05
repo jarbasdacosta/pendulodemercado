@@ -3,7 +3,7 @@ title: "🐂 Boi e carne bovina"
 date: 2026-12-05
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 08:20*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 10:53*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -25,6 +25,34 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
 Critérios desta página: fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −0,32%, com 7 quedas maiores entre as 26 variações anteriores, e produção mundial (USDA) em 3 safras, −3,01%, com 1 queda maior entre as 24 variações anteriores. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Na B3 — Boi Gordo · BGI
+
+*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+
+**R\$ 399,10** no vencimento mais próximo
+(30/12/2026, 26 dias), -0,56% no pregão.
+Posição em aberto somando todos os vencimentos: **39.772 contratos**
+(+2,1% no dia).
+
+Cada contrato equivale a **330 unidades**, então um contrato vale hoje
+**R\$ 131.703**. É esse número que dimensiona risco, não
+o ajuste.
+
+| Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
+|---|---|---|---|---|---|---|
+| 30/12/2026 | BGIZ26 | 26 | **R\$ 399,10** | -0,56% | 19.247 | R\$ 131.703 |
+| 29/01/2027 | BGIF27 | 56 | **R\$ 401,90** | -0,95% | 10.579 | R\$ 132.627 |
+| 26/02/2027 | BGIG27 | 84 | **R\$ 403,55** | -0,87% | 4.877 | R\$ 133.172 |
+| 31/03/2027 | BGIH27 | 117 | **R\$ 404,45** | -0,80% | 3.879 | R\$ 133.468 |
+| 30/04/2027 | BGIJ27 | 147 | **R\$ 400,65** | -1,03% | 379 | R\$ 132.214 |
+| 31/05/2027 | BGIK27 | 178 | **R\$ 398,40** | -0,93% | 616 | R\$ 131.472 |
+| 29/10/2027 | BGIV27 | 329 | **R\$ 408,35** | -0,32% | 195 | R\$ 134.756 |
+
+
+A curva do boi Gordo **sobe 2,3%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+
+**Base: R\$ 0,51 (+0,1%)** — o vencimento mais curto está acima do físico (R\$ 398,59, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 397,92 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Mundo — USDA
 

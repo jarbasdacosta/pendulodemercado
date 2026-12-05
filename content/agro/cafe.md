@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 04/12/2026 · ICO de 03/12/2026 · CFTC de 01/12/2026 · coletado em 04/12/2026 19:04 · página gerada em 05/12/2026 08:54*
+*CEPEA de 04/12/2026 · ICO de 03/12/2026 · CFTC de 01/12/2026 · coletado em 04/12/2026 19:04 · página gerada em 05/12/2026 10:52*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -141,6 +141,36 @@ Média dos dias de cada mês que estão no acervo.
 
 
 Fonte: **International Coffee Organization**, I-CIP.
+
+## Na B3 — Café Arábica 4/5 · ICF
+
+*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+
+**US\$ 326,15** no vencimento mais próximo
+(18/12/2026, 14 dias), -1,47% no pregão.
+Posição em aberto somando todos os vencimentos: **7.733 contratos**
+(-0,8% no dia).
+
+Cada contrato equivale a **100 unidades**, então um contrato vale hoje
+**US\$ 32.615**. É esse número que dimensiona risco, não
+o ajuste.
+
+| Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
+|---|---|---|---|---|---|---|
+| 18/12/2026 | ICFZ26 | 14 | **US\$ 326,15** | -1,47% | 174 | US\$ 32.615 |
+| 22/03/2027 | ICFH27 | 108 | **US\$ 334,70** | -1,43% | 4.760 | US\$ 33.470 |
+| 20/05/2027 | ICFK27 | 167 | **US\$ 328,40** | -0,91% | 1.080 | US\$ 32.840 |
+| 22/09/2027 | ICFU27 | 292 | **US\$ 308,50** | -1,55% | 1.566 | US\$ 30.850 |
+| 21/09/2028 | ICFU28 | 657 | **US\$ 271,95** | -1,75% | 153 | US\$ 27.195 |
+
+
+A curva do café Arábica 4/5 **vira em 22/03/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
+
+**Referência do mercado externo: indisponível.** Para este contrato a B3 não divulga indicador de preço físico nacional — divulga a curva do mercado externo, um ponto por vencimento, dentro do boletim diário. No boletim mais recente essa curva não veio: nenhum vencimento trouxe o preço de referência.
+
+Enquanto isso durar, a curva acima é só o ajuste da B3, sem comparação com o preço lá fora. O que se perde é a régua: o prêmio ou desconto do produto brasileiro contra o padrão internacional, que é o número que diz se o mercado daqui está caro ou barato por motivo de qualidade, frete e local de entrega — e não por direção de preço. Quem precisa dessa comparação agora tem de buscar a cotação externa por conta própria e converter.
+
+*Esta linha aparece porque o dado faltou, não porque a página falhou. Ela sai sozinha quando a B3 voltar a publicar.*
 
 ## Produção, consumo e estoque
 

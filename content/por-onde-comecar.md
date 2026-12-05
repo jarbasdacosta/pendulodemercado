@@ -166,9 +166,10 @@ embutidos. Quando o curto vale mais, há aperto imediato e quem precisa da merca
 paga prêmio para não esperar.
 
 - 📊 Produção, estoque, consumo e quem está comprado, uma página por commodity: [Café](agro/cafe) · [Soja](agro/soja) · [Farelo de soja](agro/farelo-de-soja) · [Óleo de soja](agro/oleo-de-soja) · [Milho](agro/milho) · [Trigo](agro/trigo) · [Arroz](agro/arroz) · [Açúcar](agro/acucar) · [Algodão](agro/algodao) · [Boi e carne bovina](agro/boi) · [Suco de laranja](agro/suco-de-laranja) · [Cacau](agro/cacau). USDA para o mundo, CONAB para o Brasil, CFTC para fundos, comerciais e pequenos, e o que está fora do comum no histórico de cada uma
-- 🌾 [O que a curva está dizendo](agro/) — boi, milho, café, etanol e soja: a curva de cada
-  um, a posição em aberto por vencimento, quanto vale um contrato e a **base** contra o preço
-  físico
+- 🌾 [Resumo das commodities](agro/) — como está cada uma hoje e a posição dos grandes
+  especuladores contra os comerciais nas 12. A curva da B3, a posição em aberto por vencimento,
+  quanto vale um contrato e a **base** contra o preço físico ficam na página de boi, milho,
+  café, soja e açúcar (etanol)
 
 **Como usar:** olhe a forma antes do nível. Curva descendo é aperto no presente, e aperto
 costuma se resolver por queda do vencimento curto, não por alta do longo. Curva que vira no

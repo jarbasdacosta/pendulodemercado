@@ -3,7 +3,7 @@ title: "🌽 Milho"
 date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 08:20*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 10:53*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -27,6 +27,36 @@ Nada fora do comum pelos critérios abaixo.
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
 Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,23%, com 3 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,82%, com 18 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +3,09%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +9,21%, com 25 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,90%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de +0,74%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Na B3 — Milho · CCM
+
+*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+
+**R\$ 69,14** no vencimento mais próximo
+(15/01/2027, 42 dias), -0,68% no pregão.
+Posição em aberto somando todos os vencimentos: **151.495 contratos**
+(+0,5% no dia).
+
+Cada contrato equivale a **450 unidades**, então um contrato vale hoje
+**R\$ 31.113**. É esse número que dimensiona risco, não
+o ajuste.
+
+| Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
+|---|---|---|---|---|---|---|
+| 15/01/2027 | CCMF27 | 42 | **R\$ 69,14** | -0,68% | 46.267 | R\$ 31.113 |
+| 15/03/2027 | CCMH27 | 101 | **R\$ 73,12** | -0,67% | 29.796 | R\$ 32.904 |
+| 17/05/2027 | CCMK27 | 164 | **R\$ 72,65** | -0,78% | 7.816 | R\$ 32.693 |
+| 15/07/2027 | CCMN27 | 223 | **R\$ 72,96** | -0,37% | 14.508 | R\$ 32.832 |
+| 15/09/2027 | CCMU27 | 285 | **R\$ 73,73** | -0,47% | 45.348 | R\$ 33.178 |
+| 16/11/2027 | CCMX27 | 347 | **R\$ 76,60** | -0,45% | 7.612 | R\$ 34.470 |
+| 17/01/2028 | CCMF28 | 409 | **R\$ 79,56** | +0,32% | 148 | R\$ 35.802 |
+
+
+A curva do milho **sobe 15,1%** ao longo de 12 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+
+**Base: R\$ 1,91 (+2,8%)** — o vencimento mais curto está acima do físico (R\$ 67,23, *Cotação de Milho - Preço a vista R\$/60kg*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** milho, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 67,39 (*MILHO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
+
+O milho também é publicado em duas formas de pagamento: R\$ 67,23 à vista e R\$ 68,11 a prazo, com prazo médio de **25,6 dias**. A diferença é **+1,31% no período**, o que equivale a **+20,4% ao ano**. Esse é o juro que o mercado físico cobra embutido no preço, e quem vende a prazo está financiando o comprador a essa taxa. Comparar com o custo do próprio dinheiro — CDI, capital de giro, crédito rural — diz de que lado do balcão está a vantagem: quem consegue pagar à vista compra mais barato do que o dinheiro lhe custa, e quem vende a prazo só ganha se esse juro for maior que o que paga para se financiar.
 
 ## Mundo — USDA
 

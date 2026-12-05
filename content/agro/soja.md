@@ -3,7 +3,7 @@ title: "🌱 Soja"
 date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 08:20*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 10:52*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -27,6 +27,47 @@ Nada fora do comum pelos critérios abaixo.
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
 Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, +3,08%, com 14 altas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +11,59%, com 11 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +5,21%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +13,35%, com 31 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+
+## Na B3 — Minicontrato de Soja do CME Group · SJC
+
+*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+
+**US\$ 27,73** no vencimento mais próximo
+(29/12/2026, 25 dias), -0,32% no pregão.
+Posição em aberto somando todos os vencimentos: **4.111 contratos**
+(-0,6% no dia).
+
+Cada contrato equivale a **450 unidades**, então um contrato vale hoje
+**US\$ 12.480**. É esse número que dimensiona risco, não
+o ajuste.
+
+| Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
+|---|---|---|---|---|---|---|
+| 29/12/2026 | SJCF27 | 25 | **US\$ 27,73** | -0,32% | 1.605 | US\$ 12.480 |
+| 25/02/2027 | SJCH27 | 83 | **US\$ 27,76** | -0,44% | 454 | US\$ 12.490 |
+| 29/04/2027 | SJCK27 | 146 | **US\$ 27,86** | -0,51% | 1.877 | US\$ 12.537 |
+| 29/06/2027 | SJCN27 | 207 | **US\$ 27,93** | -0,55% | 175 | US\$ 12.567 |
+
+
+A curva do minicontrato de Soja do CME Group está **plana** (+0,7% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
+
+**Contra CME Group (Chicago).** A B3 publica, para cada vencimento do minicontrato de soja do cme group, o preço do contrato de soja em CME Group — cotado em centavos de dólar por bushel. Convertendo para a mesma unidade do contrato daqui:
+
+
+| Vencimento | Dias | YK lá fora | Convertido | Ajuste na B3 | Diferença |
+|---|---|---|---|---|---|
+| 29/12/2026 | 25 | 1.262,00 | US\$ 27,82 | US\$ 27,73 | -0,32% |
+| 25/02/2027 | 83 | 1.264,50 | US\$ 27,88 | US\$ 27,76 | -0,44% |
+| 29/04/2027 | 146 | 1.270,25 | US\$ 28,00 | US\$ 27,86 | -0,51% |
+| 29/06/2027 | 207 | 1.273,75 | US\$ 28,08 | US\$ 27,93 | -0,55% |
+
+
+
+O contrato daqui negocia com **desconto médio de 0,5%** contra a referência externa, e ele vem **abrindo** ao longo da curva: 0,3% no vencimento mais curto contra 0,6% no mais longo.
+
+**É aqui que mora a informação.** Esse desconto é o preço que o mercado atribui à diferença entre o produto brasileiro e o padrão negociado lá fora: tipo, qualidade, local de entrega e custo de levar a mercadoria até o comprador internacional. Ele muda devagar, e é justamente por isso que serve de referência: quando se afasta do normal, ou mudou alguma coisa na oferta brasileira, ou alguém está pagando caro demais por um dos dois lados. Quem acompanha esse número ao longo do tempo tem uma régua; quem olha só o preço absoluto não tem.
+
+**Onde olhar primeiro:** 29/06/2027, o vencimento em que o produto daqui está mais barato contra o de fora (0,6% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
 
 ## Mundo — USDA
 
