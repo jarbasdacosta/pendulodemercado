@@ -3,7 +3,7 @@ title: "🌱 Óleo de soja"
 date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:42*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:46*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -12,7 +12,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Mundo.** Para 2026/27 o USDA estima produção de **75.286** (+2,27% contra 2025/26) e consumo de **73.604** (+1,98%), em mil t. O estoque final, 6.528, cobre **8,9% do consumo de um ano**; 22% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−1.329 contratos**, −0,23% da posição aberta. Nas últimas 156 semanas, 39% tiveram posição igual ou menor: **fundos abaixo do meio da faixa de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−1.329 contratos**, −0,23% da posição aberta. Nas últimas 156 semanas, 39% tiveram posição igual ou menor: **fundos abaixo do meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 32%: nível histórico **vendidos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -128,7 +128,9 @@ Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando
 | Fundos, líquido | −1.329 | — |
 | Comerciais, líquido | −108.848 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 32% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 32% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **vendidos**.
+
+Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
 ![Óleo de soja: líquido dos fundos em % da posição aberta](graficos/agro_oleo-de-soja_fundos_20261201.png)
 

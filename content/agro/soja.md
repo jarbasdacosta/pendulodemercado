@@ -3,7 +3,7 @@ title: "🌱 Soja"
 date: 2026-12-05
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:42*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:46*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -14,7 +14,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Brasil.** A CONAB estima **180.407 mil t** em 2025/26, +5,21% contra 2024/25.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+146.347 contratos**, 14,56% da posição aberta. Nas últimas 156 semanas, 77% tiveram posição igual ou menor: **fundos acima do meio da faixa de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+146.347 contratos**, 14,56% da posição aberta. Nas últimas 156 semanas, 77% tiveram posição igual ou menor: **fundos acima do meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 56%: nível histórico **neutros**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -235,7 +235,9 @@ Soja em Chicago, relatório de 01/12/2026.
 | Fundos, líquido | +146.347 | — |
 | Comerciais, líquido | −233.576 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 56% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 56% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **neutros**.
+
+Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
 ![Soja: líquido dos fundos em % da posição aberta](graficos/agro_soja_fundos_20261201.png)
 

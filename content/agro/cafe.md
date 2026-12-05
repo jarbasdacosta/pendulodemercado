@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 04/12/2026 · ICO de 03/12/2026 · CFTC de 01/12/2026 · coletado em 04/12/2026 19:04 · página gerada em 05/12/2026 13:42*
+*CEPEA de 04/12/2026 · ICO de 03/12/2026 · CFTC de 01/12/2026 · coletado em 04/12/2026 19:04 · página gerada em 05/12/2026 13:46*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -20,6 +20,8 @@ com posição líquida de **+4.358 contratos** de Coffee C na ICE de Nova York,
 **3,12% da posição aberta** de 139.594 contratos. Nas últimas
 156 semanas, 1% tiveram posição líquida igual ou menor
 que essa: **fundos no quinto menos comprado de 3 anos**.
+Contra a série inteira (1069 semanas, desde 13/06/2006), 42%
+tiveram posição igual ou menor: nível histórico **neutros**.
 
 > [!warning] Isto mede aglomeração, não direção
 > O relatório da CFTC sai na sexta com o retrato da terça: o número acima tem
@@ -336,7 +338,9 @@ Coffee C na ICE de Nova York, relatório de 01/12/2026. Contratos de 37.500 libr
 | Fundos, líquido | +4.358 | — |
 | Comerciais, líquido | −15.772 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 42% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 42% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **neutros**.
+
+Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
 ![Líquido dos fundos em % da posição aberta](graficos/cafe_fundos_20261204.png)
 

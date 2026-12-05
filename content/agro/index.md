@@ -4,7 +4,7 @@ date: 2026-12-05
 pregao: 2026-12-04
 ---
 
-*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:42*
+*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:46*
 
 <!-- NOTAS-INICIO -->
 > [!danger]- 3 pontos de atenção nesta página
@@ -26,23 +26,23 @@ produção, estoque e fundos, fica na página dela.
 
 ## As commodities hoje
 
-| Commodity | Na B3 (vencimento mais próximo, no dia) | Curva na B3 | Fundos na CFTC (percentil de 3 anos) | Fora do comum |
+| Commodity | Na B3 (vencimento mais próximo, no dia) | Curva na B3 | Fundos na CFTC (nível histórico) | Fora do comum |
 |---|---|---|---|---|
-| [☕ Café](cafe) | US\$ 326,15 (−1,47%) · ICF | vira no meio (safra) | 1% · fundos no quinto menos comprado de 3 anos | na página |
-| [🌱 Soja](soja) | US\$ 27,73 (−0,32%) · SJC | plana | 77% · fundos acima do meio da faixa de 3 anos | nada |
-| [🌱 Farelo de soja](farelo-de-soja) | — | — | 96% · fundos no quinto mais comprado de 3 anos | Fundos num extremo |
-| [🌱 Óleo de soja](oleo-de-soja) | — | — | 39% · fundos abaixo do meio da faixa de 3 anos | nada |
-| [🌽 Milho](milho) | R\$ 69,14 (−0,68%) · CCM | sobe 15,1% | 46% · fundos no meio da faixa de 3 anos | nada |
-| [🌾 Trigo](trigo) | — | — | 37% · fundos abaixo do meio da faixa de 3 anos | nada |
-| [🍚 Arroz](arroz) | — | — | 90% · fundos no quinto mais comprado de 3 anos | Produção mundial muito diferente da anterior; Fundos num extremo |
-| [🍬 Açúcar](acucar) | R\$ 3.149,50 (+0,40%) · ETH | vira no meio (safra) | 90% · fundos no quinto mais comprado de 3 anos | nada |
-| [🧵 Algodão](algodao) | — | — | 87% · fundos no quinto mais comprado de 3 anos | nada |
-| [🐂 Boi e carne bovina](boi) | R\$ 399,10 (−0,56%) · BGI | sobe 2,3% | 13% · fundos no quinto menos comprado de 3 anos | Produção mundial muito diferente da de 3 safras antes |
-| [🍊 Suco de laranja](suco-de-laranja) | — | — | 6% · fundos no quinto menos comprado de 3 anos | Fundos num extremo |
-| [🍫 Cacau](cacau) | — | — | 4% · fundos no quinto menos comprado de 3 anos | Fundos num extremo |
+| [☕ Café](cafe) | US\$ 326,15 (−1,47%) · ICF | vira no meio (safra) | **neutros** · 42% da série · 3 anos: 1% | na página |
+| [🌱 Soja](soja) | US\$ 27,73 (−0,32%) · SJC | plana | **neutros** · 56% da série · 3 anos: 77% | nada |
+| [🌱 Farelo de soja](farelo-de-soja) | — | — | **muito comprados** · 93% da série · 3 anos: 96% | Fundos num extremo |
+| [🌱 Óleo de soja](oleo-de-soja) | — | — | **vendidos** · 32% da série · 3 anos: 39% | nada |
+| [🌽 Milho](milho) | R\$ 69,14 (−0,68%) · CCM | sobe 15,1% | **vendidos** · 25% da série · 3 anos: 46% | nada |
+| [🌾 Trigo](trigo) | — | — | **vendidos** · 19% da série · 3 anos: 37% | nada |
+| [🍚 Arroz](arroz) | — | — | **muito comprados** · 95% da série · 3 anos: 90% | Produção mundial muito diferente da anterior; Fundos num extremo |
+| [🍬 Açúcar](acucar) | R\$ 3.149,50 (+0,40%) · ETH | vira no meio (safra) | **neutros** · 64% da série · 3 anos: 90% | nada |
+| [🧵 Algodão](algodao) | — | — | **neutros** · 59% da série · 3 anos: 87% | nada |
+| [🐂 Boi e carne bovina](boi) | R\$ 399,10 (−0,56%) · BGI | sobe 2,3% | **neutros** · 40% da série · 3 anos: 13% | Produção mundial muito diferente da de 3 safras antes |
+| [🍊 Suco de laranja](suco-de-laranja) | — | — | **vendidos** · 11% da série · 3 anos: 6% | Fundos num extremo |
+| [🍫 Cacau](cacau) | — | — | **muito vendidos** · 7% da série · 3 anos: 4% | Fundos num extremo |
 
 
-O percentil dos fundos é a posição líquida de hoje contra as últimas 156 semanas do relatório desagregado da CFTC. Fora do comum lista o que a página de cada commodity acusa hoje; os critérios estão em cada uma.
+Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual. A série é a do relatório desagregado da CFTC, desde 2006; o percentil de 3 anos (156 semanas) vem ao lado. Fora do comum lista o que a página de cada commodity acusa hoje; os critérios estão em cada uma.
 
 ## Grandes especuladores e comerciais — CFTC
 

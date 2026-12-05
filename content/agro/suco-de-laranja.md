@@ -3,7 +3,7 @@ title: "🍊 Suco de laranja"
 date: 2026-12-05
 ---
 
-*USDA de 01/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:42*
+*USDA de 01/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 13:46*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -12,7 +12,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Mundo.** Para 2025/26 o USDA estima produção de **1.351.218** (+0,81% contra 2024/25) e consumo de **1.168.392** (+3,95%), em t. O estoque final, 249.515, cobre **21,4% do consumo de um ano**; 36% das 25 safras desde 2001/02 tiveram relação igual ou menor.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−2.534 contratos**, −23,55% da posição aberta. Nas últimas 156 semanas, 6% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**.
+**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−2.534 contratos**, −23,55% da posição aberta. Nas últimas 156 semanas, 6% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 11%: nível histórico **vendidos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -128,7 +128,9 @@ Suco de laranja concentrado em Nova York, relatório de 01/12/2026.
 | Fundos, líquido | −2.534 | — |
 | Comerciais, líquido | +894 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 11% das semanas tiveram posição líquida dos fundos igual ou menor que a atual.
+Em toda a série do acervo (1069 semanas, desde 13/06/2006), 11% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **vendidos**.
+
+Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
 ![Suco de laranja: líquido dos fundos em % da posição aberta](graficos/agro_suco-de-laranja_fundos_20261201.png)
 
