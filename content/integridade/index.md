@@ -1,12 +1,12 @@
 ---
 title: "🔎 Auditoria"
-date: 2026-12-05
+date: 2026-12-06
 pregao: 2026-12-04
 description: "O que foi conferido, contra qual fonte e quando — medido na hora, tabela por tabela e página por página"
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 49 tabelas no acervo · página gerada em 05/12/2026 02:16*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 06/12/2026 14:47*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -16,14 +16,14 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 
 | o que | situação |
 |---|---|
-| Tabelas do boletim conferidas | **44** de 49 guardadas |
-| Tabelas incompletas | **nenhuma** |
-| Tabelas sem alvo publicado pela B3 | 5 — não há como conferir |
+| Tabelas do boletim conferidas | **59** de 65 guardadas |
+| Tabelas **incompletas** | **1** — veja abaixo |
+| Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 398 |
-| Conferências cruzadas das páginas | 72 certas, nenhuma divergência |
-| Página escrita mais recentemente | 05/12 02:16 |
+| Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
+| Página escrita mais recentemente | 06/12 14:23 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -32,7 +32,15 @@ A B3 publica, no próprio boletim, a lista de tickers de cada tabela. Essa lista
 
 A conferência é por **conjunto**, não por contagem de linhas: várias tabelas trazem muitas linhas para o mesmo ticker. Ticker faltando é fatia da tabela que nunca chegou — foi assim que a tabela de negócios de ações ficou semanas com 22 mil tickers ausentes sem ninguém notar. O que isto **não** prova é que todas as linhas de cada ticker vieram: com o que a B3 publica, cobertura de conjunto é o teto do que dá para afirmar.
 
-### Completas (44)
+### Incompletas
+
+| tabela | declarado pela B3 | obtido | completude |
+|---|---:|---:|---:|
+| `Trade` | 2.152 | 1.983 | **92,1%** |
+
+**O que isso significa para quem opera.** Número calculado sobre tabela incompleta é número sobre amostra, não sobre o mercado. Onde a completude estiver abaixo de 100%, trate o que vier dessa tabela como indicativo e confira na fonte antes de decidir. A avaliação é leitura de risco; o risco é de quem opera.
+
+### Completas (58)
 
 Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repetem aqui.
 
@@ -40,10 +48,14 @@ Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repet
 |---|---:|---:|---:|
 | `AnalyticalFramework2` | 459 | 459 | 459 |
 | `BTBLendingOpenPosition` | 2.974 | 1.054 | 1.054 |
+| `BTBLoanBalance` | 4.757 | 1.661 | 1.661 |
 | `BTBTrade` | 50.366 | 552 | 552 |
 | `CNLDistrionCoffeLocation` | 1 | 1 | 1 |
 | `CNLHarvestCoffeApprov` | 1 | 1 | 1 |
 | `CNLValidLotsSettle` | 1 | 1 | 1 |
+| `COEInventory` | 1 | 1 | 1 |
+| `COERegistration` | 1 | 1 | 1 |
+| `ConsolidatedRecords` | 229.741 | 229.741 | 229.741 |
 | `ConsolidatedTradesDerivatives` | 7.419 | 7.419 | 7.419 |
 | `ConsolidatedTradesDerivativesAfter` | 53 | 53 | 53 |
 | `ConsolidatedTradesEquities` | 65.771 | 65.771 | 65.771 |
@@ -71,14 +83,24 @@ Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repet
 | `InCashMarketBiggestHighs` | 10 | 10 | 10 |
 | `InCashMarketBiggestLow` | 10 | 10 | 10 |
 | `InstrumentsDerivatives` | 9.317 | 9.317 | 9.317 |
+| `InstrumentsEquities` | 72.420 | 72.420 | 72.420 |
+| `MarginScenarios` | 136.062 | 7.066 | 7.066 |
 | `NegotiStrategi` | 233 | 23 | 23 |
+| `OTCInventoryCCP` | 3 | 3 | 3 |
+| `OTCInventoryWCCP` | 4 | 4 | 4 |
+| `OTCRegistrationCCP` | 3 | 3 | 3 |
+| `OTCRegistrationWCCP` | 4 | 4 | 4 |
 | `OpenPositionsEquities` | 38.375 | 38.375 | 38.375 |
 | `OptionsPurshase` | 5 | 5 | 5 |
 | `OptionsSelling` | 5 | 5 | 5 |
 | `ProventionCreditVariable` | 10 | 10 | 10 |
+| `Register` | 18 | 18 | 18 |
 | `Renewals` | 23.386 | 438 | 438 |
+| `Repodebenture` | 3.505 | 1.180 | 1.180 |
+| `SaleOff` | 12 | 12 | 12 |
 | `SharesInvesVolum` | 5 | 5 | 5 |
 | `SharesInvesVolumMonthly` | 5 | 5 | 5 |
+| `Stock` | 43 | 43 | 43 |
 | `StocksOperationSummary` | 58 | 58 | 58 |
 | `SwapFlex` | 1 | 1 | 1 |
 | `ValidLotsSettle` | 1 | 1 | 1 |
@@ -108,9 +130,8 @@ Pregão mais recente declarado por alguma página: **04/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `autopsias/index.md` | 19/11 14:39 | 15.5 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 12.4 |
-| `ofertas.md` | 28/11 07:15 | 6.8 |
+| `autopsias/index.md` | 19/11 14:39 | 17.0 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 13.9 |
 
 ### Página sem data de dado declarada
 
@@ -128,7 +149,7 @@ Outras **25** estão **dispensadas** de declarar `pregao:` por não se referirem
 
 Cada página do safecluster é conferida contra as operações do motor. Isso não basta: em 17/11/2026 a página de operações mostrava o pregão do dia e o extrato da carteira parava no dia anterior — **as duas corretas em relação à própria fonte, e contraditórias entre si**. A auditoria passou com "68 certas, 0 erradas" porque ninguém comparava as duas versões do mesmo fato. Desde 18/11/2026 ela também compara.
 
-*Última auditoria: 2026-12-04 às 18:48:00 · 72 conferências, 0 divergência(s).*
+*Última auditoria: 2026-12-06 às 11:07:20 · 70 conferências, 0 divergência(s).*
 
 Nenhuma divergência entre páginas nesta rodada.
 
@@ -136,11 +157,12 @@ Nenhuma divergência entre páginas nesta rodada.
 
 A seção mais importante da página. Sem ela, "nenhum problema encontrado" se confunde com "nada foi olhado".
 
-**Tabelas fora da conferência** (5), com o motivo de cada uma. Nenhuma delas é falha de coleta: parte são agrupadores do catálogo, que não têm dados próprios, e parte são séries ou valores únicos, que não têm ticker a conferir. O motivo vai escrito porque "sem alvo" sozinho insinuaria falta da B3 e esconderia que três delas nem são tabelas de dados.
+**Tabelas fora da conferência** (6), com o motivo de cada uma. Nenhuma delas é falha de coleta: parte são agrupadores do catálogo, que não têm dados próprios, e parte são séries ou valores únicos, que não têm ticker a conferir. O motivo vai escrito porque "sem alvo" sozinho insinuaria falta da B3 e esconderia que três delas nem são tabelas de dados.
 
 | tabela | linhas | por quê |
 |---|---:|---|
 | `AverageChart` | 13 | não achei a coluna do ticker |
+| `DIover` | 1 | não achei a coluna do ticker |
 | `INDEXES` | 0 | agrupador do catálogo (34 item(ns)), não tem dados próprios |
 | `IndicesB3` | 33 | sem lista de tickers — é série ou valor único, não tem ticker a conferir |
 | `Previa` | 0 | agrupador do catálogo (3 item(ns)), não tem dados próprios |
@@ -189,6 +211,27 @@ A B3 mantém esses arquivos por cerca de 21 pregões. O acervo só cresce para f
 
 **Dia útil sem arquivo:** 28/10/2026. Houve pregão nesse dia — ele está no boletim diário —, mas o arquivo de negócios não existe no site da B3. Não é falha de coleta.
 
+## 5 · Boletim contra o arquivo consolidado da B3
+
+### 0 divergências de alarme em 13.072 papéis
+
+Pregão de 04/12/2026, conferido em 06/12/2026 às 14h45. A B3 publica os negócios consolidados por dois caminhos: o Boletim Diário, que este site arquiva, e o arquivo regulatório `TradeInformationConsolidatedFile` (Status do Arquivo: Final, 70.780 papéis). Aqui os dois são comparados papel a papel.
+
+| o que foi comparado | papéis com diferença | leitura |
+|---|---|---|
+| papel do arquivo da B3 que falta no boletim | 0 | **alarme** |
+| mínimo, máximo ou último preço (ações e opções) | 0 | **alarme** |
+| quantidade negociada (ações e opções) | 311 | informativo |
+| número de negócios (ações e opções) | 311 | informativo |
+| preço médio (ações e opções) | 21 | informativo |
+| volume financeiro (ações e opções) | 0 | informativo |
+| volume financeiro (derivativos, em 5.233 papéis) | 47 | informativo |
+| preço (derivativos) | 6 | informativo |
+
+Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ26`, `SOLZ26`.
+
+**Por que só o preço é alarme.** Medido em quatro pregões (01 a 04/12/2026): o mínimo, o máximo e o último preço das ações e opções nunca divergiram entre as duas fontes, em cerca de 13 mil papéis por dia. Já a quantidade, o número de negócios, o preço médio e o volume divergem em alguns papéis mesmo com as duas fontes fechadas — num dia o boletim somou o after market na quantidade de 311 papéis, noutro contou um negócio a mais em 20 BDRs, em dois dias não houve diferença. Nos derivativos, o volume dos contratos de taxa difere por um fator que muda a cada dia, e os futuros de bitcoin, éter, solana e ouro têm no boletim outro último preço e mais negócios. A causa dessas diferenças não foi medida; por isso elas ficam à vista, contadas, sem virar alarme.
+
 ## O que a auditoria viu mudar
 
 As conferências acima são recontadas a cada rodada; **esta seção é a única parte da página que vem de registro guardado**. Ela responde o que a contagem de hoje não responde: *desde quando* está assim — se o problema nasceu agora ou está aí há duas semanas sem ninguém ver.
@@ -197,14 +240,14 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 
 | conferência | situação agora | desde |
 |---|---|---|
-| Conteúdo fora da curva | divergência em: AnalyticalFramework2 | 04/12/2026 06:31 |
+| Conteúdo fora da curva | sem divergência | 05/12/2026 02:16 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
 | Sinal de que o pregão aconteceu | sem divergência | 02/12/2026 10:23 |
-| Tabelas incompletas | divergência em: ConsolidatedTradesDerivatives, MarginScenarios, Renewals | 04/12/2026 06:31 |
-| Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 02/12/2026 10:23 |
+| Tabelas incompletas | sem divergência | 05/12/2026 02:16 |
+| Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 05/12/2026 02:16 |
 
-**13 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**16 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 

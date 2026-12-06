@@ -1,6 +1,6 @@
 ---
 title: "🔎 Auditoria · o que mudou e quando"
-date: 2026-12-05
+date: 2026-12-06
 description: "Cada mudança de situação das conferências da auditoria, com data e hora"
 tags: [integridade]
 ---
@@ -9,12 +9,15 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*16 mudança(s) registrada(s) · página escrita em 05/12/2026 02:16*
+*19 mudança(s) registrada(s) · página escrita em 06/12/2026 14:47*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (4 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 06/12/2026 14:47 | Boletim contra o arquivo consolidado da B3 | Passou a ser acompanhado: sem divergência | pregão 04/12/2026 · 13.072 papéis comparados em preço · 70.780 no arquivo da B3 |
+| 06/12/2026 14:47 | Tabelas incompletas | sem divergência → divergência em: Trade | pregão 04/12/2026 · 59 de 65 tabelas conferíveis · Trade com 1.983 de 2.152 linhas (92,1%) |
+| 06/12/2026 14:47 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, INDEXES, IndicesB3, Previa, PreviaQuadrimestral → divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | pregão 04/12/2026 · sem alvo não há como conferir |
 | 05/12/2026 02:16 | Conteúdo fora da curva | divergência em: AnalyticalFramework2 → sem divergência | pregão 04/12/2026 · comparação com a mediana dos pregões de referência |
 | 05/12/2026 02:16 | Tabelas incompletas | divergência em: ConsolidatedTradesDerivatives, MarginScenarios, Renewals → sem divergência | pregão 04/12/2026 · 44 de 49 tabelas conferíveis · nenhuma incompleta |
 | 05/12/2026 02:16 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral → divergência em: AverageChart, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | pregão 04/12/2026 · sem alvo não há como conferir |
