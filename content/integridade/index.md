@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 06/12/2026 14:47*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 06/12/2026 15:26*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -17,13 +17,13 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | o que | situação |
 |---|---|
 | Tabelas do boletim conferidas | **59** de 65 guardadas |
-| Tabelas **incompletas** | **1** — veja abaixo |
+| Tabelas incompletas | **nenhuma** |
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 398 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 06/12 14:23 |
+| Página escrita mais recentemente | 06/12 14:48 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -32,15 +32,7 @@ A B3 publica, no próprio boletim, a lista de tickers de cada tabela. Essa lista
 
 A conferência é por **conjunto**, não por contagem de linhas: várias tabelas trazem muitas linhas para o mesmo ticker. Ticker faltando é fatia da tabela que nunca chegou — foi assim que a tabela de negócios de ações ficou semanas com 22 mil tickers ausentes sem ninguém notar. O que isto **não** prova é que todas as linhas de cada ticker vieram: com o que a B3 publica, cobertura de conjunto é o teto do que dá para afirmar.
 
-### Incompletas
-
-| tabela | declarado pela B3 | obtido | completude |
-|---|---:|---:|---:|
-| `Trade` | 2.152 | 1.983 | **92,1%** |
-
-**O que isso significa para quem opera.** Número calculado sobre tabela incompleta é número sobre amostra, não sobre o mercado. Onde a completude estiver abaixo de 100%, trate o que vier dessa tabela como indicativo e confira na fonte antes de decidir. A avaliação é leitura de risco; o risco é de quem opera.
-
-### Completas (58)
+### Completas (59)
 
 Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repetem aqui.
 
@@ -103,6 +95,7 @@ Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repet
 | `Stock` | 43 | 43 | 43 |
 | `StocksOperationSummary` | 58 | 58 | 58 |
 | `SwapFlex` | 1 | 1 | 1 |
+| `Trade` | 26.322 | 2.152 | 2.152 |
 | `ValidLotsSettle` | 1 | 1 | 1 |
 
 ### O pregão realmente aconteceu?
@@ -240,14 +233,15 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 
 | conferência | situação agora | desde |
 |---|---|---|
+| Boletim contra o arquivo consolidado da B3 | sem divergência | 06/12/2026 14:47 |
 | Conteúdo fora da curva | sem divergência | 05/12/2026 02:16 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
 | Sinal de que o pregão aconteceu | sem divergência | 02/12/2026 10:23 |
-| Tabelas incompletas | sem divergência | 05/12/2026 02:16 |
-| Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 05/12/2026 02:16 |
+| Tabelas incompletas | divergência em: Trade | 06/12/2026 14:47 |
+| Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**16 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**19 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 

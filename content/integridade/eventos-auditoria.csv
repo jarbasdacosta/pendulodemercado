@@ -1,4 +1,5 @@
 quando;conferencia;o que mudou;detalhe
+"2026-12-06 15:26";"Tabelas incompletas";"divergência em: Trade → sem divergência";"pregão 04/12/2026 · 59 de 65 tabelas conferíveis · nenhuma incompleta"
 "2026-12-06 14:47";"Boletim contra o arquivo consolidado da B3";"Passou a ser acompanhado: sem divergência";"pregão 04/12/2026 · 13.072 papéis comparados em preço · 70.780 no arquivo da B3"
 "2026-12-06 14:47";"Tabelas incompletas";"sem divergência → divergência em: Trade";"pregão 04/12/2026 · 59 de 65 tabelas conferíveis · Trade com 1.983 de 2.152 linhas (92,1%)"
 "2026-12-06 14:47";"Tabelas sem alvo publicado pela B3";"divergência em: AverageChart, INDEXES, IndicesB3, Previa, PreviaQuadrimestral → divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral";"pregão 04/12/2026 · sem alvo não há como conferir"
