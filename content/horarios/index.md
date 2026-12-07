@@ -2,7 +2,7 @@
 title: "🕐 Quando este site atualiza"
 ---
 
-*Lido do agendamento do próprio servidor em 07/12/2026 19:06.*
+*Lido do agendamento do próprio servidor em 07/12/2026 20:41.*
 
 
 Esta página não é escrita à mão. Ela é **lida do agendamento do servidor** toda vez que o
@@ -74,7 +74,7 @@ Vigilância e documentação. Não dependem de haver pregão.
 | horário | o que roda |
 |---|---|
 | todo dia, a cada 20 min, das 06h00 às 21h40 | **Vigia da publicação** — O site é construído e publicado em dois passos, e o segundo falha de vez em quando do lado do GitHub. Sem isto, o site seguiria mostrando o conteúdo do dia anterior sem avisar ninguém. |
-| todo dia, 08h40 | **conserto_acervo_v1.py** — POR QUE EXISTE (FILA #0206, 07/12/2026). Em dois dias foram consertados A MAO 34 arquivos do acervo, colando comando por comando: medir, baixar num rascunho, comparar, trocar com copia, medir de novo. |
+| todo dia, 08h40 | **conserto_acervo_v1.py** — POR QUE EXISTE (FILA #0206, 07/12/2026). Em dois dias foram consertados À MÃO 34 arquivos do acervo, colando comando por comando: medir, baixar num rascunho, comparar, trocar com cópia, medir de novo. |
 | todo dia, 18h50 | **Documentação do sistema** — Refaz esta página e os dois inventários (scripts e dados) a partir do próprio servidor. Documentação lida do sistema não envelhece; lista digitada à mão envelhece na primeira mudança. |
 | todo dia, 19h45 | **Publicação do Pêndulo** — Envia ao GitHub as páginas que a rodada das 19h gerou. Tem horário próprio desde 25/11/2026: antes ela saía no fim da rodada dos setups, e o site do Pêndulo esperava meia hora sem precisar. |
 | todo dia, 20h40 | **Inventário dos dados** — Confere as séries do acervo — preços, boletins da B3, fluxo — e avisa quando alguma para de atualizar. O atraso é medido em pregões, então feriado não conta como falha. |
@@ -96,7 +96,7 @@ Cálculos que se movem devagar: refazer todo dia mostraria a mesma figura. Três
 | domingos, 07h13 | **Séries longas ajustadas** — Reconstrói o ajuste por proventos da série histórica da B3, na ordem obrigatória dos seis passos — trocar a ordem faz os ajustes contarem duas vezes. |
 | sábados, 07h15 | **Ofertas na CVM** — Atualiza a página de ofertas públicas com os registros da CVM e publica só quando algo mudou. |
 | dia 1-6, 07h15 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
-| dia 2-6, 07h37 | **atualizar_cotahist_diario.sh** — POR QUE EXISTE: o cotahist.py so baixava quando alguem rodava a mao, e ele pula ano que ja esta no banco. |
+| dia 2-6, 07h37 | **atualizar_cotahist_diario.sh** — POR QUE EXISTE: o cotahist.py só baixava quando alguém rodava à mão, e ele pula ano que já está no banco. |
 | fins de semana, 09h00 | **Publicação do Pêndulo** — Envia ao GitHub as páginas que a rodada das 19h gerou. Tem horário próprio desde 25/11/2026: antes ela saía no fim da rodada dos setups, e o site do Pêndulo esperava meia hora sem precisar. |
 | sextas, 19h40 | **Setups** — Testa e republica as páginas dos setups. |
 | sextas, 21h10 | **Espectro wavelet** — Recalcula a decomposição em frequências dos últimos 504 pregões e refaz a página do espectro. Roda na sexta à noite, bem depois do fechamento, para a figura estar pronta antes do fim de semana. Só uma vez por semana porque as frequências do mercado se movem devagar: refazer isso todo dia mostraria a mesma figura. |
