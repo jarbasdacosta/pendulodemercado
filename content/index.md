@@ -7,12 +7,12 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 07/12/2026 12:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 07/12/2026 12:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está agora (07/12 11:45, candles de 15 min): **🟢 Sem esticamento**
-> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 2%, Fundo 19%). A régua mede ζ Topo − ζ Fundo, hoje −17 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
+> [!success] Onde o mercado está agora (07/12 12:00, candles de 15 min): **🟢 Sem esticamento**
+> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 2%, Fundo 12%). A régua mede ζ Topo − ζ Fundo, hoje −11 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
 >
-> **O Ibovespa sobe 0,63% agora, aos 171.352 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa sobe 0,56% agora, aos 171.243 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -39,18 +39,18 @@ tags: [home]
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (07/12 11:45): 🟢 **VERDE** — ζ Topo **2%** · ▲ +1 p.p. vs leitura anterior
+> > [!success] IMA Intraday · 15 min (07/12 12:00): 🟢 **VERDE** — ζ Topo **2%** · ＝ +0 p.p. vs leitura anterior
 > > `░░░░░░░░░░░░░░░░░░░░` **2%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (07/12 11:45) | Valor |
+> | Indicador — IMA Intraday · 15 min (07/12 12:00) | Valor |
 > |---|---|
 > | ζ Topo — preço esticado acima da tendência | **2%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 19% |
+> | ζ Fundo — preço esticado abaixo da tendência | 12% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 171.352 pts <span style="color:#f85149" title="caiu">▼</span> (−0,07%) |
-> | 📏 Distância da média | −1,5% (p29) |
+> | 📊 Ibovespa | 171.243 pts <span style="color:#f85149" title="caiu">▼</span> (−0,06%) |
+> | 📏 Distância da média | −1,6% (p29) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
 > **Multi-ativo:** 4% em tensão (0🔴 1🟡 de 27 ativos)
@@ -59,7 +59,7 @@ tags: [home]
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [07/12/2026](intraday/2026-12-07) | 171.352 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **2%** | **19%** | −1,5% (p29) |
+> | [07/12/2026](intraday/2026-12-07) | 171.243 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **2%** | **12%** | −1,6% (p29) |
 > | [04/12/2026](intraday/2026-12-04) | 170.284 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **5%** | −2,0% (p19) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
