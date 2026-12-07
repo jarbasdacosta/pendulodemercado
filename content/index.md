@@ -7,12 +7,12 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 07/12/2026 16:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 07/12/2026 16:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está agora (07/12 15:45, candles de 15 min): **🟢 Sem esticamento**
-> `Pânico ◀─────●───────────────▶ Euforia` · ζ Topo **2%** · ζ Fundo **54%** · régua = ζ Topo − ζ Fundo = **−52 p.p.**
+> [!success] Onde o mercado está agora (07/12 16:00, candles de 15 min): **🟢 Sem esticamento**
+> `Pânico ◀────●────────────────▶ Euforia` · ζ Topo **2%** · ζ Fundo **59%** · régua = ζ Topo − ζ Fundo = **−58 p.p.**
 >
-> **O Ibovespa está praticamente de lado agora, aos 170.187 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa está praticamente de lado agora, aos 169.712 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -39,18 +39,18 @@ tags: [home]
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (07/12 15:45): 🟢 **VERDE** — ζ Topo **2%** · ▲ +2 p.p. vs leitura anterior
+> > [!success] IMA Intraday · 15 min (07/12 16:00): 🟢 **VERDE** — ζ Topo **2%** · ＝ +0 p.p. vs leitura anterior
 > > `░░░░░░░░░░░░░░░░░░░░` **2%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (07/12 15:45) | Valor |
+> | Indicador — IMA Intraday · 15 min (07/12 16:00) | Valor |
 > |---|---|
 > | ζ Topo — preço esticado acima da tendência | **2%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 54% |
+> | ζ Fundo — preço esticado abaixo da tendência | 59% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 170.187 pts <span style="color:#f85149" title="caiu">▼</span> (−0,39%) |
-> | 📏 Distância da média | −2,3% (p13) |
+> | 📊 Ibovespa | 169.712 pts <span style="color:#f85149" title="caiu">▼</span> (−0,28%) |
+> | 📏 Distância da média | 🔵 −2,6% (p8) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
 > **Multi-ativo:** 7% em tensão (1🔴 1🟡 de 27 ativos)
@@ -59,7 +59,7 @@ tags: [home]
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [07/12/2026](intraday/2026-12-07) | 170.187 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **2%** | **54%** | −2,3% (p13) |
+> | [07/12/2026](intraday/2026-12-07) | 169.712 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **2%** | **59%** | 🔵 −2,6% (p8) |
 > | [04/12/2026](intraday/2026-12-04) | 170.284 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **5%** | −2,0% (p19) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
