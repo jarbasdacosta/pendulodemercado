@@ -1,11 +1,11 @@
 ---
 title: "LPPL — bolha e antibolha"
-date: 2026-12-04
+date: 2026-12-07
 ---
 
 <p style="margin:.4rem 0 0"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">bolha</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">antibolha</span></span></p>
 
-**Leitura de 04/12/2026** · página gerada em 04/12/2026 19:32 BRT
+**Leitura de 04/12/2026** · página gerada em 07/12/2026 10:15 BRT
 
 O LPPL **não** decide o semáforo do site — veja a nota no fim. Sobre o que conta como sinal, leia a seção *O único episódio* antes de tratar qualquer número daqui como alto: a referência de 30% que esta página usava perdeu o lastro na remedição de 25/11/2026.
 
@@ -146,7 +146,7 @@ A coluna **Bolha** não é probabilidade de queda: é a fração das 45 janelas 
 | **BRAP3** | 31,1% | 0,0% | -6,3% | -9,8% |
 | **BRAP4** | 24,4% | 0,0% | -8,4% | -9,1% |
 | **POMO4** | 22,2% | 0,0% | -43,1% | -10,7% |
-| **OIBR4** (leitura de 28/09/2026) | 20,0% | 0,0% | -93,2% | +0,0% |
+| **OIBR4** (leitura de 28/09/2026) | 20,0% | 0,0% | -92,7% | +25,0% |
 | **PDGR3** | 17,8% | 0,0% | -81,7% | -31,8% |
 | **VALE3** | 17,8% | 0,0% | -4,7% | -6,3% |
 | **BRKM5** | 15,6% | 0,0% | -73,6% | -33,8% |

@@ -1,6 +1,6 @@
 ---
 title: "🔎 Auditoria · o que mudou e quando"
-date: 2026-12-06
+date: 2026-12-07
 description: "Cada mudança de situação das conferências da auditoria, com data e hora"
 tags: [integridade]
 ---
@@ -9,7 +9,7 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*20 mudança(s) registrada(s) · página escrita em 06/12/2026 15:26*
+*20 mudança(s) registrada(s) · página escrita em 07/12/2026 10:15*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (5 KB)</a>
 

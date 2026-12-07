@@ -1,18 +1,18 @@
 ---
 title: Pêndulo de Mercado
-date: 2026-12-04
+date: 2026-12-07
 pregao: 2026-12-04
 tags: [home]
 ---
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 04/12/2026 19:07 BRT · Diário D1 · fonte do preço: Yahoo, fechamento ajustado*
+*Última atualização: 07/12/2026 10:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está no fechamento de 04/12: **🟢 Sem esticamento**
-> `Pânico ◀──────●──────────────▶ Euforia` · ζ Topo **8%** · ζ Fundo **50%** · régua = ζ Topo − ζ Fundo = **−42 p.p.**
+> [!success] Onde o mercado está agora (07/12 10:00, candles de 15 min): **🟢 Sem esticamento**
+> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 1%, Fundo 6%). A régua mede ζ Topo − ζ Fundo, hoje −5 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
 >
-> **O Ibovespa fechou praticamente de lado hoje, aos 170.284 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa está praticamente de lado agora, aos 170.656 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -20,7 +20,7 @@ tags: [home]
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 8% | [relatório](diario/2026-12-04) |
+| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 1% | [relatório](intraday/2026-12-07) |
 | 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
@@ -30,49 +30,37 @@ tags: [home]
 
 | Data e hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
-| **04/12/2026 16:22** | Agro · Açúcar: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +113.555 contratos · comerciais −151.698 · pequenos +38.143 | — |
-| **04/12/2026 16:22** | Agro · Algodão: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +69.262 contratos · comerciais −72.332 · pequenos +3.070 | — |
-| **04/12/2026 16:22** | Agro · Carne bovina: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +30.548 contratos · comerciais −21.975 · pequenos −8.573 | — |
-| **04/12/2026 16:22** | Agro · Suco de laranja: grandes × comerciais | 📉 Passou a ser acompanhado: grandes abaixo dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes −1.262 contratos · comerciais +1.354 · pequenos −92 | — |
-| **04/12/2026 16:22** | Agro · Cacau: grandes × comerciais | 📉 Passou a ser acompanhado: grandes abaixo dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes −13.831 contratos · comerciais +12.803 · pequenos +1.028 | — |
+| **06/12/2026 07:53** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC3, BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, IRBR3, ITSA4, ITUB4, KLBN11, LREN3, MRVE3, PETR3, RENT3, SANB11, TOTS3, UGPA3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
+| **06/12/2026 07:53** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, MGLU3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
+| **05/12/2026 16:07** | Agro · Agro: referência externa da B3 | ⚠️ Agro: o boletim da B3 não traz mais a referência externa de KC (ICE (Nova York)) | boletim usado: 2026-12-03; última vez de cada família: KC 2026-11-19, SSL 2026-12-03, YK 2026-12-03 | — |
+| **05/12/2026 08:20** | Agro · Açúcar: fora do comum | ↩️ Açúcar: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
+| **05/12/2026 08:20** | Agro · Algodão: fora do comum | ↩️ Algodão: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
-> [!note] 🧭 IMA Diário · situação: 🌱 **Fundo se desfazendo**
-> 📚 só contexto: o pânico passou; sem vantagem estatística confirmada para comprar só por isso
->
-> Eventos recentes: 🌱 10/11 Fundo se desfazendo · 🔪 03/11 Queda forte em curso · 📉 28/10 Esticamento desinflando · 📉 16/09 Esticamento desinflando
->
-> *Leitura educacional baseada em 26 anos de dados, não recomendação. [Como usar](metodologia/crise#3-como-usar-na-prática).*
-
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Diário (04/12): 🟢 **VERDE** — ζ Topo **8%** · ▼ -2 p.p. vs leitura anterior
-> > `██░░░░░░░░░░░░░░░░░░` **8%**
+> > [!success] IMA Intraday · 15 min (07/12 10:00): 🟢 **VERDE** — ζ Topo **1%** · ▲ +1 p.p. vs leitura anterior
+> > `░░░░░░░░░░░░░░░░░░░░` **1%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Diário (04/12) | Valor |
+> | Indicador — IMA Intraday · 15 min (07/12 10:00) | Valor |
 > |---|---|
-> | ζ Topo — preço esticado acima da tendência | **8%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 50% |
+> | ζ Topo — preço esticado acima da tendência | **1%** |
+> | ζ Fundo — preço esticado abaixo da tendência | 6% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 170.284 pts <span style="color:#f85149" title="caiu">▼</span> (−0,25%) |
-> | 📏 Distância da média | 🔵 −4,3% (p6) |
-> | 🛰️ Fonte do preço | Yahoo, fechamento ajustado |
+> | 📊 Ibovespa | 170.656 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,22%) |
+> | 📏 Distância da média | −1,8% (p24) |
+> | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
-> **Multi-ativo:** 11% em tensão (1🔴 2🟡 de 27 ativos)
+> **Multi-ativo:** 0% em tensão (0🔴 0🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [04/12/2026](diario/2026-12-04) | 170.284 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **8%** | **50%** | 🔵 −4,3% (p6) |
-> | [03/12/2026](diario/2026-12-03) | 170.703 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **10%** | **52%** | 🔵 −4,1% (p6) |
-> | [02/12/2026](diario/2026-12-02) | 172.625 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **11%** | **52%** | 🔵 −3,0% (p10) |
-> | [01/12/2026](diario/2026-12-01) | 174.631 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **8%** | **54%** | −1,8% (p14) |
-> | [30/11/2026](diario/2026-11-30) | 178.348 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **2%** | **55%** | +0,3% (p21) |
-> | [27/11/2026](diario/2026-11-27) | 176.573 <span style="color:#f85149" title="caiu">▼</span> | 🔵 | **1%** | 🔵 **62%** | −0,6% (p17) |
-> | [26/11/2026](diario/2026-11-26) | 176.800 <span style="color:#3fb950" title="subiu">▲</span> | 🔵 | **0%** | 🔵 **66%** | −0,5% (p17) |
+> | [07/12/2026](intraday/2026-12-07) | 170.656 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **1%** | **6%** | −1,8% (p24) |
+> | [04/12/2026](intraday/2026-12-04) | 170.284 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **5%** | −2,0% (p19) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 >
@@ -87,7 +75,7 @@ Cada grupo responde uma pergunta diferente. [Por onde começar](por-onde-comecar
 - **3 · Sinais de topo e fundo** — extremos pontuais: 📍 [Sinais de hoje](sinais-topo-fundo/) · [Todos](sinais-topo-fundo/todos-os-sinais) · [Como ler](sinais-topo-fundo/tutorial)
 - **4 · Para onde vai o dinheiro** — fluxo e oferta: 🌎 [Capital estrangeiro](estrangeiros/) · 🗽 [Ações que foram para Nova York](adr/) · 💰 [Ofertas de ações](ofertas)
 - **5 · Quem está posicionado** — tensão acumulada: ⚖️ [Aluguel de ações](posicionamento/aluguel) · 📑 [Contratos em aberto](posicionamento/derivativos)
-- **6 · Agro** — commodities agrícolas: 🌾 [O que a curva está dizendo](agro/) · ☕ [Café](agro/cafe) · 🌱 [Soja](agro/soja) · 🌱 [Farelo de soja](agro/farelo-de-soja) · 🌱 [Óleo de soja](agro/oleo-de-soja) · 🌽 [Milho](agro/milho) · 🌾 [Trigo](agro/trigo) · 🍚 [Arroz](agro/arroz) · 🍬 [Açúcar](agro/acucar) · 🧵 [Algodão](agro/algodao) · 🐂 [Boi](agro/boi) · 🍊 [Suco de laranja](agro/suco-de-laranja) · 🍫 [Cacau](agro/cacau)
+- **6 · Agro** — commodities agrícolas: 🌾 [Resumo das commodities](agro/) · ☕ [Café](agro/cafe) · 🌱 [Soja](agro/soja) · 🌱 [Farelo de soja](agro/farelo-de-soja) · 🌱 [Óleo de soja](agro/oleo-de-soja) · 🌽 [Milho](agro/milho) · 🌾 [Trigo](agro/trigo) · 🍚 [Arroz](agro/arroz) · 🍬 [Açúcar](agro/acucar) · 🧵 [Algodão](agro/algodao) · 🐂 [Boi](agro/boi) · 🍊 [Suco de laranja](agro/suco-de-laranja) · 🍫 [Cacau](agro/cacau)
 - **7 · O que já aconteceu** — o registro, para conferir: 🔔 [Linha do tempo](linha-do-tempo/) · 🌊 [Histórico do IMA](historico) · [Método anterior](historico-anterior)
 - **8 · Como isso funciona** — método e testes: 📚 [Metodologia](metodologia/) · [Sinal IMA](metodologia/crise) · [Regras](metodologia/regras-de-operacao) · 🧪 [O que não passou](metodologia/o-que-nao-passou)
 

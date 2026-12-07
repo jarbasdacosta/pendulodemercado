@@ -2,7 +2,7 @@
 title: "⚠️ Avisos: o que saber antes de usar os números"
 ---
 
-*Gerado em 05/12/2026 02:16*
+*Gerado em 07/12/2026 10:15*
 
 Este site publica muitos números, e cada um tem uma limitação que importa na hora de
 decidir. As limitações estão escritas nas próprias páginas, mas quem chega direto numa
@@ -17,7 +17,7 @@ São **19 pontos** em **7 páginas**.
 Ignorar um destes leva a **decisão errada**, não apenas a leitura incompleta.
 
 **Forma de curva não é sinal de compra**  
-<small>em [🌾 Agro: o que a curva está dizendo](/agro/)</small>
+<small>em [🌾 Agro: resumo das commodities](/agro/)</small>
 
 Backwardation não quer dizer que o preço vai subir: quer dizer que está apertado agora. O aperto costuma se resolver por queda do vencimento curto, não por alta do longo.
 
@@ -59,7 +59,7 @@ Taxa alta e muitos dias para recomprar descrevem uma posição vendida sob press
 A B3 publica a custódia em ADR por razão social, sem o código do papel. O cruzamento é feito por semelhança de nome e acerta em torno de 97% das linhas; as que não casam aparecem sem código em vez de receber um palpite.
 
 **A base sai para boi, milho e etanol — não para café e soja**  
-<small>em [🌾 Agro: o que a curva está dizendo](/agro/)</small>
+<small>em [🌾 Agro: resumo das commodities](/agro/)</small>
 
 Para esses três a B3 publica indicador de preço físico em reais, com a unidade na descrição. Para café e soja a referência publicada é a curva do mercado externo (ICE, Chicago, FOB Santos), em centavo de libra e centavo de bushel. Subtrair isso de um ajuste em reais daria um número grande e sem significado, então a conta é bloqueada.
 
@@ -91,7 +91,7 @@ O maior saldo de aluguel do mercado costuma ser de um ETF de índice, não de um
 Só uma fração dos instrumentos tem capital social preenchido no cadastro da B3. Onde falta, o percentual não é calculado — e onde o resultado passaria de 100%, ele é suprimido, porque indica cadastro desatualizado e não concentração real.
 
 **O indicador do boi mudou de provedor em fevereiro de 2025**  
-<small>em [🌾 Agro: o que a curva está dizendo](/agro/)</small>
+<small>em [🌾 Agro: resumo das commodities](/agro/)</small>
 
 Os contratos de boi gordo com vencimento a partir de fev/2025 são liquidados pelo Indicador do Boi DATAGRO, não mais pelo Cepea/B3. Milho e etanol seguem com o Cepea. Por isso esta página imprime a descrição que a própria B3 publica, em vez de atribuir o indicador a um provedor — texto escrito à mão envelhece sem avisar.
 

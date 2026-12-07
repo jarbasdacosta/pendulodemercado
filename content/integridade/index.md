@@ -1,12 +1,12 @@
 ---
 title: "🔎 Auditoria"
-date: 2026-12-06
+date: 2026-12-07
 pregao: 2026-12-04
 description: "O que foi conferido, contra qual fonte e quando — medido na hora, tabela por tabela e página por página"
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 06/12/2026 15:26*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 10:15*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
-| Páginas publicadas | 398 |
+| Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 06/12 14:48 |
+| Página escrita mais recentemente | 07/12 10:15 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -119,12 +119,31 @@ Nenhuma tabela do pregão conferido ficou abaixo da metade do seu próprio norma
 
 Duas medidas diferentes, que antes eram confundidas numa só. O **mtime** diz quando o gerador escreveu o arquivo e pega gerador que parou de rodar. A **data declarada** diz a que pregão o conteúdo se refere e pega gerador que roda mas cujo dado não anda — que foi o defeito do agro em 16/11.
 
-Pregão mais recente declarado por alguma página: **04/12/2026**.
+Pregão mais recente declarado por alguma página: **07/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `autopsias/index.md` | 19/11 14:39 | 17.0 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 13.9 |
+| `autopsias/index.md` | 19/11 14:39 | 17.8 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 14.7 |
+| `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.6 |
+| `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.6 |
+| `sinais-topo-fundo/index.md` | 04/12 19:01 | 2.6 |
+| `sinais-topo-fundo/todos-os-sinais.md` | 04/12 19:01 | 2.6 |
+| `sinais-topo-fundo/tutorial.md` | 04/12 19:01 | 2.6 |
+| `amplitude/index.md` | 04/12 19:04 | 2.6 |
+| `amplitude/avanco-declinio.md` | 04/12 19:04 | 2.6 |
+| `larry-williams/index.md` | 04/12 19:04 | 2.6 |
+| `tecnico/index.md` | 04/12 19:07 | 2.6 |
+| `diario/index.md` | 04/12 19:07 | 2.6 |
+| `espectro/index.md` | 04/12 21:10 | 2.5 |
+| `posicionamento/derivativos.md` | 05/12 02:16 | 2.3 |
+| `posicionamento/aluguel.md` | 05/12 02:16 | 2.3 |
+| `adr/index.md` | 05/12 02:16 | 2.3 |
+| `inflacao-e-cambio/index.md` | 05/12 02:16 | 2.3 |
+| `juros/index.md` | 05/12 02:16 | 2.3 |
+| `posicionamento/index.md` | 05/12 02:16 | 2.3 |
+| `mercados/index.md` | 05/12 02:16 | 2.3 |
+| `ofertas.md` | 05/12 07:15 | 2.1 |
 
 ### Página sem data de dado declarada
 
@@ -186,8 +205,8 @@ Barras de 1 minuto dos contratos de índice, montadas dos negócios individuais 
 
 | o que | situação |
 |---|---|
-| Pregões arquivados | **31**, de 19/10/2026 a 03/12/2026 |
-| Tamanho | 651 KB |
+| Pregões arquivados | **32**, de 19/10/2026 a 04/12/2026 |
+| Tamanho | 673 KB |
 | Pregões parciais | **4** |
 | Dias úteis sem arquivo na faixa | **1** |
 
@@ -238,10 +257,10 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
 | Sinal de que o pregão aconteceu | sem divergência | 02/12/2026 10:23 |
-| Tabelas incompletas | divergência em: Trade | 06/12/2026 14:47 |
+| Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**19 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**20 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 
