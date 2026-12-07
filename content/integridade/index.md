@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 15:00*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 15:15*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 15:00 |
+| Página escrita mais recentemente | 07/12 15:15 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -125,8 +125,8 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 |---|---|---:|
 | `autopsias/index.md` | 19/11 14:39 | 18.0 |
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 14.9 |
-| `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.8 |
-| `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.8 |
+| `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.9 |
+| `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.9 |
 | `sinais-topo-fundo/index.md` | 04/12 19:01 | 2.8 |
 | `sinais-topo-fundo/todos-os-sinais.md` | 04/12 19:01 | 2.8 |
 | `sinais-topo-fundo/tutorial.md` | 04/12 19:01 | 2.8 |
@@ -135,7 +135,7 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | `larry-williams/index.md` | 04/12 19:04 | 2.8 |
 | `tecnico/index.md` | 04/12 19:07 | 2.8 |
 | `diario/index.md` | 04/12 19:07 | 2.8 |
-| `espectro/index.md` | 04/12 21:10 | 2.7 |
+| `espectro/index.md` | 04/12 21:10 | 2.8 |
 | `posicionamento/derivativos.md` | 05/12 02:16 | 2.5 |
 | `posicionamento/aluguel.md` | 05/12 02:16 | 2.5 |
 | `adr/index.md` | 05/12 02:16 | 2.5 |
@@ -290,7 +290,7 @@ Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ### 0 arquivos em alarme
 
-Medido em 07/12/2026 às 15h00: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 07/12/2026 às 15h15: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade do menor dos dez dias anteriores da mesma tabela). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
