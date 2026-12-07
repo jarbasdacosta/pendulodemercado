@@ -7,16 +7,16 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 07/12/2026 18:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 07/12/2026 18:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!danger] Onde o mercado está agora (07/12 17:45, candles de 15 min): **🔪 Queda forte**
+> [!danger] Onde o mercado está agora (07/12 18:00, candles de 15 min): **🔪 Queda forte**
 > `Pânico ◀●────────────────────▶ Euforia` · ζ Topo **1%** · ζ Fundo **98%** · régua = ζ Topo − ζ Fundo = **−98 p.p.**
 >
-> **O Ibovespa cai 0,84% agora, aos 168.862 pontos.** O preço caiu rápido e está bem abaixo da sua tendência, em ritmo de pânico. Historicamente, quedas assim costumaram continuar um pouco antes de virar.
+> **O Ibovespa cai 0,83% agora, aos 168.867 pontos.** O preço caiu rápido e está bem abaixo da sua tendência, em ritmo de pânico. Historicamente, quedas assim costumaram continuar um pouco antes de virar.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
-> [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (07/12 17:45)
+> [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (07/12 18:00)
 > - 🔪 **ζ Fundo 98%** — preço esticado abaixo da tendência — 🔪 faca caindo: queda forte em andamento
 
 ## Agora
@@ -42,27 +42,27 @@ tags: [home]
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!danger] IMA Intraday · 15 min (07/12 17:45): 🔪 **FACA CAINDO** — ζ Fundo **98%** · ζ Topo 1% · ▲ +1 p.p. vs leitura anterior
+> > [!danger] IMA Intraday · 15 min (07/12 18:00): 🔪 **FACA CAINDO** — ζ Fundo **98%** · ζ Topo 1% · ＝ +0 p.p. vs leitura anterior
 > > `████████████████████` **98%**
 > > FACA CAINDO — queda forte em andamento (ζ Fundo ≥ 0,90). Medido em 35 episódios desde 2001: o retorno mediano depois deste sinal foi −1,98% em 20 pregões e −2,05% em 60, contra +1,09% e +3,34% de um dia qualquer, e subiu em 44% e 41% dos casos contra 56% e 60% da base. **Não é região de compra.**
 >
 >
-> | Indicador — IMA Intraday · 15 min (07/12 17:45) | Valor |
+> | Indicador — IMA Intraday · 15 min (07/12 18:00) | Valor |
 > |---|---|
 > | ζ Topo — preço esticado acima da tendência | **1%** |
 > | 🔪 ζ Fundo — preço esticado abaixo da tendência | 🔪 **98%** |
 > | 🔪 Zona | FACA CAINDO |
-> | 📊 Ibovespa | 168.862 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,03%) |
+> | 📊 Ibovespa | 168.867 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,00%) |
 > | 📏 Distância da média | 🔵 −3,0% (p2) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
-> **Multi-ativo:** 4% em tensão (0🔴 2🟡 de 27 ativos)
+> **Multi-ativo:** 0% em tensão (0🔴 2🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [07/12/2026](intraday/2026-12-07) | 168.862 <span style="color:#3fb950" title="subiu">▲</span> | 🔪 | **1%** | 🔪 **98%** | 🔵 −3,0% (p2) |
+> | [07/12/2026](intraday/2026-12-07) | 168.867 <span style="color:#3fb950" title="subiu">▲</span> | 🔪 | **1%** | 🔪 **98%** | 🔵 −3,0% (p2) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 >
