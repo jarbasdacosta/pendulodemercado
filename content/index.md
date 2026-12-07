@@ -7,12 +7,12 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 07/12/2026 10:15 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 07/12/2026 10:30 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está agora (07/12 10:00, candles de 15 min): **🟢 Sem esticamento**
-> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 1%, Fundo 6%). A régua mede ζ Topo − ζ Fundo, hoje −5 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
+> [!success] Onde o mercado está agora (07/12 10:15, candles de 15 min): **🟢 Sem esticamento**
+> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 1%, Fundo 8%). A régua mede ζ Topo − ζ Fundo, hoje −7 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
 >
-> **O Ibovespa está praticamente de lado agora, aos 170.656 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa está praticamente de lado agora, aos 170.292 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -39,18 +39,18 @@ tags: [home]
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (07/12 10:00): 🟢 **VERDE** — ζ Topo **1%** · ▲ +1 p.p. vs leitura anterior
+> > [!success] IMA Intraday · 15 min (07/12 10:15): 🟢 **VERDE** — ζ Topo **1%** · ＝ +0 p.p. vs leitura anterior
 > > `░░░░░░░░░░░░░░░░░░░░` **1%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (07/12 10:00) | Valor |
+> | Indicador — IMA Intraday · 15 min (07/12 10:15) | Valor |
 > |---|---|
 > | ζ Topo — preço esticado acima da tendência | **1%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 6% |
+> | ζ Fundo — preço esticado abaixo da tendência | 8% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 170.656 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,22%) |
-> | 📏 Distância da média | −1,8% (p24) |
+> | 📊 Ibovespa | 170.292 pts <span style="color:#f85149" title="caiu">▼</span> (−0,21%) |
+> | 📏 Distância da média | −2,1% (p18) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
 > **Multi-ativo:** 0% em tensão (0🔴 0🟡 de 27 ativos)
@@ -59,7 +59,7 @@ tags: [home]
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [07/12/2026](intraday/2026-12-07) | 170.656 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **1%** | **6%** | −1,8% (p24) |
+> | [07/12/2026](intraday/2026-12-07) | 170.292 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **1%** | **8%** | −2,1% (p18) |
 > | [04/12/2026](intraday/2026-12-04) | 170.284 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **5%** | −2,0% (p19) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>

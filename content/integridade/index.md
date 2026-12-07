@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 10:15*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 10:30*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 10:15 |
+| Página escrita mais recentemente | 07/12 10:30 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -125,8 +125,8 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 |---|---|---:|
 | `autopsias/index.md` | 19/11 14:39 | 17.8 |
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 14.7 |
-| `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.6 |
-| `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.6 |
+| `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.7 |
+| `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.7 |
 | `sinais-topo-fundo/index.md` | 04/12 19:01 | 2.6 |
 | `sinais-topo-fundo/todos-os-sinais.md` | 04/12 19:01 | 2.6 |
 | `sinais-topo-fundo/tutorial.md` | 04/12 19:01 | 2.6 |
@@ -135,7 +135,7 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | `larry-williams/index.md` | 04/12 19:04 | 2.6 |
 | `tecnico/index.md` | 04/12 19:07 | 2.6 |
 | `diario/index.md` | 04/12 19:07 | 2.6 |
-| `espectro/index.md` | 04/12 21:10 | 2.5 |
+| `espectro/index.md` | 04/12 21:10 | 2.6 |
 | `posicionamento/derivativos.md` | 05/12 02:16 | 2.3 |
 | `posicionamento/aluguel.md` | 05/12 02:16 | 2.3 |
 | `adr/index.md` | 05/12 02:16 | 2.3 |
