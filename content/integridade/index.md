@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 12:45*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 13:00*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 12:45 |
+| Página escrita mais recentemente | 07/12 13:00 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -135,7 +135,7 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | `larry-williams/index.md` | 04/12 19:04 | 2.7 |
 | `tecnico/index.md` | 04/12 19:07 | 2.7 |
 | `diario/index.md` | 04/12 19:07 | 2.7 |
-| `espectro/index.md` | 04/12 21:10 | 2.6 |
+| `espectro/index.md` | 04/12 21:10 | 2.7 |
 | `posicionamento/derivativos.md` | 05/12 02:16 | 2.4 |
 | `posicionamento/aluguel.md` | 05/12 02:16 | 2.4 |
 | `adr/index.md` | 05/12 02:16 | 2.4 |
