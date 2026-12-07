@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 14:15*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 14:17*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -288,17 +288,96 @@ Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ## 6 · Régua de linhas em todo o acervo
 
-### 0 arquivos com defeito que ainda dá para refazer
+### 70 arquivos em alarme
 
-Medido em 07/12/2026 às 14h15: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 07/12/2026 às 14h17: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
-A régua procura duas coisas em cada arquivo: **linha repetida** e **papel declarado pela B3 que não veio**. Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
+A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade do menor dos dez dias anteriores da mesma tabela). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
-Nenhum arquivo dos últimos 25 pregões tem linha repetida ou papel faltando.
+| tabela | pregão | linhas | defeito | pregões desde então |
+|---|---|---:|---|---:|
+| `ConsolidatedTradesRVAfter` | 03/11/2026 | 33 | encolhido: o normal é perto de 776 | 23 |
+| `ConsolidatedTradesRVAfter` | 04/11/2026 | 30 | encolhido: o normal é perto de 776 | 22 |
+| `ConsolidatedTradesRVAfter` | 05/11/2026 | 28 | encolhido: o normal é perto de 776 | 21 |
+| `ConsolidatedTradesRVAfter` | 09/11/2026 | 26 | encolhido: o normal é perto de 774 | 19 |
+| `ConsolidatedTradesRVAfter` | 10/11/2026 | 39 | encolhido: o normal é perto de 774 | 18 |
+| `ConsolidatedTradesRVAfter` | 11/11/2026 | 25 | encolhido: o normal é perto de 774 | 17 |
+| `ConsolidatedTradesRVAfter` | 12/11/2026 | 25 | encolhido: o normal é perto de 774 | 16 |
+| `ConsolidatedTradesRVAfter` | 16/11/2026 | 29 | encolhido: o normal é perto de 762 | 14 |
+| `ConsolidatedTradesRVAfter` | 17/11/2026 | 27 | encolhido: o normal é perto de 762 | 13 |
+| `ConsolidatedTradesRVAfter` | 18/11/2026 | 30 | encolhido: o normal é perto de 762 | 12 |
+| `ConsolidatedTradesRVAfter` | 23/11/2026 | 25 | encolhido: o normal é perto de 696 | 9 |
+| `ConsolidatedTradesRVAfter` | 24/11/2026 | 27 | encolhido: o normal é perto de 696 | 8 |
+| `ConsolidatedTradesRVAfter` | 25/11/2026 | 22 | encolhido: o normal é perto de 696 | 7 |
+| `ConsolidatedTradesRVAfter` | 26/11/2026 | 31 | encolhido: o normal é perto de 696 | 6 |
+| `ConsolidatedTradesRVAfter` | 30/11/2026 | 27 | encolhido: o normal é perto de 610 | 4 |
+| `ConsolidatedTradesRVAfter` | 01/12/2026 | 31 | encolhido: o normal é perto de 610 | 3 |
+| `ConsolidatedTradesRVAfter` | 02/12/2026 | 25 | encolhido: o normal é perto de 610 | 2 |
+| `DeadlineDepositSecurities` | 25/11/2026 | 2 | encolhido: o normal é perto de 32 | 7 |
+| `ForwardMarket` | 13/11/2026 | 47 | encolhido: o normal é perto de 163 | 15 |
+| `HistoricalExchange` | 17/11/2026 | 1 | encolhido: o normal é perto de 3 | 13 |
+| `HistoricalExchange` | 18/11/2026 | 1 | encolhido: o normal é perto de 3 | 12 |
+| `HistoricalExchange` | 19/11/2026 | 1 | encolhido: o normal é perto de 3 | 11 |
+| `HistoricalExchange` | 23/11/2026 | 1 | encolhido: o normal é perto de 3 | 9 |
+| `HistoricalExchange` | 24/11/2026 | 1 | encolhido: o normal é perto de 3 | 8 |
+| `HistoricalExchange` | 25/11/2026 | 1 | encolhido: o normal é perto de 3 | 7 |
+| `HistoricalExchange` | 26/11/2026 | 1 | encolhido: o normal é perto de 3 | 6 |
+| `HistoricalExchange` | 27/11/2026 | 1 | encolhido: o normal é perto de 3 | 5 |
+| `HistoricalExchange` | 30/11/2026 | 1 | encolhido: o normal é perto de 3 | 4 |
+| `HistoricalExchange` | 01/12/2026 | 1 | encolhido: o normal é perto de 3 | 3 |
+| `HistoricalExchange` | 02/12/2026 | 1 | encolhido: o normal é perto de 3 | 2 |
+| `IbovespaStockBiggestLow` | 26/11/2026 | 1 | encolhido: o normal é perto de 10 | 6 |
+| `MarginScenarios` | 04/11/2026 | 3.371 | encolhido: o normal é perto de 132.067 | 22 |
+| `ProventionCreditVariable` | 03/11/2026 | 7 | encolhido: o normal é perto de 24 | 23 |
+| `ProventionCreditVariable` | 02/12/2026 | 1 | encolhido: o normal é perto de 24 | 2 |
+| `SaleOff` | 17/11/2026 | 12 | encolhido: o normal é perto de 47 | 13 |
+| `SaleOff` | 18/11/2026 | 12 | encolhido: o normal é perto de 47 | 12 |
+| `SaleOff` | 19/11/2026 | 12 | encolhido: o normal é perto de 47 | 11 |
+| `SaleOff` | 23/11/2026 | 12 | encolhido: o normal é perto de 47 | 9 |
+| `SaleOff` | 24/11/2026 | 12 | encolhido: o normal é perto de 47 | 8 |
+| `SaleOff` | 25/11/2026 | 12 | encolhido: o normal é perto de 47 | 7 |
+| `SaleOff` | 26/11/2026 | 12 | encolhido: o normal é perto de 47 | 6 |
+| `SaleOff` | 27/11/2026 | 12 | encolhido: o normal é perto de 47 | 5 |
+| `SaleOff` | 30/11/2026 | 12 | encolhido: o normal é perto de 47 | 4 |
+| `SaleOff` | 01/12/2026 | 12 | encolhido: o normal é perto de 47 | 3 |
+| `SaleOff` | 02/12/2026 | 12 | encolhido: o normal é perto de 47 | 2 |
+| `SwapFlex` | 13/11/2026 | 1 | encolhido: o normal é perto de 10 | 15 |
+| `SwapFlex` | 17/11/2026 | 1 | encolhido: o normal é perto de 9 | 13 |
+| `SwapFlex` | 18/11/2026 | 1 | encolhido: o normal é perto de 9 | 12 |
+| `SwapFlex` | 19/11/2026 | 1 | encolhido: o normal é perto de 9 | 11 |
+| `SwapFlex` | 24/11/2026 | 1 | encolhido: o normal é perto de 9 | 8 |
+| `SwapFlex` | 25/11/2026 | 1 | encolhido: o normal é perto de 9 | 7 |
+| `SwapFlex` | 26/11/2026 | 1 | encolhido: o normal é perto de 9 | 6 |
+| `SwapFlex` | 27/11/2026 | 2 | encolhido: o normal é perto de 9 | 5 |
+| `SwapFlex` | 30/11/2026 | 2 | encolhido: o normal é perto de 9 | 4 |
+| `SwapFlex` | 01/12/2026 | 1 | encolhido: o normal é perto de 9 | 3 |
+| `SwapFlex` | 02/12/2026 | 2 | encolhido: o normal é perto de 9 | 2 |
+| `SwapFlex` | 03/12/2026 | 1 | encolhido: o normal é perto de 9 | 1 |
+| `ValidLotsSettle` | 13/11/2026 | 1 | encolhido: o normal é perto de 8 | 15 |
+| `ValidLotsSettle` | 17/11/2026 | 1 | encolhido: o normal é perto de 8 | 13 |
+| `ValidLotsSettle` | 18/11/2026 | 1 | encolhido: o normal é perto de 8 | 12 |
+| `ValidLotsSettle` | 19/11/2026 | 1 | encolhido: o normal é perto de 8 | 11 |
+| `ValidLotsSettle` | 23/11/2026 | 1 | encolhido: o normal é perto de 8 | 9 |
+| `ValidLotsSettle` | 24/11/2026 | 1 | encolhido: o normal é perto de 8 | 8 |
+| `ValidLotsSettle` | 25/11/2026 | 1 | encolhido: o normal é perto de 8 | 7 |
+| `ValidLotsSettle` | 26/11/2026 | 1 | encolhido: o normal é perto de 8 | 6 |
+| `ValidLotsSettle` | 27/11/2026 | 1 | encolhido: o normal é perto de 8 | 5 |
+| `ValidLotsSettle` | 30/11/2026 | 1 | encolhido: o normal é perto de 8 | 4 |
+| `ValidLotsSettle` | 01/12/2026 | 1 | encolhido: o normal é perto de 8 | 3 |
+| `ValidLotsSettle` | 02/12/2026 | 1 | encolhido: o normal é perto de 8 | 2 |
+| `ValidLotsSettle` | 03/12/2026 | 1 | encolhido: o normal é perto de 8 | 1 |
+
+A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as tabelas: já foi medida tabela que some com 20 e tabela que ainda vem com 22. Quem tenta refazer e recebe vazio registra a perda; passados 25 pregões, a régua registra sozinha.
 
 **Sem conserto** (31): `ConsolidatedTradesEquities` em 1 pregão, `InstrumentsEquities` em 6 pregões, `NegotiStrategi` em 1 pregão, `Renewals` em 11 pregões, `Trade` em 12 pregões. Passaram do prazo da B3 sem serem refeitos; a lista, dia a dia, está nas perdas definitivas da seção 3.
 
-**Fora da conta** (4 arquivos): `ConsolidatedRecords`, `InstrumentRegistration`. São tabelas que o site deixou de coletar por decisão própria; o que já estava guardado ficou como estava.
+**Menores que o normal, e é dado da B3** (8): `AnalyticalFramework2` de 03/12/2026 (1 linhas, conferido em 07/12/2026), `ConsolidatedTradesRVAfter` de 03/12/2026 (27 linhas, conferido em 07/12/2026), `HistoricalExchange` de 03/12/2026 (1 linhas, conferido em 07/12/2026), `HistoricalExchange` de 04/12/2026 (1 linhas, conferido em 07/12/2026), `SaleOff` de 03/12/2026 (12 linhas, conferido em 07/12/2026), `SaleOff` de 04/12/2026 (12 linhas, conferido em 07/12/2026), `SwapFlex` de 04/12/2026 (1 linhas, conferido em 07/12/2026), `ValidLotsSettle` de 04/12/2026 (1 linhas, conferido em 07/12/2026). Foram baixados de novo e a B3 entrega o mesmo conteúdo; o arquivo guardado é fiel à fonte.
+
+**Menores que o normal, sem como conferir** (3): `FlexibleOptions` de 26/10/2026 (215 linhas contra cerca de 1.220), `ProventionCreditVariable` de 28/10/2026 (7 linhas contra cerca de 25), `Renewals` de 26/10/2026 (507 linhas contra cerca de 26.214). A B3 já não entrega esses dias; não dá para saber se foi dia fraco ou arquivo cortado.
+
+**Conserto automático.** Última rodada em 07/12/2026 às 14h17: 8 arquivo(s) em alarme no começo; 8 conferido(s) como dado da B3; 70 em alarme no fim; 0 min.
+
+**Fora da conta** (9 arquivos): `ConsolidatedRecords`, `InstrumentRegistration`. São tabelas que o site deixou de coletar por decisão própria; o que já estava guardado ficou como estava.
 
 ## O que a auditoria viu mudar
 
