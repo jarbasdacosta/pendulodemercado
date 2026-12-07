@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 13:31*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 13:45*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 13:31 |
+| Página escrita mais recentemente | 07/12 13:45 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -188,11 +188,40 @@ A seção mais importante da página. Sem ela, "nenhum problema encontrado" se c
 - `posicionamento/index.md`
 - `sinais-topo-fundo/tutorial.md`
 
-**Perdas definitivas** (1). Dias que entraram incompletos no acervo e saíram do ar da B3 antes de poderem ser refeitos: ela mantém só os ~21 pregões mais recentes. O acervo guarda a única cópia que existe desses dias, e ela está incompleta. Não há conserto — está escrito aqui para que quem usar esses pregões num estudo saiba que eles são diferentes dos outros.
+**Perdas definitivas** (30). Dias que entraram incompletos no acervo e saíram do ar da B3 antes de poderem ser refeitos: ela mantém só os ~21 pregões mais recentes. O acervo guarda a única cópia que existe desses dias, e ela está incompleta. Não há conserto — está escrito aqui para que quem usar esses pregões num estudo saiba que eles são diferentes dos outros.
 
 | tabela | pregão | obtido | declarado | completude | registrado em |
 |---|---|---:|---:|---:|---|
 | `ConsolidatedTradesEquities` | 15/10/2026 | 57.320 | 81.364 | **70,4%** | 2026-11-17 |
+| `InstrumentsEquities` | 15/10/2026 | 87.376 | 87.556 | **99,8%** | 2026-12-07 |
+| `InstrumentsEquities` | 16/10/2026 | 95.287 | 95.436 | **99,8%** | 2026-12-07 |
+| `InstrumentsEquities` | 21/10/2026 | 77.297 | 77.458 | **99,8%** | 2026-12-07 |
+| `InstrumentsEquities` | 22/10/2026 | 77.455 | 77.555 | **99,9%** | 2026-12-07 |
+| `InstrumentsEquities` | 29/10/2026 | 79.431 | 79.592 | **99,8%** | 2026-12-07 |
+| `NegotiStrategi` | 22/10/2026 | 265 | 469 | **56,5%** | 2026-12-07 |
+| `Renewals` | 15/10/2026 | 22.250 | 31.888 | **69,8%** | 2026-12-07 |
+| `Renewals` | 16/10/2026 | 24.078 | 37.117 | **64,9%** | 2026-12-07 |
+| `Renewals` | 21/10/2026 | 93.178 | 143.949 | **64,7%** | 2026-12-07 |
+| `Renewals` | 22/10/2026 | 12.365 | 18.209 | **67,9%** | 2026-12-07 |
+| `Renewals` | 23/10/2026 | 19.364 | 26.214 | **73,9%** | 2026-12-07 |
+| `Renewals` | 27/10/2026 | 42.244 | 57.968 | **72,9%** | 2026-12-07 |
+| `Renewals` | 28/10/2026 | 101.451 | 151.640 | **66,9%** | 2026-12-07 |
+| `Renewals` | 29/10/2026 | 17.480 | 23.312 | **75,0%** | 2026-12-07 |
+| `Renewals` | 30/10/2026 | 5.942 | 6.415 | **92,6%** | 2026-12-07 |
+| `Renewals` | 04/11/2026 | 83.387 | 126.983 | **65,7%** | 2026-12-07 |
+| `Renewals` | 05/11/2026 | 31.021 | 47.056 | **65,9%** | 2026-12-07 |
+| `Trade` | 13/10/2026 | 25.000 | 30.603 | **81,7%** | 2026-12-07 |
+| `Trade` | 14/10/2026 | 19.686 | 28.186 | **69,8%** | 2026-12-07 |
+| `Trade` | 15/10/2026 | 27.260 | 36.572 | **74,5%** | 2026-12-07 |
+| `Trade` | 16/10/2026 | 24.348 | 33.445 | **72,8%** | 2026-12-07 |
+| `Trade` | 19/10/2026 | 24.481 | 27.862 | **87,9%** | 2026-12-07 |
+| `Trade` | 20/10/2026 | 25.718 | 32.383 | **79,4%** | 2026-12-07 |
+| `Trade` | 21/10/2026 | 22.576 | 29.977 | **75,3%** | 2026-12-07 |
+| `Trade` | 23/10/2026 | 27.960 | 38.616 | **72,4%** | 2026-12-07 |
+| `Trade` | 27/10/2026 | 27.259 | 27.995 | **97,4%** | 2026-12-07 |
+| `Trade` | 28/10/2026 | 26.427 | 28.705 | **92,1%** | 2026-12-07 |
+| `Trade` | 29/10/2026 | 32.862 | 41.651 | **78,9%** | 2026-12-07 |
+| `Trade` | 30/10/2026 | 28.013 | 40.757 | **68,7%** | 2026-12-07 |
 
 **Páginas estáticas**, fora de qualquer conferência de atualização:
 
@@ -243,6 +272,24 @@ Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 **Por que só o preço é alarme.** Medido em quatro pregões (01 a 04/12/2026): o mínimo, o máximo e o último preço das ações e opções nunca divergiram entre as duas fontes, em cerca de 13 mil papéis por dia. Já a quantidade, o número de negócios, o preço médio e o volume divergem em alguns papéis mesmo com as duas fontes fechadas — num dia o boletim somou o after market na quantidade de 311 papéis, noutro contou um negócio a mais em 20 BDRs, em dois dias não houve diferença. Nos derivativos, o volume dos contratos de taxa difere por um fator que muda a cada dia, e os futuros de bitcoin, éter, solana e ouro têm no boletim outro último preço e mais negócios. A causa dessas diferenças não foi medida; por isso elas ficam à vista, contadas, sem virar alarme.
 
+## 6 · Régua de linhas em todo o acervo
+
+### 1 arquivo com defeito que ainda dá para refazer
+
+Medido em 07/12/2026 às 13h45: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+
+A régua procura duas coisas em cada arquivo: **linha repetida** e **papel declarado pela B3 que não veio**. Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
+
+| tabela | pregão | linhas | repetidas | papéis faltando | pregões desde então |
+|---|---|---:|---:|---:|---:|
+| `InstrumentsEquities` | 04/11/2026 | 79.966 | 168 | 168 | 22 |
+
+A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as tabelas: já foi medida tabela que some com 20 e tabela que ainda vem com 22. Quem tenta refazer e recebe vazio registra a perda; passados 25 pregões, a régua registra sozinha.
+
+**Sem conserto** (30): `ConsolidatedTradesEquities` em 1 pregão, `InstrumentsEquities` em 5 pregões, `NegotiStrategi` em 1 pregão, `Renewals` em 11 pregões, `Trade` em 12 pregões. Passaram do prazo da B3 sem serem refeitos; a lista, dia a dia, está nas perdas definitivas da seção 3.
+
+**Fora da conta** (4 arquivos): `ConsolidatedRecords`, `InstrumentRegistration`. São tabelas que o site deixou de coletar por decisão própria; o que já estava guardado ficou como estava.
+
 ## O que a auditoria viu mudar
 
 As conferências acima são recontadas a cada rodada; **esta seção é a única parte da página que vem de registro guardado**. Ela responde o que a contagem de hoje não responde: *desde quando* está assim — se o problema nasceu agora ou está aí há duas semanas sem ninguém ver.
@@ -255,11 +302,12 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Conteúdo fora da curva | sem divergência | 05/12/2026 02:16 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
+| Régua de linhas em todo o acervo | divergência em: InstrumentsEquities 04/11 | 07/12/2026 13:43 |
 | Sinal de que o pregão aconteceu | sem divergência | 02/12/2026 10:23 |
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**20 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**21 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 
