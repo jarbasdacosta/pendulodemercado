@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 13:45*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 14:00*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 13:45 |
+| Página escrita mais recentemente | 07/12 14:00 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -124,7 +124,7 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | página | escrita em | dias parada |
 |---|---|---:|
 | `autopsias/index.md` | 19/11 14:39 | 18.0 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 14.8 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 14.9 |
 | `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.8 |
 | `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.8 |
 | `sinais-topo-fundo/index.md` | 04/12 19:01 | 2.8 |
@@ -188,7 +188,7 @@ A seção mais importante da página. Sem ela, "nenhum problema encontrado" se c
 - `posicionamento/index.md`
 - `sinais-topo-fundo/tutorial.md`
 
-**Perdas definitivas** (30). Dias que entraram incompletos no acervo e saíram do ar da B3 antes de poderem ser refeitos: ela mantém só os ~21 pregões mais recentes. O acervo guarda a única cópia que existe desses dias, e ela está incompleta. Não há conserto — está escrito aqui para que quem usar esses pregões num estudo saiba que eles são diferentes dos outros.
+**Perdas definitivas** (31). Dias que entraram incompletos no acervo e saíram do ar da B3 antes de poderem ser refeitos: ela mantém só os ~21 pregões mais recentes. O acervo guarda a única cópia que existe desses dias, e ela está incompleta. Não há conserto — está escrito aqui para que quem usar esses pregões num estudo saiba que eles são diferentes dos outros.
 
 | tabela | pregão | obtido | declarado | completude | registrado em |
 |---|---|---:|---:|---:|---|
@@ -198,6 +198,7 @@ A seção mais importante da página. Sem ela, "nenhum problema encontrado" se c
 | `InstrumentsEquities` | 21/10/2026 | 77.297 | 77.458 | **99,8%** | 2026-12-07 |
 | `InstrumentsEquities` | 22/10/2026 | 77.455 | 77.555 | **99,9%** | 2026-12-07 |
 | `InstrumentsEquities` | 29/10/2026 | 79.431 | 79.592 | **99,8%** | 2026-12-07 |
+| `InstrumentsEquities` | 04/11/2026 | 79.798 | 79.966 | **99,8%** | 2026-12-07 |
 | `NegotiStrategi` | 22/10/2026 | 265 | 469 | **56,5%** | 2026-12-07 |
 | `Renewals` | 15/10/2026 | 22.250 | 31.888 | **69,8%** | 2026-12-07 |
 | `Renewals` | 16/10/2026 | 24.078 | 37.117 | **64,9%** | 2026-12-07 |
@@ -274,19 +275,15 @@ Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ## 6 · Régua de linhas em todo o acervo
 
-### 1 arquivo com defeito que ainda dá para refazer
+### 0 arquivos com defeito que ainda dá para refazer
 
-Medido em 07/12/2026 às 13h45: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 07/12/2026 às 14h00: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura duas coisas em cada arquivo: **linha repetida** e **papel declarado pela B3 que não veio**. Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
-| tabela | pregão | linhas | repetidas | papéis faltando | pregões desde então |
-|---|---|---:|---:|---:|---:|
-| `InstrumentsEquities` | 04/11/2026 | 79.966 | 168 | 168 | 22 |
+Nenhum arquivo dos últimos 25 pregões tem linha repetida ou papel faltando.
 
-A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as tabelas: já foi medida tabela que some com 20 e tabela que ainda vem com 22. Quem tenta refazer e recebe vazio registra a perda; passados 25 pregões, a régua registra sozinha.
-
-**Sem conserto** (30): `ConsolidatedTradesEquities` em 1 pregão, `InstrumentsEquities` em 5 pregões, `NegotiStrategi` em 1 pregão, `Renewals` em 11 pregões, `Trade` em 12 pregões. Passaram do prazo da B3 sem serem refeitos; a lista, dia a dia, está nas perdas definitivas da seção 3.
+**Sem conserto** (31): `ConsolidatedTradesEquities` em 1 pregão, `InstrumentsEquities` em 6 pregões, `NegotiStrategi` em 1 pregão, `Renewals` em 11 pregões, `Trade` em 12 pregões. Passaram do prazo da B3 sem serem refeitos; a lista, dia a dia, está nas perdas definitivas da seção 3.
 
 **Fora da conta** (4 arquivos): `ConsolidatedRecords`, `InstrumentRegistration`. São tabelas que o site deixou de coletar por decisão própria; o que já estava guardado ficou como estava.
 

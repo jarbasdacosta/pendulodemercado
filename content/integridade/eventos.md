@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*21 mudança(s) registrada(s) · página escrita em 07/12/2026 13:45*
+*22 mudança(s) registrada(s) · página escrita em 07/12/2026 14:00*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (5 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 07/12/2026 14:00 | Régua de linhas em todo o acervo | divergência em: InstrumentsEquities 04/11 → sem divergência | 2.307 arquivos de 68 tabelas medidos · 0 recuperáveis com defeito · 31 perda(s) definitiva(s) · 4 de tabelas não coletadas · 07/12/2026 às 14h00 |
 | 07/12/2026 13:43 | Régua de linhas em todo o acervo | Passou a ser acompanhado: divergência em: InstrumentsEquities 04/11 | 2.307 arquivos de 68 tabelas medidos · 1 recuperáveis com defeito · 30 perda(s) definitiva(s) · 4 de tabelas não coletadas · 07/12/2026 às 13h43 |
 | 06/12/2026 15:26 | Tabelas incompletas | divergência em: Trade → sem divergência | pregão 04/12/2026 · 59 de 65 tabelas conferíveis · nenhuma incompleta |
 | 06/12/2026 14:47 | Boletim contra o arquivo consolidado da B3 | Passou a ser acompanhado: sem divergência | pregão 04/12/2026 · 13.072 papéis comparados em preço · 70.780 no arquivo da B3 |
