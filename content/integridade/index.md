@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 17:30*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 17:45*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 17:30 |
+| Página escrita mais recentemente | 07/12 17:45 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -125,8 +125,8 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 |---|---|---:|
 | `autopsias/index.md` | 19/11 14:39 | 18.1 |
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 15.0 |
-| `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.9 |
-| `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.9 |
+| `espectro/diario-x-intraday.md` | 04/12 18:45 | 3.0 |
+| `espectro/zeta-no-teto.md` | 04/12 18:45 | 3.0 |
 | `sinais-topo-fundo/index.md` | 04/12 19:01 | 2.9 |
 | `sinais-topo-fundo/todos-os-sinais.md` | 04/12 19:01 | 2.9 |
 | `sinais-topo-fundo/tutorial.md` | 04/12 19:01 | 2.9 |
@@ -135,7 +135,7 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | `larry-williams/index.md` | 04/12 19:04 | 2.9 |
 | `tecnico/index.md` | 04/12 19:07 | 2.9 |
 | `diario/index.md` | 04/12 19:07 | 2.9 |
-| `espectro/index.md` | 04/12 21:10 | 2.8 |
+| `espectro/index.md` | 04/12 21:10 | 2.9 |
 | `posicionamento/derivativos.md` | 05/12 02:16 | 2.6 |
 | `posicionamento/aluguel.md` | 05/12 02:16 | 2.6 |
 | `adr/index.md` | 05/12 02:16 | 2.6 |
@@ -143,19 +143,19 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | `posicionamento/index.md` | 05/12 02:16 | 2.6 |
 | `ofertas.md` | 05/12 07:15 | 2.4 |
 | `por-onde-comecar.md` | 05/12 10:51 | 2.3 |
-| `agro/cafe.md` | 05/12 14:05 | 2.1 |
-| `agro/soja.md` | 05/12 14:05 | 2.1 |
-| `agro/farelo-de-soja.md` | 05/12 14:05 | 2.1 |
-| `agro/oleo-de-soja.md` | 05/12 14:05 | 2.1 |
-| `agro/milho.md` | 05/12 14:05 | 2.1 |
-| `agro/trigo.md` | 05/12 14:05 | 2.1 |
-| `agro/arroz.md` | 05/12 14:05 | 2.1 |
-| `agro/acucar.md` | 05/12 14:05 | 2.1 |
-| `agro/algodao.md` | 05/12 14:05 | 2.1 |
-| `agro/boi.md` | 05/12 14:05 | 2.1 |
-| `agro/suco-de-laranja.md` | 05/12 14:05 | 2.1 |
-| `agro/cacau.md` | 05/12 14:05 | 2.1 |
-| `agro/index.md` | 05/12 14:05 | 2.1 |
+| `agro/cafe.md` | 05/12 14:05 | 2.2 |
+| `agro/soja.md` | 05/12 14:05 | 2.2 |
+| `agro/farelo-de-soja.md` | 05/12 14:05 | 2.2 |
+| `agro/oleo-de-soja.md` | 05/12 14:05 | 2.2 |
+| `agro/milho.md` | 05/12 14:05 | 2.2 |
+| `agro/trigo.md` | 05/12 14:05 | 2.2 |
+| `agro/arroz.md` | 05/12 14:05 | 2.2 |
+| `agro/acucar.md` | 05/12 14:05 | 2.2 |
+| `agro/algodao.md` | 05/12 14:05 | 2.2 |
+| `agro/boi.md` | 05/12 14:05 | 2.2 |
+| `agro/suco-de-laranja.md` | 05/12 14:05 | 2.2 |
+| `agro/cacau.md` | 05/12 14:05 | 2.2 |
+| `agro/index.md` | 05/12 14:05 | 2.2 |
 
 ### Página sem data de dado declarada
 
@@ -290,7 +290,7 @@ Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ### 0 arquivos em alarme
 
-Medido em 07/12/2026 às 17h30: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 07/12/2026 às 17h45: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade do menor dos dez dias anteriores da mesma tabela). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -309,7 +309,7 @@ Nenhum arquivo dos últimos 25 pregões tem linha repetida, papel faltando ou ta
 
 ## 7 · Grade M15 do MT5
 
-**242 barra(s) fora do lugar** em 22 de 28 arquivos M15 · medido em 07/12/2026 às 17h30
+**242 barra(s) fora do lugar** em 22 de 28 arquivos M15 · medido em 07/12/2026 às 17h45
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 
@@ -317,28 +317,28 @@ Dias atingidos: 31/07/2026 (242 barras).
 
 | arquivo | barras no arquivo | fora do lugar | dias |
 |---|---:|---:|---|
-| `ABEV3_M15.csv` | 3.776 | 11 | 31/07/2026 |
-| `AXIA3_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `B3SA3_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `BBAS3_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `BBDC4_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `BPAC11_M15.csv` | 3.779 | 11 | 31/07/2026 |
-| `CPLE3_M15.csv` | 3.776 | 11 | 31/07/2026 |
-| `EMBJ3_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `ENEV3_M15.csv` | 3.775 | 11 | 31/07/2026 |
-| `EQTL3_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `IBOV_M15.csv` | 3.811 | 11 | 31/07/2026 |
-| `ITSA4_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `ITUB4_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `PETR3_M15.csv` | 3.774 | 11 | 31/07/2026 |
-| `PETR4_M15.csv` | 3.778 | 11 | 31/07/2026 |
-| `PRIO3_M15.csv` | 3.780 | 11 | 31/07/2026 |
-| `RDOR3_M15.csv` | 3.775 | 11 | 31/07/2026 |
-| `RENT3_M15.csv` | 3.779 | 11 | 31/07/2026 |
-| `SUZB3_M15.csv` | 3.771 | 11 | 31/07/2026 |
-| `VALE3_M15.csv` | 3.777 | 11 | 31/07/2026 |
-| `VBBR3_M15.csv` | 3.777 | 11 | 31/07/2026 |
-| `WEGE3_M15.csv` | 3.778 | 11 | 31/07/2026 |
+| `ABEV3_M15.csv` | 3.777 | 11 | 31/07/2026 |
+| `AXIA3_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `B3SA3_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `BBAS3_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `BBDC4_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `BPAC11_M15.csv` | 3.780 | 11 | 31/07/2026 |
+| `CPLE3_M15.csv` | 3.777 | 11 | 31/07/2026 |
+| `EMBJ3_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `ENEV3_M15.csv` | 3.776 | 11 | 31/07/2026 |
+| `EQTL3_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `IBOV_M15.csv` | 3.812 | 11 | 31/07/2026 |
+| `ITSA4_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `ITUB4_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `PETR3_M15.csv` | 3.775 | 11 | 31/07/2026 |
+| `PETR4_M15.csv` | 3.779 | 11 | 31/07/2026 |
+| `PRIO3_M15.csv` | 3.781 | 11 | 31/07/2026 |
+| `RDOR3_M15.csv` | 3.776 | 11 | 31/07/2026 |
+| `RENT3_M15.csv` | 3.780 | 11 | 31/07/2026 |
+| `SUZB3_M15.csv` | 3.772 | 11 | 31/07/2026 |
+| `VALE3_M15.csv` | 3.778 | 11 | 31/07/2026 |
+| `VBBR3_M15.csv` | 3.778 | 11 | 31/07/2026 |
+| `WEGE3_M15.csv` | 3.779 | 11 | 31/07/2026 |
 
 ## O que a auditoria viu mudar
 
