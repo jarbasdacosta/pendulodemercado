@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 13:20*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 13:31*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 13:20 |
+| Página escrita mais recentemente | 07/12 13:31 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -123,7 +123,7 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `autopsias/index.md` | 19/11 14:39 | 17.9 |
+| `autopsias/index.md` | 19/11 14:39 | 18.0 |
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 14.8 |
 | `espectro/diario-x-intraday.md` | 04/12 18:45 | 2.8 |
 | `espectro/zeta-no-teto.md` | 04/12 18:45 | 2.8 |
