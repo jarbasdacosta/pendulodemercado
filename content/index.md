@@ -7,17 +7,17 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 07/12/2026 17:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 07/12/2026 17:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!danger] Onde o mercado está agora (07/12 16:45, candles de 15 min): **🔪 Queda forte**
-> `Pânico ◀●────────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **98%** · régua = ζ Topo − ζ Fundo = **−98 p.p.**
+> [!danger] Onde o mercado está agora (07/12 17:00, candles de 15 min): **🔪 Queda forte**
+> `Pânico ◀●────────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **100%** · régua = ζ Topo − ζ Fundo = **−100 p.p.**
 >
-> **O Ibovespa cai 0,85% agora, aos 168.834 pontos.** O preço caiu rápido e está bem abaixo da sua tendência, em ritmo de pânico. Historicamente, quedas assim costumaram continuar um pouco antes de virar.
+> **O Ibovespa cai 0,70% agora, aos 169.094 pontos.** O preço caiu rápido e está bem abaixo da sua tendência, em ritmo de pânico. Historicamente, quedas assim costumaram continuar um pouco antes de virar.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
-> [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (07/12 16:45)
-> - 🔪 **ζ Fundo 98%** — preço esticado abaixo da tendência — 🔪 faca caindo: queda forte em andamento
+> [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (07/12 17:00)
+> - 🔪 **ζ Fundo 100%** — preço esticado abaixo da tendência — 🔪 faca caindo: queda forte em andamento
 
 ## Agora
 
@@ -42,18 +42,18 @@ tags: [home]
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!danger] IMA Intraday · 15 min (07/12 16:45): 🔪 **FACA CAINDO** — ζ Fundo **98%** · ζ Topo 0% · ▼ -2 p.p. vs leitura anterior
-> > `████████████████████` **98%**
+> > [!danger] IMA Intraday · 15 min (07/12 17:00): 🔪 **FACA CAINDO** — ζ Fundo **100%** · ζ Topo 0% · ＝ +0 p.p. vs leitura anterior
+> > `████████████████████` **100%**
 > > FACA CAINDO — queda forte em andamento (ζ Fundo ≥ 0,90). Medido em 35 episódios desde 2001: o retorno mediano depois deste sinal foi −1,98% em 20 pregões e −2,05% em 60, contra +1,09% e +3,34% de um dia qualquer, e subiu em 44% e 41% dos casos contra 56% e 60% da base. **Não é região de compra.**
 >
 >
-> | Indicador — IMA Intraday · 15 min (07/12 16:45) | Valor |
+> | Indicador — IMA Intraday · 15 min (07/12 17:00) | Valor |
 > |---|---|
 > | ζ Topo — preço esticado acima da tendência | **0%** |
-> | 🔪 ζ Fundo — preço esticado abaixo da tendência | 🔪 **98%** |
+> | 🔪 ζ Fundo — preço esticado abaixo da tendência | 🔪 **100%** |
 > | 🔪 Zona | FACA CAINDO |
-> | 📊 Ibovespa | 168.834 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,17%) |
-> | 📏 Distância da média | 🔵 −3,0% (p2) |
+> | 📊 Ibovespa | 169.094 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,15%) |
+> | 📏 Distância da média | 🔵 −2,9% (p3) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
 > **Multi-ativo:** 7% em tensão (1🔴 1🟡 de 27 ativos)
@@ -62,7 +62,7 @@ tags: [home]
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [07/12/2026](intraday/2026-12-07) | 168.834 <span style="color:#3fb950" title="subiu">▲</span> | 🔪 | **0%** | 🔪 **98%** | 🔵 −3,0% (p2) |
+> | [07/12/2026](intraday/2026-12-07) | 169.094 <span style="color:#3fb950" title="subiu">▲</span> | 🔪 | **0%** | 🔪 **100%** | 🔵 −2,9% (p3) |
 > | [04/12/2026](intraday/2026-12-04) | 170.284 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **5%** | −2,0% (p19) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
