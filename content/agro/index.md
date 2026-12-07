@@ -1,10 +1,11 @@
 ---
 title: "🌾 Agro: resumo das commodities"
-date: 2026-12-05
+date: 2026-12-07
 pregao: 2026-12-04
 ---
 
-*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 14:05*
+*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 19:06*
+
 
 <!-- NOTAS-INICIO -->
 > [!danger]- 3 pontos de atenção nesta página

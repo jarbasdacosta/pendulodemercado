@@ -1,10 +1,10 @@
 ---
 title: "🗽 Ações que foram para Nova York"
-date: 2026-12-05
+date: 2026-12-07
 pregao: 2026-12-04
 ---
 
-*Dados da B3 de 04/12/2026 · atualizado em 05/12/2026 02:16*
+*Dados da B3 de 04/12/2026 · atualizado em 07/12/2026 19:06*
 
 
 <!-- NOTAS-INICIO -->
@@ -73,7 +73,7 @@ Em quantidade absoluta de ações dentro do programa. Empresa grande com ADR ant
 | # | Papel | Empresa | Classe | Ações em ADR (mi) | % da classe | Ações da classe (mi) | No período |
 |---|---|---|---|---|---|---|---|
 | 1 | **PETR3** | Petróleo Brasileiro S/A Pe | ON       | **1.989,35** | **26,7%** | 7.442 | -1,3% |
-| 2 | **SANB11** | Banco Santander (Brasil) S | UNT | **1.290,78** | **89,2%** | 1.447 | 0,0% |
+| 2 | **SANB11** | Banco Santander (Brasil) S | UNT | **1.290,78** | **89,1%** | 1.449 | 0,0% |
 | 3 | **ITUB4** | Itau Unibanco Holding S/A | PN  EJ   | **1.265,16** | **23,4%** | 5.409 | 0,0% |
 | 4 | **VALE3** | Vale S.A. | ON       | **1.261,79** | **28,4%** | 4.439 | 0,0% |
 | 5 | **ABEV3** | Ambev S.A. | ON | **902,81** | **5,8%** | 15.485 | -0,2% |
@@ -120,7 +120,7 @@ caso exige ler o fato relevante da empresa — esta página mede a quantidade, n
 | # | Papel | Empresa | Classe | % da classe em ADR | Ações da classe (mi) | Sobra no Brasil (mi) | No período |
 |---|---|---|---|---|---|---|---|
 | 1 | **AZUL3** | Azul S.A | ON       | **96,5%** | 402 | **14,26** | +8,9% |
-| 2 | **SANB11** | Banco Santander (Brasil) | UNT | **89,2%** | 1.447 | **156,29** | 0,0% |
+| 2 | **SANB11** | Banco Santander (Brasil) | UNT | **89,1%** | 1.449 | **157,81** | 0,0% |
 
 
 ## Degraus: o que não é fluxo

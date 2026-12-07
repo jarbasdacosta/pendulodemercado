@@ -2,7 +2,7 @@
 title: "🕐 Quando este site atualiza"
 ---
 
-*Lido do agendamento do próprio servidor em 07/12/2026 13:52.*
+*Lido do agendamento do próprio servidor em 07/12/2026 19:06.*
 
 
 Esta página não é escrita à mão. Ela é **lida do agendamento do servidor** toda vez que o
@@ -32,6 +32,7 @@ O que acontece em todo dia útil, sempre no mesmo horário. É daqui que vem o n
 | dias úteis, 15h05 | **PTAX de fechamento** — O Banco Central consulta o mercado em quatro janelas (10h, 11h, 12h e 13h) e divulga a PTAX de fechamento por volta das 13h10. Esta rodada publica o dólar do dia às 13h20, sem esperar a rodada das 19h. Atraso do BC acontece: se a taxa ainda não estiver publicada, o valor do dia entra na rodada diária. |
 | dias úteis, 18h25 | **Fechamento do intradiário** — A última barra do pregão só é entregue completa por volta das 18h20. Esta rodada fecha o dia e dispara o aviso. |
 | dias úteis, 18h45 | **Cálculo do ζ** — Calcula o ζ dos pregões que faltam, no diário e em velas de 15 minutos, e refaz as duas páginas de estudo do sinal. Roda entre o fechamento e a publicação, para o número do dia entrar na rodada das 19h. |
+| dias úteis, 18h45 | **limpeza_m15_noite_v1.py** — Limpeza noturna da grade M15 do MT5, com aviso só quando houve o que limpar. |
 | dias úteis, 19h00 | **Rodada diária** — Refaz todas as páginas do dia e dispara o aviso diário. Roda às 19h, antes de a B3 publicar o boletim — por isso existe o vigia abaixo. Ao terminar, por volta das 19h07, dispara a leitura LPPL papel a papel, que leva cerca de 25 minutos e republica a página do LPPL por volta das 19h35. |
 | dias úteis, 19h30 | **Resumo do dia** — Fecha o resumo e envia. |
 | dias úteis, 19h40 | **Varredura de omissões** — Compara o que cada rodada escreveu com o que ela sempre escreve, e avisa quando alguma coisa deixa de sair sem dar erro. |
@@ -73,6 +74,7 @@ Vigilância e documentação. Não dependem de haver pregão.
 | horário | o que roda |
 |---|---|
 | todo dia, a cada 20 min, das 06h00 às 21h40 | **Vigia da publicação** — O site é construído e publicado em dois passos, e o segundo falha de vez em quando do lado do GitHub. Sem isto, o site seguiria mostrando o conteúdo do dia anterior sem avisar ninguém. |
+| todo dia, 08h40 | **conserto_acervo_v1.py** — POR QUE EXISTE (FILA #0206, 07/12/2026). Em dois dias foram consertados A MAO 34 arquivos do acervo, colando comando por comando: medir, baixar num rascunho, comparar, trocar com copia, medir de novo. |
 | todo dia, 18h50 | **Documentação do sistema** — Refaz esta página e os dois inventários (scripts e dados) a partir do próprio servidor. Documentação lida do sistema não envelhece; lista digitada à mão envelhece na primeira mudança. |
 | todo dia, 19h45 | **Publicação do Pêndulo** — Envia ao GitHub as páginas que a rodada das 19h gerou. Tem horário próprio desde 25/11/2026: antes ela saía no fim da rodada dos setups, e o site do Pêndulo esperava meia hora sem precisar. |
 | todo dia, 20h40 | **Inventário dos dados** — Confere as séries do acervo — preços, boletins da B3, fluxo — e avisa quando alguma para de atualizar. O atraso é medido em pregões, então feriado não conta como falha. |
@@ -87,6 +89,7 @@ Cálculos que se movem devagar: refazer todo dia mostraria a mesma figura. Três
 | dia 2-6, a cada 60 min, das 00h10 às 05h10 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
 | domingos, 02h00 | **Arquivamento do Boletim Diário** — A B3 mantém só os últimos ~21 pregões no ar. O que não for guardado some. Esta rodada guarda o pregão anterior, já fechado. |
 | domingos, 04h40 | **limpeza_semanal_v1.sh** — SÓ MEXE NO QUE VOLTA SOZINHO: cache de pacote (apt-get clean) e bytecode do Python (__pycache__). Nenhum dos dois é lido como conteúdo por serviço nenhum, e os dois se refazem na próxima vez que forem precisos. |
+| dia 2-6, 06h15 | **Série do Ibovespa** — Estende a série diária do Ibovespa com o pregão que acabou de fechar, vindo da corretora. É a série que os estudos leem. Confere antes se as duas fontes ainda batem e não grava nada se divergirem: série contaminada não se percebe, série atrasada sim. |
 | dia 1-6, a cada 20 min, das 06h25 às 06h45 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
 | domingos, 06h30 | **Limpeza de arquivos antigos** — Apaga da pasta de saída do sistema os arquivos `*.png` com mais de 30 dias. É rotina de espaço, não de dados: roda com o mercado fechado e não alcança o conteúdo publicado, que fica no repositório do site. |
 | domingos, 07h00 | **Índices da B3** — Guarda o comportamento do dia dos 34 índices — Ibovespa, IFIX, setoriais, small e mid cap. Eles não vêm prontos no boletim: cada um exige uma requisição própria e vira uma linha do dia. |

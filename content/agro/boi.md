@@ -1,9 +1,9 @@
 ---
 title: "🐂 Boi e carne bovina"
-date: 2026-12-05
+date: 2026-12-07
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 05/12/2026 14:05*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 19:06*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.

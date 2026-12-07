@@ -1,19 +1,19 @@
 ---
 title: "📈 Avanço e declínio"
-date: 2026-12-04
-pregao: 2026-12-04
+date: 2026-12-07
+pregao: 2026-12-07
 description: "Linha de avanço e declínio do Ibovespa: ações que subiram menos as que caíram, acumulado"
 tags: [amplitude]
 ---
 
-*Atualizado 04/12/2026 19:04 · fechamento de 04/12/2026 · Ibovespa: Yahoo (^BVSP).*
+*Atualizado 07/12/2026 19:03 · fechamento de 07/12/2026 · Ibovespa: Yahoo (^BVSP).*
 
 Em cada pregão, conta quantas ações da carteira do Ibovespa **subiram** e quantas **caíram**. O saldo do dia (subiram − caíram) é somado dia após dia: essa é a **linha de avanço e declínio**. Ela mostra se a alta do índice é de muitas ações ou só de algumas grandes. **Divergência:** o Ibovespa faz um **topo maior** que o topo anterior e a linha, nesse topo, fica **abaixo** do pico que tinha no topo anterior — a alta está ficando estreita.
 
 > [!danger] ⚠ **Divergência confirmada em 26/10/2026** — topo de 209.067 (09/10) acima do topo de 14/04, com a linha 188 abaixo.
-> 04/12/2026: 26 subiram · 46 caíram · saldo **-20**
+> 07/12/2026: 22 subiram · 50 caíram · saldo **-28**
 
-![Linha de avanço e declínio](graficos/linha_ad_20261204.png)
+![Linha de avanço e declínio](graficos/linha_ad_20261207.png)
 
 ## Topos maiores e a linha
 
@@ -23,11 +23,11 @@ Um topo só conta quando o Ibovespa cai 5% a partir dele (até lá, está "em fo
 |---|---|---|---|---|
 | 09/10/2026 · 209.067 | 14/04/2026 · 198.657 | -188 ⚠ divergência | 26/10/2026 | -22% |
 | 14/04/2026 · 198.657 | 24/02/2026 · 191.490 | -17 ⚠ divergência | 28/04/2026 | -17% |
-| 24/02/2026 · 191.490 | 04/07/2025 · 141.478 | +1035 ✅ confirmou | 05/03/2026 | -14% |
-| 04/07/2025 · 141.478 | 28/08/2024 · 137.344 | -161 ⚠ divergência | 18/07/2025 | -7% |
-| 28/08/2024 · 137.344 | 27/12/2023 · 134.194 | -465 ⚠ divergência | 09/10/2024 | -14% |
+| 24/02/2026 · 191.490 | 04/07/2025 · 141.478 | +1061 ✅ confirmou | 05/03/2026 | -14% |
+| 04/07/2025 · 141.478 | 28/08/2024 · 137.344 | -131 ⚠ divergência | 18/07/2025 | -7% |
+| 28/08/2024 · 137.344 | 27/12/2023 · 134.194 | -449 ⚠ divergência | 09/10/2024 | -14% |
 | 27/12/2023 · 134.194 | 26/07/2023 · 122.560 | -1 ⚠ divergência | 18/01/2024 | -12% |
-| 26/07/2023 · 122.560 | 21/10/2022 · 119.929 | +185 ✅ confirmou | 15/08/2023 | -8% |
+| 26/07/2023 · 122.560 | 21/10/2022 · 119.929 | +187 ✅ confirmou | 15/08/2023 | -8% |
 | 07/06/2021 · 130.776 | 08/01/2021 · 125.077 | -117 ⚠ divergência | 30/07/2021 | -26% |
 | 08/01/2021 · 125.077 | 23/01/2020 · 119.528 | -182 ⚠ divergência | 21/01/2021 | -19% |
 | 23/01/2020 · 119.528 | 10/07/2019 · 105.817 | +514 ✅ confirmou | 10/02/2020 | -47% |
@@ -42,16 +42,16 @@ Desde 2001: **42** topos maiores confirmados · **15** com divergência.
 
 | Data | Subiram | Caíram | Saldo | Linha | Ibovespa |
 |---|---|---|---|---|---|
-| 04/12/2026 | 26 | 46 | **-20** | 947 | 170.284 |
-| 03/12/2026 | 12 | 63 | **-51** | 967 | 170.703 |
-| 02/12/2026 | 13 | 61 | **-48** | 1.018 | 172.625 |
-| 01/12/2026 | 5 | 71 | **-66** | 1.066 | 174.631 |
-| 30/11/2026 | 55 | 21 | **+34** | 1.132 | 178.348 |
-| 27/11/2026 | 45 | 29 | **+16** | 1.098 | 176.573 |
-| 26/11/2026 | 75 | 1 | **+74** | 1.082 | 176.800 |
-| 25/11/2026 | 60 | 14 | **+46** | 1.008 | 166.685 |
-| 24/11/2026 | 42 | 34 | **+8** | 962 | 164.090 |
-| 23/11/2026 | 22 | 54 | **-32** | 954 | 164.796 |
+| 07/12/2026 | 22 | 50 | **-28** | 995 | 168.867 |
+| 04/12/2026 | 26 | 47 | **-21** | 1.023 | 170.285 |
+| 03/12/2026 | 12 | 63 | **-51** | 1.044 | 170.703 |
+| 02/12/2026 | 13 | 61 | **-48** | 1.095 | 172.625 |
+| 01/12/2026 | 5 | 71 | **-66** | 1.143 | 174.631 |
+| 30/11/2026 | 55 | 21 | **+34** | 1.209 | 178.348 |
+| 27/11/2026 | 45 | 29 | **+16** | 1.175 | 176.573 |
+| 26/11/2026 | 75 | 1 | **+74** | 1.159 | 176.800 |
+| 25/11/2026 | 60 | 14 | **+46** | 1.085 | 166.685 |
+| 24/11/2026 | 42 | 34 | **+8** | 1.039 | 164.090 |
 
 ## 📦 OBV — o volume (só informação)
 
@@ -60,7 +60,7 @@ O **OBV** (*On-Balance Volume*) soma o volume financeiro das ações da carteira
 > [!note] **OBV do índice:** sem topo maior em formação · **OBV agregado** (ação por ação): sem topo maior em formação
 > **No teste a divergência do OBV funcionou AO CONTRÁRIO da teoria** — não use como sinal (detalhes abaixo).
 
-![OBV do Ibovespa](graficos/linha_ad_obv_20261204.png)
+![OBV do Ibovespa](graficos/linha_ad_obv_20261207.png)
 
 | OBV no teste (23/10/2026, topo/fundo confirmado por 5%) | O que aconteceu depois | Leitura |
 |---|---|---|

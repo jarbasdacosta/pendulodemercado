@@ -1,10 +1,10 @@
 ---
 title: "📑 Contratos em aberto"
-date: 2026-12-05
+date: 2026-12-07
 pregao: 2026-12-04
 ---
 
-*Dados da B3 de 04/12/2026 · atualizado em 05/12/2026 02:16*
+*Dados da B3 de 04/12/2026 · atualizado em 07/12/2026 19:06*
 
 **Volume conta quem passou. Posição em aberto conta quem ficou.**
 
