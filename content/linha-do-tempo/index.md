@@ -1,11 +1,11 @@
 ---
 title: "🔔 Linha do tempo"
-date: 2026-12-06
+date: 2026-12-07
 description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais recente para o mais antigo"
 tags: [eventos]
 ---
 
-*Atualizada 06/12/2026 19:45 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 07/12/2026 05:10 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,7 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · dom, 06/12/2026 · 2 eventos
+### Hoje · seg, 07/12/2026
+
+*Nenhum evento hoje até agora.*
+
+### dom, 06/12/2026 · 2 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -148,13 +152,6 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
 | **16:15** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 0% · ζ Topo 0% · ζ Fundo 63% · LPPL 0% | ✅ |
-
-### seg, 30/11/2026 · 2 eventos
-
-| Hora | Módulo | Evento | Detalhe | 📲 |
-|---|---|---|---|---|
-| **14:30** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 0% · ζ Topo 0% · ζ Fundo 60% · LPPL 0% | ✅ |
-| **12:00** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 1% · ζ Topo 1% · ζ Fundo 61% · LPPL 0% | ✅ |
 
 ## Histórico por ano
 
