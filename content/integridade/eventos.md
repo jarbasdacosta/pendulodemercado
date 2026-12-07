@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*24 mudança(s) registrada(s) · página escrita em 07/12/2026 15:15*
+*25 mudança(s) registrada(s) · página escrita em 07/12/2026 15:18*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (6 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 07/12/2026 15:18 | Grade M15 do MT5 | Passou a ser acompanhado: divergência em: ABEV3, AXIA3, B3SA3, BBAS3, BBDC4, BPAC11 e mais 16 | 242 barra(s) fora do lugar em 22 de 28 arquivos · medido em 07/12/2026 às 15h18 |
 | 07/12/2026 14:23 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesRVAfter 03/11 (encolhido), ConsolidatedTradesRVAfter 04/11 (encolhido), ConsolidatedTradesRVAfter 05/11 (encolhido), ConsolidatedTradesRVAfter 09/11 (encolhido), ConsolidatedTradesRVAfter 10/11 (encolhido), ConsolidatedTradesRVAfter 11/11 (encolhido) e mais 64 → sem divergência | 2.307 arquivos de 68 tabelas medidos · 0 em alarme · 31 perda(s) definitiva(s) · 13 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 07/12/2026 às 14h23 |
 | 07/12/2026 14:17 | Régua de linhas em todo o acervo | sem divergência → divergência em: ConsolidatedTradesRVAfter 03/11 (encolhido), ConsolidatedTradesRVAfter 04/11 (encolhido), ConsolidatedTradesRVAfter 05/11 (encolhido), ConsolidatedTradesRVAfter 09/11 (encolhido), ConsolidatedTradesRVAfter 10/11 (encolhido), ConsolidatedTradesRVAfter 11/11 (encolhido) e mais 64 | 2.307 arquivos de 68 tabelas medidos · 70 em alarme · 31 perda(s) definitiva(s) · 11 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 07/12/2026 às 14h17 |
 | 07/12/2026 14:00 | Régua de linhas em todo o acervo | divergência em: InstrumentsEquities 04/11 → sem divergência | 2.307 arquivos de 68 tabelas medidos · 0 recuperáveis com defeito · 31 perda(s) definitiva(s) · 4 de tabelas não coletadas · 07/12/2026 às 14h00 |
