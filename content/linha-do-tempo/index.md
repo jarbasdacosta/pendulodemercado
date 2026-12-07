@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 07/12/2026 19:08 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 07/12/2026 19:32 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,12 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · seg, 07/12/2026 · 3 eventos
+### Hoje · seg, 07/12/2026 · 5 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **19:31** | LPPL papel a papel · Bolha em nível alto | 🫧 bolha em nível alto: CXSE3 → nenhum papel com bolha em nível alto ⏱ | LPPL por ação, leitura mais recente de 07/12/2026 · 120 papéis lidos · 10 acima de zero · maior leitura: CXSE3 com 27% · nível alto a partir de 30% das janelas, a régua do índice | — |
+| **19:31** | LPPL papel a papel · Antibolha em nível alto | 🫧 antibolha em nível alto: BRAP3 → nenhum papel com antibolha em nível alto ⏱ | LPPL por ação, leitura mais recente de 07/12/2026 · 120 papéis lidos · 18 acima de zero · maior leitura: BRAP3 com 29% · nível alto a partir de 30% das janelas, a régua do índice | — |
 | **19:07** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: BEEF3, CSMG3, PCAR3 → salto de taxa em: BEEF3, CSMG3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · BEEF3: 14,8% → 37,9% a.a. (2,6× em 12 pregões) · CSMG3: 0,5% → 22,0% a.a. (48,9× em 12 pregões) | — |
 | **17:00** | IMA · 15 min | 🔪 ζ Fundo entrou em nível EXTREMO | Risco 0% · ζ Topo 0% · ζ Fundo 98% · LPPL 0% | ✅ |
 | **16:30** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 2% · ζ Topo 2% · ζ Fundo 68% · LPPL 0% | ✅ |
@@ -163,7 +165,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 271 | 20 | 31 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 273 | 20 | 31 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
