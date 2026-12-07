@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 14:00*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 14:15*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 399 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 14:00 |
+| Página escrita mais recentemente | 07/12 14:15 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -143,6 +143,19 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | `posicionamento/index.md` | 05/12 02:16 | 2.5 |
 | `ofertas.md` | 05/12 07:15 | 2.3 |
 | `por-onde-comecar.md` | 05/12 10:51 | 2.1 |
+| `agro/cafe.md` | 05/12 14:05 | 2.0 |
+| `agro/soja.md` | 05/12 14:05 | 2.0 |
+| `agro/farelo-de-soja.md` | 05/12 14:05 | 2.0 |
+| `agro/oleo-de-soja.md` | 05/12 14:05 | 2.0 |
+| `agro/milho.md` | 05/12 14:05 | 2.0 |
+| `agro/trigo.md` | 05/12 14:05 | 2.0 |
+| `agro/arroz.md` | 05/12 14:05 | 2.0 |
+| `agro/acucar.md` | 05/12 14:05 | 2.0 |
+| `agro/algodao.md` | 05/12 14:05 | 2.0 |
+| `agro/boi.md` | 05/12 14:05 | 2.0 |
+| `agro/suco-de-laranja.md` | 05/12 14:05 | 2.0 |
+| `agro/cacau.md` | 05/12 14:05 | 2.0 |
+| `agro/index.md` | 05/12 14:05 | 2.0 |
 
 ### Página sem data de dado declarada
 
@@ -277,7 +290,7 @@ Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ### 0 arquivos com defeito que ainda dá para refazer
 
-Medido em 07/12/2026 às 14h00: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 07/12/2026 às 14h15: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura duas coisas em cada arquivo: **linha repetida** e **papel declarado pela B3 que não veio**. Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -299,12 +312,12 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Conteúdo fora da curva | sem divergência | 05/12/2026 02:16 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
-| Régua de linhas em todo o acervo | divergência em: InstrumentsEquities 04/11 | 07/12/2026 13:43 |
+| Régua de linhas em todo o acervo | sem divergência | 07/12/2026 14:00 |
 | Sinal de que o pregão aconteceu | sem divergência | 02/12/2026 10:23 |
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**21 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**22 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 

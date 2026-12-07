@@ -96,7 +96,7 @@ _Nenhuma posição aberta agora._
 > |---|---|---|---|
 > | Tendência MME9 | ⚡ 10% abaixo da entrada | não | ⏱️ candle fecha abaixo da MME9 → ⚡ ordem stop na mínima dele |
 > | Diário · Nadaraya | ⚡ menor mínima dos 5 pregões antes da entrada | não | ⏱️ linha rápida cruza para baixo, ou 60 pregões |
-> | Semanal/H4 · Semáforo N2 e ζ → N3 | ⚡ mínima do fundo do semáforo | vai para a entrada quando o lucro iguala o risco | ⏱️ topo do semáforo N3 fixo, ou 60 candles |
+> | Semanal/H4 · Semáforo N2 | ⚡ mínima do fundo do semáforo | vai para a entrada quando o lucro iguala o risco | ⏱️ topo do semáforo N3 fixo, ou 60 candles |
 >
 > Na Tendência e no Nadaraya o stop não acompanha o preço: o lucro é protegido pela **regra de saída**. Stops mais apertados pioraram o resultado nos testes. Tudo que é ⚡ é conferido **a cada 15 min no pregão**, com aviso na hora no Telegram (e 🚨 quando o preço chega a 0,5% do nível); o que é ⏱️ sai na rodada das 19h (o H4 também por volta das 14h). Entradas da Tendência também são ⚡ (ordem stop de compra); as das Entradas do método são ⏱️.
 
@@ -105,7 +105,7 @@ _Nenhuma posição aberta agora._
 
 - 🏆 [Ranking das operações](operacoes/ranking) — as regras da que mais rendeu para a que menos rendeu
 - 📈 [Tendência MME9](operacoes/tendencia) — só compra, diário e semanal
-- 🎯 [Entradas do método](operacoes/entradas) — Nadaraya, Semáforo, H4 e ζ
+- 🎯 [Entradas do método](operacoes/entradas) — Nadaraya, Semáforo e H4
 - 📋 [Últimas operações](operacoes/ultimas-operacoes) — as mais recentes de cada regra
 - 📅 [Histórico por ano](operacoes/historico-por-ano) — todas as operações, ano a ano, desde 2000
 - 🔔 [Linha do tempo](linha-do-tempo/) — cada ordem, stop e aviso com data e hora, do mais recente ao mais antigo

@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 07/12/2026 14:00 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 07/12/2026 14:15 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -13,7 +13,7 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 > - **Hora em negrito** = registrado ao vivo, na hora em que o sistema detectou (o pregão é conferido a cada 15 min, com candles de 15 min; a hora é a do candle em que aconteceu).
 > - Sem negrito = **histórico reconstruído** a partir das operações e sinais guardados (antes de 23/10/2026). Nas ordens stop a hora exata não foi guardada: aparece só "no pregão".
 > - **⚡** = vale durante o pregão (ordem stop) · **⏱️** = vale no fechamento do candle.
-> - **📲**: ✅ avisado no Telegram · — sem aviso (regra em observação, sinal moderado ou só registro) · 🧪 operação do teste ao vivo · 📜 histórico simulado (a regra ainda não existia).
+> - **📲**: ✅ avisado no Telegram · — sem aviso (sinal moderado ou só registro) · 🧪 operação do teste ao vivo · 📜 histórico simulado (a regra ainda não existia).
 > - Sinais comuns de topo e fundo: só a janela que o site guarda (≈ 1 ano no diário, 2 no semanal, 3 no mensal, 2 meses no H4). Sinais raros e operações: desde 2000/2001.
 
 ## Últimos 7 dias
