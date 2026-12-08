@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 07/12/2026 19:06*
+*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 07/12/2026 21:07*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -56,11 +56,23 @@ o ajuste.
 
 A curva do café Arábica 4/5 **vira em 22/03/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
 
-**Referência do mercado externo: indisponível.** Para este contrato a B3 não divulga indicador de preço físico nacional — divulga a curva do mercado externo, um ponto por vencimento, dentro do boletim diário. No boletim mais recente essa curva não veio: nenhum vencimento trouxe o preço de referência.
+**Contra ICE (Nova York), fechamento de 03/12/2026 via Yahoo Finance.** A B3 publica, para cada vencimento do café arábica 4/5, o preço do contrato de café arábica tipo C em ICE — cotado em centavos de dólar por libra-peso. Convertendo para a mesma unidade do contrato daqui:
 
-Enquanto isso durar, a curva acima é só o ajuste da B3, sem comparação com o preço lá fora. O que se perde é a régua: o prêmio ou desconto do produto brasileiro contra o padrão internacional, que é o número que diz se o mercado daqui está caro ou barato por motivo de qualidade, frete e local de entrega — e não por direção de preço. Quem precisa dessa comparação agora tem de buscar a cotação externa por conta própria e converter.
 
-*Esta linha aparece porque o dado faltou, não porque a página falhou. Ela sai sozinha quando a B3 voltar a publicar.*
+| Vencimento | Dias | KC lá fora | Convertido | Ajuste na B3 | Diferença |
+|---|---|---|---|---|---|
+| 18/12/2026 | 14 | 275,35 | US\$ 364,23 | US\$ 326,15 | -10,45% |
+| 22/03/2027 | 108 | 271,80 | US\$ 359,53 | US\$ 334,70 | -6,91% |
+| 20/05/2027 | 167 | 265,85 | US\$ 351,66 | US\$ 328,40 | -6,61% |
+| 22/09/2027 | 292 | 257,05 | US\$ 340,02 | US\$ 308,50 | -9,27% |
+
+
+
+O contrato daqui negocia com **desconto médio de 8,3%** contra a referência externa, e ele **não é uniforme**: o mais largo está em 18/12/2026 (10,5%) e o mais estreito em 20/05/2027 (6,6%).
+
+**É aqui que mora a informação.** Esse desconto é o preço que o mercado atribui à diferença entre o produto brasileiro e o padrão negociado lá fora: tipo, qualidade, local de entrega e custo de levar a mercadoria até o comprador internacional. Ele muda devagar, e é justamente por isso que serve de referência: quando se afasta do normal, ou mudou alguma coisa na oferta brasileira, ou alguém está pagando caro demais por um dos dois lados. Quem acompanha esse número ao longo do tempo tem uma régua; quem olha só o preço absoluto não tem.
+
+**Onde olhar primeiro:** 18/12/2026, o vencimento em que o produto daqui está mais barato contra o de fora (10,5% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
 
 ## Físico no Brasil — CEPEA/ESALQ
 

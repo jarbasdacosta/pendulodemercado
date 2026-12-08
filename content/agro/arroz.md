@@ -3,7 +3,7 @@ title: "🍚 Arroz"
 date: 2026-12-07
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 07/12/2026 19:06*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -124,7 +124,7 @@ Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando
 Safra 2025/26: **11.076 mil t**, −13,17% contra 2024/25 (12.757 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
 
 > [!note] USDA e CONAB não se comparam aqui
-> o USDA conta arroz beneficiado e a CONAB, arroz em casca; os dois numeros nao se comparam diretamente.
+> o USDA conta arroz beneficiado e a CONAB, arroz em casca; os dois números não se comparam diretamente.
 
 ![Arroz: produção e produtividade no Brasil](graficos/agro_arroz_brasil_20261201.png)
 
