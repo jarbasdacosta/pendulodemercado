@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 07/12/2026 21:07*
+*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 07/12/2026 21:15*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -56,7 +56,7 @@ o ajuste.
 
 A curva do café Arábica 4/5 **vira em 22/03/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
 
-**Contra ICE (Nova York), fechamento de 03/12/2026 via Yahoo Finance.** A B3 publica, para cada vencimento do café arábica 4/5, o preço do contrato de café arábica tipo C em ICE — cotado em centavos de dólar por libra-peso. Convertendo para a mesma unidade do contrato daqui:
+**Contra ICE (Nova York), fechamento de 03/12/2026 às 13h30 de Nova York (15h30 de Brasília) via Yahoo Finance.** A B3 publica, para cada vencimento do café arábica 4/5, o preço do contrato de café arábica tipo C em ICE — cotado em centavos de dólar por libra-peso. Convertendo para a mesma unidade do contrato daqui:
 
 
 | Vencimento | Dias | KC lá fora | Convertido | Ajuste na B3 | Diferença |

@@ -3,7 +3,7 @@ title: "🍬 Açúcar"
 date: 2026-12-07
 ---
 
-*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:07*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:15*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
