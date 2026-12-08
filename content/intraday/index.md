@@ -81,7 +81,7 @@ pregao: 2026-12-08
 
 ## Monitor Multi-Ativo
 
-**15% dos ativos em tensão** (4 de 26 · 3🔴 1🟡) · leitura de 08/12 18:15 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
+**15% dos ativos em tensão** (4 de 26 · 3🔴 1🟡) · leitura de 08/12 18:25 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
 
 *Origem do preço: 25 da corretora, em tempo real · 1 da reserva, com cerca de 45 min de atraso (USD/BRL).*
 
@@ -123,7 +123,7 @@ pregao: 2026-12-08
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 08/12/2026 18:15 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
+*Página atualizada em 08/12/2026 18:25 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
