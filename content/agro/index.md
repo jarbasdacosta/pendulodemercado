@@ -4,7 +4,7 @@ date: 2026-12-07
 pregao: 2026-12-04
 ---
 
-*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:24*
+*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:45*
 
 Uma linha por commodity, com o que está fora do comum hoje, e um quadro com a posição dos
 grandes especuladores contra a dos comerciais nas 12. O detalhe de cada uma, com a curva da B3,

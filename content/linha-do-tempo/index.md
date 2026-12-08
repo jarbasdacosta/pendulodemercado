@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 07/12/2026 21:35 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 07/12/2026 21:47 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -36,7 +36,7 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **07:53** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC3, BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, IRBR3, ITSA4, ITUB4, KLBN11, LREN3, MRVE3, PETR3, RENT3, SANB11, TOTS3, UGPA3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
 | **07:53** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, MGLU3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
 
-### sáb, 05/12/2026 · 26 eventos
+### sáb, 05/12/2026 · 27 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **08:20** | Agro · Açúcar: fora do comum | ↩️ Açúcar: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
 | **08:20** | Agro · Algodão: fora do comum | ↩️ Algodão: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
 | **08:20** | Agro · Carne bovina: fora do comum | ↩️ Carne bovina: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
+| **08:19** | Agro · Café: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 7,1% da posição aberta · 49% da série até ali igual ou menor · chegou aqui em 05/12/2026 às 08h19 | — |
 | **08:08** | Agro · Arroz: fora do comum | 🔎 Arroz: produção mundial muito diferente da anterior | Produção mundial muito diferente da anterior: para 2026/27 o USDA estima −2,28% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior. | — |
 | **08:08** | Agro · Arroz: fora do comum | 🔎 Arroz: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor). | — |
 | **08:08** | Agro · Açúcar: fora do comum | 🔎 Açúcar: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor). | — |
@@ -67,10 +68,12 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **02:16** | Derivativos · ETH | 📊 Dinheiro novo comprando → Sem direção ⏱ | Etanol Hidratado · fechamento do pregão de 04/12/2026 · 19.197 contratos em aberto · ajuste 3.210,00 (+0,5% no dia) · variação pequena demais para o padrão deste contrato | — |
 | **02:16** | Fluxo de mercados · Papéis líquidos barrados | 🌊 barrados: AZUL53, BEEF1, M1RN34, RCSL4 → barrados: AZUL53, M1RN34 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 04/12/2026 · 99 bloqueados no total · líquidos entre eles: 2 | — |
 
-### sex, 04/12/2026 · 33 eventos
+### sex, 04/12/2026 · 64 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **19:05** | Agro · Farelo de soja: nível histórico dos grandes especuladores | 📈 comprados → muito comprados ⏱ | relatório legado da CFTC de 01/12/2026 · líquido dos grandes especuladores em 29,4% da posição aberta · 96% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 19h05 | — |
+| **19:04** | Agro · Farelo de soja: nível histórico dos fundos | 📈 comprados → muito comprados ⏱ | relatório desagregado da CFTC de 01/12/2026 · líquido dos fundos em 25,8% da posição aberta · 93% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 19h04 | — |
 | **16:22** | Agro · Açúcar: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +113.555 contratos · comerciais −151.698 · pequenos +38.143 | — |
 | **16:22** | Agro · Algodão: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +69.262 contratos · comerciais −72.332 · pequenos +3.070 | — |
 | **16:22** | Agro · Carne bovina: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +30.548 contratos · comerciais −21.975 · pequenos −8.573 | — |
@@ -83,6 +86,35 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **16:21** | Agro · Milho: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +5.291 contratos · comerciais −29.334 · pequenos +24.043 | — |
 | **16:21** | Agro · Trigo: grandes × comerciais | 📉 Passou a ser acompanhado: grandes abaixo dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes −64.619 contratos · comerciais +63.089 · pequenos +1.530 | — |
 | **16:21** | Agro · Arroz: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +5.095 contratos · comerciais −6.165 · pequenos +1.070 | — |
+| **16:18** | Agro · Café: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,2% da posição aberta · 41% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Óleo de soja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,2% da posição aberta · 44% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Milho: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,5% da posição aberta · 43% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Milho: nível histórico dos grandes especuladores | 📉 neutros → vendidos ⏱ | relatório legado da CFTC de 24/11/2026 · líquido dos grandes especuladores em 0,3% da posição aberta · 31% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Trigo: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em -10,8% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Arroz: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: muito comprados ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 30,9% da posição aberta · 93% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Açúcar: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 13,7% da posição aberta · 55% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Algodão: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: comprados ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 21,8% da posição aberta · 73% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Carne bovina: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,9% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Carne bovina: nível histórico dos grandes especuladores | 📈 vendidos → neutros ⏱ | relatório legado da CFTC de 24/11/2026 · líquido dos grandes especuladores em 10,4% da posição aberta · 39% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Suco de laranja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em -1,7% da posição aberta · 24% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Cacau: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em -9,3% da posição aberta · 12% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Soja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 15,1% da posição aberta · 58% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **16:18** | Agro · Farelo de soja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: comprados ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 19,1% da posição aberta · 73% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
+| **15:25** | Agro · Óleo de soja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 3,2% da posição aberta · 42% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Óleo de soja: nível histórico dos fundos | 📉 neutros → vendidos ⏱ | relatório desagregado da CFTC de 24/11/2026 · líquido dos fundos em -0,6% da posição aberta · 31% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Milho: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -1,1% da posição aberta · 32% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Trigo: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -14,6% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Arroz: nível histórico dos fundos | 🆕 Passou a ser acompanhado: muito comprados ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 25,5% da posição aberta · 95% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Açúcar: nível histórico dos fundos | 🆕 Passou a ser acompanhado: comprados ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 17,1% da posição aberta · 75% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Açúcar: nível histórico dos fundos | 📉 comprados → neutros ⏱ | relatório desagregado da CFTC de 24/11/2026 · líquido dos fundos em 13,8% da posição aberta · 63% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Algodão: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 12,9% da posição aberta · 47% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Carne bovina: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 11,5% da posição aberta · 28% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Carne bovina: nível histórico dos fundos | 📈 vendidos → neutros ⏱ | relatório desagregado da CFTC de 17/11/2026 · líquido dos fundos em 14,4% da posição aberta · 37% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Suco de laranja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -12,4% da posição aberta · 19% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Cacau: nível histórico dos fundos | 🆕 Passou a ser acompanhado: muito vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -10,3% da posição aberta · 6% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Soja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 12,1% da posição aberta · 50% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Farelo de soja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 11,6% da posição aberta · 48% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
+| **15:25** | Agro · Farelo de soja: nível histórico dos fundos | 📈 neutros → comprados ⏱ | relatório desagregado da CFTC de 24/11/2026 · líquido dos fundos em 19,0% da posição aberta · 72% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
 | **13:57** | LPPL papel a papel · Bolha em nível alto | 🫧 Passou a ser acompanhado: bolha em nível alto: CXSE3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 12 acima de zero · maior leitura: CXSE3 com 33% · nível alto a partir de 30% das janelas, a régua do índice | — |
 | **13:57** | LPPL papel a papel · Antibolha em nível alto | 🫧 Passou a ser acompanhado: antibolha em nível alto: BRAP3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 13 acima de zero · maior leitura: BRAP3 com 31% · nível alto a partir de 30% das janelas, a régua do índice | — |
 | **13:51** | Fluxo de mercados · Papéis líquidos barrados | 🌊 Passou a ser acompanhado: barrados: AZUL53, BEEF1, M1RN34, RCSL4 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 17/11/2026 · 95 bloqueados no total · líquidos entre eles: 4 | — |
@@ -166,7 +198,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 274 | 20 | 31 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 306 | 20 | 31 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
