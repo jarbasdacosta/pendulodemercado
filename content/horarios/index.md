@@ -2,7 +2,7 @@
 title: "🕐 Quando este site atualiza"
 ---
 
-*Lido do agendamento do próprio servidor em 07/12/2026 20:41.*
+*Lido do agendamento do próprio servidor em 08/12/2026 10:37.*
 
 
 Esta página não é escrita à mão. Ela é **lida do agendamento do servidor** toda vez que o
@@ -62,8 +62,6 @@ Estas não têm hora de entrega — têm hora de tentativa. Dependem de um dado 
 | dias úteis, a cada 15 min, das 09h00 às 18h45 | **Vigia do feed de preços** — Confere se o feed está chegando. |
 | dias úteis, 12h10 | **Capital estrangeiro** — Busca o relatório de fluxo da B3, que sai com dois dias de atraso, e republica a página de capital estrangeiro quando há dado novo. Sem dado novo, não publica nada. |
 | dias úteis, a cada 2 min, das 18h00 às 19h58 | **vigia_serie_setups_v1.py** — Dispara a rodada dos setups assim que a série de 1 minuto do pregão chega do MT5. |
-| dias úteis, 18h50 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
-| dias úteis, a cada 30 min, das 19h10 às 23h40 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
 | dias úteis, a cada 2 min, das 20h00 às 20h18 | **vigia_serie_setups_v1.py** — Dispara a rodada dos setups assim que a série de 1 minuto do pregão chega do MT5. |
 
 
@@ -126,8 +124,9 @@ acrescentando linhas. Medido na noite do pregão de 19/11/2026, sondando a próp
 E a tabela de **posições em aberto** do mercado à vista ficou em **zero a noite inteira**:
 apareceu com 46.564 linhas só às 06h25 da manhã seguinte.
 
-**É isso que explica o desenho do vigia.** Ele sonda de 20 em 20 minutos no fim da
-madrugada e de 30 em 30 à noite, e só grava quando encontra o boletim **completo** — nunca
+<!-- MARCA_HORARIOS_BOLETIM_MADRUGADA_V1 -->
+**É isso que explica o desenho do vigia.** Ele sonda de hora em hora na madrugada (de 0h10
+a 5h10) e de novo às 6h25, 6h45 e 7h15, e só grava quando encontra o boletim **completo** — nunca
 pela metade. O motivo é que o arquivador pula um pregão cujo arquivo já existe: se gravasse
 às 19h10, aquele pregão ficaria com 135 negócios a menos **para sempre**, e a B3 só mantém
 os últimos ~21 pregões no ar. Não haveria como voltar e consertar.
@@ -136,10 +135,16 @@ O que isso significa na prática, para quem lê os números:
 
 - **Às 19h** sai a rodada diária, com o preço e o sinal do pregão que acabou. Esses não
   dependem do boletim e estão certos desde a noite.
-- **Durante a noite**, se a parte de derivativos fechar, as páginas que dependem só dela
-  são refeitas.
-- **De manhã, por volta das 6h30**, quando as posições em aberto chegam, o boletim é
-  arquivado inteiro e as páginas de mercado ficam completas.
+- **De madrugada, entre 2h e 3h**, quando a B3 termina de publicar as posições em aberto, o
+  boletim é arquivado inteiro e as páginas que dependem dele são refeitas e publicadas na
+  hora — juros, derivativos, aluguel, Agro e café inclusive. Medido: 02h10 no pregão de
+  04/12/2026 e 03h10 no de 07/12/2026.
+- **Às 6h25, 6h45 e 7h15** há mais três sondagens, para o dia em que a B3 atrasa: o
+  boletim do pregão de 17/11/2026 só entrou às 11h27 do dia seguinte.
+- **Às 8h40** o conserto do acervo confere de novo as tabelas que vieram ralas; quando a B3
+  as completa, ele troca o arquivo e republica as páginas.
+- **À noite não há sondagem.** Medido em 08/12/2026: em 16 pregões, nenhuma das 11
+  sondagens entre 18h50 e 23h40 achou o boletim, e elas saíram da agenda.
 
 Então uma página de mercado aberta às 20h pode estar mostrando o pregão anterior. Isso não
 é atraso do site: é o momento em que o dado passa a existir. **Toda página diz a data e a
