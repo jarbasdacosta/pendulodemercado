@@ -3,7 +3,7 @@ title: "🐂 Boi e carne bovina"
 date: 2026-12-07
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:15*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:24*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -43,7 +43,7 @@ o ajuste.
 
 A curva do boi Gordo **sobe 2,3%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ 0,51 (+0,1%)** — o vencimento mais curto está acima do físico (R\$ 398,59, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 397,92 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ 0,51 (+0,1%)** — o vencimento mais curto está acima do físico (R\$ 398,59, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 397,92 (*BOI GORDO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 

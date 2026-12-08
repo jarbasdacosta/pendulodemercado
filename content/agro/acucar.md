@@ -3,7 +3,7 @@ title: "🍬 Açúcar"
 date: 2026-12-07
 ---
 
-*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:15*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:24*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -50,7 +50,7 @@ o ajuste.
 
 A curva do etanol Hidratado **vira em 30/06/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
 
-**Base: R\$ 69,50 (+2,3%)** — o vencimento mais curto está acima do físico (R\$ 3.080,00, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** etanol hidratado, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 3.074,00 (*ETANOL - Média das últimas cinco cotações R\$/m3*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ 69,50 (+2,3%)** — o vencimento mais curto está acima do físico (R\$ 3.080,00, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** etanol hidratado, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 3.074,00 (*ETANOL - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 

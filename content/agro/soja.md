@@ -3,7 +3,7 @@ title: "🌱 Soja"
 date: 2026-12-07
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:15*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 07/12/2026 21:24*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -47,18 +47,16 @@ A curva do minicontrato de Soja do CME Group está **plana** (+0,7% entre a pont
 
 | Vencimento | Dias | YK lá fora | Convertido | Ajuste na B3 | Diferença |
 |---|---|---|---|---|---|
-| 29/12/2026 | 25 | 1.262,00 | US\$ 27,82 | US\$ 27,73 | -0,32% |
-| 25/02/2027 | 83 | 1.264,50 | US\$ 27,88 | US\$ 27,76 | -0,44% |
-| 29/04/2027 | 146 | 1.270,25 | US\$ 28,00 | US\$ 27,86 | -0,51% |
-| 29/06/2027 | 207 | 1.273,75 | US\$ 28,08 | US\$ 27,93 | -0,55% |
+| 29/12/2026 | 25 | 1.258,00 | US\$ 27,73 | US\$ 27,73 | 0,00% |
+| 25/02/2027 | 83 | 1.259,00 | US\$ 27,76 | US\$ 27,76 | 0,00% |
+| 29/04/2027 | 146 | 1.263,75 | US\$ 27,86 | US\$ 27,86 | 0,00% |
+| 29/06/2027 | 207 | 1.266,75 | US\$ 27,93 | US\$ 27,93 | 0,00% |
 
 
 
-O contrato daqui negocia com **desconto médio de 0,5%** contra a referência externa, e ele vem **abrindo** ao longo da curva: 0,3% no vencimento mais curto contra 0,6% no mais longo.
+Os dois são **o mesmo preço** (diferença média de 0,00% entre todos os vencimentos). Isso não é coincidência nem oportunidade: este contrato da B3 é liquidado pelo preço de lá, e o que se negocia aqui é o preço de CME Group convertido de centavos de dólar por bushel para a unidade brasileira.
 
-**É aqui que mora a informação.** Esse desconto é o preço que o mercado atribui à diferença entre o produto brasileiro e o padrão negociado lá fora: tipo, qualidade, local de entrega e custo de levar a mercadoria até o comprador internacional. Ele muda devagar, e é justamente por isso que serve de referência: quando se afasta do normal, ou mudou alguma coisa na oferta brasileira, ou alguém está pagando caro demais por um dos dois lados. Quem acompanha esse número ao longo do tempo tem uma régua; quem olha só o preço absoluto não tem.
-
-**Onde olhar primeiro:** 29/06/2027, o vencimento em que o produto daqui está mais barato contra o de fora (0,6% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
+**A vantagem, aqui, não é de preço — é de acesso e de moeda.** Quem opera este contrato está comprando ou vendendo o mercado externo com liquidação em reais, sem conta lá fora e sem remessa. Quem procurar descolamento entre os dois para arbitrar vai achar só o custo da operação. O risco real é o cambial: o resultado vem em reais, e o dólar entra na conta inteiro.
 
 ## Fora do comum
 
