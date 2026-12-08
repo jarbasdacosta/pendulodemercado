@@ -12,16 +12,16 @@ pregao: 2026-12-08
 
 <p style="margin:.4rem 0 .2rem"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#e5534b">99%</span><br><span style="font-size:.95rem;opacity:.75">ζ Topo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">ζ Fundo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#58a6ff">−3,0%</span><br><span style="font-size:.95rem;opacity:.75">Dist. da média · p8</span></span></p><p data-carimbo="08/12/2026 18:00 BRT" style="margin:0 0 .9rem;opacity:.7;font-size:.9rem">08/12/2026 18:00 BRT · início do candle de 15 min</p>
 
-> [!danger] Onde o mercado está agora (08/12 18:00, candles de 15 min): **🔴 Euforia extrema**
-> `Pânico ◀────────────────────●▶ Euforia` · ζ Topo **99%** · ζ Fundo **0%** · régua = ζ Topo − ζ Fundo = **+99 p.p.**
+> [!info] Onde o mercado está agora (08/12 18:00, candles de 15 min): **⏸️ Queda parou acima da curva**
+> `Pânico ◀────────────────────●▶ Euforia` · ζ Topo **99%** · ζ Fundo **0%** · régua = ζ Topo − ζ Fundo = **+99 p.p.** · ⏸️ ponteiro na euforia só pela curva do ajuste: o preço está abaixo da média, não é euforia
 >
-> **O Ibovespa cai 0,68% agora, aos 167.726 pontos.** Ainda assim, o preço segue muito acima da tendência: a sessão não desfez o esticamento.
+> **O Ibovespa cai 0,68% agora, aos 167.726 pontos.** O ζ Topo alto aqui não é alta: o preço está abaixo da média, e o modelo lê a queda que parou acima da curva do ajuste.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
-> [!danger] IMA Intraday · 15 min (08/12 18:00): 🔴 **VERMELHO** — ζ Topo **99%** · ▲ +2 p.p. vs leitura anterior
+> [!info] IMA Intraday · 15 min (08/12 18:00): ⏸️ **VERMELHO pós-queda** — ζ Topo **99%** · ▲ +2 p.p. vs leitura anterior
 > `████████████████████` **99%**
-> ALERTA — esticamento extremo (ζ ≥ 0,90): risco de reversão.
+> Queda parou acima da curva. O ζ Topo acendeu com o preço 3,0% abaixo da média de 252 barras de 15 min: é a queda que parou acima da curva do ajuste, não esticamento para cima. Não é topo — não trate este alerta como sinal para vender ou ficar vendido. Medido desde 15/06/2026: nos 4 casos assim, o IBOV estava mais alto 2 pregões depois em 4 (média +2,3%) e caiu 1% ou mais em 1; com o preço acima da média, caiu 1% ou mais em 7 de 11. Amostra pequena: é leitura de risco, e o risco é de quem opera.
 
 
 > [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (08/12 18:00)
@@ -123,7 +123,7 @@ pregao: 2026-12-08
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 08/12/2026 20:16 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
+*Página atualizada em 08/12/2026 20:26 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
