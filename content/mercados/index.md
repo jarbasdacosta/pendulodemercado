@@ -214,10 +214,10 @@ Os índices publicados pela B3 no pregão de **07/12/2026**, na ordem do que mai
 
 | período | desde | maiores altas | maiores baixas |
 |---|---|---|---|
-| dia | 06/12 · 209 papéis | **AZEV4** +6,8% · **NATU3** +6,5% · **POSI3** +5,2% | **MGLU3** -12,6% · **AZUL3** -7,8% · **AZEV3** -7,6% |
-| mês | 07/11 · 209 papéis | **HAPV3** +64,5% · **MGLU3** +54,5% · **ARML3** +47,9% | **ONCO3** -48,0% · **PMAM3** -46,2% · **BRKM5** -40,6% |
-| ano ⚠️ | 01/01 · 203 papéis | **JSLG3** +112,2% · **AZEV3** +107,6% · **TASA4** +104,7% | **AZEV4** -85,0% · **ONCO3** -81,2% · **BHIA3** -80,3% |
-| 360 dias ⚠️ | 12/12/2025 · 201 papéis | **AZEV3** +107,6% · **TASA4** +97,1% · **CBAV3** +80,9% | **AZEV4** -86,3% · **BHIA3** -80,1% · **BRKM5** -76,1% |
+| dia | 06/12 · 186 papéis | **AZEV4** +6,8% · **NATU3** +6,5% · **POSI3** +5,2% | **MGLU3** -12,6% · **AZUL3** -7,8% · **AZEV3** -7,6% |
+| mês | 07/11 · 186 papéis | **HAPV3** +64,5% · **MGLU3** +54,5% · **ARML3** +47,9% | **ONCO3** -48,0% · **PMAM3** -46,2% · **BRKM5** -40,6% |
+| ano ⚠️ | 01/01 · 180 papéis | **JSLG3** +112,2% · **AZEV3** +107,6% · **TASA4** +104,7% | **AZEV4** -85,0% · **ONCO3** -81,2% · **BHIA3** -80,3% |
+| 360 dias ⚠️ | 12/12/2025 · 178 papéis | **AZEV3** +107,6% · **TASA4** +97,1% · **CBAV3** +80,9% | **AZEV4** -86,3% · **BHIA3** -80,1% · **BRKM5** -76,1% |
 
 ### BDRs — separados de propósito
 
@@ -225,19 +225,19 @@ A variação de um BDR é a empresa lá fora multiplicada pelo dólar. É inform
 
 | período | desde | maiores altas | maiores baixas |
 |---|---|---|---|
-| dia | 06/12 · 70 papéis | **C2OI34** +8,3% · **STOC34** +3,8% · **M1TA34** +3,0% | **TSLA34** -11,0% · **O1KT34** -10,4% · **SKHY34** -7,7% |
-| mês | 07/11 · 69 papéis | **P2AN34** +49,4% · **F1TN34** +45,9% · **Z2SC34** +42,1% | **M2ST34** -47,8% · **IBIT39** -35,6% · **NVDC34** -28,4% |
-| ano ⚠️ | 01/01 · 65 papéis | **D1EL34** +170,5% · **P2AN34** +155,4% · **O1KT34** +143,3% | **M2ST34** -57,4% · **C2OI34** -56,2% · **ORCL34** -50,4% |
-| 360 dias ⚠️ | 12/12/2025 · 65 papéis | **MUTC34** +194,2% · **D1EL34** +168,5% · **P2AN34** +152,4% | **C2OI34** -61,4% · **M2ST34** -61,2% · **STOC34** -48,9% |
+| dia | 06/12 · 69 papéis | **C2OI34** +8,3% · **STOC34** +3,8% · **M1TA34** +3,0% | **TSLA34** -11,0% · **O1KT34** -10,4% · **SKHY34** -7,7% |
+| mês | 07/11 · 68 papéis | **P2AN34** +49,4% · **F1TN34** +45,9% · **Z2SC34** +42,1% | **M2ST34** -47,8% · **IBIT39** -35,6% · **NVDC34** -28,4% |
+| ano ⚠️ | 01/01 · 64 papéis | **D1EL34** +170,5% · **P2AN34** +155,4% · **O1KT34** +143,3% | **M2ST34** -57,4% · **C2OI34** -56,2% · **ORCL34** -50,4% |
+| 360 dias ⚠️ | 12/12/2025 · 64 papéis | **MUTC34** +194,2% · **D1EL34** +168,5% · **P2AN34** +152,4% | **C2OI34** -61,4% · **M2ST34** -61,2% · **STOC34** -48,9% |
 
 ### ETFs e FIIs
 
 | período | desde | maiores altas | maiores baixas |
 |---|---|---|---|
-| dia | 06/12 · 156 papéis | **PFIN11** +4,5% · **IFRA11** +3,2% · **HSML11** +1,4% | **ETHE11** -6,4% · **SOLH11** -6,2% · **CHIP11** -4,2% |
-| mês | 07/11 · 156 papéis | **HIGH11** +12,2% · **SMAL11** +5,7% · **SMAC11** +5,4% | **XBCI11** -50,3% · **QBTC11** -35,1% · **COIN11** -35,1% |
-| ano ⚠️ | 01/01 · 146 papéis | **CHIP11** +20,3% · **VXXV11** +14,6% · **SPBZ11** +14,2% | **TGAR11** -67,9% · **COIN11** -55,9% · **SOLH11** -50,9% |
-| 360 dias ⚠️ | 12/12/2025 · 143 papéis | **CHIP11** +24,9% · **VXXV11** +20,8% · **SPGM11** +17,4% | **TGAR11** -65,8% · **COIN11** -57,4% · **SOLH11** -53,6% |
+| dia | 06/12 · 138 papéis | **PFIN11** +4,5% · **IFRA11** +3,2% · **HSML11** +1,4% | **ETHE11** -6,4% · **SOLH11** -6,2% · **CHIP11** -4,2% |
+| mês | 07/11 · 136 papéis | **HIGH11** +12,2% · **SMAL11** +5,7% · **SMAC11** +5,4% | **XBCI11** -50,3% · **QBTC11** -35,1% · **COIN11** -35,1% |
+| ano ⚠️ | 01/01 · 128 papéis | **CHIP11** +20,3% · **VXXV11** +14,6% · **SPBZ11** +14,2% | **TGAR11** -67,9% · **COIN11** -55,9% · **SOLH11** -50,9% |
+| 360 dias ⚠️ | 12/12/2025 · 125 papéis | **CHIP11** +24,9% · **VXXV11** +20,8% · **SPBZ11** +15,9% | **TGAR11** -65,8% · **COIN11** -57,4% · **SOLH11** -53,6% |
 
 <small>⚠️ marca a janela que atravessa 26/10, o pregão do circuit breaker: dos dois lados dessa data o mercado não é o mesmo, e a variação acumulada mistura os dois.</small>
 
@@ -363,7 +363,7 @@ A sobra não é o mercado apostando em alta do dólar. A PTAX é fixada por volt
 | Dólar | Banco Central · PTAX de venda (série SGS 1) | 08/12 às 10:48 |
 | Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 08/12 às 10:48 |
 | Índices da B3 | B3 · acervo diário de índices | 08/12/2026 03:18 |
-| Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 08/12 às 10:48 |
+| Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 08/12 às 11:17 |
 | O lado | medido sobre o painel do próprio site | 08/12 às 10:48 |
 
 Os horários em que cada página do site atualiza estão em [🕐 Quando este site atualiza](/horarios).
