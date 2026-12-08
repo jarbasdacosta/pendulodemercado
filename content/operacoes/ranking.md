@@ -1,7 +1,7 @@
 ---
 title: "🏆 Ranking das operações"
 date: 2026-12-08
-pregao: 2026-12-07
+pregao: 2026-12-08
 tags: [operacoes]
 description: "As regras de compra do site ordenadas pelo resultado, com treino, teste e placar ao vivo"
 ---
@@ -55,7 +55,7 @@ description: "As regras de compra do site ordenadas pelo resultado, com treino, 
 > 
 > Operação **com 🧪** começou depois de **23/10/2026**, com as regras congeladas. É o único resultado sem nenhum ajuste ao passado, e é por ele que cada regra está sendo julgada.
 
-*Atualizado 08/12/2026 18:30 · histórico simulado com as regras congeladas em 23/10/2026 + placar ao vivo.*
+*Atualizado 08/12/2026 19:07 · histórico simulado com as regras congeladas em 23/10/2026 + placar ao vivo.*
 
 As regras de compra do site, **da que mais rendeu para a que menos rendeu**. O resultado é por operação, no índice à vista, sem custos e sem juros compostos (a soma é só a soma das operações). **Treino** = entradas de 2001 a 2013 e **teste** = 2014 em diante: uma regra só é confiável se ganhou nos dois. O único resultado sem nenhum ajuste ao histórico é o **placar ao vivo**.
 
@@ -67,7 +67,7 @@ As regras de compra do site, **da que mais rendeu para a que menos rendeu**. O r
 | 🥈 | [📈 Tendência MME9 · Diário](operacoes/tendencia) | 2000 | 381 (14,3/ano) | +1,0% | 40% | +388,7% | **+14,6%** | +1,2% × +0,8% ✅ | +22,4% · -10,0% | 1 op · -2,5% |
 | 🥉 | [📈 Tendência MME9 · Semanal](operacoes/tendencia) | 2000 | 90 (3,4/ano) | +3,0% | 48% | +265,7% | **+10,0%** | +4,1% × +1,9% ✅ | +60,2% · -10,0% | — |
 | 4 | [🎯 Diário · Nadaraya](operacoes/entradas) | 2000 | 81 (3,1/ano) | +3,2% | 46% | +259,9% | **+9,8%** | +3,9% × +2,6% ✅ | +36,6% · -11,2% | — |
-| · | [🎯 H4 · Semáforo N2](operacoes/entradas) *(poucos anos)* | 2024 | 24 (8,4/ano) | +2,7% | 38% | +65,6% | **+22,8%** | — × +2,7% | +14,9% · -1,9% | 1 op · -0,8% |
+| · | [🎯 H4 · Semáforo N2](operacoes/entradas) *(poucos anos)* | 2024 | 23 (8,6/ano) | +2,9% | 39% | +65,6% | **+24,5%** | — × +2,9% | +14,9% · -1,9% | 1 op · -0,8% |
 
 *✅ = média positiva no treino e no teste, com pelo menos 5 operações em cada. **Por ano** = soma ÷ anos desde a primeira operação. Regras com menos de 10 anos de dados ficam no fim, sem posição: com poucos anos o resultado pode parecer melhor do que é.*
 
@@ -78,7 +78,7 @@ As regras de compra do site, **da que mais rendeu para a que menos rendeu**. O r
 | 1 | 🎯 Semanal · Semáforo N2 | **+15,8%** | +0,0% | 48% | 29 | ✅ o ganho vem do setup |
 | 2 | 🎯 Diário · Nadaraya | **+3,2%** | -1,1% | 46% | 81 | ✅ passou fora da amostra |
 | 3 | 📈 Tendência MME9 · Semanal | **+3,0%** | -0,4% | 48% | 90 | 🧪 em teste ao vivo (o histórico não é teste fora da amostra) |
-| 4 | 🎯 H4 · Semáforo N2 | **+2,7%** | +0,0% | 38% | 24 | 🧪 em teste |
+| 4 | 🎯 H4 · Semáforo N2 | **+2,9%** | +0,0% | 39% | 23 | 🧪 em teste |
 | 5 | 📈 Tendência MME9 · Diário | **+1,0%** | -0,8% | 40% | 381 | 🧪 em teste ao vivo (o histórico não é teste fora da amostra) |
 
 ## Como carteira (Tendência)
@@ -90,7 +90,7 @@ As regras de compra do site, **da que mais rendeu para a que menos rendeu**. O r
 
 Como as compras de cada regra se saíram conforme o **ζ do pregão anterior** (estudo de 23/10/2026). **Informa, não filtra:** nenhum desses contextos passou no critério rigoroso; aparecem nos avisos de compra para você pesar na decisão.
 
-**Agora:** 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 5% · ζ Fundo 46% em 07/12
+**Agora:** 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 1% · ζ Fundo 46% em 08/12
 
 | Regra | Normal | 🔪 queda forte ativa | 🔴 ζ Topo no vermelho | 🚀 Força recente |
 |---|---|---|---|---|
@@ -98,7 +98,7 @@ Como as compras de cada regra se saíram conforme o **ζ do pregão anterior** (
 | 📈 Tendência MME9 · Semanal | +3,3% (63) | -0,9% (9) | -0,1% (2) | +4,0% (15) |
 | 🎯 Diário · Nadaraya | +2,8% (56) | -0,7% (11) | -1,8% (1) | +8,1% (11) |
 | 🎯 Semanal · Semáforo N2 | +17,2% (17) | +26,3% (3) | +3,8% (1) | +11,1% (8) |
-| 🎯 H4 · Semáforo N2 | +2,5% (13) | -0,4% (3) | +14,9% (1) | +2,7% (7) |
+| 🎯 H4 · Semáforo N2 | +2,5% (13) | -0,6% (2) | +14,9% (1) | +2,7% (7) |
 
 *Média por operação (nº de operações). Uma compra pode estar em mais de um contexto ao mesmo tempo.*
 

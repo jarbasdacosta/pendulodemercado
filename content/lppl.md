@@ -5,7 +5,7 @@ date: 2026-12-08
 
 <p style="margin:.4rem 0 0"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">bolha</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">antibolha</span></span></p>
 
-**Leitura de 07/12/2026** · página gerada em 08/12/2026 18:30 BRT
+**Leitura de 08/12/2026** · página gerada em 08/12/2026 19:07 BRT
 
 O LPPL **não** decide o semáforo do site — veja a nota no fim. Sobre o que conta como sinal, leia a seção *O único episódio* antes de tratar qualquer número daqui como alto: a referência de 30% que esta página usava perdeu o lastro na remedição de 25/11/2026.
 
@@ -118,20 +118,20 @@ Método: Prof. Didier Sornette (ETH-Zurich), LPPL DS-Confidence. Medição de **
 
 <p style="margin:.2rem 0 .1rem"><span style="font-size:3.2rem;font-weight:800;line-height:1">27%</span><span style="font-size:1.5rem;font-weight:700;margin-left:.6rem">CXSE3</span></p>
 
-É a maior leitura de bolha entre os **120 papéis** acompanhados, no pregão de **07/12/2026** (cálculo das 19:15 BRT); o papel subiu +23,3% em doze meses. **110 papéis estão em zero**, e é esse contraste que dá sentido ao número: sozinha, uma leitura de 27% não diria nada.
+É a maior leitura de bolha entre os **120 papéis** acompanhados, no pregão de **07/12/2026** (cálculo das 19:15 BRT); o papel subiu +26,1% em doze meses. **110 papéis estão em zero**, e é esse contraste que dá sentido ao número: sozinha, uma leitura de 27% não diria nada.
 
 | Papel | Bolha: janelas que concordam | Antibolha | Dias até o `tc` | 12 meses | 1 mês |
 |---|---|---|---|---|---|
-| **CXSE3** | 26,7% | 0,0% | 0 | +23,3% | -10,1% |
-| **GGBR3** | 11,1% | 0,0% | 0 | +30,2% | +4,9% |
-| **PETR4** | 11,1% | 0,0% | 120 | +45,6% | -8,2% |
-| **PRIO3** | 11,1% | 0,0% | 47 | +55,1% | -6,2% |
-| **GOAU4** | 6,7% | 0,0% | 75 | +41,5% | +8,1% |
-| **PETR3** | 6,7% | 0,0% | 89 | +54,6% | -8,4% |
-| **CMIG3** | 4,4% | 0,0% | 65 | +30,5% | +2,8% |
-| **GGBR4** | 4,4% | 0,0% | 0 | +36,3% | +7,1% |
-| **VBBR3** | 2,2% | 0,0% | 42 | +32,6% | +11,2% |
-| **VIVT3** | 2,2% | 0,0% | 24 | +5,2% | +12,0% |
+| **CXSE3** | 26,7% | 0,0% | 0 | +26,1% | -7,8% |
+| **GGBR3** | 11,1% | 0,0% | 0 | +34,9% | +6,1% |
+| **PETR4** | 11,1% | 0,0% | 120 | +43,9% | -7,8% |
+| **PRIO3** | 11,1% | 0,0% | 47 | +57,6% | -2,1% |
+| **GOAU4** | 6,7% | 0,0% | 75 | +41,6% | +8,8% |
+| **PETR3** | 6,7% | 0,0% | 89 | +52,8% | -7,9% |
+| **CMIG3** | 4,4% | 0,0% | 65 | +32,6% | +0,9% |
+| **GGBR4** | 4,4% | 0,0% | 0 | +36,3% | +7,0% |
+| **VBBR3** | 2,2% | 0,0% | 42 | +32,1% | +10,8% |
+| **VIVT3** | 2,2% | 0,0% | 24 | +6,2% | +9,5% |
 
 A coluna **Bolha** não é probabilidade de queda: é a fração das 45 janelas examinadas em que o ajuste LPPL passou em todos os filtros. O **`tc`** é o ponto crítico estimado pelo modelo; zero dia quer dizer que ele caiu no fim da própria janela, ou seja, agora.
 
@@ -139,28 +139,28 @@ A coluna **Bolha** não é probabilidade de queda: é a fração das 45 janelas 
 
 <p style="margin:.2rem 0 .1rem"><span style="font-size:3.2rem;font-weight:800;line-height:1">29%</span><span style="font-size:1.5rem;font-weight:700;margin-left:.6rem">BRAP3</span></p>
 
-É a maior leitura de antibolha entre os **120 papéis**, no pregão de **07/12/2026**; o papel variou -7,3% em doze meses. **102 papéis estão em zero**.
+É a maior leitura de antibolha entre os **120 papéis**, no pregão de **07/12/2026**; o papel variou -8,5% em doze meses. **102 papéis estão em zero**.
 
 | Papel | Antibolha: janelas que concordam | Bolha | 12 meses | 1 mês |
 |---|---|---|---|---|
-| **BRAP3** | 28,9% | 0,0% | -7,3% | -10,0% |
-| **POMO4** | 26,7% | 0,0% | -44,0% | -11,7% |
-| **BRAP4** | 24,4% | 0,0% | -10,4% | -10,4% |
+| **BRAP3** | 28,9% | 0,0% | -8,5% | -12,1% |
+| **POMO4** | 26,7% | 0,0% | -42,5% | -12,8% |
+| **BRAP4** | 24,4% | 0,0% | -10,3% | -10,8% |
 | **OIBR4** (leitura de 28/09/2026) | 20,0% | 0,0% | -92,7% | +25,0% |
-| **VALE3** | 20,0% | 0,0% | -6,4% | -7,0% |
-| **BRKM5** | 15,6% | 0,0% | -75,0% | -37,3% |
-| **GFSA3** | 8,9% | 0,0% | -95,8% | -4,5% |
-| **HAPV3** | 8,9% | 0,0% | -48,1% | +75,1% |
-| **PDGR3** | 6,7% | 0,0% | -82,4% | -25,0% |
-| **NATU3** | 4,4% | 0,0% | -48,5% | -20,2% |
-| **BRAV3** | 2,2% | 0,0% | -11,4% | -23,8% |
-| **BRKM3** | 2,2% | 0,0% | -54,2% | +12,1% |
-| **CSNA3** | 2,2% | 0,0% | -60,9% | -18,5% |
-| **DIRR3** | 2,2% | 0,0% | -47,8% | +4,7% |
-| **KLBN11** | 2,2% | 0,0% | -8,2% | -13,3% |
-| **KLBN3** | 2,2% | 0,0% | -6,5% | -13,5% |
-| **TCSA3** | 2,2% | 0,0% | -57,6% | +4,1% |
-| **TEND3** | 2,2% | 0,0% | -41,7% | -6,5% |
+| **VALE3** | 20,0% | 0,0% | -6,7% | -8,5% |
+| **BRKM5** | 15,6% | 0,0% | -75,8% | -42,8% |
+| **GFSA3** | 8,9% | 0,0% | -95,7% | -4,5% |
+| **HAPV3** | 8,9% | 0,0% | -49,2% | +60,4% |
+| **PDGR3** | 6,7% | 0,0% | -85,3% | -33,3% |
+| **NATU3** | 4,4% | 0,0% | -46,8% | -15,7% |
+| **BRAV3** | 2,2% | 0,0% | -11,0% | -22,3% |
+| **BRKM3** | 2,2% | 0,0% | -53,4% | +6,0% |
+| **CSNA3** | 2,2% | 0,0% | -60,9% | -25,2% |
+| **DIRR3** | 2,2% | 0,0% | -48,7% | -2,6% |
+| **KLBN11** | 2,2% | 0,0% | -8,2% | -12,7% |
+| **KLBN3** | 2,2% | 0,0% | -8,0% | -15,1% |
+| **TCSA3** | 2,2% | 0,0% | -57,0% | +3,1% |
+| **TEND3** | 2,2% | 0,0% | -46,8% | -15,7% |
 
 A **antibolha** é o espelho da bolha: queda que acelerou de forma exponencial e começa a perder força. A coluna é a fração das 45 janelas em que o ajuste LPPL de queda passou em todos os filtros. Não há coluna de `tc` aqui porque o cálculo guarda o ponto crítico só da bolha.
 

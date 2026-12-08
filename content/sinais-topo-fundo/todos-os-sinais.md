@@ -1,9 +1,9 @@
 ---
 title: Todos os sinais
-date: 2026-12-07
+date: 2026-12-08
 tags: [sinais]
 description: Histórico dos sinais de topo e fundo por tempo gráfico
-pregao: 2026-12-07
+pregao: 2026-12-08
 ---
 
 Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas com 🔥 = sinal **forte**. [← Voltar aos sinais de hoje](sinais-topo-fundo/)
@@ -20,8 +20,8 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 | 30/04/2026 | 🟠 TOPO (proteção) | **[FD+CCI](tecnico/#mensal)** — Fechou fora→dentro da BB superior + CCI≥200 | moderado | 50% <small>(6 casos)</small> <small>⚠ não validado</small> | 2,7× |
 | 28/02/2026 | 🟠 TOPO (proteção) | **[RSI75+MV](tecnico/#mensal)** — RSI≥75 e MACD-V≥130 | moderado | 62% <small>(8 casos)</small> | 2,7× |
 | 31/01/2024 | 🟠 TOPO (proteção) | **[FD+CCI](tecnico/#mensal)** — Fechou fora→dentro da BB superior + CCI≥200 | moderado | 50% <small>(6 casos)</small> <small>⚠ não validado</small> | 2,7× |
-| 31/01/2024 | 🟠 TOPO (proteção) | **[S180+BB](tecnico/#mensal)** — Bear 180 depois de tocar a BB superior | moderado | 75% <small>(4 casos)</small> <small>⚠ não validado</small> | 6,0× |
-| 31/01/2024 | 🟠 TOPO (proteção) | **[S180](tecnico/#mensal)** — Bear 180 | moderado | 62% <small>(8 casos)</small> | 4,3× |
+| 31/01/2024 | 🟠 TOPO (proteção) | **[S180+BB](tecnico/#mensal)** — Bear 180 depois de tocar a BB superior | moderado | 75% <small>(5 casos)</small> <small>⚠ não validado</small> | 6,0× |
+| 31/01/2024 | 🟠 TOPO (proteção) | **[S180](tecnico/#mensal)** — Bear 180 | moderado | 62% <small>(9 casos)</small> | 4,3× |
 
 *⚠ **não validado**: o sinal não passou no teste de robustez — exige lift ≥ 1,3 em cada metade da história e percentil ≥ 90 contra 300 deslocamentos aleatórios do próprio sinal. Continua publicado por transparência, com a ressalva.*
 
@@ -75,7 +75,7 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 | Candle | Tipo | Sinal | Força | Acerto (n) | vs. acaso |
 |---|---|---|---|---|---|
 | 27/10/2026 14h | 🟢 FUNDO | **[FD+CCI](sinais-topo-fundo/todos-os-sinais#h4)** — Fechou fora→dentro da BB inferior + CCI≤-200 | moderado | 38% <small>(12 casos)</small> | 2,1× |
-| 27/10/2026 14h | 🟢 FUNDO | **[FD+RSI](sinais-topo-fundo/todos-os-sinais#h4)** — Fechou fora→dentro da BB inferior + RSI≤30 | moderado | 50% <small>(12 casos)</small> <small>⚠ não validado</small> | 2,5× |
+| 27/10/2026 14h | 🟢 FUNDO | **[FD+RSI](sinais-topo-fundo/todos-os-sinais#h4)** — Fechou fora→dentro da BB inferior + RSI≤30 | moderado | 50% <small>(11 casos)</small> <small>⚠ não validado</small> | 2,5× |
 | 13/10/2026 10h | 🟠 TOPO (proteção) | **[MV-](sinais-topo-fundo/todos-os-sinais#h4)** — MACD-V vira verde sem brilho acima do limiar | moderado | 62% <small>(14 casos)</small> <small>⚠ não validado</small> | 3,8× |
 | 06/10/2026 14h | 🟠 TOPO (proteção) | **[FD+CCI](sinais-topo-fundo/todos-os-sinais#h4)** — Fechou fora→dentro da BB superior + CCI≥200 | moderado | 39% <small>(15 casos)</small> <small>⚠ não validado</small> | 2,2× |
 | 05/10/2026 14h | 🟠 TOPO (proteção) | **[RSI75+MV](sinais-topo-fundo/todos-os-sinais#h4)** — RSI≥75 e MACD-V≥130 | moderado | 80% <small>(13 casos)</small> <small>⚠ não validado</small> | 2,5× |
@@ -89,4 +89,4 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 
 *⚠ **não validado**: o sinal não passou no teste de robustez — exige lift ≥ 1,3 em cada metade da história e percentil ≥ 90 contra 300 deslocamentos aleatórios do próprio sinal. Continua publicado por transparência, com a ressalva.*
 
-*Atualizado em 07/12/2026 19:01 BRT.*
+*Atualizado em 08/12/2026 19:01 BRT.*

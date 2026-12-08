@@ -1,7 +1,7 @@
 ---
 title: "📅 Histórico por ano"
 date: 2026-12-08
-pregao: 2026-12-07
+pregao: 2026-12-08
 tags: [operacoes]
 description: "Todas as operações de cada regra, ano a ano, desde 2000"
 ---
@@ -80,7 +80,7 @@ _Nenhuma posição aberta agora._
 |---|---|---|---|---|---|---|
 | **2026** | **10 op · 5 ✓ · +14,8%** | **5 op · 1 ✓ · +16,8%** | **2 op · 1 ✓ · +11,0%** | **1 op · 1 ✓ · +54,0%** | **8 op · 4 ✓ · +38,0%** | **26 op · 12 ✓ · +134,6%** |
 | **2025** | **14 op · 6 ✓ · +12,1%** | **3 op · 2 ✓ · +0,9%** | **2 op · 1 ✓ · +3,0%** | — | **5 op · 2 ✓ · +15,9%** | **24 op · 11 ✓ · +31,9%** |
-| **2024** | 16 op · 5 ✓ · -0,4% | 7 op · 3 ✓ · -2,0% | **7 op · 3 ✓ · +8,8%** | **3 op · 1 ✓ · +4,6%** | **11 op · 3 ✓ · +11,6%** | **44 op · 15 ✓ · +22,5%** |
+| **2024** | 16 op · 5 ✓ · -0,4% | 7 op · 3 ✓ · -2,0% | **7 op · 3 ✓ · +8,8%** | **3 op · 1 ✓ · +4,6%** | **10 op · 3 ✓ · +11,6%** | **43 op · 15 ✓ · +22,5%** |
 | **2023** | **18 op · 6 ✓ · +6,3%** | 1 op · 0 ✓ · -1,6% | 2 op · 1 ✓ · -1,0% | **1 op · 1 ✓ · +3,8%** | — | **22 op · 8 ✓ · +7,5%** |
 | **2022** | **14 op · 5 ✓ · +11,3%** | 3 op · 2 ✓ · -2,4% | **6 op · 3 ✓ · +6,1%** | 1 op · 0 ✓ · +0,0% | — | **24 op · 10 ✓ · +15,1%** |
 | **2021** | **11 op · 4 ✓ · +16,3%** | **3 op · 2 ✓ · +10,1%** | **2 op · 1 ✓ · +13,7%** | **1 op · 1 ✓ · +53,0%** | — | **17 op · 8 ✓ · +93,1%** |
@@ -105,7 +105,7 @@ _Nenhuma posição aberta agora._
 | **2002** | **13 op · 8 ✓ · +9,5%** | 3 op · 0 ✓ · -2,8% | 2 op · 1 ✓ · -6,3% | 2 op · 1 ✓ · -2,7% | — | 20 op · 10 ✓ · -2,3% |
 | **2001** | **15 op · 4 ✓ · +21,7%** | 4 op · 1 ✓ · -12,9% | **3 op · 1 ✓ · +13,2%** | 2 op · 0 ✓ · -9,9% | — | **24 op · 6 ✓ · +12,0%** |
 | **2000** | **11 op · 3 ✓ · +3,4%** | 2 op · 1 ✓ · -1,2% | **1 op · 1 ✓ · +7,9%** | — | — | **14 op · 5 ✓ · +10,1%** |
-| **Total** | **381 op · 153 ✓ · +388,7%** | **90 op · 43 ✓ · +265,7%** | **81 op · 37 ✓ · +259,9%** | **29 op · 14 ✓ · +459,5%** | **24 op · 9 ✓ · +65,6%** | **605 op · 256 ✓ · +1439,3%** |
+| **Total** | **381 op · 153 ✓ · +388,7%** | **90 op · 43 ✓ · +265,7%** | **81 op · 37 ✓ · +259,9%** | **29 op · 14 ✓ · +459,5%** | **23 op · 9 ✓ · +65,6%** | **604 op · 256 ✓ · +1439,3%** |
 
 *A soma dos % é só um resumo: as regras podem estar posicionadas ao mesmo tempo e não formam uma carteira. Índice à vista, custo de 0,05% por operação.*
 
@@ -117,7 +117,7 @@ _Nenhuma posição aberta agora._
 | Tendência Semanal | 90 | 3.3 | 48% | +3,0% | +60,2% | -10,0% | 17 de 27 |
 | Diário · Nadaraya | 81 | 3.0 | 46% | +3,2% | +36,6% | -11,2% | 19 de 27 |
 | Semanal · Semáforo N2 | 29 | 1.1 | 48% | +15,8% | +122,6% | -16,5% | 11 de 20 |
-| H4 · Semáforo N2 | 24 | 8.0 | 38% | +2,7% | +14,9% | -1,9% | 3 de 3 |
+| H4 · Semáforo N2 | 23 | 7.7 | 39% | +2,9% | +14,9% | -1,9% | 3 de 3 |
 
 ## Todas as operações, ano a ano
 
@@ -185,7 +185,7 @@ _Nenhuma posição aberta agora._
 
 </details>
 
-<details><summary><b>2024</b> — 44 operações, soma +22,5%</summary>
+<details><summary><b>2024</b> — 43 operações, soma +22,5%</summary>
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
@@ -193,7 +193,6 @@ _Nenhuma posição aberta agora._
 | Tendência Semanal | 06/11/23 a 118.502 | 22/01/24 a 126.533 | **+6,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Semanal · Semáforo N2 | semana de 06/11/23 a 120.636 | semana de 18/03/24 a 127.027 | **+5,3%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 12/12/23 a 127.289 | 05/01/24 a 131.024 | **+2,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
-| H4 · Semáforo N2 | 25/01/24 10h a 128.301 | 04/03/24 10h a 128.301 | **+0,0%** | stop no preço de entrada |
 | Tendência Semanal | 31/01/24 a 129.446 | 05/02/24 a 126.628 | **-2,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 02/02/24 a 128.481 | 05/02/24 a 126.628 | **-1,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 07/02/24 a 130.417 | 09/02/24 a 127.912 | **-1,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
