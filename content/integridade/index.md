@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **07/12/2026**, com 61 tabelas no acervo · página gerada em 08/12/2026 09:01*
+*Pregão conferido: **07/12/2026**, com 61 tabelas no acervo · página gerada em 08/12/2026 10:15*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
-| Páginas publicadas | 400 |
+| Páginas publicadas | 401 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 08/12 09:01 |
+| Página escrita mais recentemente | 08/12 10:15 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -117,15 +117,15 @@ Esta terceira pergunta não precisa saber nada sobre cada tabela: compara o volu
 
 Duas medidas diferentes, que antes eram confundidas numa só. O **mtime** diz quando o gerador escreveu o arquivo e pega gerador que parou de rodar. A **data declarada** diz a que pregão o conteúdo se refere e pega gerador que roda mas cujo dado não anda — que foi o defeito do agro em 16/11.
 
-Pregão mais recente declarado por alguma página: **07/12/2026**.
+Pregão mais recente declarado por alguma página: **08/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
 | `autopsias/index.md` | 19/11 14:39 | 18.8 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 15.6 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 15.7 |
 | `espectro/index.md` | 04/12 21:10 | 3.5 |
 | `ofertas.md` | 05/12 07:15 | 3.1 |
-| `por-onde-comecar.md` | 05/12 10:51 | 2.9 |
+| `por-onde-comecar.md` | 05/12 10:51 | 3.0 |
 
 ### Página sem data de dado declarada
 
@@ -260,7 +260,7 @@ Derivativos com preço diferente: `BITZ26`, `DITN27`, `GLDZ26`, `SOLZ26`.
 
 ### 2 arquivos em alarme
 
-Medido em 08/12/2026 às 09h01: **2.368 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 07/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 08/12/2026 às 10h15: **2.368 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 07/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -284,7 +284,7 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 ## 7 · Grade M15 do MT5
 
-**0 barra(s) fora do lugar** em 0 de 28 arquivos M15 · medido em 08/12/2026 às 09h01
+**0 barra(s) fora do lugar** em 0 de 28 arquivos M15 · medido em 08/12/2026 às 10h15
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 
@@ -301,12 +301,12 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Grade M15 do MT5 | sem divergência | 07/12/2026 18:36 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
-| Régua de linhas em todo o acervo | divergência em: BTBLoanBalance 05/11 (encolhido), BTBLoanBalance 12/11 (encolhido), BTBLoanBalance 26/11 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), EconomicIndicators 06/11 (encolhido), EconomicIndicators 26/11 (encolhido) | 08/12/2026 03:19 |
+| Régua de linhas em todo o acervo | divergência em: AnalyticalFramework2 03/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido) | 08/12/2026 09:01 |
 | Sinal de que o pregão aconteceu — só em 2 tabelas: OpenPositionsEquities, ConsolidatedTradesDerivatives | sem divergência | 02/12/2026 10:23 |
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**29 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**30 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 

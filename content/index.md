@@ -1,26 +1,29 @@
 ---
 title: Pêndulo de Mercado
-date: 2026-12-07
+date: 2026-12-08
 pregao: 2026-12-07
 tags: [home]
 ---
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 07/12/2026 19:06 BRT · Diário D1 · fonte do preço: Yahoo, fechamento ajustado*
+*Última atualização: 08/12/2026 10:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está no fechamento de 07/12: **🟢 Sem esticamento**
-> `Pânico ◀──────●──────────────▶ Euforia` · ζ Topo **5%** · ζ Fundo **46%** · régua = ζ Topo − ζ Fundo = **−41 p.p.**
+> [!danger] Onde o mercado está agora (08/12 10:00, candles de 15 min): **🔪 Queda forte**
+> `Pânico ◀●────────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **97%** · régua = ζ Topo − ζ Fundo = **−97 p.p.**
 >
-> **O Ibovespa caiu 0,83% hoje, aos 168.867 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa cai 0,81% agora, aos 167.492 pontos.** O preço caiu rápido e está bem abaixo da sua tendência, em ritmo de pânico. Historicamente, quedas assim costumaram continuar um pouco antes de virar.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
+
+> [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (08/12 10:00)
+> - 🔪 **ζ Fundo 97%** — preço esticado abaixo da tendência — 🔪 faca caindo: queda forte em andamento
 
 ## Agora
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 5% | [relatório](diario/2026-12-07) |
+| 🌊 **Sinal IMA** | 🟢 VERDE · 🔪 queda forte · ζ Topo 0% | [relatório](intraday/2026-12-08) |
 | 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
@@ -30,49 +33,37 @@ tags: [home]
 
 | Data e hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
-| **07/12/2026 17:00** | IMA · 15 min | 🔪 ζ Fundo entrou em nível EXTREMO | Risco 0% · ζ Topo 0% · ζ Fundo 98% · LPPL 0% | ✅ |
-| **07/12/2026 16:30** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 2% · ζ Topo 2% · ζ Fundo 68% · LPPL 0% | ✅ |
-| **06/12/2026 07:53** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC3, BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, IRBR3, ITSA4, ITUB4, KLBN11, LREN3, MRVE3, PETR3, RENT3, SANB11, TOTS3, UGPA3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
-| **06/12/2026 07:53** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, MGLU3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
-| **05/12/2026 16:07** | Agro · Agro: referência externa da B3 | ⚠️ Agro: o boletim da B3 não traz mais a referência externa de KC (ICE (Nova York)) | boletim usado: 2026-12-03; última vez de cada família: KC 2026-11-19, SSL 2026-12-03, YK 2026-12-03 | — |
+| **08/12/2026 09:01** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: BEEF3, CSMG3 → salto de taxa em: CSMG3, NATU3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 0,5% → 21,8% a.a. (47,4× em 12 pregões) · NATU3: 2,4% → 13,4% a.a. (5,6× em 12 pregões) | — |
+| **08/12/2026 03:18** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 07/12/2026 · 1.364.658 contratos em aberto · ajuste 169.351,00 (-0,9% no dia) · preço cai com posição nova entrando | — |
+| **08/12/2026 03:18** | Derivativos · WDO | 📊 Dinheiro novo comprando → Dinheiro novo vendendo ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 07/12/2026 · 1.035.568 contratos em aberto · ajuste 5.693,97 (-0,4% no dia) · preço cai com posição nova entrando | — |
+| **08/12/2026 03:18** | Derivativos · DOL | 📊 Dinheiro novo comprando → Sem direção ⏱ | Dólar Comercial · fechamento do pregão de 07/12/2026 · 802.581 contratos em aberto · ajuste 5.693,97 (-0,4% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **08/12/2026 03:18** | Derivativos · IND | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Ibovespa · fechamento do pregão de 07/12/2026 · 211.348 contratos em aberto · ajuste 169.351,00 (-0,9% no dia) · preço cai com posição nova entrando | — |
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
-> [!note] 🧭 IMA Diário · situação: 🌱 **Fundo se desfazendo**
-> 📚 só contexto: o pânico passou; sem vantagem estatística confirmada para comprar só por isso
->
-> Eventos recentes: 🌱 10/11 Fundo se desfazendo · 🔪 03/11 Queda forte em curso · 📉 28/10 Esticamento desinflando · 📉 16/09 Esticamento desinflando
->
-> *Leitura educacional baseada em 26 anos de dados, não recomendação. [Como usar](metodologia/crise#3-como-usar-na-prática).*
-
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Diário (07/12): 🟢 **VERDE** — ζ Topo **5%** · ▼ -3 p.p. vs leitura anterior
-> > `█░░░░░░░░░░░░░░░░░░░` **5%**
-> > Sem esticamento brusco em relação à tendência.
+> > [!danger] IMA Intraday · 15 min (08/12 10:00): 🔪 **FACA CAINDO** — ζ Fundo **97%** · ζ Topo 0% · ▼ -1 p.p. vs leitura anterior
+> > `███████████████████░` **97%**
+> > FACA CAINDO — queda forte em andamento (ζ Fundo ≥ 0,90). Medido em 35 episódios desde 2001: o retorno mediano depois deste sinal foi −1,98% em 20 pregões e −2,05% em 60, contra +1,09% e +3,34% de um dia qualquer, e subiu em 44% e 41% dos casos contra 56% e 60% da base. **Não é região de compra.**
 >
 >
-> | Indicador — IMA Diário (07/12) | Valor |
+> | Indicador — IMA Intraday · 15 min (08/12 10:00) | Valor |
 > |---|---|
-> | ζ Topo — preço esticado acima da tendência | **5%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 46% |
-> | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 168.867 pts <span style="color:#f85149" title="caiu">▼</span> (−0,83%) |
-> | 📏 Distância da média | 🔵 −5,2% (p5) |
-> | 🛰️ Fonte do preço | Yahoo, fechamento ajustado |
+> | ζ Topo — preço esticado acima da tendência | **0%** |
+> | 🔪 ζ Fundo — preço esticado abaixo da tendência | 🔪 **97%** |
+> | 🔪 Zona | FACA CAINDO |
+> | 📊 Ibovespa | 167.492 pts <span style="color:#f85149" title="caiu">▼</span> (−0,81%) |
+> | 📏 Distância da média | 🔵 −3,7% (p0) |
+> | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
-> **Multi-ativo:** 11% em tensão (1🔴 2🟡 de 27 ativos)
+> **Multi-ativo:** 0% em tensão (0🔴 0🟡 de 26 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [07/12/2026](diario/2026-12-07) | 168.867 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **5%** | **46%** | 🔵 −5,2% (p5) |
-> | [04/12/2026](diario/2026-12-04) | 170.285 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **8%** | **50%** | 🔵 −4,3% (p6) |
-> | [03/12/2026](diario/2026-12-03) | 170.703 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **10%** | **52%** | 🔵 −4,1% (p6) |
-> | [02/12/2026](diario/2026-12-02) | 172.625 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **11%** | **52%** | 🔵 −3,0% (p10) |
-> | [01/12/2026](diario/2026-12-01) | 174.631 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **8%** | **54%** | −1,8% (p14) |
-> | [30/11/2026](diario/2026-11-30) | 178.348 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **2%** | **55%** | +0,3% (p21) |
-> | [27/11/2026](diario/2026-11-27) | 176.573 <span style="color:#f85149" title="caiu">▼</span> | 🔵 | **1%** | 🔵 **62%** | −0,6% (p17) |
+> | [08/12/2026](intraday/2026-12-08) | 167.492 <span style="color:#f85149" title="caiu">▼</span> | 🔪 | **0%** | 🔪 **97%** | 🔵 −3,7% (p0) |
+> | [07/12/2026](intraday/2026-12-07) | 168.867 <span style="opacity:.45" title="estável">▬</span> | 🔪 | **1%** | 🔪 **98%** | 🔵 −3,0% (p2) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 >
