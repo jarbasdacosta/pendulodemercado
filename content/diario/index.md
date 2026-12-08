@@ -78,14 +78,14 @@ pregao: 2026-12-08
 | 2026-10-30 | 167.922 <span style="color:#f85149" title="caiu">▼</span> | 🔵 |  | **0%** | 🔵 **66%** | 🔵 −4,9% (p4) |
 | 2026-10-29 | 169.186 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **4%** | **23%** | 🔵 −4,1% (p4) |
 | 2026-10-28 | 171.006 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | 📉 | **27%** | **14%** | 🔵 −3,0% (p6) |
-| 2026-10-27 | 175.710 <span style="color:#f85149" title="caiu">▼</span> | 🟡 |  | **50%** | **9%** | −0,3% (p15) |
+| 2026-10-27 | 175.710 <span style="color:#f85149" title="caiu">▼</span> | ⏸️ |  | **50%** | **9%** | −0,3% (p15) |
 | 2026-10-26 | 176.608 <span style="color:#f85149" title="caiu">▼</span> | 🟡 |  | 🟡 **66%** | **3%** | +0,3% (p18) |
 
 <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 
 ## Monitor Multi-Ativo
 
-**27% dos ativos em tensão** (7 de 26 · 2🔪 2🔵 1🔴 2🟡) · leitura de 08/12 19:00 BRT, pregão — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
+**27% dos ativos em tensão** (7 de 26 · 2🔪 2🔵 1🔴 2🟡) · leitura de 08/12 19:00 BRT, pregão — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo. ⏸️ é ζ Topo alto com o preço abaixo da média: queda que parou acima da curva do ajuste, não topo, e não conta como tensão.
 
 *Origem do preço: Yahoo, fechamento ajustado (26).*
 
@@ -125,7 +125,7 @@ pregao: 2026-12-08
 
 ![Monitor multi-ativo](../graficos/multi_diario.png)
 
-*Página atualizada em 08/12/2026 19:07 BRT (leitura da barra de 2026-12-08 BRT · fonte do preço: Yahoo, fechamento ajustado).*
+*Página atualizada em 08/12/2026 20:39 BRT (leitura da barra de 2026-12-08 BRT · fonte do preço: Yahoo, fechamento ajustado).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
