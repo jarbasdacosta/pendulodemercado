@@ -1,12 +1,12 @@
 ---
-title: "☕ Café"
+title: "☕ Café · Coffee C (KC, ICE)"
 date: 2026-12-07
 pregao: 2026-12-07
 aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 07/12/2026 21:46*
+*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 07/12/2026 22:05*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -86,7 +86,7 @@ cotação convertida pelo câmbio do dia, não um preço internacional.
 
 Em 07/12/2026 a saca de arábica valia **1,94 vezes** a de robusta.
 
-Nos últimos 750 pregões, cerca de 3 anos, o arábica de hoje (R$ 1.653,88) tem **43%** dos dias com preço igual ou menor (entre R$ 919,54 e R$ 2.769,45); o robusta de hoje (R$ 854,28) tem **8%** dos dias com preço igual ou menor (entre R$ 697,78 e R$ 2.102,12). Preço nominal, sem descontar a inflação.
+Nos últimos 750 pregões, cerca de 3 anos, o arábica de hoje (R\$ 1.653,88) tem **43%** dos dias com preço igual ou menor (entre R\$ 919,54 e R\$ 2.769,45); o robusta de hoje (R\$ 854,28) tem **8%** dos dias com preço igual ou menor (entre R\$ 697,78 e R\$ 2.102,12). Preço nominal, sem descontar a inflação.
 
 ![Indicadores CEPEA de arábica e robusta](graficos/cafe_cepea_20261207.png)
 

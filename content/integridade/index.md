@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 21:34*
+*Pregão conferido: **04/12/2026**, com 65 tabelas no acervo · página gerada em 07/12/2026 21:57*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 400 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 07/12 21:24 |
+| Página escrita mais recentemente | 07/12 21:57 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -127,7 +127,7 @@ Pregão mais recente declarado por alguma página: **07/12/2026**.
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 15.2 |
 | `espectro/index.md` | 04/12 21:10 | 3.0 |
 | `ofertas.md` | 05/12 07:15 | 2.6 |
-| `por-onde-comecar.md` | 05/12 10:51 | 2.4 |
+| `por-onde-comecar.md` | 05/12 10:51 | 2.5 |
 
 ### Página sem data de dado declarada
 
@@ -262,7 +262,7 @@ Derivativos com preço diferente: `BITZ26`, `DITF37`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ### 5 arquivos em alarme
 
-Medido em 07/12/2026 às 21h34: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 07/12/2026 às 21h57: **2.307 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 04/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -289,7 +289,7 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 ## 7 · Grade M15 do MT5
 
-**0 barra(s) fora do lugar** em 0 de 28 arquivos M15 · medido em 07/12/2026 às 21h34
+**0 barra(s) fora do lugar** em 0 de 28 arquivos M15 · medido em 07/12/2026 às 21h57
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 
@@ -306,12 +306,12 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Grade M15 do MT5 | sem divergência | 07/12/2026 18:36 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
-| Régua de linhas em todo o acervo | sem divergência | 07/12/2026 14:23 |
+| Régua de linhas em todo o acervo | divergência em: BTBLoanBalance 05/11 (encolhido), BTBLoanBalance 12/11 (encolhido), BTBLoanBalance 26/11 (encolhido), EconomicIndicators 06/11 (encolhido), EconomicIndicators 26/11 (encolhido) | 07/12/2026 21:34 |
 | Sinal de que o pregão aconteceu — só em 2 tabelas: OpenPositionsEquities, ConsolidatedTradesDerivatives | sem divergência | 02/12/2026 10:23 |
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**26 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**27 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 
