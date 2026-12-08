@@ -3,7 +3,7 @@ title: "🧮 Inflação e dólar: o que o mercado paga × o que os economistas e
 date: 2026-12-08
 pregao: 2026-12-07
 ---
-*Curvas da B3 de 07/12/2026 · Focus de 04/12/2026 · PTAX de 07/12/2026 · atualizado em 08/12/2026 03:18*
+*Curvas da B3 de 07/12/2026 · Focus de 04/12/2026 · PTAX de 07/12/2026 · atualizado em 08/12/2026 08:59*
 
 
 <!-- NOTAS-INICIO -->
