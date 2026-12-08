@@ -10,32 +10,32 @@ pregao: 2026-12-08
 > *Todos os pontos de atenção do site estão juntos em [Avisos](/avisos/).*
 <!-- NOTAS-FIM -->
 
-<p style="margin:.4rem 0 .2rem"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">ζ Topo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#e5534b">100%</span><br><span style="font-size:.95rem;opacity:.75">ζ Fundo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#58a6ff">−3,8%</span><br><span style="font-size:.95rem;opacity:.75">Dist. da média · p1</span></span></p><p data-carimbo="08/12/2026 11:15 BRT" style="margin:0 0 .9rem;opacity:.7;font-size:.9rem">08/12/2026 11:15 BRT · início do candle de 15 min</p>
+<p style="margin:.4rem 0 .2rem"><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:inherit">0%</span><br><span style="font-size:.95rem;opacity:.75">ζ Topo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#58a6ff">89%</span><br><span style="font-size:.95rem;opacity:.75">ζ Fundo</span></span><span style="display:inline-block;text-align:center;margin:0 1.8rem .2rem 0"><span style="font-size:4rem;font-weight:800;line-height:1;color:#58a6ff">−3,9%</span><br><span style="font-size:.95rem;opacity:.75">Dist. da média · p1</span></span></p><p data-carimbo="08/12/2026 11:30 BRT" style="margin:0 0 .9rem;opacity:.7;font-size:.9rem">08/12/2026 11:30 BRT · início do candle de 15 min</p>
 
-> [!danger] Onde o mercado está agora (08/12 11:15, candles de 15 min): **🔪 Queda forte**
-> `Pânico ◀●────────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **100%** · régua = ζ Topo − ζ Fundo = **−100 p.p.**
+> [!info] Onde o mercado está agora (08/12 11:30, candles de 15 min): **🔵 Esticado para baixo**
+> `Pânico ◀─●───────────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **89%** · régua = ζ Topo − ζ Fundo = **−89 p.p.**
 >
-> **O Ibovespa cai 0,99% agora, aos 167.193 pontos.** O preço caiu rápido e está bem abaixo da sua tendência, em ritmo de pânico. Historicamente, quedas assim costumaram continuar um pouco antes de virar.
+> **O Ibovespa cai 1,02% agora, aos 167.147 pontos.** O preço caiu mais rápido que o normal e está abaixo da sua faixa habitual.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
-> [!danger] IMA Intraday · 15 min (08/12 11:15): 🔪 **FACA CAINDO** — ζ Fundo **100%** · ζ Topo 0% · ＝ +0 p.p. vs leitura anterior
-> `████████████████████` **100%**
-> FACA CAINDO — queda forte em andamento (ζ Fundo ≥ 0,90). Medido em 35 episódios desde 2001: o retorno mediano depois deste sinal foi −1,98% em 20 pregões e −2,05% em 60, contra +1,09% e +3,34% de um dia qualquer, e subiu em 44% e 41% dos casos contra 56% e 60% da base. **Não é região de compra.**
+> [!info] IMA Intraday · 15 min (08/12 11:30): 🔵 **ESTICADO P/ BAIXO** — ζ Fundo **89%** · ζ Topo 0% · ＝ +0 p.p. vs leitura anterior
+> `██████████████████░░` **89%**
+> Atenção — preço esticado abaixo da tendência. Medido por episódio, esta faixa não teve retorno melhor que um dia qualquer: +0,18% em 60 pregões contra +3,34% da base.
 
 
-> [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (08/12 11:15)
-> - 🔪 **ζ Fundo 100%** — preço esticado abaixo da tendência — 🔪 faca caindo: queda forte em andamento
+> [!warning] ⚠️ Nível alto agora — IMA Intraday · 15 min (08/12 11:30)
+> - 🔵 **ζ Fundo 89%** — preço esticado abaixo da tendência
 
 
 
-| Indicador — IMA Intraday · 15 min (08/12 11:15) | Valor |
+| Indicador — IMA Intraday · 15 min (08/12 11:30) | Valor |
 |---|---|
 | ζ Topo — preço esticado acima da tendência | **0%** |
-| 🔪 ζ Fundo — preço esticado abaixo da tendência | 🔪 **100%** |
-| 🔪 Zona | FACA CAINDO |
-| 📊 Ibovespa | 167.193 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,16%) |
-| 📏 Distância da média | 🔵 −3,8% (p1) |
+| 🔵 ζ Fundo — preço esticado abaixo da tendência | 🔵 **89%** |
+| 🔵 Zona | ESTICADO P/ BAIXO |
+| 📊 Ibovespa | 167.147 pts <span style="color:#f85149" title="caiu">▼</span> (−0,03%) |
+| 📏 Distância da média | 🔵 −3,9% (p1) |
 | 🛰️ Fonte do preço | preço da corretora, tempo real |
 
 > [!warning] O que o acervo mede sobre esta situação
@@ -54,6 +54,7 @@ pregao: 2026-12-08
 
 | Início do candle | Fechamento | Zona | Evento | ζ Topo | ζ Fundo | Dist. média |
 |---|---|---|---|---|---|---|
+| 2026-12-08 11:30 | 167.147 <span style="color:#f85149" title="caiu">▼</span> | 🔵 |  | **0%** | 🔵 **89%** | 🔵 −3,9% (p1) |
 | 2026-12-08 11:15 | 167.193 <span style="color:#3fb950" title="subiu">▲</span> | 🔪 |  | **0%** | 🔪 **100%** | 🔵 −3,8% (p1) |
 | 2026-12-08 11:00 | 166.929 <span style="color:#f85149" title="caiu">▼</span> | 🔪 |  | **0%** | 🔪 **100%** | 🔵 −4,0% (p1) |
 | 2026-12-08 10:45 | 167.089 <span style="color:#3fb950" title="subiu">▲</span> | 🔪 |  | **1%** | 🔪 **99%** | 🔵 −3,9% (p1) |
@@ -83,55 +84,54 @@ pregao: 2026-12-08
 | 2026-12-07 13:00 | 170.714 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **0%** | **4%** | −1,9% (p23) |
 | 2026-12-07 12:45 | 170.770 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **2%** | **2%** | −1,9% (p23) |
 | 2026-12-07 12:30 | 170.975 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **3%** | **0%** | −1,8% (p26) |
-| 2026-12-07 12:15 | 171.336 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 |  | **2%** | **9%** | −1,5% (p29) |
 
 <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 candles de 15 min — **≈ 7,6 pregões**, medido em 33 barras por pregão — e, entre parênteses, o percentil dessa distância nos 500 candles anteriores (**≈ 15 pregões**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 
 ## Monitor Multi-Ativo
 
-**35% dos ativos em tensão** (9 de 26 · 4🔪 5🔵) · leitura de 08/12 11:30 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
+**42% dos ativos em tensão** (11 de 26 · 4🔪 7🔵) · leitura de 08/12 11:45 BRT, candles de 15 min — quanto mais ativos disparam juntos, mais confiável o sinal. 🔪 e 🔵 vêm do ζ Fundo; 🔴 e 🟡, do ζ Topo.
 
 *Origem do preço: 25 da corretora, em tempo real · 1 da reserva, com cerca de 45 min de atraso (USD/BRL).*
 
 *Os dois horários desta página medem coisas diferentes e não precisam coincidir: o do painel do topo é o **início do último candle fechado**; este é o **momento em que a tabela foi lida**. Durante o pregão a distância normal é de 15 minutos, que é o tamanho de um candle; depois das 18:15 ela cresce, porque nenhum candle novo fecha e a leitura final é às 18:30.*
 
 > [!danger] Em destaque no multi-ativo
-> 🔪 **SABESP** `SBSP3` ζ Fundo 100% · 🔪 **ITAUSA** `ITSA4` ζ Fundo 100% · 🔪 **REDE D OR** `RDOR3` ζ Fundo 100% · 🔪 **PETROBRAS** `PETR4` ζ Fundo 98% · 🔵 **BRADESCO** `BBDC4` ζ Fundo 82% · 🔵 **B3** `B3SA3` ζ Fundo 81% · 🔵 **PETROBRAS** `PETR3` ζ Fundo 78% · 🔵 **EQUATORIAL** `EQTL3` ζ Fundo 77% · 🔵 **ENEVA** `ENEV3` ζ Fundo 60%
+> 🔪 **SABESP** `SBSP3` ζ Fundo 99% · 🔪 **ITAUSA** `ITSA4` ζ Fundo 99% · 🔪 **REDE D OR** `RDOR3` ζ Fundo 99% · 🔪 **PETROBRAS** `PETR4` ζ Fundo 93% · 🔵 **B3** `B3SA3` ζ Fundo 83% · 🔵 **EQUATORIAL** `EQTL3` ζ Fundo 77% · 🔵 **PETROBRAS** `PETR3` ζ Fundo 74% · 🔵 **BRADESCO** `BBDC4` ζ Fundo 71% · 🔵 **BTGP BANCO** `BPAC11` ζ Fundo 69% · 🔵 **ENEVA** `ENEV3` ζ Fundo 65% · 🔵 **COPEL** `CPLE3` ζ Fundo 62%
 
 | Zona | Ativo | Setor | Fechamento | ζ Topo | ζ Fundo | Dist. média |
 |---|---|---|---|---|---|---|
-| 🔪 | **SABESP** `SBSP3` | Saneamento | 27,93 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 🔪 **100.0%** | 🔵 −5,3% (p0) |
-| 🔪 | **ITAUSA** `ITSA4` | Financeiro | 12,94 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 🔪 **100.0%** | 🔵 −6,0% (p1) |
-| 🔪 | **REDE D OR** `RDOR3` | Saúde | 37,46 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔪 **100.0%** | 🔵 −4,5% (p1) |
-| 🔪 | **PETROBRAS** `PETR4` | Petróleo | 40,69 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔪 **97.7%** | −2,7% (p32) |
-| 🔵 | **BRADESCO** `BBDC4` | Financeiro | 14,12 <span style="color:#f85149" title="caiu">▼</span> | 0.8% | 🔵 **82.0%** | 🔵 −6,8% (p3) |
-| 🔵 | **B3** `B3SA3` | Financeiro | 15,19 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 🔵 **81.2%** | 🔵 −7,7% (p1) |
-| 🔵 | **PETROBRAS** `PETR3` | Petróleo | 45,92 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **78.1%** | −2,6% (p33) |
-| 🔵 | **EQUATORIAL** `EQTL3` | Energia | 35,09 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 🔵 **76.6%** | 🔵 −6,7% (p1) |
-| 🔵 | **ENEVA** `ENEV3` | Energia | 26,91 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 🔵 **60.2%** | 🔵 −7,0% (p1) |
-| 🟢 | **BTGP BANCO** `BPAC11` | Financeiro | 53,92 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 58.6% | 🔵 −8,4% (p1) |
-| 🟢 | **COPEL** `CPLE3` | Energia | 14,79 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 57.0% | 🔵 −6,0% (p0) |
-| 🟢 | **AMBEV S/A** `ABEV3` | Consumo | 16,11 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 54.7% | +0,2% (p29) |
-| 🟢 | **ITAUUNIBANCO** `ITUB4` | Financeiro | 39,22 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 53.1% | 🔵 −6,1% (p1) |
-| 🟢 | **USD/BRL** `USDBRL=X` | Câmbio | 5,77 <span style="color:#f85149" title="caiu">▼</span> | 48.4% | 0.0% | +2,6% (p65) |
-| 🟢 | **WEG** `WEGE3` | Industrial | 49,18 <span style="color:#3fb950" title="subiu">▲</span> | 3.1% | 47.7% | −1,0% (p47) |
-| 🟢 | **AXIA ENERGIA** `AXIA3` | Energia | 46,75 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 39.8% | 🔵 −5,8% (p1) |
-| 🟢 | **SUZANO S.A.** `SUZB3` | Papel/Celulose | 52,81 <span style="color:#f85149" title="caiu">▼</span> | 38.3% | 0.0% | +0,7% (p77) |
-| 🟢 | **VIBRA** `VBBR3` | Energia | 31,21 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 32.0% | 🔵 −5,2% (p2) |
-| 🟢 | **GERDAU** `GGBR4` | Siderurgia | 25,81 <span style="color:#3fb950" title="subiu">▲</span> | 30.5% | 0.0% | +0,0% (p39) |
-| 🟢 | **ULTRAPAR** `UGPA3` | Outros | 30,34 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 19.5% | 🔵 −3,7% (p2) |
-| 🟢 | **VALE** `VALE3` | Mineração | 58,55 <span style="color:#3fb950" title="subiu">▲</span> | 16.4% | 0.0% | 🔴 +1,4% (p97) |
-| 🟢 | **PRIO** `PRIO3` | Petróleo | 58,80 <span style="color:#f85149" title="caiu">▼</span> | 15.6% | 0.0% | 🔵 −4,8% (p9) |
-| 🟢 | **TELEF BRASIL** `VIVT3` | Outros | 34,38 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 14.1% | 🔵 −1,8% (p8) |
-| 🟢 | **BRASIL** `BBAS3` | Financeiro | 15,45 <span style="color:#3fb950" title="subiu">▲</span> | 8.6% | 13.3% | −5,3% (p37) |
-| 🟢 | **LOCALIZA** `RENT3` | Aluguel | 27,51 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 7.0% | 🔵 −12,5% (p1) |
-| 🟢 | **EMBRAER** `EMBJ3` | Outros | 110,17 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 0.0% | +1,8% (p79) |
+| 🔪 | **SABESP** `SBSP3` | Saneamento | 27,95 <span style="color:#3fb950" title="subiu">▲</span> | 0.8% | 🔪 **99.2%** | 🔵 −5,2% (p1) |
+| 🔪 | **ITAUSA** `ITSA4` | Financeiro | 12,91 <span style="color:#f85149" title="caiu">▼</span> | 0.8% | 🔪 **99.2%** | 🔵 −6,2% (p0) |
+| 🔪 | **REDE D OR** `RDOR3` | Saúde | 37,42 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 🔪 **99.2%** | 🔵 −4,6% (p1) |
+| 🔪 | **PETROBRAS** `PETR4` | Petróleo | 40,93 <span style="color:#3fb950" title="subiu">▲</span> | 0.8% | 🔪 **93.0%** | −2,1% (p38) |
+| 🔵 | **B3** `B3SA3` | Financeiro | 15,24 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **82.8%** | 🔵 −7,3% (p1) |
+| 🔵 | **EQUATORIAL** `EQTL3` | Energia | 35,04 <span style="color:#f85149" title="caiu">▼</span> | 0.8% | 🔵 **77.3%** | 🔵 −6,8% (p1) |
+| 🔵 | **PETROBRAS** `PETR3` | Petróleo | 46,17 <span style="color:#3fb950" title="subiu">▲</span> | 0.8% | 🔵 **74.2%** | −2,1% (p42) |
+| 🔵 | **BRADESCO** `BBDC4` | Financeiro | 14,28 <span style="color:#3fb950" title="subiu">▲</span> | 1.6% | 🔵 **71.1%** | 🔵 −5,7% (p7) |
+| 🔵 | **BTGP BANCO** `BPAC11` | Financeiro | 54,05 <span style="color:#3fb950" title="subiu">▲</span> | 0.8% | 🔵 **68.8%** | 🔵 −8,1% (p1) |
+| 🔵 | **ENEVA** `ENEV3` | Energia | 26,93 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 🔵 **64.8%** | 🔵 −7,0% (p1) |
+| 🔵 | **COPEL** `CPLE3` | Energia | 14,73 <span style="color:#f85149" title="caiu">▼</span> | 0.8% | 🔵 **61.7%** | 🔵 −6,3% (p0) |
+| 🟢 | **AMBEV S/A** `ABEV3` | Consumo | 16,12 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 56.2% | +0,3% (p30) |
+| 🟢 | **USD/BRL** `USDBRL=X` | Câmbio | 5,77 <span style="color:#f85149" title="caiu">▼</span> | 49.2% | 0.0% | +2,5% (p65) |
+| 🟢 | **WEG** `WEGE3` | Industrial | 48,89 <span style="color:#f85149" title="caiu">▼</span> | 2.3% | 47.7% | −1,6% (p32) |
+| 🟢 | **ITAUUNIBANCO** `ITUB4` | Financeiro | 39,24 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 44.5% | 🔵 −6,0% (p1) |
+| 🟢 | **AXIA ENERGIA** `AXIA3` | Energia | 46,53 <span style="color:#f85149" title="caiu">▼</span> | 0.0% | 40.6% | 🔵 −6,2% (p0) |
+| 🟢 | **SUZANO S.A.** `SUZB3` | Papel/Celulose | 52,72 <span style="color:#f85149" title="caiu">▼</span> | 39.8% | 0.0% | +0,5% (p75) |
+| 🟢 | **GERDAU** `GGBR4` | Siderurgia | 25,70 <span style="color:#f85149" title="caiu">▼</span> | 33.6% | 0.0% | −0,4% (p33) |
+| 🟢 | **VIBRA** `VBBR3` | Energia | 31,47 <span style="color:#3fb950" title="subiu">▲</span> | 1.6% | 31.2% | 🔵 −4,4% (p3) |
+| 🟢 | **PRIO** `PRIO3` | Petróleo | 59,03 <span style="color:#3fb950" title="subiu">▲</span> | 17.2% | 0.0% | −4,4% (p11) |
+| 🟢 | **TELEF BRASIL** `VIVT3` | Outros | 34,61 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 14.1% | −1,1% (p23) |
+| 🟢 | **BRASIL** `BBAS3` | Financeiro | 15,64 <span style="color:#3fb950" title="subiu">▲</span> | 12.5% | 5.5% | −4,2% (p44) |
+| 🟢 | **ULTRAPAR** `UGPA3` | Outros | 30,64 <span style="color:#3fb950" title="subiu">▲</span> | 1.6% | 12.5% | 🔵 −2,7% (p10) |
+| 🟢 | **VALE** `VALE3` | Mineração | 58,31 <span style="color:#f85149" title="caiu">▼</span> | 10.2% | 0.0% | 🔴 +1,0% (p90) |
+| 🟢 | **LOCALIZA** `RENT3` | Aluguel | 27,61 <span style="color:#3fb950" title="subiu">▲</span> | 0.0% | 4.7% | 🔵 −12,1% (p1) |
+| 🟢 | **EMBRAER** `EMBJ3` | Outros | 108,71 <span style="color:#f85149" title="caiu">▼</span> | 1.6% | 3.1% | +0,4% (p62) |
 
 <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 candles de 15 min — **≈ 7,6 pregões**, medido em 33 barras por pregão — e, entre parênteses, o percentil dessa distância nos 500 candles anteriores (**≈ 15 pregões**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 08/12/2026 11:30 BRT (leitura da barra de 2026-12-08 11:15 BRT · preço da corretora, tempo real).*
+*Página atualizada em 08/12/2026 11:45 BRT (leitura da barra de 2026-12-08 11:30 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
