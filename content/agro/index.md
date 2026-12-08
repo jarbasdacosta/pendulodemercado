@@ -1,22 +1,10 @@
 ---
 title: "🌾 Agro: resumo das commodities"
-date: 2026-12-07
-pregao: 2026-12-04
+date: 2026-12-08
+pregao: 2026-12-07
 ---
 
-*Dados da B3 de 04/12/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 22:05*
-
-
-<!-- NOTAS-INICIO -->
-> [!danger]- 3 pontos de atenção nesta página
-> **⛔ Forma de curva não é sinal de compra** — Backwardation não quer dizer que o preço vai subir: quer dizer que está apertado agora. O aperto costuma se resolver por queda do vencimento curto, não por alta do longo.
->
-> **⚠️ A base sai para boi, milho e etanol — não para café e soja** — Para esses três a B3 publica indicador de preço físico em reais, com a unidade na descrição. Para café e soja a referência publicada é a curva do mercado externo (ICE, Chicago, FOB Santos), em centavo de libra e centavo de bushel. Subtrair isso de um ajuste em reais daria um número grande e sem significado, então a conta é bloqueada.
->
-> **ℹ️ O indicador do boi mudou de provedor em fevereiro de 2025** — Os contratos de boi gordo com vencimento a partir de fev/2025 são liquidados pelo Indicador do Boi DATAGRO, não mais pelo Cepea/B3. Milho e etanol seguem com o Cepea. Por isso esta página imprime a descrição que a própria B3 publica, em vez de atribuir o indicador a um provedor — texto escrito à mão envelhece sem avisar.
->
-> *Todos os pontos de atenção do site estão juntos em [Avisos](/avisos/).*
-<!-- NOTAS-FIM -->
+*Dados da B3 de 07/12/2026 · CFTC de 01/12/2026 · página gerada em 08/12/2026 07:44*
 
 Uma linha por commodity, com o que está fora do comum hoje, e um quadro com a posição dos
 grandes especuladores contra a dos comerciais nas 12. O detalhe de cada uma, com a curva da B3,
@@ -29,16 +17,16 @@ produção, estoque e fundos, fica na página dela.
 
 | Commodity | Na B3 (vencimento mais próximo, no dia) | Curva na B3 | Fundos na CFTC (nível histórico) | Fora do comum |
 |---|---|---|---|---|
-| [☕ Café](cafe) | US\$ 326,15 (−1,47%) · ICF | vira no meio (safra) | **neutros** · 42% da série · 3 anos: 1% | na página |
-| [🌱 Soja](soja) | US\$ 27,73 (−0,32%) · SJC | plana | **neutros** · 56% da série · 3 anos: 77% | nada |
+| [☕ Café](cafe) | US\$ 327,30 (+0,35%) · ICF | vira no meio (safra) | **neutros** · 42% da série · 3 anos: 1% | na página |
+| [🌱 Soja](soja) | US\$ 27,66 (−0,26%) · SJC | plana | **neutros** · 56% da série · 3 anos: 77% | nada |
 | [🌱 Farelo de soja](farelo-de-soja) | — | — | **muito comprados** · 93% da série · 3 anos: 96% | Fundos num extremo |
 | [🌱 Óleo de soja](oleo-de-soja) | — | — | **vendidos** · 32% da série · 3 anos: 39% | nada |
-| [🌽 Milho](milho) | R\$ 69,14 (−0,68%) · CCM | sobe 15,1% | **vendidos** · 25% da série · 3 anos: 46% | nada |
+| [🌽 Milho](milho) | R\$ 68,65 (−0,71%) · CCM | sobe 16,4% | **vendidos** · 25% da série · 3 anos: 46% | nada |
 | [🌾 Trigo](trigo) | — | — | **vendidos** · 19% da série · 3 anos: 37% | nada |
 | [🍚 Arroz](arroz) | — | — | **muito comprados** · 95% da série · 3 anos: 90% | Produção mundial muito diferente da anterior; Fundos num extremo |
-| [🍬 Açúcar](acucar) | R\$ 3.149,50 (+0,40%) · ETH | vira no meio (safra) | **neutros** · 64% da série · 3 anos: 90% | nada |
+| [🍬 Açúcar](acucar) | R\$ 3.197,50 (+1,52%) · ETH | vira no meio (safra) | **neutros** · 64% da série · 3 anos: 90% | nada |
 | [🧵 Algodão](algodao) | — | — | **neutros** · 59% da série · 3 anos: 87% | nada |
-| [🐂 Boi e carne bovina](boi) | R\$ 399,10 (−0,56%) · BGI | sobe 2,3% | **neutros** · 40% da série · 3 anos: 13% | Produção mundial muito diferente da de 3 safras antes |
+| [🐂 Boi e carne bovina](boi) | R\$ 398,15 (−0,24%) · BGI | sobe 3,3% | **neutros** · 40% da série · 3 anos: 13% | Produção mundial muito diferente da de 3 safras antes |
 | [🍊 Suco de laranja](suco-de-laranja) | — | — | **vendidos** · 11% da série · 3 anos: 6% | Fundos num extremo |
 | [🍫 Cacau](cacau) | — | — | **muito vendidos** · 7% da série · 3 anos: 4% | Fundos num extremo |
 
@@ -92,7 +80,7 @@ publicado e não tem mercado.
 > [!abstract] O agro na B3 hoje
 > **5 commodities** com mercado ativo, somando **37 vencimentos** com posição acima de 100 contratos.
 > 
-> Histórico guardado: 35 pregões.
+> Histórico guardado: 36 pregões.
 
 ## O preço físico, e de onde ele vem
 O futuro de cada uma dessas mercadorias é liquidado contra um **indicador de
@@ -104,7 +92,7 @@ A diferença entre os dois chama-se **base**, e é a medida que o produtor usa p
 trava preço na bolsa ou vende no mercado local, e que o especulador usa para saber se o futuro
 está esticado em relação ao que a mercadoria vale de fato.
 
-Os indicadores publicados nas seções Na B3 de cada commodity vêm do **próprio boletim diário da B3** (35
+Os indicadores publicados nas seções Na B3 de cada commodity vêm do **próprio boletim diário da B3** (36
 pregões fechados no arquivo), na tabela de Indicadores Econômicos e Agropecuários. Não há
 raspagem de site nenhum aqui: é a bolsa divulgando a referência que ela mesma usa para
 liquidar. E a descrição de cada indicador aparece como a B3 a publica, em vez de atribuída por
@@ -135,7 +123,7 @@ tabela entrega esse número pronto.
 
 Se a inclinação da curva antecipa o preço à vista — se backwardation forte hoje prevê queda do
 curto adiante — é plausível pela teoria do estoque e **não está medido aqui**. São
-35 pregões de histórico. O arquivo cresce todo dia útil; com alguns anos de
+36 pregões de histórico. O arquivo cresce todo dia útil; com alguns anos de
 curva guardada a pergunta fica respondível, e aí o número substitui a teoria.
 
 ### Quanto custa estar errado
@@ -161,5 +149,5 @@ safra. Quando a curva vira num mês específico, o mercado está dizendo onde a 
 > [!abstract] Confira a conta você mesmo
 > <a href="agro.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar agro.xlsx</a> — os 37 vencimentos com ajuste, posição e valor do contrato, mais a série pregão a pregão.
 > 
-> Fonte: Boletim Diário do Mercado da B3 — *Negócios consolidados*, *Posições em aberto* e *Cadastro de instrumentos*, este último para multiplicador, moeda e data de vencimento. Histórico de 35 pregões arquivados. Os indicadores de preço físico vêm da tabela *Indicadores Econômicos e Agropecuários* do mesmo boletim (35 pregões fechados; 0 arquivo(s) de pregão em andamento descartados).
+> Fonte: Boletim Diário do Mercado da B3 — *Negócios consolidados*, *Posições em aberto* e *Cadastro de instrumentos*, este último para multiplicador, moeda e data de vencimento. Histórico de 36 pregões arquivados. Os indicadores de preço físico vêm da tabela *Indicadores Econômicos e Agropecuários* do mesmo boletim (36 pregões fechados; 0 arquivo(s) de pregão em andamento descartados).
 

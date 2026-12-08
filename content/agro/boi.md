@@ -1,9 +1,9 @@
 ---
 title: "🐂 Boi e carne bovina · Live Cattle (LE, CME)"
-date: 2026-12-07
+date: 2026-12-08
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 22:05*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 08/12/2026 07:44*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -19,31 +19,31 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Boi Gordo · BGI
 
-*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**R\$ 399,10** no vencimento mais próximo
-(30/12/2026, 26 dias), -0,56% no pregão.
-Posição em aberto somando todos os vencimentos: **39.772 contratos**
-(+2,1% no dia).
+**R\$ 398,15** no vencimento mais próximo
+(30/12/2026, 23 dias), -0,24% no pregão.
+Posição em aberto somando todos os vencimentos: **39.538 contratos**
+(-0,6% no dia).
 
 Cada contrato equivale a **330 unidades**, então um contrato vale hoje
-**R\$ 131.703**. É esse número que dimensiona risco, não
+**R\$ 131.390**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 30/12/2026 | BGIZ26 | 26 | **R\$ 399,10** | -0,56% | 19.247 | R\$ 131.703 |
-| 29/01/2027 | BGIF27 | 56 | **R\$ 401,90** | -0,95% | 10.579 | R\$ 132.627 |
-| 26/02/2027 | BGIG27 | 84 | **R\$ 403,55** | -0,87% | 4.877 | R\$ 133.172 |
-| 31/03/2027 | BGIH27 | 117 | **R\$ 404,45** | -0,80% | 3.879 | R\$ 133.468 |
-| 30/04/2027 | BGIJ27 | 147 | **R\$ 400,65** | -1,03% | 379 | R\$ 132.214 |
-| 31/05/2027 | BGIK27 | 178 | **R\$ 398,40** | -0,93% | 616 | R\$ 131.472 |
-| 29/10/2027 | BGIV27 | 329 | **R\$ 408,35** | -0,32% | 195 | R\$ 134.756 |
+| 30/12/2026 | BGIZ26 | 23 | **R\$ 398,15** | -0,24% | 18.544 | R\$ 131.390 |
+| 29/01/2027 | BGIF27 | 53 | **R\$ 404,80** | +0,72% | 10.509 | R\$ 133.584 |
+| 26/02/2027 | BGIG27 | 81 | **R\$ 407,20** | +0,90% | 5.171 | R\$ 134.376 |
+| 31/03/2027 | BGIH27 | 114 | **R\$ 407,25** | +0,69% | 4.092 | R\$ 134.392 |
+| 30/04/2027 | BGIJ27 | 144 | **R\$ 404,05** | +0,85% | 395 | R\$ 133.336 |
+| 31/05/2027 | BGIK27 | 175 | **R\$ 402,15** | +0,94% | 632 | R\$ 132.710 |
+| 29/10/2027 | BGIV27 | 326 | **R\$ 411,25** | +0,71% | 195 | R\$ 135.712 |
 
 
-A curva do boi Gordo **sobe 2,3%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+A curva do boi Gordo **sobe 3,3%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ 0,51 (+0,1%)** — o vencimento mais curto está acima do físico (R\$ 398,59, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 397,92 (*BOI GORDO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ 0,02 (0,0%)** — o vencimento mais curto está acima do físico (R\$ 398,13, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 398,25 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 

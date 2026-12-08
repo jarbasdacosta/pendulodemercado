@@ -1,9 +1,9 @@
 ---
 title: "🌾 Trigo · Chicago SRW Wheat (ZW, CBOT)"
-date: 2026-12-07
+date: 2026-12-08
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025 · CFTC de 01/12/2026 · página gerada em 07/12/2026 22:05*
+*USDA de 11/2026 · CONAB, safra 2025 · CFTC de 01/12/2026 · página gerada em 08/12/2026 07:44*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.

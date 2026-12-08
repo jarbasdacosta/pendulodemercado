@@ -1,12 +1,12 @@
 ---
 title: "☕ Café · Coffee C (KC, ICE)"
-date: 2026-12-07
+date: 2026-12-08
 pregao: 2026-12-07
 aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 07/12/2026 22:05*
+*CEPEA de 07/12/2026 · ICO de 04/12/2026 · CFTC de 01/12/2026 · coletado em 07/12/2026 19:04 · página gerada em 08/12/2026 07:44*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -34,45 +34,45 @@ tiveram posição igual ou menor: nível histórico **neutros**.
 
 ## Na B3 — Café Arábica 4/5 · ICF
 
-*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**US\$ 326,15** no vencimento mais próximo
-(18/12/2026, 14 dias), -1,47% no pregão.
-Posição em aberto somando todos os vencimentos: **7.733 contratos**
-(-0,8% no dia).
+**US\$ 327,30** no vencimento mais próximo
+(18/12/2026, 11 dias), +0,35% no pregão.
+Posição em aberto somando todos os vencimentos: **7.758 contratos**
+(+0,3% no dia).
 
 Cada contrato equivale a **100 unidades**, então um contrato vale hoje
-**US\$ 32.615**. É esse número que dimensiona risco, não
+**US\$ 32.730**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 18/12/2026 | ICFZ26 | 14 | **US\$ 326,15** | -1,47% | 174 | US\$ 32.615 |
-| 22/03/2027 | ICFH27 | 108 | **US\$ 334,70** | -1,43% | 4.760 | US\$ 33.470 |
-| 20/05/2027 | ICFK27 | 167 | **US\$ 328,40** | -0,91% | 1.080 | US\$ 32.840 |
-| 22/09/2027 | ICFU27 | 292 | **US\$ 308,50** | -1,55% | 1.566 | US\$ 30.850 |
-| 21/09/2028 | ICFU28 | 657 | **US\$ 271,95** | -1,75% | 153 | US\$ 27.195 |
+| 18/12/2026 | ICFZ26 | 11 | **US\$ 327,30** | +0,35% | 174 | US\$ 32.730 |
+| 22/03/2027 | ICFH27 | 105 | **US\$ 335,85** | +0,34% | 4.793 | US\$ 33.585 |
+| 20/05/2027 | ICFK27 | 164 | **US\$ 327,75** | -0,20% | 1.072 | US\$ 32.775 |
+| 22/09/2027 | ICFU27 | 289 | **US\$ 309,65** | +0,37% | 1.566 | US\$ 30.965 |
+| 21/09/2028 | ICFU28 | 654 | **US\$ 270,00** | -0,72% | 153 | US\$ 27.000 |
 
 
 A curva do café Arábica 4/5 **vira em 22/03/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
 
-**Contra ICE (Nova York), fechamento de 04/12/2026 às 13h30 de Nova York (15h30 de Brasília) via Yahoo Finance.** A B3 publica, para cada vencimento do café arábica 4/5, o preço do contrato de café arábica tipo C em ICE — cotado em centavos de dólar por libra-peso. Convertendo para a mesma unidade do contrato daqui:
+**Contra ICE (Nova York), fechamento de 07/12/2026 às 13h30 de Nova York (15h30 de Brasília) via Yahoo Finance.** A B3 publica, para cada vencimento do café arábica 4/5, o preço do contrato de café arábica tipo C em ICE — cotado em centavos de dólar por libra-peso. Convertendo para a mesma unidade do contrato daqui:
 
 
 | Vencimento | Dias | KC lá fora | Convertido | Ajuste na B3 | Diferença |
 |---|---|---|---|---|---|
-| 18/12/2026 | 14 | 271,95 | US\$ 359,73 | US\$ 326,15 | -9,33% |
-| 22/03/2027 | 108 | 267,95 | US\$ 354,44 | US\$ 334,70 | -5,57% |
-| 20/05/2027 | 167 | 262,40 | US\$ 347,10 | US\$ 328,40 | -5,39% |
-| 22/09/2027 | 292 | 253,80 | US\$ 335,72 | US\$ 308,50 | -8,11% |
+| 18/12/2026 | 11 | 269,00 | US\$ 355,83 | US\$ 327,30 | -8,02% |
+| 22/03/2027 | 105 | 267,80 | US\$ 354,24 | US\$ 335,85 | -5,19% |
+| 20/05/2027 | 164 | 261,60 | US\$ 346,04 | US\$ 327,75 | -5,28% |
+| 22/09/2027 | 289 | 252,05 | US\$ 333,41 | US\$ 309,65 | -7,12% |
 
 
 
-O contrato daqui negocia com **desconto médio de 7,1%** contra a referência externa, e ele **não é uniforme**: o mais largo está em 18/12/2026 (9,3%) e o mais estreito em 20/05/2027 (5,4%).
+O contrato daqui negocia com **desconto médio de 6,4%** contra a referência externa, e ele **não é uniforme**: o mais largo está em 18/12/2026 (8,0%) e o mais estreito em 22/03/2027 (5,2%).
 
 **É aqui que mora a informação.** Esse desconto é o preço que o mercado atribui à diferença entre o produto brasileiro e o padrão negociado lá fora: tipo, qualidade, local de entrega e custo de levar a mercadoria até o comprador internacional. Ele muda devagar, e é justamente por isso que serve de referência: quando se afasta do normal, ou mudou alguma coisa na oferta brasileira, ou alguém está pagando caro demais por um dos dois lados. Quem acompanha esse número ao longo do tempo tem uma régua; quem olha só o preço absoluto não tem.
 
-**Onde olhar primeiro:** 18/12/2026, o vencimento em que o produto daqui está mais barato contra o de fora (9,3% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
+**Onde olhar primeiro:** 18/12/2026, o vencimento em que o produto daqui está mais barato contra o de fora (8,0% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
 
 ## Físico no Brasil — CEPEA/ESALQ
 

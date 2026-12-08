@@ -1,9 +1,9 @@
 ---
 title: "🌱 Soja · Soybeans (ZS, CBOT)"
-date: 2026-12-07
+date: 2026-12-08
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 07/12/2026 22:05*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 08/12/2026 07:44*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -21,36 +21,36 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Minicontrato de Soja do CME Group · SJC
 
-*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**US\$ 27,73** no vencimento mais próximo
-(29/12/2026, 25 dias), -0,32% no pregão.
-Posição em aberto somando todos os vencimentos: **4.111 contratos**
-(-0,6% no dia).
+**US\$ 27,66** no vencimento mais próximo
+(29/12/2026, 22 dias), -0,26% no pregão.
+Posição em aberto somando todos os vencimentos: **5.385 contratos**
+(+31,0% no dia).
 
 Cada contrato equivale a **450 unidades**, então um contrato vale hoje
-**US\$ 12.480**. É esse número que dimensiona risco, não
+**US\$ 12.448**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 29/12/2026 | SJCF27 | 25 | **US\$ 27,73** | -0,32% | 1.605 | US\$ 12.480 |
-| 25/02/2027 | SJCH27 | 83 | **US\$ 27,76** | -0,44% | 454 | US\$ 12.490 |
-| 29/04/2027 | SJCK27 | 146 | **US\$ 27,86** | -0,51% | 1.877 | US\$ 12.537 |
-| 29/06/2027 | SJCN27 | 207 | **US\$ 27,93** | -0,55% | 175 | US\$ 12.567 |
+| 29/12/2026 | SJCF27 | 22 | **US\$ 27,66** | -0,26% | 1.564 | US\$ 12.448 |
+| 25/02/2027 | SJCH27 | 80 | **US\$ 27,61** | -0,52% | 1.828 | US\$ 12.426 |
+| 29/04/2027 | SJCK27 | 143 | **US\$ 27,72** | -0,51% | 1.818 | US\$ 12.473 |
+| 29/06/2027 | SJCN27 | 204 | **US\$ 27,77** | -0,55% | 175 | US\$ 12.498 |
 
 
-A curva do minicontrato de Soja do CME Group está **plana** (+0,7% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
+A curva do minicontrato de Soja do CME Group está **plana** (+0,4% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
 
 **Contra CME Group (Chicago).** A B3 publica, para cada vencimento do minicontrato de soja do cme group, o preço do contrato de soja em CME Group — cotado em centavos de dólar por bushel. Convertendo para a mesma unidade do contrato daqui:
 
 
 | Vencimento | Dias | YK lá fora | Convertido | Ajuste na B3 | Diferença |
 |---|---|---|---|---|---|
-| 29/12/2026 | 25 | 1.258,00 | US\$ 27,73 | US\$ 27,73 | 0,00% |
-| 25/02/2027 | 83 | 1.259,00 | US\$ 27,76 | US\$ 27,76 | 0,00% |
-| 29/04/2027 | 146 | 1.263,75 | US\$ 27,86 | US\$ 27,86 | 0,00% |
-| 29/06/2027 | 207 | 1.266,75 | US\$ 27,93 | US\$ 27,93 | 0,00% |
+| 29/12/2026 | 22 | 1.254,75 | US\$ 27,66 | US\$ 27,66 | 0,00% |
+| 25/02/2027 | 80 | 1.252,50 | US\$ 27,61 | US\$ 27,61 | 0,00% |
+| 29/04/2027 | 143 | 1.257,25 | US\$ 27,72 | US\$ 27,72 | 0,00% |
+| 29/06/2027 | 204 | 1.259,75 | US\$ 27,77 | US\$ 27,77 | 0,00% |
 
 
 

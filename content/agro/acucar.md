@@ -1,9 +1,9 @@
 ---
 title: "🍬 Açúcar · Sugar No. 11 (SB, ICE)"
-date: 2026-12-07
+date: 2026-12-08
 ---
 
-*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 07/12/2026 22:05*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 08/12/2026 07:44*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -19,38 +19,38 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Etanol Hidratado · ETH
 
-*Dados da B3 de 04/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**R\$ 3.149,50** no vencimento mais próximo
-(30/12/2026, 26 dias), +0,40% no pregão.
-Posição em aberto somando todos os vencimentos: **19.197 contratos**
-(0,0% no dia).
+**R\$ 3.197,50** no vencimento mais próximo
+(30/12/2026, 23 dias), +1,52% no pregão.
+Posição em aberto somando todos os vencimentos: **19.378 contratos**
+(+0,9% no dia).
 
 Cada contrato equivale a **30 unidades**, então um contrato vale hoje
-**R\$ 94.485**. É esse número que dimensiona risco, não
+**R\$ 95.925**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 30/12/2026 | ETHZ26 | 26 | **R\$ 3.149,50** | +0,40% | 4.790 | R\$ 94.485 |
-| 29/01/2027 | ETHF27 | 56 | **R\$ 3.210,00** | +0,55% | 6.501 | R\$ 96.300 |
-| 26/02/2027 | ETHG27 | 84 | **R\$ 3.198,50** | +0,27% | 4.909 | R\$ 95.955 |
-| 31/03/2027 | ETHH27 | 117 | **R\$ 3.062,00** | +0,41% | 1.547 | R\$ 91.860 |
-| 30/06/2027 | ETHM27 | 208 | **R\$ 2.576,00** | +0,41% | 205 | R\$ 77.280 |
-| 30/07/2027 | ETHN27 | 238 | **R\$ 2.576,00** | +0,41% | 205 | R\$ 77.280 |
-| 31/08/2027 | ETHQ27 | 270 | **R\$ 2.576,00** | +0,41% | 205 | R\$ 77.280 |
-| 30/09/2027 | ETHU27 | 300 | **R\$ 2.623,00** | +0,40% | 205 | R\$ 78.690 |
-| 29/10/2027 | ETHV27 | 329 | **R\$ 2.663,00** | +0,40% | 105 | R\$ 79.890 |
-| 30/11/2027 | ETHX27 | 361 | **R\$ 2.718,00** | +0,41% | 105 | R\$ 81.540 |
-| 30/12/2027 | ETHZ27 | 391 | **R\$ 2.770,50** | +0,40% | 105 | R\$ 83.115 |
-| 31/01/2028 | ETHF28 | 423 | **R\$ 2.800,00** | +0,41% | 105 | R\$ 84.000 |
-| 25/02/2028 | ETHG28 | 448 | **R\$ 2.800,00** | +0,41% | 105 | R\$ 84.000 |
-| 31/03/2028 | ETHH28 | 483 | **R\$ 2.753,50** | +0,40% | 105 | R\$ 82.605 |
+| 30/12/2026 | ETHZ26 | 23 | **R\$ 3.197,50** | +1,52% | 4.790 | R\$ 95.925 |
+| 29/01/2027 | ETHF27 | 53 | **R\$ 3.258,50** | +1,51% | 6.651 | R\$ 97.755 |
+| 26/02/2027 | ETHG27 | 81 | **R\$ 3.248,00** | +1,55% | 4.940 | R\$ 97.440 |
+| 31/03/2027 | ETHH27 | 114 | **R\$ 3.100,00** | +1,24% | 1.547 | R\$ 93.000 |
+| 30/06/2027 | ETHM27 | 205 | **R\$ 2.600,00** | +0,93% | 205 | R\$ 78.000 |
+| 30/07/2027 | ETHN27 | 235 | **R\$ 2.600,00** | +0,93% | 205 | R\$ 78.000 |
+| 31/08/2027 | ETHQ27 | 267 | **R\$ 2.600,00** | +0,93% | 205 | R\$ 78.000 |
+| 30/09/2027 | ETHU27 | 297 | **R\$ 2.663,00** | +1,52% | 205 | R\$ 79.890 |
+| 29/10/2027 | ETHV27 | 326 | **R\$ 2.703,50** | +1,52% | 105 | R\$ 81.105 |
+| 30/11/2027 | ETHX27 | 358 | **R\$ 2.759,50** | +1,53% | 105 | R\$ 82.785 |
+| 30/12/2027 | ETHZ27 | 388 | **R\$ 2.813,00** | +1,53% | 105 | R\$ 84.390 |
+| 31/01/2028 | ETHF28 | 420 | **R\$ 2.843,00** | +1,54% | 105 | R\$ 85.290 |
+| 25/02/2028 | ETHG28 | 445 | **R\$ 2.843,00** | +1,54% | 105 | R\$ 85.290 |
+| 31/03/2028 | ETHH28 | 480 | **R\$ 2.795,50** | +1,53% | 105 | R\$ 83.865 |
 
 
 A curva do etanol Hidratado **vira em 30/06/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
 
-**Base: R\$ 69,50 (+2,3%)** — o vencimento mais curto está acima do físico (R\$ 3.080,00, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** etanol hidratado, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 3.074,00 (*ETANOL - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ 127,00 (+4,1%)** — o vencimento mais curto está acima do físico (R\$ 3.070,50, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** etanol hidratado, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 3.074,00 (*ETANOL - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 
