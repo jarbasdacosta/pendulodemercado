@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*31 mudança(s) registrada(s) · página escrita em 08/12/2026 14:15*
+*32 mudança(s) registrada(s) · página escrita em 08/12/2026 14:30*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (9 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 08/12/2026 14:30 | Grade M15 do MT5 | divergência em: IBOV → sem divergência | 0 barra(s) fora do lugar em 0 de 28 arquivos · medido em 08/12/2026 às 14h30 |
 | 08/12/2026 14:15 | Grade M15 do MT5 | sem divergência → divergência em: IBOV | 4 barra(s) fora do lugar em 1 de 28 arquivos · medido em 08/12/2026 às 14h15 |
 | 08/12/2026 09:01 | Régua de linhas em todo o acervo | divergência em: BTBLoanBalance 05/11 (encolhido), BTBLoanBalance 12/11 (encolhido), BTBLoanBalance 26/11 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), EconomicIndicators 06/11 (encolhido), EconomicIndicators 26/11 (encolhido) → divergência em: AnalyticalFramework2 03/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido) | 2.368 arquivos de 68 tabelas medidos · 2 em alarme · 31 perda(s) definitiva(s) · 16 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 08/12/2026 às 09h01 |
 | 08/12/2026 03:19 | Conteúdo fora da curva | sem divergência → divergência em: ConsolidatedTradesEquities | pregão 07/12/2026 · abaixo da metade da mediana e também do menor dos dez pregões de referência |

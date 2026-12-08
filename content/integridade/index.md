@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **07/12/2026**, com 61 tabelas no acervo · página gerada em 08/12/2026 14:15*
+*Pregão conferido: **07/12/2026**, com 61 tabelas no acervo · página gerada em 08/12/2026 14:30*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
 | Páginas publicadas | 401 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 08/12 14:15 |
+| Página escrita mais recentemente | 08/12 14:30 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -125,7 +125,7 @@ Pregão mais recente declarado por alguma página: **08/12/2026**.
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 15.9 |
 | `espectro/index.md` | 04/12 21:10 | 3.7 |
 | `ofertas.md` | 05/12 07:15 | 3.3 |
-| `por-onde-comecar.md` | 05/12 10:51 | 3.1 |
+| `por-onde-comecar.md` | 05/12 10:51 | 3.2 |
 
 ### Página sem data de dado declarada
 
@@ -260,7 +260,7 @@ Derivativos com preço diferente: `BITZ26`, `DITN27`, `GLDZ26`, `SOLZ26`.
 
 ### 2 arquivos em alarme
 
-Medido em 08/12/2026 às 14h15: **2.368 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 07/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 08/12/2026 às 14h30: **2.368 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 07/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -284,15 +284,9 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 ## 7 · Grade M15 do MT5
 
-**4 barra(s) fora do lugar** em 1 de 28 arquivos M15 · medido em 08/12/2026 às 14h15
+**0 barra(s) fora do lugar** em 0 de 28 arquivos M15 · medido em 08/12/2026 às 14h30
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
-
-Dias atingidos: 08/12/2026 (4 barras).
-
-| arquivo | barras no arquivo | fora do lugar | dias |
-|---|---:|---:|---|
-| `IBOV_M15.csv` | 3.821 | 4 | 08/12/2026 |
 
 ## O que a auditoria viu mudar
 
@@ -304,7 +298,7 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 |---|---|---|
 | Boletim contra o arquivo consolidado da B3 | sem divergência | 06/12/2026 14:47 |
 | Conteúdo fora da curva — magro é o arquivo do dia abaixo da metade da mediana e também do menor dos dez pregões anteriores | divergência em: ConsolidatedTradesEquities | 08/12/2026 03:19 |
-| Grade M15 do MT5 | sem divergência | 07/12/2026 18:36 |
+| Grade M15 do MT5 | divergência em: IBOV | 08/12/2026 14:15 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
 | Régua de linhas em todo o acervo | divergência em: AnalyticalFramework2 03/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido) | 08/12/2026 09:01 |
@@ -312,7 +306,7 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**30 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**31 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 
