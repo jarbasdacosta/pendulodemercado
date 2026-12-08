@@ -33,7 +33,7 @@ pregao: 2026-12-08
 |---|---|
 | 🔴 ζ Topo — preço esticado acima da tendência | 🔴 **99%** |
 | ζ Fundo — preço esticado abaixo da tendência | 0% |
-| 🔴 Zona | VERMELHO |
+| ⏸️ Zona | PÓS-QUEDA |
 | 📊 Ibovespa | 167.726 pts <span style="color:#f85149" title="caiu">▼</span> (−0,08%) |
 | 📏 Distância da média | 🔵 −3,0% (p8) |
 | 🛰️ Fonte do preço | preço da corretora, tempo real |
@@ -46,9 +46,9 @@ pregao: 2026-12-08
 
 | Início do candle | Fechamento | Zona | Evento | ζ Topo | ζ Fundo | Dist. média |
 |---|---|---|---|---|---|---|
-| 2026-12-08 18:00 | 167.726 <span style="color:#f85149" title="caiu">▼</span> | 🔴 |  | 🔴 **99%** | **0%** | 🔵 −3,0% (p8) |
-| 2026-12-08 17:45 | 167.852 <span style="color:#3fb950" title="subiu">▲</span> | 🔴 |  | 🔴 **98%** | **1%** | 🔵 −2,9% (p9) |
-| 2026-12-08 17:30 | 167.826 <span style="color:#3fb950" title="subiu">▲</span> | 🟡 |  | 🟡 **75%** | **2%** | 🔵 −3,0% (p8) |
+| 2026-12-08 18:00 | 167.726 <span style="color:#f85149" title="caiu">▼</span> | ⏸️ |  | 🔴 **99%** | **0%** | 🔵 −3,0% (p8) |
+| 2026-12-08 17:45 | 167.852 <span style="color:#3fb950" title="subiu">▲</span> | ⏸️ |  | 🔴 **98%** | **1%** | 🔵 −2,9% (p9) |
+| 2026-12-08 17:30 | 167.826 <span style="color:#3fb950" title="subiu">▲</span> | ⏸️ |  | 🟡 **75%** | **2%** | 🔵 −3,0% (p8) |
 | 2026-12-08 17:15 | 167.741 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 |  | **55%** | **1%** | 🔵 −3,0% (p7) |
 | 2026-12-08 17:00 | 167.623 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 |  | **51%** | **0%** | 🔵 −3,1% (p7) |
 | 2026-12-08 16:45 | 167.377 <span style="color:#f85149" title="caiu">▼</span> | 🟢 |  | **47%** | **0%** | 🔵 −3,3% (p5) |
@@ -123,7 +123,7 @@ pregao: 2026-12-08
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 08/12/2026 19:07 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
+*Página atualizada em 08/12/2026 20:16 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.

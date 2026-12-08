@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 08/12/2026 19:45 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 08/12/2026 20:16 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · ter, 08/12/2026 · 20 eventos
+### Hoje · ter, 08/12/2026 · 21 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **18:00** | IMA · 15 min | ⏸️ VERMELHO de 08/12 é pós-queda, não topo | O ζ Topo acendeu com o preço 3,0% abaixo da média de 252 barras de 15 min: é a queda que parou acima da curva do ajuste, não esticamento para cima. Não é topo — não trate este alerta como sinal para vender ou ficar vendido. Medido desde 15/06/2026: nos 4 casos assim, o IBOV estava mais alto 2 pregões depois em 4 (média +2,3%) e caiu 1% ou mais em 1; com o preço acima da média, caiu 1% ou mais em 7 de 11. Amostra pequena: é leitura de risco, e o risco é de quem opera. | — |
 | **18:00** | IMA · 15 min | 🔴 Zona mudou: AMARELO → VERMELHO | Risco 98% · ζ Topo 98% · ζ Fundo 1% · LPPL 0% | — |
 | **18:00** | IMA · 15 min | 🔴 ζ Topo entrou em nível EXTREMO | Risco 98% · ζ Topo 98% · ζ Fundo 1% · LPPL 0% | ✅ |
 | **17:45** | IMA · 15 min | 🟡 Zona mudou: VERDE → AMARELO | Risco 75% · ζ Topo 75% · ζ Fundo 2% · LPPL 0% | — |
@@ -217,7 +218,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 326 | 20 | 33 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 322 | 20 | 33 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 151 | 39 | 43 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
