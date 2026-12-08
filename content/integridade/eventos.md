@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*26 mudança(s) registrada(s) · página escrita em 07/12/2026 20:50*
+*27 mudança(s) registrada(s) · página escrita em 07/12/2026 21:34*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (7 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 07/12/2026 21:34 | Régua de linhas em todo o acervo | sem divergência → divergência em: BTBLoanBalance 05/11 (encolhido), BTBLoanBalance 12/11 (encolhido), BTBLoanBalance 26/11 (encolhido), EconomicIndicators 06/11 (encolhido), EconomicIndicators 26/11 (encolhido) | 2.307 arquivos de 68 tabelas medidos · 5 em alarme · 31 perda(s) definitiva(s) · 13 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 07/12/2026 às 21h34 |
 | 07/12/2026 18:36 | Grade M15 do MT5 | divergência em: ABEV3, AXIA3, B3SA3, BBAS3, BBDC4, BPAC11 e mais 16 → sem divergência | 0 barra(s) fora do lugar em 0 de 28 arquivos · medido em 07/12/2026 às 18h36 |
 | 07/12/2026 15:18 | Grade M15 do MT5 | Passou a ser acompanhado: divergência em: ABEV3, AXIA3, B3SA3, BBAS3, BBDC4, BPAC11 e mais 16 | 242 barra(s) fora do lugar em 22 de 28 arquivos · medido em 07/12/2026 às 15h18 |
 | 07/12/2026 14:23 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesRVAfter 03/11 (encolhido), ConsolidatedTradesRVAfter 04/11 (encolhido), ConsolidatedTradesRVAfter 05/11 (encolhido), ConsolidatedTradesRVAfter 09/11 (encolhido), ConsolidatedTradesRVAfter 10/11 (encolhido), ConsolidatedTradesRVAfter 11/11 (encolhido) e mais 64 → sem divergência | 2.307 arquivos de 68 tabelas medidos · 0 em alarme · 31 perda(s) definitiva(s) · 13 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 07/12/2026 às 14h23 |
