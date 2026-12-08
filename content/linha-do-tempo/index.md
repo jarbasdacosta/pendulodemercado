@@ -1,11 +1,11 @@
 ---
 title: "🔔 Linha do tempo"
-date: 2026-12-07
+date: 2026-12-08
 description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais recente para o mais antigo"
 tags: [eventos]
 ---
 
-*Atualizada 07/12/2026 22:10 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 08/12/2026 03:19 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,7 +18,27 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · seg, 07/12/2026 · 6 eventos
+### Hoje · ter, 08/12/2026 · 15 eventos
+
+| Hora | Módulo | Evento | Detalhe | 📲 |
+|---|---|---|---|---|
+| **03:18** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 07/12/2026 · 1.364.658 contratos em aberto · ajuste 169.351,00 (-0,9% no dia) · preço cai com posição nova entrando | — |
+| **03:18** | Derivativos · WDO | 📊 Dinheiro novo comprando → Dinheiro novo vendendo ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 07/12/2026 · 1.035.568 contratos em aberto · ajuste 5.693,97 (-0,4% no dia) · preço cai com posição nova entrando | — |
+| **03:18** | Derivativos · DOL | 📊 Dinheiro novo comprando → Sem direção ⏱ | Dólar Comercial · fechamento do pregão de 07/12/2026 · 802.581 contratos em aberto · ajuste 5.693,97 (-0,4% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **03:18** | Derivativos · IND | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Ibovespa · fechamento do pregão de 07/12/2026 · 211.348 contratos em aberto · ajuste 169.351,00 (-0,9% no dia) · preço cai com posição nova entrando | — |
+| **03:18** | Derivativos · WSP | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Microcontrato de Índice S&P500 · fechamento do pregão de 07/12/2026 · 104.205 contratos em aberto · ajuste 7.230,25 (-1,1% no dia) · preço cai com os dois lados desmontando | — |
+| **03:18** | Derivativos · BIT | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Futuro de Bitcoin · fechamento do pregão de 07/12/2026 · 29.549 contratos em aberto · ajuste 272.646,47 (-2,1% no dia) · preço cai com os dois lados desmontando | — |
+| **03:18** | Derivativos · DAP | 📊 Liquidação → Dinheiro novo comprando ⏱ | Cupom de IPCA · fechamento do pregão de 07/12/2026 · 3.544.684 contratos em aberto · ajuste 89.156,09 (0,0% no dia) · preço sobe com posição nova entrando | — |
+| **03:18** | Derivativos · ISP | 📊 Sem direção → Dinheiro novo vendendo ⏱ | BVMF de Índice S&P500 · fechamento do pregão de 07/12/2026 · 10.919 contratos em aberto · ajuste 7.230,25 (-1,1% no dia) · preço cai com posição nova entrando | — |
+| **03:18** | Derivativos · BGI | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Boi Gordo · fechamento do pregão de 07/12/2026 · 39.590 contratos em aberto · ajuste 398,15 (-0,2% no dia) · preço cai com os dois lados desmontando | — |
+| **03:18** | Derivativos · DDI | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Cupom Cambial de DI1 · fechamento do pregão de 07/12/2026 · 4.626.543 contratos em aberto · ajuste 99.099,35 (-0,4% no dia) · preço cai com posição nova entrando | — |
+| **03:18** | Derivativos · SJC | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 07/12/2026 · 5.476 contratos em aberto · ajuste 27,61 (-0,5% no dia) · preço cai com posição nova entrando | — |
+| **03:18** | Derivativos · ICF | 📊 Liquidação → Sem direção ⏱ | Café Arábica 4/5 · fechamento do pregão de 07/12/2026 · 7.778 contratos em aberto · ajuste 335,85 (+0,3% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **03:18** | Derivativos · GLD | 📊 Dinheiro novo comprando → Sem direção ⏱ | FUTURO OURO FINO · fechamento do pregão de 07/12/2026 · 154.728 contratos em aberto · ajuste 3.802,00 (+0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **03:18** | Derivativos · ETH | 📊 Sem direção → Dinheiro novo comprando ⏱ | Etanol Hidratado · fechamento do pregão de 07/12/2026 · 19.378 contratos em aberto · ajuste 3.258,50 (+1,5% no dia) · preço sobe com posição nova entrando | — |
+| **03:18** | Derivativos · VALEO | 📊 Dinheiro novo comprando → Sem direção ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 07/12/2026 · 2.473.900 contratos em aberto · ajuste 58,58 (-0,2% no dia) · variação pequena demais para o padrão deste contrato | — |
+
+### seg, 07/12/2026 · 6 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -186,19 +206,13 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **09:49** | Derivativos · SJC | 📊 Passou a ser acompanhado: Dinheiro novo comprando ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 01/12/2026 · 4.226 contratos em aberto · ajuste 28,10 (+0,6% no dia) · preço sobe com posição nova entrando | — |
 | **09:49** | Derivativos · VALEO | 📊 Passou a ser acompanhado: Liquidação ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 01/12/2026 · 2.432.200 contratos em aberto · ajuste 57,47 (-0,9% no dia) · preço cai com os dois lados desmontando | — |
 
-### ter, 01/12/2026 · 1 evento
-
-| Hora | Módulo | Evento | Detalhe | 📲 |
-|---|---|---|---|---|
-| **16:15** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 0% · ζ Topo 0% · ζ Fundo 63% · LPPL 0% | ✅ |
-
 ## Histórico por ano
 
 Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 306 | 20 | 31 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 321 | 20 | 31 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 154 | 40 | 44 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |
