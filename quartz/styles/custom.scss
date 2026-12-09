@@ -244,3 +244,80 @@ body[data-slug^="fundamentos/"] article table:has(tr > *:nth-child(9)) {
     min-width: 9.5rem;
   }
 }
+
+/* fundamentos-planilha v1 (09/12/2026, pedido do dono: "parecido com uma planilha ou com quadros definidos"): o
+   balanco no formato Tesouraria/NCG/CDG e a aplicacao e fontes dos recursos das paginas de fundamentos. So a
+   classe fund-planilha, que so as paginas de fundamentos escrevem. Escrito por patch_fundamentos_planilha_v1. */
+article table.fund-planilha {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.6rem 0 1.2rem 0;
+  font-size: 0.82rem;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+  th,
+  td {
+    border: 1px solid var(--lightgray);
+    padding: 0.22rem 0.5rem;
+    vertical-align: middle;
+  }
+  thead th {
+    background: var(--lightgray);
+    color: var(--dark);
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  thead tr.un th {
+    background: var(--highlight);
+    font-weight: 600;
+    font-size: 0.74rem;
+    letter-spacing: 0;
+    color: var(--darkgray);
+  }
+  td.n {
+    text-align: right;
+    white-space: nowrap;
+  }
+  td.r {
+    text-align: right;
+    font-style: italic;
+    color: var(--darkgray);
+  }
+  td.g {
+    width: 1.9rem;
+    padding: 0.3rem 0.15rem;
+    text-align: center;
+    background: var(--highlight);
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    span {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      white-space: nowrap;
+    }
+  }
+  td.ind {
+    color: var(--darkgray);
+  }
+  td.ind:first-child,
+  td.ind:nth-child(4) {
+    padding-left: 1.2rem;
+  }
+  td.bt {
+    font-weight: 700;
+  }
+  tr.sub td {
+    font-weight: 700;
+    border-top: 3px double var(--gray);
+  }
+  tr.tot td {
+    font-weight: 800;
+    border-top: 2px solid var(--darkgray);
+    background: var(--highlight);
+  }
+  td.saldo {
+    font-weight: 800;
+  }
+}

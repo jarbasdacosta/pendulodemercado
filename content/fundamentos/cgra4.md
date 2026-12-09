@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `GRAZZIOTIN S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:13*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -30,36 +30,11 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *R$ milhões, balanço de 30/09/2026. As contas do balanço entregue à CVM, reagrupadas pelo ritmo com que giram: **Tesouraria** (o dinheiro e a dívida de curto prazo), **NCG** (o que gira com a operação) e **CDG** (o permanente e quem o financia). O saldo da tesouraria e o da NCG são ativo menos passivo; o do CDG é passivo mais PL menos ativo. Sempre T = CDG − NCG.*
 
-
-|  | Ativo | R$ mi | Subtotal | Passivo + PL | R$ mi | Subtotal | Saldo |
-|---|---|---|---|---|---|---|---|
-| **Tesouraria** | Caixa e equivalentes | 213,7 |  | Dividendos a pagar | 26,3 |  |  |
-|  |  |  |  | Arrendamentos | 23,1 |  |  |
-|  |  |  | **213,7** |  |  | **49,4** | **T 164,3** |
-| **NCG** | Contas a receber | 173,0 |  | Fornecedores | 87,5 |  |  |
-|  | Estoques | 131,5 |  | Obrigações sociais e trabalhistas | 30,6 |  |  |
-|  | Tributos a recuperar | 8,2 |  | Obrigações fiscais | 12,5 |  |  |
-|  | Despesas antecipadas | 8,8 |  | Outras obrigações de curto prazo | 1,1 |  |  |
-|  |  |  | **321,5** |  |  | **131,7** | **NCG 189,8** |
-| **CDG** | Realizável a longo prazo | 32,0 |  | Arrendamentos (longo prazo) | 121,7 |  |  |
-|  | Investimentos | 293,0 |  | Outros passivos de longo prazo | 30,4 |  |  |
-|  | Imobilizado | 406,2 |  | Patrimônio líquido | 937,2 |  |  |
-|  | Intangível | 3,9 |  |  |  |  |  |
-|  |  |  | **735,1** |  |  | **1.089,2** | **CDG 354,1** |
-| **Total** |  |  | **1.270,3** |  |  | **1.270,3** | T = CDG − NCG = 164,3 |
-
+<table class="fund-planilha fund-bp"><thead><tr><th></th><th colspan="2">ATIVO</th><th colspan="2">PASSIVO + PL</th><th>SALDO</th></tr><tr class="un"><th></th><th>conta</th><th>R$ mi</th><th>conta</th><th>R$ mi</th><th></th></tr></thead><tbody><tr><td class="g" rowspan="3"><span>TESOURARIA</span></td><td>Caixa e equivalentes</td><td class="n">213,7</td><td>Dividendos a pagar</td><td class="n">26,3</td><td></td></tr><tr><td></td><td class="n"></td><td>Arrendamentos</td><td class="n">23,1</td><td></td></tr><tr class="sub"><td class="r">subtotal</td><td class="n">213,7</td><td class="r">subtotal</td><td class="n">49,4</td><td class="n saldo" style="color:#00a888">T 164,3</td></tr><tr><td class="g" rowspan="5"><span>NCG</span></td><td>Contas a receber</td><td class="n">173,0</td><td>Fornecedores</td><td class="n">87,5</td><td></td></tr><tr><td>Estoques</td><td class="n">131,5</td><td>Obrigações sociais e trabalhistas</td><td class="n">30,6</td><td></td></tr><tr><td>Tributos a recuperar</td><td class="n">8,2</td><td>Obrigações fiscais</td><td class="n">12,5</td><td></td></tr><tr><td>Despesas antecipadas</td><td class="n">8,8</td><td>Outras obrigações de curto prazo</td><td class="n">1,1</td><td></td></tr><tr class="sub"><td class="r">subtotal</td><td class="n">321,5</td><td class="r">subtotal</td><td class="n">131,7</td><td class="n saldo" style="color:#00a888">NCG 189,8</td></tr><tr><td class="g" rowspan="5"><span>CDG</span></td><td>Realizável a longo prazo</td><td class="n">32,0</td><td>Arrendamentos (longo prazo)</td><td class="n">121,7</td><td></td></tr><tr><td>Investimentos</td><td class="n">293,0</td><td>Outros passivos de longo prazo</td><td class="n">30,4</td><td></td></tr><tr><td>Imobilizado</td><td class="n">406,2</td><td>Patrimônio líquido</td><td class="n">937,2</td><td></td></tr><tr><td>Intangível</td><td class="n">3,9</td><td></td><td class="n"></td><td></td></tr><tr class="sub"><td class="r">subtotal</td><td class="n">735,1</td><td class="r">subtotal</td><td class="n">1.089,2</td><td class="n saldo" style="color:#00a888">CDG 354,1</td></tr><tr class="tot"><td>TOTAL</td><td></td><td class="n">1.270,3</td><td></td><td class="n">1.270,3</td><td class="n saldo" style="color:#00a888">T = CDG − NCG = 164,3</td></tr></tbody></table>
 
 **Aplicação e fontes dos recursos** — *o mesmo balanço lido como quem aplicou e quem financiou. Operacional = NCG + imobilizado + intangível; extraoperacional = caixa e aplicações, realizável a longo prazo e investimentos.*
 
-
-| Aplicação dos recursos | R$ mi | % do total | Fontes dos recursos | R$ mi | % do total |
-|---|---|---|---|---|---|
-| Ativo operacional líquido | 599,9 | 52,69% | Capital de terceiros de curto prazo (oneroso) | 49,4 | 4,34% |
-| ↳ NCG | 189,8 |  | Capital de terceiros de longo prazo | 152,1 | 13,35% |
-| ↳ Imobilizado + intangível | 410,1 |  | **Total do capital de terceiros** | **201,5** | **17,69%** |
-| Ativo extraoperacional | 538,7 | 47,31% | Capital próprio (patrimônio líquido) | 937,2 | 82,31% |
-| **Total** | **1.138,6** | **100%** | **Total** | **1.138,6** | **100%** |
-
+<table class="fund-planilha fund-fontes"><thead><tr><th colspan="3">APLICAÇÃO DOS RECURSOS</th><th colspan="3">FONTES DOS RECURSOS</th></tr><tr class="un"><th>conta</th><th>R$ mi</th><th>% do total</th><th>conta</th><th>R$ mi</th><th>% do total</th></tr></thead><tbody><tr class=""><td class="">Ativo operacional líquido</td><td class="n ">599,9</td><td class="n ">52,69%</td><td class="">Capital de terceiros de curto prazo (oneroso)</td><td class="n ">49,4</td><td class="n ">4,34%</td></tr><tr class=""><td class="ind">↳ NCG</td><td class="n ind">189,8</td><td class="n ind"></td><td class="">Capital de terceiros de longo prazo</td><td class="n ">152,1</td><td class="n ">13,35%</td></tr><tr class=""><td class="ind">↳ Imobilizado + intangível</td><td class="n ind">410,1</td><td class="n ind"></td><td class="bt">Total do capital de terceiros</td><td class="n bt">201,5</td><td class="n bt">17,69%</td></tr><tr class=""><td class="">Ativo extraoperacional</td><td class="n ">538,7</td><td class="n ">47,31%</td><td class="">Capital próprio (patrimônio líquido)</td><td class="n ">937,2</td><td class="n ">82,31%</td></tr><tr class="tot"><td class="">Total</td><td class="n ">1.138,6</td><td class="n ">100%</td><td class="">Total</td><td class="n ">1.138,6</td><td class="n ">100%</td></tr></tbody></table>
 
 *Fornecedores, salários e impostos a pagar não entram como fonte: estão dentro da NCG, que é a parte da operação que eles já financiam.*
 
