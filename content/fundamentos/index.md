@@ -6,7 +6,7 @@ tags: [fundamentos]
 description: "Escolha a ação: balanço, DRE e DFC pelo modelo de Fleuriet, efeito tesoura, alavancagem e múltiplos de cada empresa listada"
 ---
 
-*Cotações do pregão de 08/12/2026 · balanços da CVM até o último domingo · cálculo de 09/12/2026 15:41 · página gerada em 09/12/2026 15:41*
+*Cotações do pregão de 08/12/2026 · balanços da CVM até o último domingo · cálculo de 09/12/2026 15:57 · página gerada em 09/12/2026 15:57*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">33 em efeito tesoura</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">de 234 empresas não financeiras no modelo de Fleuriet, pelo último balanço de cada uma</div></div>
 
