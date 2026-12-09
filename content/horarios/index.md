@@ -2,7 +2,7 @@
 title: "🕐 Quando este site atualiza"
 ---
 
-*Lido do agendamento do próprio servidor em 09/12/2026 15:17.*
+*Lido do agendamento do próprio servidor em 09/12/2026 15:38.*
 
 
 Esta página não é escrita à mão. Ela é **lida do agendamento do servidor** toda vez que o
@@ -95,7 +95,9 @@ Cálculos que se movem devagar: refazer todo dia mostraria a mesma figura. Três
 | sábados, 07h15 | **Ofertas na CVM** — Atualiza a página de ofertas públicas com os registros da CVM e publica só quando algo mudou. |
 | dia 1-6, 07h15 | **Vigia do Boletim Diário da B3** — Sonda a B3 depois do fechamento e, assim que o boletim do pregão sai, refaz as páginas que dependem dele (juros, inflação e câmbio, agro, posicionamento, aluguel e ADRs) e republica. Para no primeiro sucesso do dia. |
 | dia 2-6, 07h37 | **atualizar_cotahist_diario.sh** — POR QUE EXISTE: o cotahist.py só baixava quando alguém rodava à mão, e ele pula ano que já está no banco. |
+| dia 2-6, 08h17 | **Fundamentos (balanços e múltiplos)** — Confere se a CVM publicou balanço novo, refaz o modelo de Fleuriet e o medidor de alavancagem e recalcula os múltiplos com a cotação do pregão anterior, que o COTAHIST da B3 entrega às 07h37. No domingo roda de novo depois que a CVM atualiza o arquivo semanal de balanços. |
 | fins de semana, 09h00 | **Publicação do Pêndulo** — Envia ao GitHub as páginas que a rodada das 19h gerou. Tem horário próprio desde 25/11/2026: antes ela saía no fim da rodada dos setups, e o site do Pêndulo esperava meia hora sem precisar. |
+| domingos, 09h17 | **Fundamentos (balanços e múltiplos)** — Confere se a CVM publicou balanço novo, refaz o modelo de Fleuriet e o medidor de alavancagem e recalcula os múltiplos com a cotação do pregão anterior, que o COTAHIST da B3 entrega às 07h37. No domingo roda de novo depois que a CVM atualiza o arquivo semanal de balanços. |
 | sextas, 19h40 | **Setups** — Testa e republica as páginas dos setups. |
 | sextas, 21h10 | **Espectro wavelet** — Recalcula a decomposição em frequências dos últimos 504 pregões e refaz a página do espectro. Roda na sexta à noite, bem depois do fechamento, para a figura estar pronta antes do fim de semana. Só uma vez por semana porque as frequências do mercado se movem devagar: refazer isso todo dia mostraria a mesma figura. |
 

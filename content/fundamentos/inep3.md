@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL` · setor: Máquinas, Equipamentos, Veículos e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:41*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -128,7 +128,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Baixar a série completa
 
-[Planilha de INEP3](dados/inep3.csv): todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+<a href="dados/inep3.csv" target="_blank" download type="text/csv">⬇ Planilha de INEP3</a>: todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
 
 ## De onde vêm os números e quando atualizam
 

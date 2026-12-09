@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 31/12/2025 (4T25), entregue à CVM em 13/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 30/11/2026 · página gerada em 09/12/2026 15:37*
+*Balanço de 31/12/2025 (4T25), entregue à CVM em 13/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 30/11/2026 · página gerada em 09/12/2026 15:41*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -126,7 +126,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Baixar a série completa
 
-[Planilha de CCTY3](dados/ccty3.csv): todos os trimestres desde 31/12/2023, em R$ mil, separador ponto e vírgula.
+<a href="dados/ccty3.csv" target="_blank" download type="text/csv">⬇ Planilha de CCTY3</a>: todos os trimestres desde 31/12/2023, em R$ mil, separador ponto e vírgula.
 
 ## De onde vêm os números e quando atualizam
 
