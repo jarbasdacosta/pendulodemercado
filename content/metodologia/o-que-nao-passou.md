@@ -1,6 +1,6 @@
 ---
 title: "🧪 O que testamos e não passou"
-date: 2026-12-08
+date: 2026-12-09
 tags: [metodologia]
 description: "Venda, radar, harami, envelope do Nadaraya e outros"
 ---
@@ -21,6 +21,9 @@ Também faz parte do método registrar o que **não** funcionou — para não ca
 | **Stops fixos ou em % na Tendência MME9** | Stops apertados pioram; só o de 10% (proteção) não atrapalha |
 | **Tendência MME9 no semanal** | Rende quase o mesmo que comprar e segurar; o ganho é a queda máxima menor |
 | **Regras nos candles de 2 horas (H2)** | Positivas, mas nenhuma se separou de entradas ao acaso em ~3 anos de dados (23/10/2026). Só o Semáforo N2 no H4 passou |
+| **IMA diário em swing** (comprar ou vender por níveis do ζ Topo e do ζ Fundo, saída por nível ou prazo; escolha em 2001–2015, teste em 2016–2026) | As vendas 'ζ Topo cruza 70%, sai abaixo de 40% ou em 10 pregões' passaram do placebo no treino, mas perderam no teste; as compras pelo ζ Fundo também perderam no teste (medido em 09/12/2026) |
+| **Vender quando o ζ Fundo diário cruza 90%** (aposta na continuação da queda, saída em 20 pregões) | Ganhou do acaso no histórico (33 operações; nenhum de 20 placebos foi melhor), mas de 2016 a 2026 a venda deu −0,09% por operação. **Leitura:** ζ Fundo diário ≥ 90% é motivo para **não comprar ou reduzir**, não para vender a descoberto (medido em 09/12/2026) |
+| **Rastreador de tendência pelo IMA de 15 min** (11 mil e 50 mil regras) | Sem vantagem nas buscas; só a compra depois do ζ Fundo ≥ 90% foi a teste ao vivo. [Detalhes](metodologia/rastreador-ima) |
 
 ## Venda em mercado de baixa — detalhes
 
