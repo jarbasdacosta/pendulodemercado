@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `REDE D'OR SÃO LUIZ S.A.` · setor: Serviços Médicos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h12 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 17:41*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h12 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -87,19 +87,21 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Modelo dinâmico de Fleuriet — trimestre a trimestre
 
-*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+*R$ milhões. O mais recente à esquerda; a série inteira está na planilha, no fim da página.*
 
 
-| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 14.649 | 15.484 | −836 | 33.720 | 42.657 | 8.101 | 34.556 | 41,34 | −5 | Excelente |
-| 2T26 | 14.006 | 14.324 | −318 | 37.594 | 43.320 | 5.407 | 37.913 | 119,12 | −2 | Excelente |
-| 1T26 | 13.520 | 14.269 | −749 | 35.656 | 41.263 | 4.857 | 36.406 | 48,58 | −5 | Excelente |
-| 4T25 | 13.218 | 13.739 | −521 | 34.506 | 40.560 | 5.533 | 35.027 | 67,25 | −3 | Excelente |
-| 3T25 | 14.867 | 15.503 | −637 | 39.384 | 43.188 | 3.167 | 40.021 | 62,84 | −4 | Excelente |
-| 2T25 | 14.310 | 15.137 | −827 | 35.906 | 40.546 | 3.814 | 36.733 | 44,43 | −6 | Excelente |
-| 1T25 | 12.770 | 14.396 | −1.626 | 34.349 | 39.994 | 4.019 | 35.975 | 22,13 | −11 | Excelente |
-| 4T24 | 12.724 | 13.095 | −371 | 33.506 | 38.638 | 4.761 | 33.877 | 91,24 | −3 | Excelente |
+| Conta | 3T26 | 2T26 | 1T26 | 4T25 | 3T25 | 2T25 | 1T25 | 4T24 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ativo cíclico | 14.649 | 14.006 | 13.520 | 13.218 | 14.867 | 14.310 | 12.770 | 12.724 |
+| Passivo cíclico | 15.484 | 14.324 | 14.269 | 13.739 | 15.503 | 15.137 | 14.396 | 13.095 |
+| **NCG** | −836 | −318 | −749 | −521 | −637 | −827 | −1.626 | −371 |
+| **CDG** | 33.720 | 37.594 | 35.656 | 34.506 | 39.384 | 35.906 | 34.349 | 33.506 |
+| Ativo financeiro | 42.657 | 43.320 | 41.263 | 40.560 | 43.188 | 40.546 | 39.994 | 38.638 |
+| Passivo financeiro | 8.101 | 5.407 | 4.857 | 5.533 | 3.167 | 3.814 | 4.019 | 4.761 |
+| **T** | 34.556 | 37.913 | 36.406 | 35.027 | 40.021 | 36.733 | 35.975 | 33.877 |
+| Termômetro T/NCG | 41,34 | 119,12 | 48,58 | 67,25 | 62,84 | 44,43 | 22,13 | 91,24 |
+| NCG em dias | −5 | −2 | −5 | −3 | −4 | −6 | −11 | −3 |
+| Estrutura | Excelente | Excelente | Excelente | Excelente | Excelente | Excelente | Excelente | Excelente |
 
 
 
@@ -117,16 +119,20 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 *R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). FCO 12m = fluxo de caixa operacional de 4 trimestres (o caixa que a operação gerou de fato, depois dos impostos pagos e da variação do capital de giro). **DL/FCO = anos de FCO para pagar a dívida líquida**; nível: baixa abaixo de 2 anos, moderada até 4, alta até 6,7, muito alta acima (as faixas da razão FCO/dívida da metodologia corporativa da S&P: 50%, 25% e 15%). A alavancagem que a empresa divulga costuma usar o EBITDA ajustado e sai menor: o FCO das listadas é, na mediana, 75% do EBITDA contábil.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | FCO 12m | DL/FCO (anos) | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 49.661 | 42.657 | 7.004 | 10.950 | 2.024 | 3,46 | 0,33 | 9,62% | +6,41% | 0 | 0 | Alavancando |
-| 2T26 | 50.939 | 43.320 | 7.619 | 11.565 | −904 | — | 0,37 | 4,09% | +8,99% | 0 | 0 | Alavancando |
-| 1T26 | 48.517 | 41.263 | 7.254 | 11.200 | −1.460 | — | 0,37 | 3,07% | +8,57% | 0 | 0 | Alavancando |
-| 4T25 | 46.234 | 40.560 | 5.674 | 9.398 | 538 | 10,54 | 0,29 | 3,70% | +5,11% | 0 | −1.938 | Alavancando |
-| 3T25 | 42.879 | 43.188 | −309 | 3.381 | 2.817 | −0,11 | −0,01 | 4,38% | −0,76% | 0 | −1.938 | Estável |
-| 2T25 | 37.986 | 40.546 | −2.561 | 1.036 | 7.905 | −0,32 | −0,10 | 7,67% | −4,85% | 0 | −1.938 | Desalavancando |
-| 1T25 | 37.845 | 39.994 | −2.149 | 1.477 | 8.271 | −0,26 | −0,09 | 7,56% | −4,68% | 0 | −1.938 | Desalavancando |
-| 4T24 | 38.871 | 38.638 | 233 | 3.835 | 6.420 | 0,04 | 0,01 | 10,07% | −2,56% | 0 | −1.004 | Desalavancando |
+| Conta | 3T26 | 2T26 | 1T26 | 4T25 | 3T25 | 2T25 | 1T25 | 4T24 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Dívida bruta | 49.661 | 50.939 | 48.517 | 46.234 | 42.879 | 37.986 | 37.845 | 38.871 |
+| Caixa e aplicações | 42.657 | 43.320 | 41.263 | 40.560 | 43.188 | 40.546 | 39.994 | 38.638 |
+| **Dívida líquida** | 7.004 | 7.619 | 7.254 | 5.674 | −309 | −2.561 | −2.149 | 233 |
+| Com arrendamento | 10.950 | 11.565 | 11.200 | 9.398 | 3.381 | 1.036 | 1.477 | 3.835 |
+| FCO 12m | 2.024 | −904 | −1.460 | 538 | 2.817 | 7.905 | 8.271 | 6.420 |
+| **DL/FCO (anos)** | 3,46 | — | — | 10,54 | −0,11 | −0,32 | −0,26 | 0,04 |
+| DL/PL | 0,33 | 0,37 | 0,37 | 0,29 | −0,01 | −0,10 | −0,09 | 0,01 |
+| Vence em 12 meses (% da bruta) | 9,62% | 4,09% | 3,07% | 3,70% | 4,38% | 7,67% | 7,56% | 10,07% |
+| Variação da DL em 4T (% do ativo) | +6,41% | +8,99% | +8,57% | +5,11% | −0,76% | −4,85% | −4,68% | −2,56% |
+| Captações 12m | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Amortizações 12m | 0 | 0 | 0 | −1.938 | −1.938 | −1.938 | −1.938 | −1.004 |
+| Processo | Alavancando | Alavancando | Alavancando | Alavancando | Estável | Desalavancando | Desalavancando | Desalavancando |
 
 
 ## Resultado (DRE resumida)
@@ -134,16 +140,14 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 *R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
 
 
-| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
-|---|---|---|---|---|---|---|
-| 3T26 | 15.242 | 4.152 | 3.117 | −1.404 | 1.367 | 8,97% |
-| 2T26 | 14.658 | 3.566 | 2.807 | −1.118 | 1.290 | 8,80% |
-| 1T26 | 14.342 | 3.219 | 2.794 | −1.376 | 1.008 | 7,03% |
-| 4T25 | 14.376 | 3.184 | 2.660 | −1.167 | 1.191 | 8,28% |
-| 3T25 | 14.416 | 3.361 | 2.748 | −849 | 1.538 | 10,67% |
-| 2T25 | 13.961 | 2.920 | 2.272 | −1.072 | 1.048 | 7,50% |
-| 1T25 | 12.973 | 2.714 | 2.206 | −862 | 1.067 | 8,22% |
-| 4T24 | 12.849 | 2.398 | 1.761 | −620 | 935 | 7,28% |
+| Conta | 3T26 | 2T26 | 1T26 | 4T25 | 3T25 | 2T25 | 1T25 | 4T24 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Receita** | 15.242 | 14.658 | 14.342 | 14.376 | 14.416 | 13.961 | 12.973 | 12.849 |
+| Lucro bruto | 4.152 | 3.566 | 3.219 | 3.184 | 3.361 | 2.920 | 2.714 | 2.398 |
+| EBIT | 3.117 | 2.807 | 2.794 | 2.660 | 2.748 | 2.272 | 2.206 | 1.761 |
+| Resultado financeiro | −1.404 | −1.118 | −1.376 | −1.167 | −849 | −1.072 | −862 | −620 |
+| **Lucro líquido** | 1.367 | 1.290 | 1.008 | 1.191 | 1.538 | 1.048 | 1.067 | 935 |
+| Margem líquida | 8,97% | 8,80% | 7,03% | 8,28% | 10,67% | 7,50% | 8,22% | 7,28% |
 
 
 ## Caixa (DFC resumida)
@@ -151,16 +155,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 *R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
 
 
-| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
-|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 652 | 1.830 | −792 | −2.288 | — | — | −368 | 195 | −514 |
-| 2T26 | 1.205 | −4.570 | −834 | 973 | — | — | −311 | −2.391 | −139 |
-| 1T26 | 421 | 179 | −699 | 1.101 | — | — | −934 | 1.700 | −787 |
-| 4T25 | −254 | 1.584 | −807 | −3.159 | — | — | −5.536 | −1.830 | 114 |
-| 3T25 | −2.276 | −1.913 | −1.127 | 4.646 | — | — | −238 | 457 | 4.733 |
-| 2T25 | 649 | −2.692 | −679 | −554 | — | — | −726 | −2.597 | 4.185 |
-| 1T25 | 2.419 | 310 | −675 | −1.625 | — | −1.938 | −62 | 1.105 | 4.478 |
-| 4T24 | 2.025 | −2.402 | −938 | 1.448 | — | — | −669 | 1.071 | 4.187 |
+| Conta | 3T26 | 2T26 | 1T26 | 4T25 | 3T25 | 2T25 | 1T25 | 4T24 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Caixa das operações (FCO)** | 652 | 1.205 | 421 | −254 | −2.276 | 649 | 2.419 | 2.025 |
+| Investimento | 1.830 | −4.570 | 179 | 1.584 | −1.913 | −2.692 | 310 | −2.402 |
+| ↳ imobilizado e intangível | −792 | −834 | −699 | −807 | −1.127 | −679 | −675 | −938 |
+| Financiamento | −2.288 | 973 | 1.101 | −3.159 | 4.646 | −554 | −1.625 | 1.448 |
+| ↳ captações | — | — | — | — | — | — | — | — |
+| ↳ amortizações | — | — | — | — | — | — | −1.938 | — |
+| ↳ dividendos pagos | −368 | −311 | −934 | −5.536 | −238 | −726 | −62 | −669 |
+| **Variação do caixa** | 195 | −2.391 | 1.700 | −1.830 | 457 | −2.597 | 1.105 | 1.071 |
+| Autofinanciamento 12m | −514 | −139 | −787 | 114 | 4.733 | 4.185 | 4.478 | 4.187 |
 
 
 ## Baixar a série completa
