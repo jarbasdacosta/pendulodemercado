@@ -7,7 +7,7 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 08/12/2026 21:18 BRT · Diário D1 · fonte do preço: Yahoo, fechamento ajustado*
+*Última atualização: 08/12/2026 21:25 BRT · Diário D1 · fonte do preço: Yahoo, fechamento ajustado*
 
 > [!success] Onde o mercado está no fechamento de 08/12: **🟢 Sem esticamento**
 > `Pânico ◀─────●───────────────▶ Euforia` · ζ Topo **1%** · ζ Fundo **46%** · régua = ζ Topo − ζ Fundo = **−45 p.p.**
