@@ -5,7 +5,7 @@ tags: [metodologia]
 description: "Quando acende cada estado e sinal do IMA intraday e como eles se compõem"
 ---
 
-*Atualizado em 09/12/2026 às 11h46. Limiares lidos do `calibracao.json` e do código; estudos da rodada intraday de 09/12/2026 às 11h45. Esta página é refeita a cada rodada, então nenhum número aqui fica velho.*
+*Atualizado em 09/12/2026 às 12h00. Limiares lidos do `calibracao.json` e do código; estudos da rodada intraday de 09/12/2026 às 12h00. Esta página é refeita a cada rodada, então nenhum número aqui fica velho.*
 
 O IMA intraday lê candles de 15 minutos do Ibovespa. O IMA diário usa as mesmas regras sobre pregões, com estudos de 20 pregões, e tem a sua página.
 
