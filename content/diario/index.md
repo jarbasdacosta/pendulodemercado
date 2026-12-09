@@ -81,7 +81,7 @@ pregao: 2026-12-08
 | 2026-10-27 | 175.710 <span style="color:#f85149" title="caiu">▼</span> | ⏸️ |  | **50%** | **9%** | −0,3% (p15) |
 | 2026-10-26 | 176.608 <span style="color:#f85149" title="caiu">▼</span> | 🟡 |  | 🟡 **66%** | **3%** | +0,3% (p18) |
 
-<small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
+<small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo. A distância à média decide dois casos: ⏸ PÓS-QUEDA é 🟡/🔴 com o preço abaixo da média (a queda parou acima da curva do ajuste, não é topo), e 🔶 ALTA PAROU é ζ Fundo ≥ 60% com o preço acima da média (não há queda forte, e também não é região de compra). Quando mais de um acende, vale esta ordem: 🔶, 🔪, ⏸ ou 🔴/🟡, 🔵, 🟢. Queda em andamento vem antes do topo porque é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 
 ## Monitor Multi-Ativo
 
@@ -121,11 +121,11 @@ pregao: 2026-12-08
 | 🟢 | **AMBEV S/A** `ABEV3` | Consumo | 16,22 <span style="color:#f85149" title="caiu">▼</span> | 1.6% | 0.0% | +5,7% (p34) |
 | 🟢 | **TELEF BRASIL** `VIVT3` | Outros | 34,57 <span style="color:#f85149" title="caiu">▼</span> | 0.8% | 0.0% | +2,8% (p30) |
 
-<small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
+<small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo. A distância à média decide dois casos: ⏸ PÓS-QUEDA é 🟡/🔴 com o preço abaixo da média (a queda parou acima da curva do ajuste, não é topo), e 🔶 ALTA PAROU é ζ Fundo ≥ 60% com o preço acima da média (não há queda forte, e também não é região de compra). Quando mais de um acende, vale esta ordem: 🔶, 🔪, ⏸ ou 🔴/🟡, 🔵, 🟢. Queda em andamento vem antes do topo porque é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 
 ![Monitor multi-ativo](../graficos/multi_diario.png)
 
-*Página atualizada em 08/12/2026 21:10 BRT (leitura da barra de 2026-12-08 BRT · fonte do preço: Yahoo, fechamento ajustado).*
+*Página atualizada em 08/12/2026 21:18 BRT (leitura da barra de 2026-12-08 BRT · fonte do preço: Yahoo, fechamento ajustado).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.

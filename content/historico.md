@@ -237,4 +237,4 @@ O risco mostrado é o **máximo do dia** — é o que importa para saber se a zo
 | 2026-07-06 | — | 2 | 🟢 | 39% | 39% | 0% |
 | 2026-07-03 | 174.070 | 1 | 🟢 | 10% | 14% | 0% |
 
-<small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo e têm precedência, porque queda em andamento é fato medido, não previsão.</small>
+<small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo. A distância à média decide dois casos: ⏸ PÓS-QUEDA é 🟡/🔴 com o preço abaixo da média (a queda parou acima da curva do ajuste, não é topo), e 🔶 ALTA PAROU é ζ Fundo ≥ 60% com o preço acima da média (não há queda forte, e também não é região de compra). Quando mais de um acende, vale esta ordem: 🔶, 🔪, ⏸ ou 🔴/🟡, 🔵, 🟢. Queda em andamento vem antes do topo porque é fato medido, não previsão.</small>
