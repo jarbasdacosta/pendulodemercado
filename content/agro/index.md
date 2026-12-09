@@ -4,7 +4,7 @@ date: 2026-12-09
 pregao: 2026-12-08
 ---
 
-*Dados da B3 de 08/12/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:18*
+*Dados da B3 de 08/12/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 08:41*
 
 
 <!-- NOTAS-INICIO -->

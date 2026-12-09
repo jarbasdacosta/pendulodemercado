@@ -3,7 +3,7 @@ title: "🐂 Boi e carne bovina · Live Cattle (LE, CME)"
 date: 2026-12-09
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:18*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 08:41*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.

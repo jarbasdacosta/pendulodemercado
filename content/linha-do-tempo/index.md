@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 09/12/2026 06:40 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 09/12/2026 08:42 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · qua, 09/12/2026 · 15 eventos
+### Hoje · qua, 09/12/2026 · 16 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **08:42** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: CSMG3, NATU3 → salto de taxa em: CSMG3, KEPL3, NATU3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 1,3% → 21,9% a.a. (16,4× em 12 pregões) · KEPL3: 0,1% → 14,5% a.a. (181,2× em 12 pregões) · NATU3: 2,4% → 17,1% a.a. (7,2× em 12 pregões) | — |
 | **03:17** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 08/12/2026 · 1.116.670 contratos em aberto · ajuste 5.748,39 (+1,0% no dia) · preço sobe com posição nova entrando | — |
 | **03:17** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 08/12/2026 · 814.670 contratos em aberto · ajuste 5.748,39 (+1,0% no dia) · preço sobe com posição nova entrando | — |
 | **03:17** | Derivativos · DAP | 📊 Dinheiro novo comprando → Sem direção ⏱ | Cupom de IPCA · fechamento do pregão de 08/12/2026 · 3.546.962 contratos em aberto · ajuste 89.257,18 (+0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
@@ -210,7 +211,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 337 | 20 | 33 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 338 | 20 | 33 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 111 | 29 | 24 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 151 | 39 | 43 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 99 | 22 | 22 | 53 | 1 |

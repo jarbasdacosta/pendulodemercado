@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*33 mudança(s) registrada(s) · página escrita em 09/12/2026 03:18*
+*34 mudança(s) registrada(s) · página escrita em 09/12/2026 08:41*
 
-<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (9 KB)</a>
+<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (10 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 09/12/2026 08:41 | Régua de linhas em todo o acervo | divergência em: AnalyticalFramework2 03/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) → divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) | 2.428 arquivos de 68 tabelas medidos · 2 em alarme · 31 perda(s) definitiva(s) · 17 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 09/12/2026 às 08h41 |
 | 09/12/2026 03:18 | Régua de linhas em todo o acervo | divergência em: AnalyticalFramework2 03/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido) → divergência em: AnalyticalFramework2 03/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) | 2.425 arquivos de 68 tabelas medidos · 3 em alarme · 31 perda(s) definitiva(s) · 16 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 09/12/2026 às 03h18 |
 | 08/12/2026 14:30 | Grade M15 do MT5 | divergência em: IBOV → sem divergência | 0 barra(s) fora do lugar em 0 de 28 arquivos · medido em 08/12/2026 às 14h30 |
 | 08/12/2026 14:15 | Grade M15 do MT5 | sem divergência → divergência em: IBOV | 4 barra(s) fora do lugar em 1 de 28 arquivos · medido em 08/12/2026 às 14h15 |
