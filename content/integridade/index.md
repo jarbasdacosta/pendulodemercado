@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **08/12/2026**, com 60 tabelas no acervo · página gerada em 09/12/2026 16:49*
+*Pregão conferido: **08/12/2026**, com 60 tabelas no acervo · página gerada em 09/12/2026 16:51*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
 | Páginas publicadas | 665 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 09/12 16:49 |
+| Página escrita mais recentemente | 09/12 16:51 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -261,7 +261,7 @@ Derivativos com preço diferente: `BITZ26`, `DITF28`, `DITF30`, `DITF31`, `DITF3
 
 ### 2 arquivos em alarme
 
-Medido em 09/12/2026 às 16h49: **2.428 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 08/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 09/12/2026 às 16h51: **2.428 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 08/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -285,7 +285,7 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 ## 7 · Grade M15 do MT5
 
-**4 barra(s) fora do lugar** em 1 de 27 arquivos M15 · medido em 09/12/2026 às 16h49
+**4 barra(s) fora do lugar** em 1 de 27 arquivos M15 · medido em 09/12/2026 às 16h51
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 
@@ -298,19 +298,19 @@ Dias atingidos: 08/12/2026 (4 barras).
 
 ## 8 · Fundamentos: balanços da CVM
 
-**1.228 companhias, 42.800 trimestres até o 3T26 · 259 tickers com página · arquivo mais novo da CVM (DFP 2025) de 09/12/2026 às 10h52 · medido em 09/12/2026 às 16h49**
+**1.228 companhias, 42.800 trimestres até o 3T26 · 259 tickers com página · arquivo mais novo da CVM (DFP 2025) de 09/12/2026 às 10h52 · medido em 09/12/2026 às 16h51**
 
 A página Fundamentos lê os balanços que as companhias entregam à CVM. Esta seção diz o que, nesses arquivos, veio errado da fonte e o que a camada de dados fez com isso. As regras moram no `fundamentos_trim` e no `fundamentos_motor`; aqui elas são só contadas.
 
-**O que não está conferido:** a CVM republica o arquivo uma vez por semana, no domingo. Balanço entregue na segunda só aparece aqui seis dias depois, e até lá a página do ticker mostra o trimestre anterior sem avisar. O coletor diário do sistema de entregas da CVM (FILA #0214, item c) ainda não existe. A data de entrega vem sem hora.
+**O que não está conferido:** a CVM não republica o arquivo a cada entrega. O ITR 2026 em uso é de 06/12/2026 às 07h50 e traz entregas até 04/12/2026; balanço entregue depois disso só aparece aqui quando a CVM publicar o arquivo de novo, e até lá a página do ticker mostra o trimestre anterior sem avisar. O coletor diário do sistema de entregas da CVM (FILA #0214, item c) ainda não existe. A data de entrega vem sem hora.
 
 | conferência | resultado |
 |---|---|
-| Arquivo da CVM | ITR 2026 de 06/12/2026 às 07h50; DFP 2026 de 06/12/2026 às 07h15 · há 0 dia(s) · última pergunta à CVM em 09/12/2026 às 16h48 · entrega mais recente: 04/12/2026 |
+| Arquivo da CVM | ITR 2026 de 06/12/2026 às 07h50; DFP 2026 de 06/12/2026 às 07h15; DFP 2025 de 09/12/2026 às 10h52 · o mais novo há 0 dia(s) · última pergunta à CVM em 09/12/2026 às 16h51 · entrega mais recente: 04/12/2026 |
 | Ativo total igual ao passivo total | **7** entrega(s) com diferença em 42.800 · nenhuma no último trimestre de ticker com página |
 | Escala trocada pela empresa (a entrega vai e volta 1.000 vezes): corrigida | 337 entregas em 84 companhias multiplicadas por 1.000 · com página: PDTC3, PGMN3, PINE3, PINE4, SAUD3, TECN3 |
 | Escala que muda num sentido só (estreia de holding, ou erro que a regra não decide): não corrigida | 101 companhias · conferidas uma a uma e achadas reais: B1003, CCTY3 · com página, só em trimestres antigos (aparecem apenas na planilha da série): HBSA3, WEST3, VAMO3 |
-| Fora do modelo Fleuriet no último balanço | instituição financeira: 211 · plano de contas fora do padrão das empresas não financeiras: 6 · balanço na CVM com ativo diferente do passivo: 4 |
+| Fora do modelo Fleuriet no último balanço de cada companhia (inclui as que pararam de entregar) | instituição financeira: 211 · plano de contas fora do padrão das empresas não financeiras: 6 · balanço na CVM com ativo diferente do passivo: 4 |
 | DRE do trimestre: subtração de acumulados contra a linha que a empresa declara | receita diverge em 1.369 de 21.151 (6,5%) · lucro diverge em 1.887 de 20.964 (9,0%) · vale a linha declarada; a diferença é reapresentação ou mudança de entidade |
 
 Entregas com ativo diferente do passivo (o motor tira essas linhas do modelo):
@@ -345,6 +345,7 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 |---|---|---|
 | Boletim contra o arquivo consolidado da B3 | sem divergência | 06/12/2026 14:47 |
 | Conteúdo fora da curva — magro é o arquivo do dia abaixo da metade da mediana e também do menor dos dez pregões anteriores | divergência em: ConsolidatedTradesEquities | 08/12/2026 03:19 |
+| Fundamentos: balanços da CVM | sem divergência | 09/12/2026 16:49 |
 | Grade M15 do MT5 | divergência em: IBOV | 09/12/2026 10:16 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
@@ -353,7 +354,7 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**35 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**36 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 
