@@ -5,7 +5,7 @@ description: "As 13 vezes em 5 anos em que os dois IMAs apontaram topo ao mesmo 
 tags: [espectro]
 ---
 
-*Página refeita em 08/12/2026 18:45 · medição de 08/12/2026 às 18:45 · **dados do ζ até 08/12/2026 17:30**.*
+*Página refeita em 08/12/2026 23:03 · medição de 08/12/2026 às 23:03 · **dados do ζ até 08/12/2026 17:30**.*
 
 > [!info] O dado não vai até hoje
 > 

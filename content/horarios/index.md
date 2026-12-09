@@ -2,7 +2,7 @@
 title: "🕐 Quando este site atualiza"
 ---
 
-*Lido do agendamento do próprio servidor em 08/12/2026 19:07.*
+*Lido do agendamento do próprio servidor em 08/12/2026 23:27.*
 
 
 Esta página não é escrita à mão. Ela é **lida do agendamento do servidor** toda vez que o
@@ -155,6 +155,11 @@ a página.
 
 - **Páginas de mercado** (juros, inflação e câmbio, agro, posicionamento, aluguel, ADRs):
   dependem do Boletim Diário da B3. São refeitas pelo vigia, na noite do próprio pregão.
+- **Posição dos fundos nas commodities** (CFTC, nas páginas do agro): a CFTC publica às
+  15h30 de Nova York, 17h30 de Brasília (16h30 entre março e novembro, no horário de verão
+  americano), e o dado entra na rodada das 19h do mesmo dia. Até dezembro de 2026 era um
+  relatório por semana, na sexta, com a posição de terça; a CFTC anunciou dois por semana
+  (quarta e sexta). Cada relatório diz a data da posição.
 - **Páginas do sinal** (diário, intradiário, amplitude, gráficos): dependem do preço do
   índice, que chega ao longo do pregão. São refeitas a cada 15 minutos durante o dia.
 - **Páginas de estudo** (setups, espectro): mudam devagar e têm rodada própria.

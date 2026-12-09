@@ -5,7 +5,7 @@ description: "O ζ Fundo no máximo não marca o fundo: marca o começo da queda
 tags: [espectro]
 ---
 
-*Página refeita em 08/12/2026 18:45 · medição de 08/12/2026 às 18:45 · **dados de 03/01/2000 a 08/12/2026**.*
+*Página refeita em 08/12/2026 23:03 · medição de 08/12/2026 às 23:03 · **dados de 03/01/2000 a 08/12/2026**.*
 
 ## O que aconteceu em novembro
 
