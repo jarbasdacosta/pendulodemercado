@@ -21,7 +21,7 @@ pregao: 2026-12-08
 
 > [!info] IMA Intraday · 15 min (08/12 18:00): ⏸️ **VERMELHO pós-queda** — ζ Topo **99%** · ▲ +2 p.p. vs leitura anterior
 > `████████████████████` **99%**
-> Queda parou acima da curva. O ζ Topo acendeu com o preço 3,0% abaixo da média de 252 barras de 15 min: é a queda que parou acima da curva do ajuste, não esticamento para cima. Não é topo: o preço não subiu. Medido desde 15/06/2026, 2 pregões depois da entrada no VERMELHO: o IBOV caiu 1% ou mais em 1 de 4 casos com o preço abaixo da média e em 7 de 11 com o preço acima. Amostra pequena: é leitura de risco, e o risco é de quem opera.
+> Queda parou acima da curva. O ζ Topo acendeu com o preço 3,0% abaixo da média de 252 barras de 15 min: é a queda que parou acima da curva do ajuste, não esticamento para cima. Não é topo: o preço não subiu. Medido desde 05/11/2021 até 08/12/2026, 2 pregões depois da entrada no VERMELHO: o IBOV caiu 1% ou mais em 23 de 59 casos com o preço abaixo da média e em 50 de 120 com o preço acima; numa barra qualquer, em 43% das vezes. Os números ficam perto da base: não há vantagem medida para nenhum lado. É leitura de risco, e o risco é de quem opera.
 
 
 > [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (08/12 18:00)
@@ -123,7 +123,7 @@ pregao: 2026-12-08
 
 ![Monitor multi-ativo](../graficos/multi_intraday.png)
 
-*Página atualizada em 08/12/2026 22:45 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
+*Página atualizada em 08/12/2026 22:52 BRT (leitura da barra de 2026-12-08 18:00 BRT · preço da corretora, tempo real).*
 
 > [!warning] O que este indicador não faz
 > Medido em 5 anos de Ibovespa, o ζ **não antecipa** topos nem fundos: a capacidade de separar o que sobe do que cai ficou em 0,49–0,52, e 0,50 é moeda jogada ao ar. Ele descreve o estado de agora; não é aviso do que vem. As zonas verde/amarelo/vermelho continuam na página como descrição desse estado — **não as use como sinal de entrada ou saída**.
