@@ -1,6 +1,6 @@
 ---
 title: "📋 Últimas operações"
-date: 2026-12-08
+date: 2026-12-09
 pregao: 2026-12-08
 tags: [operacoes]
 description: "Operações recentes de todas as regras de compra"
@@ -59,14 +59,20 @@ Operações recentes de todas as regras. 🧪 = operação do teste ao vivo (des
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
+| 15 min · IMA ζ Fundo 90% 🧪 | 02/12/26 11:45 a 173.560 | 08/12/26 11:45 a 167.512 | **-3,5%** | limite de 132 velas |
 | Tendência MME9 · Diário 🧪 | 27/11/26 a 177.025 | 03/12/26 a 172.622 | **-2,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% 🧪 | 16/11/26 16:00 a 168.763 | 17/11/26 13:15 a 171.059 | **+1,4%** | ζ Topo cruzou 45% |
 | Tendência MME9 · Semanal | 31/08/26 a 176.421 | 03/11/26 a 167.008 | **-5,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | H4 · Semáforo N2 🧪 | 28/10/26 14h a 170.947 | 29/10/26 10h a 169.516 | **-0,8%** | stop |
 | Tendência MME9 · Diário | 02/10/26 a 187.835 | 29/10/26 a 169.052 | **-10,0%** | stop de segurança (−10%) |
 | Diário · Nadaraya | 25/08/26 a 174.577 | 29/10/26 a 169.186 | **-3,1%** | saída do método (linha rápida cruzou para baixo) |
+| 15 min · IMA ζ Fundo 90% | 22/10/26 13:45 a 203.682 | 27/10/26 16:30 a 175.687 | **-13,7%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 01/10/26 14h a 187.243 | 20/10/26 10h a 208.658 | **+11,4%** | saída do método (topo fixo do semáforo nível 3) |
+| 15 min · IMA ζ Fundo 90% | 07/10/26 11:15 a 205.220 | 14/10/26 16:15 a 206.404 | **+0,6%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 24/09/26 13:00 a 184.397 | 30/09/26 10:00 a 186.084 | **+0,9%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 21/09/26 14h a 186.753 | 25/09/26 10h a 183.242 | **-1,9%** | stop |
 | Tendência MME9 · Diário | 24/08/26 a 171.980 | 24/09/26 a 185.676 | **+8,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 16/09/26 12:00 a 185.996 | 17/09/26 14:15 a 186.357 | **+0,2%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 19/08/26 10h a 168.034 | 16/09/26 10h a 185.896 | **+10,6%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência MME9 · Semanal | 04/08/26 a 178.719 | 10/08/26 a 172.131 | **-3,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência MME9 · Diário | 31/07/26 a 177.159 | 07/08/26 a 175.515 | **-0,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |

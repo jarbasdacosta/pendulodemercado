@@ -1,6 +1,6 @@
 ---
 title: "🎯 Operações"
-date: 2026-12-08
+date: 2026-12-09
 pregao: 2026-12-08
 tags: [operacoes]
 description: "Regras de compra testadas no Ibovespa, com placar ao vivo desde 23/10/2026"
@@ -74,6 +74,7 @@ _Nenhuma posição aberta agora._
 | [🎯 Diário · Nadaraya](operacoes/entradas) | — sem setup | ✅ passou fora da amostra | 0 de 10 operações ao vivo |
 | [🎯 Semanal · Semáforo N2](operacoes/entradas) | — sem setup | ✅ o ganho vem do setup | 0 de 10 operações ao vivo |
 | [🎯 H4 · Semáforo N2](operacoes/entradas) | — sem setup | 🧪 em teste | 🧪 1 de 10 operações ao vivo · média -0,8% · dentro do esperado |
+| [🎯 15 min · IMA ζ Fundo 90%](operacoes/entradas) | — sem setup | 🧪 em teste | 0 de 10 operações ao vivo |
 
 ## 🧪 Placar ao vivo (desde 23/10/2026)
 

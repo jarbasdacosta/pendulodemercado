@@ -1,6 +1,6 @@
 ---
 title: "📅 Histórico por ano"
-date: 2026-12-08
+date: 2026-12-09
 pregao: 2026-12-08
 tags: [operacoes]
 description: "Todas as operações de cada regra, ano a ano, desde 2000"
@@ -76,36 +76,36 @@ _Nenhuma posição aberta agora._
 
 ## Resultado por ano
 
-| Ano | Tendência Diário | Tendência Semanal | Diário · Nadaraya | Semanal · Semáforo N2 | H4 · Semáforo N2 | Total |
-|---|---|---|---|---|---|---|
-| **2026** | **10 op · 5 ✓ · +14,8%** | **5 op · 1 ✓ · +16,8%** | **2 op · 1 ✓ · +11,0%** | **1 op · 1 ✓ · +54,0%** | **8 op · 4 ✓ · +38,0%** | **26 op · 12 ✓ · +134,6%** |
-| **2025** | **14 op · 6 ✓ · +12,1%** | **3 op · 2 ✓ · +0,9%** | **2 op · 1 ✓ · +3,0%** | — | **5 op · 2 ✓ · +15,9%** | **24 op · 11 ✓ · +31,9%** |
-| **2024** | 16 op · 5 ✓ · -0,4% | 7 op · 3 ✓ · -2,0% | **7 op · 3 ✓ · +8,8%** | **3 op · 1 ✓ · +4,6%** | **10 op · 3 ✓ · +11,6%** | **43 op · 15 ✓ · +22,5%** |
-| **2023** | **18 op · 6 ✓ · +6,3%** | 1 op · 0 ✓ · -1,6% | 2 op · 1 ✓ · -1,0% | **1 op · 1 ✓ · +3,8%** | — | **22 op · 8 ✓ · +7,5%** |
-| **2022** | **14 op · 5 ✓ · +11,3%** | 3 op · 2 ✓ · -2,4% | **6 op · 3 ✓ · +6,1%** | 1 op · 0 ✓ · +0,0% | — | **24 op · 10 ✓ · +15,1%** |
-| **2021** | **11 op · 4 ✓ · +16,3%** | **3 op · 2 ✓ · +10,1%** | **2 op · 1 ✓ · +13,7%** | **1 op · 1 ✓ · +53,0%** | — | **17 op · 8 ✓ · +93,1%** |
-| **2020** | **14 op · 5 ✓ · +18,6%** | **2 op · 2 ✓ · +28,4%** | **3 op · 1 ✓ · +20,1%** | — | — | **19 op · 8 ✓ · +67,2%** |
-| **2019** | **15 op · 4 ✓ · +11,5%** | 5 op · 2 ✓ · -3,8% | **6 op · 3 ✓ · +8,2%** | **2 op · 2 ✓ · +23,3%** | — | **28 op · 11 ✓ · +39,2%** |
-| **2018** | **14 op · 5 ✓ · +22,7%** | **5 op · 2 ✓ · +5,9%** | **4 op · 1 ✓ · +7,3%** | — | — | **23 op · 8 ✓ · +35,9%** |
-| **2017** | **12 op · 5 ✓ · +18,3%** | **3 op · 2 ✓ · +15,2%** | 1 op · 0 ✓ · -3,0% | **2 op · 2 ✓ · +78,4%** | — | **18 op · 9 ✓ · +108,9%** |
-| **2016** | **15 op · 4 ✓ · +17,7%** | **4 op · 2 ✓ · +21,4%** | **4 op · 2 ✓ · +35,0%** | 1 op · 0 ✓ · -9,1% | — | **24 op · 8 ✓ · +64,9%** |
-| **2015** | 18 op · 5 ✓ · -9,9% | 3 op · 1 ✓ · -3,5% | **2 op · 1 ✓ · +5,7%** | 1 op · 0 ✓ · +0,0% | — | 24 op · 7 ✓ · -7,6% |
-| **2014** | **12 op · 5 ✓ · +6,5%** | **3 op · 2 ✓ · +4,3%** | 2 op · 0 ✓ · -4,6% | 2 op · 0 ✓ · -6,3% | — | 19 op · 7 ✓ · -0,0% |
-| **2013** | **13 op · 6 ✓ · +7,5%** | 4 op · 2 ✓ · -1,0% | **5 op · 2 ✓ · +0,8%** | 2 op · 0 ✓ · -7,1% | — | **24 op · 10 ✓ · +0,2%** |
-| **2012** | **10 op · 4 ✓ · +18,7%** | **3 op · 2 ✓ · +11,1%** | 1 op · 0 ✓ · -4,3% | 1 op · 0 ✓ · +0,0% | — | **15 op · 6 ✓ · +25,5%** |
-| **2011** | 20 op · 4 ✓ · -11,8% | 5 op · 1 ✓ · -13,7% | 4 op · 1 ✓ · -6,2% | **2 op · 1 ✓ · +2,9%** | — | 31 op · 7 ✓ · -28,8% |
-| **2010** | **13 op · 8 ✓ · +10,6%** | **3 op · 2 ✓ · +18,9%** | **4 op · 3 ✓ · +6,1%** | **1 op · 1 ✓ · +85,0%** | — | **21 op · 14 ✓ · +120,6%** |
-| **2009** | **12 op · 9 ✓ · +41,2%** | **2 op · 1 ✓ · +13,3%** | **1 op · 1 ✓ · +23,4%** | — | — | **15 op · 11 ✓ · +77,9%** |
-| **2008** | 17 op · 5 ✓ · -17,0% | **2 op · 1 ✓ · +1,1%** | **3 op · 2 ✓ · +8,7%** | 1 op · 0 ✓ · -16,5% | — | 23 op · 8 ✓ · -23,7% |
-| **2007** | **14 op · 9 ✓ · +33,4%** | **4 op · 3 ✓ · +45,0%** | **3 op · 2 ✓ · +35,0%** | **1 op · 1 ✓ · +54,0%** | — | **22 op · 15 ✓ · +167,4%** |
-| **2006** | **17 op · 7 ✓ · +22,2%** | **2 op · 1 ✓ · +40,0%** | **4 op · 2 ✓ · +39,3%** | — | — | **23 op · 10 ✓ · +101,5%** |
-| **2005** | **17 op · 7 ✓ · +17,1%** | **3 op · 2 ✓ · +3,8%** | 1 op · 0 ✓ · -4,4% | **1 op · 1 ✓ · +29,7%** | — | **22 op · 10 ✓ · +46,2%** |
-| **2004** | **15 op · 6 ✓ · +19,8%** | **4 op · 2 ✓ · +56,7%** | 4 op · 1 ✓ · -22,7% | **1 op · 1 ✓ · +122,6%** | — | **24 op · 10 ✓ · +176,4%** |
-| **2003** | **11 op · 9 ✓ · +66,6%** | **2 op · 1 ✓ · +17,5%** | **2 op · 2 ✓ · +59,1%** | — | — | **15 op · 12 ✓ · +143,2%** |
-| **2002** | **13 op · 8 ✓ · +9,5%** | 3 op · 0 ✓ · -2,8% | 2 op · 1 ✓ · -6,3% | 2 op · 1 ✓ · -2,7% | — | 20 op · 10 ✓ · -2,3% |
-| **2001** | **15 op · 4 ✓ · +21,7%** | 4 op · 1 ✓ · -12,9% | **3 op · 1 ✓ · +13,2%** | 2 op · 0 ✓ · -9,9% | — | **24 op · 6 ✓ · +12,0%** |
-| **2000** | **11 op · 3 ✓ · +3,4%** | 2 op · 1 ✓ · -1,2% | **1 op · 1 ✓ · +7,9%** | — | — | **14 op · 5 ✓ · +10,1%** |
-| **Total** | **381 op · 153 ✓ · +388,7%** | **90 op · 43 ✓ · +265,7%** | **81 op · 37 ✓ · +259,9%** | **29 op · 14 ✓ · +459,5%** | **23 op · 9 ✓ · +65,6%** | **604 op · 256 ✓ · +1439,3%** |
+| Ano | Tendência Diário | Tendência Semanal | Diário · Nadaraya | Semanal · Semáforo N2 | H4 · Semáforo N2 | 15 min · IMA ζ Fundo 90% | Total |
+|---|---|---|---|---|---|---|---|
+| **2026** | **10 op · 5 ✓ · +14,8%** | **5 op · 1 ✓ · +16,8%** | **2 op · 1 ✓ · +11,0%** | **1 op · 1 ✓ · +54,0%** | **8 op · 4 ✓ · +38,0%** | 28 op · 19 ✓ · -9,9% | **54 op · 31 ✓ · +124,7%** |
+| **2025** | **14 op · 6 ✓ · +12,1%** | **3 op · 2 ✓ · +0,9%** | **2 op · 1 ✓ · +3,0%** | — | **5 op · 2 ✓ · +15,9%** | **28 op · 19 ✓ · +8,9%** | **52 op · 30 ✓ · +40,8%** |
+| **2024** | 16 op · 5 ✓ · -0,4% | 7 op · 3 ✓ · -2,0% | **7 op · 3 ✓ · +8,8%** | **3 op · 1 ✓ · +4,6%** | **10 op · 3 ✓ · +11,6%** | **34 op · 25 ✓ · +7,8%** | **77 op · 40 ✓ · +30,3%** |
+| **2023** | **18 op · 6 ✓ · +6,3%** | 1 op · 0 ✓ · -1,6% | 2 op · 1 ✓ · -1,0% | **1 op · 1 ✓ · +3,8%** | — | **31 op · 19 ✓ · +12,8%** | **53 op · 27 ✓ · +20,3%** |
+| **2022** | **14 op · 5 ✓ · +11,3%** | 3 op · 2 ✓ · -2,4% | **6 op · 3 ✓ · +6,1%** | 1 op · 0 ✓ · +0,0% | — | **29 op · 16 ✓ · +8,2%** | **53 op · 26 ✓ · +23,3%** |
+| **2021** | **11 op · 4 ✓ · +16,3%** | **3 op · 2 ✓ · +10,1%** | **2 op · 1 ✓ · +13,7%** | **1 op · 1 ✓ · +53,0%** | — | **5 op · 4 ✓ · +4,6%** | **22 op · 12 ✓ · +97,8%** |
+| **2020** | **14 op · 5 ✓ · +18,6%** | **2 op · 2 ✓ · +28,4%** | **3 op · 1 ✓ · +20,1%** | — | — | — | **19 op · 8 ✓ · +67,2%** |
+| **2019** | **15 op · 4 ✓ · +11,5%** | 5 op · 2 ✓ · -3,8% | **6 op · 3 ✓ · +8,2%** | **2 op · 2 ✓ · +23,3%** | — | — | **28 op · 11 ✓ · +39,2%** |
+| **2018** | **14 op · 5 ✓ · +22,7%** | **5 op · 2 ✓ · +5,9%** | **4 op · 1 ✓ · +7,3%** | — | — | — | **23 op · 8 ✓ · +35,9%** |
+| **2017** | **12 op · 5 ✓ · +18,3%** | **3 op · 2 ✓ · +15,2%** | 1 op · 0 ✓ · -3,0% | **2 op · 2 ✓ · +78,4%** | — | — | **18 op · 9 ✓ · +108,9%** |
+| **2016** | **15 op · 4 ✓ · +17,7%** | **4 op · 2 ✓ · +21,4%** | **4 op · 2 ✓ · +35,0%** | 1 op · 0 ✓ · -9,1% | — | — | **24 op · 8 ✓ · +64,9%** |
+| **2015** | 18 op · 5 ✓ · -9,9% | 3 op · 1 ✓ · -3,5% | **2 op · 1 ✓ · +5,7%** | 1 op · 0 ✓ · +0,0% | — | — | 24 op · 7 ✓ · -7,6% |
+| **2014** | **12 op · 5 ✓ · +6,5%** | **3 op · 2 ✓ · +4,3%** | 2 op · 0 ✓ · -4,6% | 2 op · 0 ✓ · -6,3% | — | — | 19 op · 7 ✓ · -0,0% |
+| **2013** | **13 op · 6 ✓ · +7,5%** | 4 op · 2 ✓ · -1,0% | **5 op · 2 ✓ · +0,8%** | 2 op · 0 ✓ · -7,1% | — | — | **24 op · 10 ✓ · +0,2%** |
+| **2012** | **10 op · 4 ✓ · +18,7%** | **3 op · 2 ✓ · +11,1%** | 1 op · 0 ✓ · -4,3% | 1 op · 0 ✓ · +0,0% | — | — | **15 op · 6 ✓ · +25,5%** |
+| **2011** | 20 op · 4 ✓ · -11,8% | 5 op · 1 ✓ · -13,7% | 4 op · 1 ✓ · -6,2% | **2 op · 1 ✓ · +2,9%** | — | — | 31 op · 7 ✓ · -28,8% |
+| **2010** | **13 op · 8 ✓ · +10,6%** | **3 op · 2 ✓ · +18,9%** | **4 op · 3 ✓ · +6,1%** | **1 op · 1 ✓ · +85,0%** | — | — | **21 op · 14 ✓ · +120,6%** |
+| **2009** | **12 op · 9 ✓ · +41,2%** | **2 op · 1 ✓ · +13,3%** | **1 op · 1 ✓ · +23,4%** | — | — | — | **15 op · 11 ✓ · +77,9%** |
+| **2008** | 17 op · 5 ✓ · -17,0% | **2 op · 1 ✓ · +1,1%** | **3 op · 2 ✓ · +8,7%** | 1 op · 0 ✓ · -16,5% | — | — | 23 op · 8 ✓ · -23,7% |
+| **2007** | **14 op · 9 ✓ · +33,4%** | **4 op · 3 ✓ · +45,0%** | **3 op · 2 ✓ · +35,0%** | **1 op · 1 ✓ · +54,0%** | — | — | **22 op · 15 ✓ · +167,4%** |
+| **2006** | **17 op · 7 ✓ · +22,2%** | **2 op · 1 ✓ · +40,0%** | **4 op · 2 ✓ · +39,3%** | — | — | — | **23 op · 10 ✓ · +101,5%** |
+| **2005** | **17 op · 7 ✓ · +17,1%** | **3 op · 2 ✓ · +3,8%** | 1 op · 0 ✓ · -4,4% | **1 op · 1 ✓ · +29,7%** | — | — | **22 op · 10 ✓ · +46,2%** |
+| **2004** | **15 op · 6 ✓ · +19,8%** | **4 op · 2 ✓ · +56,7%** | 4 op · 1 ✓ · -22,7% | **1 op · 1 ✓ · +122,6%** | — | — | **24 op · 10 ✓ · +176,4%** |
+| **2003** | **11 op · 9 ✓ · +66,6%** | **2 op · 1 ✓ · +17,5%** | **2 op · 2 ✓ · +59,1%** | — | — | — | **15 op · 12 ✓ · +143,2%** |
+| **2002** | **13 op · 8 ✓ · +9,5%** | 3 op · 0 ✓ · -2,8% | 2 op · 1 ✓ · -6,3% | 2 op · 1 ✓ · -2,7% | — | — | 20 op · 10 ✓ · -2,3% |
+| **2001** | **15 op · 4 ✓ · +21,7%** | 4 op · 1 ✓ · -12,9% | **3 op · 1 ✓ · +13,2%** | 2 op · 0 ✓ · -9,9% | — | — | **24 op · 6 ✓ · +12,0%** |
+| **2000** | **11 op · 3 ✓ · +3,4%** | 2 op · 1 ✓ · -1,2% | **1 op · 1 ✓ · +7,9%** | — | — | — | **14 op · 5 ✓ · +10,1%** |
+| **Total** | **381 op · 153 ✓ · +388,7%** | **90 op · 43 ✓ · +265,7%** | **81 op · 37 ✓ · +259,9%** | **29 op · 14 ✓ · +459,5%** | **23 op · 9 ✓ · +65,6%** | **155 op · 102 ✓ · +32,5%** | **759 op · 358 ✓ · +1471,8%** |
 
 *A soma dos % é só um resumo: as regras podem estar posicionadas ao mesmo tempo e não formam uma carteira. Índice à vista, custo de 0,05% por operação.*
 
@@ -118,10 +118,11 @@ _Nenhuma posição aberta agora._
 | Diário · Nadaraya | 81 | 3.0 | 46% | +3,2% | +36,6% | -11,2% | 19 de 27 |
 | Semanal · Semáforo N2 | 29 | 1.1 | 48% | +15,8% | +122,6% | -16,5% | 11 de 20 |
 | H4 · Semáforo N2 | 23 | 7.7 | 39% | +2,9% | +14,9% | -1,9% | 3 de 3 |
+| 15 min · IMA ζ Fundo 90% | 155 | 25.8 | 66% | +0,2% | +4,0% | -13,7% | 5 de 6 |
 
 ## Todas as operações, ano a ano
 
-<details><summary><b>2026</b> — 26 operações, soma +134,6%</summary>
+<details><summary><b>2026</b> — 54 operações, soma +124,7%</summary>
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
@@ -130,62 +131,118 @@ _Nenhuma posição aberta agora._
 | Diário · Nadaraya | 20/10/25 a 144.509 | 19/01/26 a 164.849 | **+14,1%** | limite de 60 candles |
 | H4 · Semáforo N2 | 11/12/25 14h a 159.679 | 28/01/26 14h a 183.446 | **+14,9%** | limite de 60 candles |
 | Tendência Diário | 26/12/25 a 160.456 | 02/03/26 a 188.478 | **+17,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 02/01/26 11:45 a 161.019 | 06/01/26 11:00 a 163.994 | **+1,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 13/01/26 14:30 a 162.095 | 15/01/26 10:15 a 165.390 | **+2,0%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 28/01/26 17:00 a 184.044 | 03/02/26 10:30 a 185.462 | **+0,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 04/02/26 11:00 a 183.771 | 10/02/26 12:00 a 186.268 | **+1,4%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 13/02/26 12:00 a 184.466 | 23/02/26 16:00 a 188.885 | **+2,4%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 02/03/26 10:15 a 187.738 | 04/03/26 11:00 a 184.930 | **-1,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 05/03/26 16:15 a 180.438 | 06/03/26 16:45 a 179.749 | **-0,4%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 17/03/26 15:30 a 180.184 | 18/03/26 15:30 a 181.005 | **+0,5%** | ζ Topo cruzou 45% |
 | Tendência Diário | 25/03/26 a 182.973 | 23/04/26 a 192.687 | **+5,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | H4 · Semáforo N2 | 25/03/26 10h a 185.486 | 23/04/26 10h a 192.517 | **+3,8%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Semanal | 31/03/26 a 186.401 | 07/05/26 a 184.504 | **-1,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 01/04/26 16:45 a 187.953 | 06/04/26 12:45 a 188.374 | **+0,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 15/04/26 14:45 a 197.398 | 23/04/26 12:45 a 192.153 | **-2,7%** | limite de 132 velas |
 | H4 · Semáforo N2 | 05/05/26 10h a 186.583 | 07/05/26 10h a 186.583 | **+0,0%** | stop no preço de entrada |
+| 15 min · IMA ζ Fundo 90% | 07/05/26 14:45 a 183.591 | 08/05/26 13:45 a 184.606 | **+0,6%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 11/05/26 14:30 a 182.082 | 18/05/26 10:00 a 177.110 | **-2,7%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 03/06/26 13:30 a 170.522 | 10/06/26 16:00 a 168.420 | **-1,2%** | ζ Topo cruzou 45% |
 | Tendência Diário | 12/06/26 a 171.927 | 16/06/26 a 169.993 | **-1,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | H4 · Semáforo N2 | 12/06/26 14h a 171.134 | 15/06/26 14h a 171.134 | **+0,0%** | stop no preço de entrada |
+| 15 min · IMA ζ Fundo 90% | 18/06/26 13:30 a 168.099 | 23/06/26 13:15 a 171.416 | **+2,0%** | ζ Topo cruzou 45% |
 | Tendência Diário | 23/06/26 a 170.750 | 08/07/26 a 171.417 | **+0,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 01/07/26 10:30 a 171.355 | 03/07/26 12:30 a 174.472 | **+1,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 06/07/26 11:00 a 172.023 | 09/07/26 12:00 a 172.578 | **+0,3%** | ζ Topo cruzou 45% |
 | Tendência Diário | 10/07/26 a 172.933 | 17/07/26 a 173.537 | **+0,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Semanal | 13/07/26 a 177.868 | 20/07/26 a 173.285 | **-2,6%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 17/07/26 13:00 a 174.229 | 22/07/26 12:00 a 175.660 | **+0,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 23/07/26 a 177.641 | 30/07/26 a 173.885 | **-2,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 24/07/26 12:15 a 175.028 | 27/07/26 14:45 a 174.984 | **-0,0%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 29/07/26 11:30 a 174.854 | 30/07/26 13:00 a 175.705 | **+0,5%** | ζ Topo cruzou 45% |
 | Tendência Diário | 31/07/26 a 177.159 | 07/08/26 a 175.515 | **-0,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Semanal | 04/08/26 a 178.719 | 10/08/26 a 172.131 | **-3,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 05/08/26 16:15 a 178.033 | 12/08/26 14:15 a 167.975 | **-5,6%** | limite de 132 velas |
 | H4 · Semáforo N2 | 19/08/26 10h a 168.034 | 16/09/26 10h a 185.896 | **+10,6%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 24/08/26 a 171.980 | 24/09/26 a 185.676 | **+8,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 25/08/26 a 174.577 | 29/10/26 a 169.186 | **-3,1%** | saída do método (linha rápida cruzou para baixo) |
+| 15 min · IMA ζ Fundo 90% | 28/08/26 14:30 a 174.614 | 01/09/26 12:00 a 180.495 | **+3,4%** | ζ Topo cruzou 45% |
 | Tendência Semanal | 31/08/26 a 176.421 | 03/11/26 a 167.008 | **-5,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 09/09/26 13:00 a 185.363 | 16/09/26 11:00 a 185.397 | **+0,0%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 16/09/26 12:00 a 185.996 | 17/09/26 14:15 a 186.357 | **+0,2%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 21/09/26 14h a 186.753 | 25/09/26 10h a 183.242 | **-1,9%** | stop |
+| 15 min · IMA ζ Fundo 90% | 24/09/26 13:00 a 184.397 | 30/09/26 10:00 a 186.084 | **+0,9%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 01/10/26 14h a 187.243 | 20/10/26 10h a 208.658 | **+11,4%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 02/10/26 a 187.835 | 29/10/26 a 169.052 | **-10,0%** | stop de segurança (−10%) |
+| 15 min · IMA ζ Fundo 90% | 07/10/26 11:15 a 205.220 | 14/10/26 16:15 a 206.404 | **+0,6%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 22/10/26 13:45 a 203.682 | 27/10/26 16:30 a 175.687 | **-13,7%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 🧪 | 28/10/26 14h a 170.947 | 29/10/26 10h a 169.516 | **-0,8%** | stop |
+| 15 min · IMA ζ Fundo 90% 🧪 | 16/11/26 16:00 a 168.763 | 17/11/26 13:15 a 171.059 | **+1,4%** | ζ Topo cruzou 45% |
 | Tendência Diário 🧪 | 27/11/26 a 177.025 | 03/12/26 a 172.622 | **-2,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% 🧪 | 02/12/26 11:45 a 173.560 | 08/12/26 11:45 a 167.512 | **-3,5%** | limite de 132 velas |
 
 </details>
 
-<details><summary><b>2025</b> — 24 operações, soma +31,9%</summary>
+<details><summary><b>2025</b> — 52 operações, soma +40,8%</summary>
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
+| 15 min · IMA ζ Fundo 90% | 03/01/25 14:00 a 118.886 | 06/01/25 12:00 a 120.092 | **+1,0%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 08/01/25 10h a 119.916 | 14/01/25 10h a 118.454 | **-1,2%** | stop |
 | Tendência Diário | 20/01/25 a 122.988 | 13/02/25 a 124.116 | **+0,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 23/01/25 17:30 a 122.431 | 27/01/25 12:00 a 123.824 | **+1,1%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 04/02/25 14:00 a 125.552 | 06/02/25 17:15 a 126.169 | **+0,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 07/02/25 15:30 a 125.064 | 10/02/25 12:15 a 125.532 | **+0,4%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 12/02/25 13:00 a 124.362 | 14/02/25 12:15 a 126.670 | **+1,9%** | ζ Topo cruzou 45% |
 | Tendência Semanal | 14/02/25 a 127.532 | 07/03/25 a 122.659 | **-3,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 17/02/25 a 128.482 | 26/02/25 a 125.162 | **-2,6%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 21/02/25 11:45 a 127.028 | 27/02/25 12:45 a 124.661 | **-1,9%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 28/02/25 13:30 a 123.786 | 06/03/25 12:15 a 123.772 | **-0,0%** | ζ Topo cruzou 45% |
 | Tendência Diário | 14/03/25 a 125.774 | 01/04/25 a 130.115 | **+3,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Semanal | 14/03/25 a 125.822 | 07/04/25 a 126.466 | **+0,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 21/03/25 15:15 a 132.012 | 25/03/25 13:00 a 133.212 | **+0,9%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 28/03/25 14:30 a 131.627 | 01/04/25 14:30 a 131.936 | **+0,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 04/04/25 10:30 a 127.409 | 09/04/25 15:30 a 127.324 | **-0,1%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 11/04/25 14h a 128.013 | 28/05/25 14h a 139.059 | **+8,6%** | limite de 60 candles |
 | Diário · Nadaraya | 14/04/25 a 129.454 | 09/06/25 a 135.699 | **+4,8%** | saída do método (linha rápida cruzou para baixo) |
 | Tendência Diário | 22/04/25 a 130.091 | 06/05/25 a 133.390 | **+2,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Semanal | 22/04/25 a 130.091 | 14/07/25 a 135.528 | **+4,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 30/04/25 12:15 a 134.278 | 08/05/25 10:15 a 135.979 | **+1,3%** | limite de 132 velas |
 | Tendência Diário | 13/05/25 a 137.635 | 22/05/25 a 137.538 | **-0,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 20/05/25 11:15 a 139.304 | 26/05/25 10:15 a 138.122 | **-0,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 27/05/25 a 138.800 | 02/06/25 a 136.726 | **-1,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 04/06/25 15:30 a 136.780 | 09/06/25 16:45 a 135.699 | **-0,8%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 11/06/25 14h a 137.180 | 10/07/25 10h a 137.180 | **+0,0%** | stop no preço de entrada |
 | Tendência Diário | 12/06/25 a 137.531 | 23/06/25 a 136.815 | **-0,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 12/06/25 a 137.800 | 15/07/25 a 135.250 | **-1,9%** | saída do método (linha rápida cruzou para baixo) |
+| 15 min · IMA ζ Fundo 90% | 20/06/25 11:00 a 137.693 | 24/06/25 12:30 a 137.998 | **+0,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 25/06/25 15:30 a 135.891 | 30/06/25 13:45 a 138.278 | **+1,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 01/07/25 a 139.103 | 10/07/25 a 137.299 | **-1,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 07/07/25 13:45 a 139.442 | 14/07/25 10:45 a 135.523 | **-2,8%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 18/07/25 14:45 a 133.555 | 21/07/25 12:45 a 134.759 | **+0,9%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 28/07/25 15:00 a 131.791 | 29/07/25 14:00 a 133.280 | **+1,1%** | ζ Topo cruzou 45% |
 | Tendência Diário | 07/08/25 a 135.241 | 21/08/25 a 133.997 | **-0,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 13/08/25 12:45 a 136.834 | 18/08/25 12:30 a 137.898 | **+0,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 25/08/25 a 138.072 | 02/10/25 a 145.193 | **+5,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 02/09/25 11:00 a 140.745 | 08/09/25 16:00 a 141.872 | **+0,8%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 16/09/25 14:15 a 143.929 | 17/09/25 12:45 a 145.196 | **+0,9%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 22/09/25 12:15 a 144.624 | 23/09/25 13:00 a 146.743 | **+1,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 02/10/25 12:45 a 143.713 | 09/10/25 10:45 a 142.258 | **-1,0%** | limite de 132 velas |
 | H4 · Semáforo N2 | 09/10/25 14h a 141.800 | 10/10/25 10h a 141.035 | **-0,5%** | stop |
 | H4 · Semáforo N2 | 15/10/25 10h a 142.560 | 19/11/25 10h a 155.499 | **+9,1%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 16/10/25 a 142.905 | 17/10/25 a 141.446 | **-1,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 20/10/25 a 143.425 | 21/11/25 a 155.212 | **+8,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 03/11/25 16:45 a 150.172 | 05/11/25 12:15 a 152.456 | **+1,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 17/11/25 11:45 a 157.690 | 24/11/25 11:15 a 155.638 | **-1,3%** | ζ Topo cruzou 45% |
 | Tendência Diário | 26/11/25 a 156.373 | 09/12/25 a 157.007 | **+0,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 05/12/25 15:15 a 159.608 | 11/12/25 16:15 a 159.543 | **-0,0%** | limite de 132 velas |
 | Tendência Diário | 11/12/25 a 159.691 | 17/12/25 a 158.558 | **-0,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 17/12/25 11:00 a 156.548 | 18/12/25 14:00 a 157.863 | **+0,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 22/12/25 10:30 a 158.044 | 22/12/25 17:15 a 158.207 | **+0,1%** | ζ Topo cruzou 45% |
 
 </details>
 
-<details><summary><b>2024</b> — 43 operações, soma +22,5%</summary>
+<details><summary><b>2024</b> — 77 operações, soma +30,3%</summary>
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
@@ -193,109 +250,203 @@ _Nenhuma posição aberta agora._
 | Tendência Semanal | 06/11/23 a 118.502 | 22/01/24 a 126.533 | **+6,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Semanal · Semáforo N2 | semana de 06/11/23 a 120.636 | semana de 18/03/24 a 127.027 | **+5,3%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 12/12/23 a 127.289 | 05/01/24 a 131.024 | **+2,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 02/01/24 11:15 a 133.375 | 03/01/24 17:00 a 133.159 | **-0,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 04/01/24 16:00 a 131.029 | 05/01/24 13:00 a 132.267 | **+0,9%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 16/01/24 15:15 a 129.469 | 22/01/24 16:15 a 126.133 | **-2,6%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 22/01/24 17:15 a 126.570 | 23/01/24 13:15 a 127.518 | **+0,7%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 30/01/24 13:00 a 127.316 | 31/01/24 13:00 a 128.780 | **+1,1%** | ζ Topo cruzou 45% |
 | Tendência Semanal | 31/01/24 a 129.446 | 05/02/24 a 126.628 | **-2,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 02/02/24 a 128.481 | 05/02/24 a 126.628 | **-1,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 02/02/24 14:00 a 126.629 | 06/02/24 10:45 a 129.423 | **+2,2%** | ζ Topo cruzou 45% |
 | Tendência Diário | 07/02/24 a 130.417 | 09/02/24 a 127.912 | **-1,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 20/02/24 a 129.069 | 04/03/24 a 128.669 | **-0,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Semanal | 20/02/24 a 129.069 | 12/04/24 a 126.181 | **-2,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 23/02/24 14:15 a 129.572 | 27/02/24 10:45 a 130.952 | **+1,1%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 29/02/24 10:00 a 129.634 | 05/03/24 12:15 a 128.642 | **-0,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 11/03/24 11:45 a 126.862 | 12/03/24 12:45 a 127.479 | **+0,5%** | ζ Topo cruzou 45% |
 | Diário · Nadaraya | 20/03/24 a 129.125 | 27/03/24 a 126.272 | **-2,2%** | stop |
+| 15 min · IMA ζ Fundo 90% | 20/03/24 11:15 a 127.478 | 20/03/24 16:45 a 129.125 | **+1,3%** | ζ Topo cruzou 45% |
 | Tendência Diário | 21/03/24 a 129.210 | 25/03/24 a 126.879 | **-1,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 27/03/24 11:45 a 126.750 | 28/03/24 13:00 a 128.160 | **+1,1%** | ζ Topo cruzou 45% |
 | Tendência Diário | 28/03/24 a 127.756 | 02/04/24 a 126.772 | **-0,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 03/04/24 a 127.654 | 11/04/24 a 127.732 | **+0,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | H4 · Semáforo N2 | 05/04/24 14h a 126.946 | 12/04/24 10h a 126.946 | **+0,0%** | stop no preço de entrada |
+| 15 min · IMA ζ Fundo 90% | 12/04/24 12:00 a 126.757 | 19/04/24 10:00 a 124.374 | **-1,9%** | limite de 132 velas |
 | H4 · Semáforo N2 | 23/04/24 10h a 125.572 | 15/05/24 10h a 128.201 | **+2,1%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 29/04/24 a 126.826 | 21/05/24 a 127.488 | **+0,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 29/04/24 a 127.352 | 27/05/24 a 124.496 | **-2,2%** | saída do método (linha rápida cruzou para baixo) |
 | Tendência Semanal | 06/05/24 a 128.787 | 27/05/24 a 124.259 | **-3,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 09/05/24 11:45 a 127.717 | 15/05/24 16:45 a 128.028 | **+0,2%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 22/05/24 10:45 a 126.721 | 24/05/24 13:45 a 124.701 | **-1,6%** | ζ Topo cruzou 45% |
 | Semanal · Semáforo N2 | semana de 20/05/24 a 124.306 | semana de 27/05/24 a 123.397 | **-0,7%** | stop |
+| 15 min · IMA ζ Fundo 90% | 29/05/24 10:45 a 122.807 | 29/05/24 16:30 a 122.938 | **+0,1%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 04/06/24 12:00 a 121.273 | 06/06/24 11:45 a 122.551 | **+1,1%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 06/06/24 14h a 122.940 | 07/06/24 14h a 120.878 | **-1,7%** | stop |
+| 15 min · IMA ζ Fundo 90% | 10/06/24 10:00 a 120.690 | 11/06/24 11:15 a 121.572 | **+0,7%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 17/06/24 11:30 a 118.844 | 17/06/24 15:00 a 119.266 | **+0,4%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 19/06/24 14h a 120.340 | 25/07/24 14h a 126.108 | **+4,8%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 24/06/24 a 121.607 | 19/07/24 a 127.523 | **+4,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 25/06/24 13:45 a 122.217 | 27/06/24 10:45 a 123.728 | **+1,2%** | ζ Topo cruzou 45% |
 | Diário · Nadaraya | 27/06/24 a 124.308 | 05/08/24 a 125.270 | **+0,8%** | saída do método (linha rápida cruzou para baixo) |
 | Tendência Semanal | 01/07/24 a 124.500 | 05/08/24 a 125.731 | **+1,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 10/07/24 16:15 a 127.238 | 17/07/24 14:15 a 129.528 | **+1,8%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 18/07/24 11:00 a 128.577 | 22/07/24 13:30 a 128.049 | **-0,4%** | ζ Topo cruzou 45% |
 | Semanal · Semáforo N2 | semana de 22/07/24 a 127.492 | semana de 04/11/24 a 127.492 | **+0,0%** | stop no preço de entrada |
 | H4 · Semáforo N2 | 29/07/24 14h a 127.025 | 02/08/24 10h a 127.025 | **+0,0%** | stop no preço de entrada |
 | Tendência Diário | 01/08/24 a 127.853 | 05/08/24 a 125.731 | **-1,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 02/08/24 13:30 a 126.059 | 06/08/24 13:30 a 126.130 | **+0,1%** | ζ Topo cruzou 45% |
 | Diário · Nadaraya | 07/08/24 a 127.514 | 17/09/24 a 134.960 | **+5,8%** | saída do método (linha rápida cruzou para baixo) |
 | H4 · Semáforo N2 | 07/08/24 14h a 127.369 | 05/09/24 14h a 136.457 | **+7,1%** | saída do método (topo fixo do semáforo nível 3) |
 | Tendência Diário | 08/08/24 a 127.517 | 03/09/24 a 134.497 | **+5,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Semanal | 12/08/24 a 130.631 | 23/09/24 a 130.907 | **+0,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 15/08/24 16:15 a 134.207 | 19/08/24 14:45 a 135.989 | **+1,3%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 22/08/24 10:45 a 135.676 | 28/08/24 15:45 a 137.222 | **+1,1%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 30/08/24 10:30 a 135.355 | 04/09/24 10:45 a 136.173 | **+0,6%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 19/09/24 16:30 a 133.233 | 24/09/24 10:30 a 133.073 | **-0,1%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 25/09/24 14h a 131.597 | 03/10/24 10h a 131.597 | **+0,0%** | stop no preço de entrada |
 | Tendência Diário | 27/09/24 a 133.313 | 04/10/24 a 131.176 | **-1,6%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Semanal | 02/10/24 a 133.923 | 08/10/24 a 131.156 | **-2,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 03/10/24 11:30 a 131.298 | 08/10/24 14:30 a 131.458 | **+0,1%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 11/10/24 12:00 a 129.993 | 14/10/24 14:15 a 130.815 | **+0,6%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 15/10/24 14h a 130.762 | 17/10/24 10h a 130.762 | **+0,0%** | stop no preço de entrada |
+| 15 min · IMA ζ Fundo 90% | 17/10/24 13:15 a 130.432 | 21/10/24 10:15 a 130.847 | **+0,3%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 22/10/24 11:45 a 129.445 | 24/10/24 16:45 a 130.067 | **+0,5%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 25/10/24 14h a 129.956 | 31/10/24 14h a 129.956 | **+0,0%** | stop no preço de entrada |
 | Tendência Diário | 29/10/24 a 131.421 | 01/11/24 a 129.642 | **-1,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 01/11/24 12:15 a 128.913 | 04/11/24 12:30 a 130.508 | **+1,2%** | ζ Topo cruzou 45% |
 | Tendência Diário | 05/11/24 a 130.609 | 08/11/24 a 129.406 | **-0,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 08/11/24 13:15 a 127.333 | 14/11/24 11:15 a 128.265 | **+0,7%** | ζ Topo cruzou 45% |
 | H4 · Semáforo N2 | 18/11/24 14h a 127.834 | 21/11/24 10h a 126.869 | **-0,8%** | stop |
 | Tendência Diário | 25/11/24 a 129.126 | 28/11/24 a 127.667 | **-1,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 26/11/24 a 129.922 | 28/11/24 a 126.594 | **-2,6%** | stop |
+| 15 min · IMA ζ Fundo 90% | 27/11/24 16:15 a 128.020 | 02/12/24 10:45 a 125.214 | **-2,2%** | ζ Topo cruzou 45% |
 | Tendência Diário | 10/12/24 a 127.542 | 13/12/24 a 125.829 | **-1,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 11/12/24 a 129.593 | 12/12/24 a 125.833 | **-2,9%** | stop |
+| 15 min · IMA ζ Fundo 90% | 12/12/24 15:00 a 126.311 | 18/12/24 16:00 a 121.693 | **-3,7%** | limite de 132 velas |
 
 </details>
 
-<details><summary><b>2023</b> — 22 operações, soma +7,5%</summary>
+<details><summary><b>2023</b> — 53 operações, soma +20,3%</summary>
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
 | Semanal · Semáforo N2 | semana de 15/08/22 a 111.496 | semana de 09/10/23 a 115.754 | **+3,8%** | limite de 60 candles |
 | Tendência Diário | 21/12/22 a 107.792 | 03/01/23 a 105.981 | **-1,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 23/12/22 a 109.698 | 08/02/23 a 109.882 | **+0,2%** | saída do método (linha rápida cruzou para baixo) |
+| 15 min · IMA ζ Fundo 90% | 26/12/22 10:30 a 108.719 | 02/01/23 11:30 a 106.307 | **-2,2%** | limite de 132 velas |
 | Tendência Semanal | 28/12/22 a 109.994 | 06/02/23 a 108.185 | **-1,6%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 03/01/23 10:00 a 105.924 | 05/01/23 12:30 a 107.055 | **+1,1%** | ζ Topo cruzou 45% |
 | Tendência Diário | 06/01/23 a 107.743 | 30/01/23 a 112.044 | **+4,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 13/01/23 13:00 a 110.804 | 17/01/23 12:30 a 110.687 | **-0,1%** | ζ Topo cruzou 45% |
 | Tendência Diário | 01/02/23 a 113.581 | 02/02/23 a 110.729 | **-2,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 01/02/23 12:45 a 111.671 | 02/02/23 11:00 a 112.511 | **+0,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 03/02/23 14:15 a 109.617 | 06/02/23 17:45 a 108.722 | **-0,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 14/02/23 14:15 a 108.157 | 15/02/23 12:45 a 109.032 | **+0,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 16/02/23 a 110.210 | 24/02/23 a 106.720 | **-3,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 22/02/23 17:00 a 106.926 | 01/03/23 10:00 a 105.217 | **-1,6%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 01/03/23 12:15 a 103.565 | 02/03/23 11:15 a 104.284 | **+0,7%** | ζ Topo cruzou 45% |
 | Tendência Diário | 09/03/23 a 106.721 | 10/03/23 a 105.053 | **-1,6%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 10/03/23 13:00 a 104.436 | 16/03/23 10:45 a 103.411 | **-1,0%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 23/03/23 16:30 a 97.769 | 28/03/23 10:45 a 100.523 | **+2,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 29/03/23 a 101.559 | 20/04/23 a 103.604 | **+2,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 18/04/23 13:45 a 105.992 | 26/04/23 10:30 a 103.076 | **-2,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 02/05/23 a 104.432 | 03/05/23 a 101.569 | **-2,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 08/05/23 a 105.306 | 31/05/23 a 108.552 | **+3,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 15/05/23 11:15 a 108.610 | 19/05/23 11:30 a 110.556 | **+1,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 22/05/23 14:15 a 110.580 | 25/05/23 15:15 a 110.305 | **-0,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 29/05/23 11:15 a 110.461 | 01/06/23 14:15 a 110.460 | **-0,0%** | ζ Topo cruzou 45% |
 | Tendência Diário | 02/06/23 a 110.745 | 27/06/23 a 117.491 | **+6,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 13/06/23 14:00 a 117.049 | 20/06/23 12:00 a 118.812 | **+1,5%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 22/06/23 14:45 a 118.331 | 29/06/23 12:45 a 118.265 | **-0,1%** | limite de 132 velas |
 | Tendência Diário | 30/06/23 a 118.623 | 11/07/23 a 117.814 | **-0,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 06/07/23 13:45 a 117.509 | 07/07/23 14:45 a 119.345 | **+1,6%** | ζ Topo cruzou 45% |
 | Diário · Nadaraya | 17/07/23 a 118.219 | 14/08/23 a 116.810 | **-1,2%** | saída do método (linha rápida cruzou para baixo) |
 | Tendência Diário | 18/07/23 a 118.302 | 19/07/23 a 117.324 | **-0,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 18/07/23 15:30 a 117.941 | 21/07/23 12:15 a 120.155 | **+1,9%** | ζ Topo cruzou 45% |
 | Tendência Diário | 21/07/23 a 118.290 | 28/07/23 a 119.825 | **+1,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 27/07/23 15:45 a 120.502 | 31/07/23 12:00 a 121.999 | **+1,2%** | ζ Topo cruzou 45% |
 | Tendência Diário | 31/07/23 a 120.660 | 04/08/23 a 120.365 | **-0,2%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 02/08/23 11:00 a 120.529 | 03/08/23 11:45 a 121.097 | **+0,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 04/08/23 11:15 a 120.774 | 10/08/23 16:15 a 118.223 | **-2,1%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 17/08/23 12:15 a 115.415 | 18/08/23 13:00 a 115.627 | **+0,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 21/08/23 13:45 a 114.413 | 22/08/23 12:00 a 115.529 | **+1,0%** | ζ Topo cruzou 45% |
 | Tendência Diário | 24/08/23 a 118.135 | 08/09/23 a 115.979 | **-1,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 25/08/23 11:45 a 115.619 | 28/08/23 16:45 a 117.121 | **+1,3%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 04/09/23 13:30 a 117.969 | 05/09/23 15:30 a 117.772 | **-0,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 08/09/23 13:15 a 115.253 | 11/09/23 16:30 a 116.974 | **+1,5%** | ζ Topo cruzou 45% |
 | Tendência Diário | 12/09/23 a 117.131 | 22/09/23 a 116.013 | **-1,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 06/10/23 10:15 a 112.357 | 06/10/23 15:45 a 114.363 | **+1,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 10/10/23 a 115.219 | 19/10/23 a 113.952 | **-1,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 18/10/23 11:45 a 114.468 | 24/10/23 12:30 a 113.583 | **-0,8%** | ζ Topo cruzou 45% |
 | Tendência Diário | 27/10/23 a 114.886 | 30/10/23 a 112.953 | **-1,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Tendência Diário | 03/11/23 a 115.433 | 07/12/23 a 125.614 | **+8,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 09/11/23 17:30 a 118.951 | 14/11/23 12:30 a 122.982 | **+3,4%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 21/11/23 15:30 a 125.265 | 27/11/23 16:30 a 125.608 | **+0,3%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 07/12/23 10:00 a 126.094 | 08/12/23 12:45 a 126.954 | **+0,7%** | ζ Topo cruzou 45% |
 
 </details>
 
-<details><summary><b>2022</b> — 24 operações, soma +15,1%</summary>
+<details><summary><b>2022</b> — 53 operações, soma +23,3%</summary>
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
 | Tendência Diário | 03/12/21 a 104.467 | 21/02/22 a 112.701 | **+7,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 03/12/21 a 105.070 | 03/01/22 a 103.922 | **-1,1%** | saída do método (linha rápida cruzou para baixo) |
+| 15 min · IMA ζ Fundo 90% | 05/01/22 12:15 a 102.873 | 07/01/22 15:45 a 102.362 | **-0,5%** | ζ Topo cruzou 45% |
 | Semanal · Semáforo N2 | semana de 03/01/22 a 102.719 | semana de 09/05/22 a 102.719 | **+0,0%** | stop no preço de entrada |
 | Diário · Nadaraya | 12/01/22 a 105.686 | 14/03/22 a 109.928 | **+4,0%** | saída do método (linha rápida cruzou para baixo) |
 | Tendência Semanal | 19/01/22 a 107.062 | 25/04/22 a 110.591 | **+3,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 24/01/22 10:00 a 108.561 | 25/01/22 16:00 a 109.853 | **+1,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 08/02/22 10:45 a 111.147 | 08/02/22 15:30 a 111.966 | **+0,7%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 17/02/22 10:30 a 114.981 | 23/02/22 11:30 a 113.082 | **-1,7%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 23/02/22 17:30 a 111.953 | 25/02/22 11:45 a 111.250 | **-0,6%** | ζ Topo cruzou 45% |
 | Tendência Diário | 02/03/22 a 113.143 | 08/03/22 a 111.140 | **-1,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 10/03/22 13:45 a 112.931 | 16/03/22 11:30 a 110.816 | **-1,9%** | ζ Topo cruzou 45% |
 | Tendência Diário | 11/03/22 a 114.051 | 14/03/22 a 111.332 | **-2,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 17/03/22 a 113.076 | 20/04/22 a 114.344 | **+1,1%** | saída do método (linha rápida cruzou para baixo) |
 | Tendência Diário | 18/03/22 a 113.088 | 06/04/22 a 118.794 | **+5,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 25/03/22 15:30 a 119.054 | 01/04/22 13:30 a 121.182 | **+1,8%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 04/04/22 12:15 a 120.941 | 07/04/22 16:00 a 119.132 | **-1,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 11/04/22 12:00 a 117.212 | 12/04/22 11:00 a 117.742 | **+0,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 22/04/22 11:15 a 112.284 | 25/04/22 16:45 a 110.685 | **-1,4%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 02/05/22 12:15 a 105.470 | 03/05/22 11:30 a 107.043 | **+1,5%** | ζ Topo cruzou 45% |
 | Tendência Diário | 16/05/22 a 108.685 | 19/05/22 a 106.038 | **-2,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 18/05/22 15:45 a 106.038 | 23/05/22 12:45 a 110.296 | **+4,0%** | ζ Topo cruzou 45% |
 | Tendência Diário | 20/05/22 a 108.520 | 07/06/22 a 110.015 | **+1,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 24/05/22 11:15 a 108.948 | 25/05/22 12:30 a 110.394 | **+1,3%** | ζ Topo cruzou 45% |
 | Tendência Semanal | 30/05/22 a 112.441 | 17/06/22 a 101.197 | **-10,0%** | stop de segurança (−10%) |
+| 15 min · IMA ζ Fundo 90% | 03/06/22 11:15 a 111.572 | 09/06/22 16:15 a 107.321 | **-3,8%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 10/06/22 10:30 a 105.172 | 14/06/22 14:30 a 102.008 | **-3,0%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 17/06/22 12:30 a 99.109 | 20/06/22 12:30 a 100.334 | **+1,2%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 30/06/22 11:15 a 97.919 | 06/07/22 16:15 a 98.878 | **+1,0%** | limite de 132 velas |
 | Tendência Diário | 08/07/22 a 101.420 | 12/07/22 a 97.854 | **-3,5%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 14/07/22 15:00 a 96.115 | 18/07/22 12:00 a 98.063 | **+2,0%** | ζ Topo cruzou 45% |
 | Tendência Diário | 20/07/22 a 98.346 | 31/08/22 a 110.103 | **+12,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 25/07/22 a 100.270 | 13/09/22 a 110.794 | **+10,5%** | saída do método (linha rápida cruzou para baixo) |
+| 15 min · IMA ζ Fundo 90% | 01/08/22 15:45 a 102.398 | 04/08/22 16:45 a 105.892 | **+3,4%** | ζ Topo cruzou 45% |
 | Tendência Semanal | 04/08/22 a 103.989 | 17/11/22 a 108.516 | **+4,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 12/08/22 10:30 a 110.807 | 18/08/22 15:30 a 113.599 | **+2,5%** | limite de 132 velas |
+| 15 min · IMA ζ Fundo 90% | 18/08/22 15:45 a 113.696 | 23/08/22 11:30 a 112.277 | **-1,2%** | ζ Topo cruzou 45% |
 | Tendência Diário | 12/09/22 a 112.540 | 14/09/22 a 110.522 | **-1,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 16/09/22 14:30 a 108.738 | 19/09/22 14:00 a 111.354 | **+2,4%** | ζ Topo cruzou 45% |
 | Diário · Nadaraya | 19/09/22 a 111.824 | 27/09/22 a 108.489 | **-3,0%** | stop |
 | Tendência Diário | 20/09/22 a 111.976 | 26/09/22 a 110.732 | **-1,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 26/09/22 13:00 a 109.757 | 30/09/22 12:15 a 109.642 | **-0,1%** | ζ Topo cruzou 45% |
 | Tendência Diário | 03/10/22 a 110.502 | 14/10/22 a 112.690 | **+2,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 03/10/22 a 116.134 | 10/11/22 a 109.775 | **-5,5%** | saída do método (linha rápida cruzou para baixo) |
+| 15 min · IMA ζ Fundo 90% | 10/10/22 15:00 a 115.550 | 18/10/22 10:15 a 115.065 | **-0,4%** | ζ Topo cruzou 45% |
 | Tendência Diário | 19/10/22 a 115.795 | 25/10/22 a 115.793 | **-0,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 25/10/22 10:15 a 115.089 | 27/10/22 14:00 a 114.539 | **-0,5%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 28/10/22 16:30 a 114.210 | 31/10/22 12:45 a 114.546 | **+0,3%** | ζ Topo cruzou 45% |
 | Tendência Diário | 01/11/22 a 116.763 | 08/11/22 a 115.266 | **-1,3%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 08/11/22 10:30 a 115.472 | 11/11/22 14:30 a 112.146 | **-2,9%** | ζ Topo cruzou 45% |
 | Tendência Diário | 30/11/22 a 112.187 | 06/12/22 a 109.270 | **-2,6%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 12/12/22 11:45 a 104.279 | 13/12/22 11:15 a 106.225 | **+1,9%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 14/12/22 13:45 a 101.989 | 14/12/22 17:30 a 104.012 | **+2,0%** | ζ Topo cruzou 45% |
 
 </details>
 
-<details><summary><b>2021</b> — 17 operações, soma +93,1%</summary>
+<details><summary><b>2021</b> — 22 operações, soma +97,8%</summary>
 
 | Regra | Entrada | Saída | Resultado | Motivo |
 |---|---|---|---|---|
@@ -314,8 +465,13 @@ _Nenhuma posição aberta agora._
 | Tendência Diário | 27/09/21 a 114.330 | 06/10/21 a 109.979 | **-3,8%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 | Diário · Nadaraya | 13/10/21 a 113.456 | 21/10/21 a 108.180 | **-4,7%** | stop |
 | Tendência Diário | 11/11/21 a 107.407 | 17/11/21 a 104.113 | **-3,1%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 16/11/21 12:15 a 104.375 | 19/11/21 12:00 a 103.741 | **-0,6%** | ζ Topo cruzou 45% |
 | Tendência Diário | 25/11/21 a 105.041 | 30/11/21 a 101.495 | **-3,4%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 26/11/21 14:30 a 102.483 | 01/12/21 13:15 a 103.285 | **+0,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 09/12/21 12:30 a 106.482 | 13/12/21 10:45 a 109.493 | **+2,8%** | ζ Topo cruzou 45% |
 | Tendência Semanal | 13/12/21 a 108.655 | 29/12/21 a 104.358 | **-4,0%** | rompeu a mínima do candle que fechou abaixo da MME9 |
+| 15 min · IMA ζ Fundo 90% | 14/12/21 13:00 a 107.602 | 16/12/21 10:45 a 108.502 | **+0,8%** | ζ Topo cruzou 45% |
+| 15 min · IMA ζ Fundo 90% | 20/12/21 13:30 a 104.676 | 27/12/21 14:30 a 105.521 | **+0,8%** | limite de 132 velas |
 
 </details>
 

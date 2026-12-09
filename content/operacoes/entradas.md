@@ -1,6 +1,6 @@
 ---
 title: "🎯 Entradas do método"
-date: 2026-12-08
+date: 2026-12-09
 pregao: 2026-12-08
 tags: [operacoes]
 description: "Compra depois de um sinal de fundo: Nadaraya no diário, semáforo no semanal e H4"
@@ -66,29 +66,31 @@ description: "Compra depois de um sinal de fundo: Nadaraya no diário, semáforo
 > | [Diário · Nadaraya](tecnico/#diário) | — sem setup | espera um sinal de fundo | ✅ passou fora da amostra |
 > | [Semanal · Semáforo N2](tecnico/#semanal) | — sem setup | espera um sinal de fundo | ✅ o ganho vem do setup |
 > | [H4 · Semáforo N2](sinais-topo-fundo/todos-os-sinais#h4) | — sem setup | espera um sinal de fundo | 🧪 em teste |
+> | [15 min · IMA ζ Fundo 90%](metodologia/rastreador-ima) | — sem setup | espera o ζ Fundo do IMA de 15 min cruzar 90% | 🧪 em teste |
 >
 > **Últimas operações** (as anteriores ao teste ao vivo são simuladas no histórico)
 >
 > | Regra | Entrada | Saída | Resultado | Motivo |
 > |---|---|---|---|---|
+> | 15 min · IMA ζ Fundo 90% | 02/12/26 11:45 a 173.560 | 08/12/26 11:45 a 167.512 | **-3,5%** | limite de 132 velas |
+> | 15 min · IMA ζ Fundo 90% | 16/11/26 16:00 a 168.763 | 17/11/26 13:15 a 171.059 | **+1,4%** | ζ Topo cruzou 45% |
 > | H4 · Semáforo N2 🧪 | 28/10/26 14h a 170.947 | 29/10/26 10h a 169.516 | **-0,8%** | stop |
 > | Diário · Nadaraya | 25/08/26 a 174.577 | 29/10/26 a 169.186 | **-3,1%** | saída do método (linha rápida cruzou para baixo) |
+> | 15 min · IMA ζ Fundo 90% | 22/10/26 13:45 a 203.682 | 27/10/26 16:30 a 175.687 | **-13,7%** | ζ Topo cruzou 45% |
 > | H4 · Semáforo N2 | 01/10/26 14h a 187.243 | 20/10/26 10h a 208.658 | **+11,4%** | saída do método (topo fixo do semáforo nível 3) |
-> | H4 · Semáforo N2 | 21/09/26 14h a 186.753 | 25/09/26 10h a 183.242 | **-1,9%** | stop |
-> | H4 · Semáforo N2 | 19/08/26 10h a 168.034 | 16/09/26 10h a 185.896 | **+10,6%** | saída do método (topo fixo do semáforo nível 3) |
-> | H4 · Semáforo N2 | 12/06/26 14h a 171.134 | 15/06/26 14h a 171.134 | **+0,0%** | stop no preço de entrada |
-> | H4 · Semáforo N2 | 05/05/26 10h a 186.583 | 07/05/26 10h a 186.583 | **+0,0%** | stop no preço de entrada |
-> | Semanal · Semáforo N2 | semana de 17/02/25 a 127.128 | semana de 13/04/26 a 195.734 | **+54,0%** | limite de 60 candles |
+> | 15 min · IMA ζ Fundo 90% | 07/10/26 11:15 a 205.220 | 14/10/26 16:15 a 206.404 | **+0,6%** | limite de 132 velas |
+> | 15 min · IMA ζ Fundo 90% | 24/09/26 13:00 a 184.397 | 30/09/26 10:00 a 186.084 | **+0,9%** | ζ Topo cruzou 45% |
 >
-> <small>Atualizado 08/12 19:01. Nota: ✅ passou no teste fora da amostra (walk-forward 2008–2026) · 🧪 em teste (H4, com aviso no Telegram) · 🧪 na tabela = operação do teste ao vivo.</small>
+> <small>Atualizado 08/12 19:01 · checado no pregão às 10:15. Nota: ✅ passou no teste fora da amostra (walk-forward 2008–2026) · 🧪 em teste (H4 e 15 min, com aviso no Telegram) · 🧪 na tabela = operação do teste ao vivo.</small>
 >
-> *Regras: depois de um sinal de fundo, o Diário entra quando o Nadaraya vira para cima; o Semanal e o H4 entram quando um fundo do semáforo fica fixo. Stop e saída de cada regra na [metodologia](metodologia/regras-de-operacao#entradas-do-método). Nenhuma regra de venda passou no teste. Os números do histórico têm viés de escolha (overfitting); o placar ao vivo é o que vale. Leitura educacional do método, não recomendação.*
+> *Regras: depois de um sinal de fundo, o Diário entra quando o Nadaraya vira para cima; o Semanal e o H4 entram quando um fundo do semáforo fica fixo. O 15 min compra quando o ζ Fundo do IMA cruza 90% e sai quando o ζ Topo cruza 45% ou em 132 velas, sem stop. Stop e saída de cada regra na [metodologia](metodologia/regras-de-operacao#entradas-do-método). Nenhuma regra de venda passou no teste. Os números do histórico têm viés de escolha (overfitting); o placar ao vivo é o que vale. Leitura educacional do método, não recomendação.*
 
 ### 📚 O que os testes dizem de cada regra
 
 - **🎯 Diário · Nadaraya** · ✅ passou fora da amostra: fora da amostra (walk-forward 2008–2026): cerca de +2% a +3% por operação; poucas operações por ano
 - **🎯 Semanal · Semáforo N2** · ✅ o ganho vem do setup: fora da amostra: cerca de +5% por operação; comprar após sinal semanal funcionou com quase qualquer regra
 - **🎯 H4 · Semáforo N2** · 🧪 em teste: testado em 5 anos (MT5, out/2021–out/2026): positivo no treino (+1,3% por operação, 23 op) e no teste (+3,1%, 22 op), rendeu mais que o Ibovespa nos dois; acaso 11% e 0% — ainda curto para o ranking (menos de 10 anos)
+- **🎯 15 min · IMA ζ Fundo 90%** · 🧪 em teste: WIN de 15 min, nov/2021–dez/2026: 152 operações, +34.529 pontos líquidos (custo de 15), lucro em 5 de 6 anos (2022: −2.827); acerta 65%, ganho médio 1.441 contra perda média 2.039; pior operação −10.869, maior rebaixamento 16.114. Contra a taxa de base o teste deu t 0,37: parte do ganho pode ser só a alta do período
 
 [← Operações](operacoes/) · [Regras e testes](metodologia/regras-de-operacao#entradas-do-método)
 
