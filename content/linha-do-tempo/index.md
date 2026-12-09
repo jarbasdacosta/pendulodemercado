@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 09/12/2026 17:42 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 09/12/2026 17:45 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · qua, 09/12/2026 · 18 eventos
+### Hoje · qua, 09/12/2026 · 19 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **17:45** | IMA · 15 min | 🟢 Zona mudou: AMARELO → VERDE | Risco 40% · ζ Topo 40% · ζ Fundo 12% · LPPL 0% | — |
 | **16:30** | IMA · 15 min | 🟡 Zona mudou: VERMELHO → AMARELO · pós-queda: preço abaixo da média, não é topo | Risco 63% · ζ Topo 63% · ζ Fundo 9% · LPPL 0% | — |
 | **15:30** | IMA · 15 min | 🔴 ζ Topo entrou em nível EXTREMO | Risco 91% · ζ Topo 91% · ζ Fundo 0% · LPPL 0% | ✅ |
 | **08:42** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: CSMG3, NATU3 → salto de taxa em: CSMG3, KEPL3, NATU3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 1,3% → 21,9% a.a. (16,4× em 12 pregões) · KEPL3: 0,1% → 14,5% a.a. (181,2× em 12 pregões) · NATU3: 2,4% → 17,1% a.a. (7,2× em 12 pregões) | — |
@@ -213,7 +214,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 391 | 46 | 59 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 392 | 46 | 59 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 167 | 57 | 52 | 43 | 11 |
 | **[2024](linha-do-tempo/2024)** | 219 | 73 | 77 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 160 | 52 | 53 | 53 | 1 |
