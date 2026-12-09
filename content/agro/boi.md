@@ -1,9 +1,9 @@
 ---
 title: "🐂 Boi e carne bovina · Live Cattle (LE, CME)"
-date: 2026-12-08
+date: 2026-12-09
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 08/12/2026 19:07*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:18*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -19,31 +19,31 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Boi Gordo · BGI
 
-*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 08/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**R\$ 398,15** no vencimento mais próximo
-(30/12/2026, 23 dias), -0,24% no pregão.
-Posição em aberto somando todos os vencimentos: **39.538 contratos**
-(-0,6% no dia).
+**R\$ 393,25** no vencimento mais próximo
+(30/12/2026, 22 dias), -1,23% no pregão.
+Posição em aberto somando todos os vencimentos: **39.427 contratos**
+(-0,3% no dia).
 
 Cada contrato equivale a **330 unidades**, então um contrato vale hoje
-**R\$ 131.390**. É esse número que dimensiona risco, não
+**R\$ 129.772**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 30/12/2026 | BGIZ26 | 23 | **R\$ 398,15** | -0,24% | 18.544 | R\$ 131.390 |
-| 29/01/2027 | BGIF27 | 53 | **R\$ 404,80** | +0,72% | 10.509 | R\$ 133.584 |
-| 26/02/2027 | BGIG27 | 81 | **R\$ 407,20** | +0,90% | 5.171 | R\$ 134.376 |
-| 31/03/2027 | BGIH27 | 114 | **R\$ 407,25** | +0,69% | 4.092 | R\$ 134.392 |
-| 30/04/2027 | BGIJ27 | 144 | **R\$ 404,05** | +0,85% | 395 | R\$ 133.336 |
-| 31/05/2027 | BGIK27 | 175 | **R\$ 402,15** | +0,94% | 632 | R\$ 132.710 |
-| 29/10/2027 | BGIV27 | 326 | **R\$ 411,25** | +0,71% | 195 | R\$ 135.712 |
+| 30/12/2026 | BGIZ26 | 22 | **R\$ 393,25** | -1,23% | 17.160 | R\$ 129.772 |
+| 29/01/2027 | BGIF27 | 52 | **R\$ 401,30** | -0,86% | 11.173 | R\$ 132.429 |
+| 26/02/2027 | BGIG27 | 80 | **R\$ 404,35** | -0,70% | 5.582 | R\$ 133.436 |
+| 31/03/2027 | BGIH27 | 113 | **R\$ 404,45** | -0,69% | 4.255 | R\$ 133.468 |
+| 30/04/2027 | BGIJ27 | 143 | **R\$ 401,75** | -0,57% | 410 | R\$ 132.578 |
+| 31/05/2027 | BGIK27 | 174 | **R\$ 399,90** | -0,56% | 651 | R\$ 131.967 |
+| 29/10/2027 | BGIV27 | 325 | **R\$ 409,00** | -0,55% | 196 | R\$ 134.970 |
 
 
-A curva do boi Gordo **sobe 3,3%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+A curva do boi Gordo **sobe 4,0%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ 0,02 (0,0%)** — o vencimento mais curto está acima do físico (R\$ 398,13, *Cotação de Boi Gordo - Preço de  fechamento*). Futuro e físico praticamente colados. Base perto de zero costuma aparecer quando o vencimento está prestes a virar — o contrato converge para o indicador na liquidação, e é isso que se vê acontecendo. O valor usado na liquidação é outro: R\$ 398,25 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ -4,76 (-1,2%)** — o vencimento mais curto está abaixo do físico (R\$ 398,01, *Cotação de Boi Gordo - Preço de  fechamento*). A bolsa está pagando **menos** que o balcão. Travar preço no futuro aqui significa aceitar desconto contra o que o mercado físico paga hoje — quem produz costuma preferir vender à vista. Para quem **compra**, é o lado bom: a mercadoria futura sai mais barata que a imediata. O valor usado na liquidação é outro: R\$ 398,31 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 
@@ -214,10 +214,10 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 Boi gordo em Chicago (Live Cattle), relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+28.285 contratos**, os comerciais com **−19.541** e os pequenos com −8.744: **grandes acima dos comerciais**, há 562 semanas seguidas, desde o relatório de 01/03/2016.
 
-Contra a série inteira do legado (1946 semanas, desde 15/01/1986), 36% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
+Contra a série inteira do legado (1944 semanas, desde 15/01/1986), 36% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
 
 > [!note] Este é outro recorte da mesma CFTC
-> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
 ![Boi gordo em Chicago (Live Cattle): comerciais, grandes e pequenos](graficos/agro_boi_cot_20261201.png)
 

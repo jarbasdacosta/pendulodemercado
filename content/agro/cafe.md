@@ -1,12 +1,12 @@
 ---
 title: "☕ Café · Coffee C (KC, ICE)"
-date: 2026-12-08
+date: 2026-12-09
 pregao: 2026-12-08
 aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 08/12/2026 · ICO de 07/12/2026 · CFTC de 01/12/2026 · coletado em 08/12/2026 19:04 · página gerada em 08/12/2026 19:06*
+*CEPEA de 08/12/2026 · ICO de 07/12/2026 · CFTC de 01/12/2026 · coletado em 08/12/2026 19:04 · página gerada em 09/12/2026 03:17*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas
@@ -24,7 +24,7 @@ Contra a série inteira (1069 semanas, desde 13/06/2006), 42%
 tiveram posição igual ou menor: nível histórico **neutros**.
 
 > [!warning] Isto mede aglomeração, não direção
-> O relatório da CFTC sai na sexta com o retrato da terça: o número acima tem
+> O relatório da CFTC sai às 17h30 de Brasília e retrata a posição da data dele: o número acima tem
 > dias de atraso por construção. Fundos pouco comprados podem continuar reduzindo por meses. A faixa diz quanto espaço eles têm para voltar a comprar, não quando o preço vira.
 
 > [!note] Esta página ainda não dá compra, venda ou fora
@@ -34,45 +34,44 @@ tiveram posição igual ou menor: nível histórico **neutros**.
 
 ## Na B3 — Café Arábica 4/5 · ICF
 
-*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 08/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**US\$ 327,30** no vencimento mais próximo
-(18/12/2026, 11 dias), +0,35% no pregão.
-Posição em aberto somando todos os vencimentos: **7.758 contratos**
-(+0,3% no dia).
+**US\$ 327,95** no vencimento mais próximo
+(18/12/2026, 10 dias), +0,20% no pregão.
+Posição em aberto somando todos os vencimentos: **7.724 contratos**
+(-0,4% no dia).
 
 Cada contrato equivale a **100 unidades**, então um contrato vale hoje
-**US\$ 32.730**. É esse número que dimensiona risco, não
+**US\$ 32.795**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 18/12/2026 | ICFZ26 | 11 | **US\$ 327,30** | +0,35% | 174 | US\$ 32.730 |
-| 22/03/2027 | ICFH27 | 105 | **US\$ 335,85** | +0,34% | 4.793 | US\$ 33.585 |
-| 20/05/2027 | ICFK27 | 164 | **US\$ 327,75** | -0,20% | 1.072 | US\$ 32.775 |
-| 22/09/2027 | ICFU27 | 289 | **US\$ 309,65** | +0,37% | 1.566 | US\$ 30.965 |
-| 21/09/2028 | ICFU28 | 654 | **US\$ 270,00** | -0,72% | 153 | US\$ 27.000 |
+| 18/12/2026 | ICFZ26 | 10 | **US\$ 327,95** | +0,20% | 151 | US\$ 32.795 |
+| 22/03/2027 | ICFH27 | 104 | **US\$ 336,50** | +0,19% | 4.783 | US\$ 33.650 |
+| 20/05/2027 | ICFK27 | 163 | **US\$ 328,30** | +0,17% | 1.071 | US\$ 32.830 |
+| 22/09/2027 | ICFU27 | 288 | **US\$ 310,30** | +0,21% | 1.566 | US\$ 31.030 |
+| 21/09/2028 | ICFU28 | 653 | **US\$ 270,65** | +0,24% | 153 | US\$ 27.065 |
 
 
 A curva do café Arábica 4/5 **vira em 22/03/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
 
-**Contra ICE (Nova York), fechamento de 07/12/2026 às 13h30 de Nova York (15h30 de Brasília) via Yahoo Finance.** A B3 publica, para cada vencimento do café arábica 4/5, o preço do contrato de café arábica tipo C em ICE — cotado em centavos de dólar por libra-peso. Convertendo para a mesma unidade do contrato daqui:
+**Contra ICE (Nova York), fechamento de 08/12/2026 às 13h30 de Nova York (15h30 de Brasília) via Yahoo Finance.** A B3 publica, para cada vencimento do café arábica 4/5, o preço do contrato de café arábica tipo C em ICE — cotado em centavos de dólar por libra-peso. Convertendo para a mesma unidade do contrato daqui:
 
 
 | Vencimento | Dias | KC lá fora | Convertido | Ajuste na B3 | Diferença |
 |---|---|---|---|---|---|
-| 18/12/2026 | 11 | 273,10 | US\$ 361,25 | US\$ 327,30 | -9,40% |
-| 22/03/2027 | 105 | 269,40 | US\$ 356,36 | US\$ 335,85 | -5,75% |
-| 20/05/2027 | 164 | 263,20 | US\$ 348,15 | US\$ 327,75 | -5,86% |
-| 22/09/2027 | 289 | 253,35 | US\$ 335,12 | US\$ 309,65 | -7,60% |
+| 22/03/2027 | 104 | 269,95 | US\$ 357,08 | US\$ 336,50 | -5,76% |
+| 20/05/2027 | 163 | 263,80 | US\$ 348,95 | US\$ 328,30 | -5,92% |
+| 22/09/2027 | 288 | 254,40 | US\$ 336,51 | US\$ 310,30 | -7,79% |
 
 
 
-O contrato daqui negocia com **desconto médio de 7,2%** contra a referência externa, e ele **não é uniforme**: o mais largo está em 18/12/2026 (9,4%) e o mais estreito em 22/03/2027 (5,8%).
+O contrato daqui negocia com **desconto médio de 6,5%** contra a referência externa, e ele vem **abrindo** ao longo da curva: 5,8% no vencimento mais curto contra 7,8% no mais longo.
 
 **É aqui que mora a informação.** Esse desconto é o preço que o mercado atribui à diferença entre o produto brasileiro e o padrão negociado lá fora: tipo, qualidade, local de entrega e custo de levar a mercadoria até o comprador internacional. Ele muda devagar, e é justamente por isso que serve de referência: quando se afasta do normal, ou mudou alguma coisa na oferta brasileira, ou alguém está pagando caro demais por um dos dois lados. Quem acompanha esse número ao longo do tempo tem uma régua; quem olha só o preço absoluto não tem.
 
-**Onde olhar primeiro:** 18/12/2026, o vencimento em que o produto daqui está mais barato contra o de fora (9,4% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
+**Onde olhar primeiro:** 22/09/2027, o vencimento em que o produto daqui está mais barato contra o de fora (7,8% de desconto). Isso não é sinal de compra — o desconto pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
 
 ## Físico no Brasil — CEPEA/ESALQ
 
@@ -420,10 +419,10 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 Coffee C em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+5.977 contratos**, os comerciais com **−5.029** e os pequenos com −948: **grandes acima dos comerciais**, há 164 semanas seguidas, desde o relatório de 17/10/2023.
 
-Contra a série inteira do legado (1943 semanas, desde 15/01/1986), 39% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
+Contra a série inteira do legado (1941 semanas, desde 15/01/1986), 39% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
 
 > [!note] Este é outro recorte da mesma CFTC
-> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
 ![Coffee C em Nova York: comerciais, grandes e pequenos](graficos/cafe_cot_20261208.png)
 

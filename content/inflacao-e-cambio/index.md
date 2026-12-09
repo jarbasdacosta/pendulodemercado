@@ -1,9 +1,9 @@
 ---
 title: "🧮 Inflação e dólar: o que o mercado paga × o que os economistas esperam"
-date: 2026-12-08
-pregao: 2026-12-07
+date: 2026-12-09
+pregao: 2026-12-08
 ---
-*Curvas da B3 de 07/12/2026 · Focus de 04/12/2026 · PTAX de 07/12/2026 · atualizado em 08/12/2026 19:06*
+*Curvas da B3 de 08/12/2026 · Focus de 04/12/2026 · PTAX de 08/12/2026 · atualizado em 09/12/2026 03:17*
 
 
 <!-- NOTAS-INICIO -->
@@ -66,28 +66,28 @@ Esse número não é opinião de analista: é o preço em que as duas pontas fec
 
 | contrato | vencimento | dias úteis | real (DAP) | nominal (DI interpolado) | implícita | Focus no mesmo intervalo | diferença | contratos no dia | em aberto |
 |---|---|---|---|---|---|---|---|---|---|
-| DAPF27 ⚠️ | 15/01/2027 | 27 | 4,455% | 13,667% | **8,819%** | 5,23% | +3,59 p.p. | 410 | 38.680 |
-| DAPG27 ⚠️ | 15/02/2027 | 46 | 2,535% | 13,680% | **10,869%** | 5,27% | +5,60 p.p. | 0 | 460 |
-| DAPH27 ⚠️ | 15/03/2027 | 66 | 1,180% | 13,709% | **12,383%** | 5,28% | +7,10 p.p. | 0 | 823 |
-| DAPJ27 ⚠️ | 15/04/2027 | 88 | 2,060% | 13,725% | **11,430%** | 5,29% | +6,14 p.p. | 0 | 65 |
-| DAPK27 ⚠️ | 17/05/2027 | 109 | 3,970% | 13,731% | **9,388%** | 5,30% | +4,09 p.p. | 9.752 | 478.681 |
-| DAPF28 | 17/01/2028 | 279 | 6,590% | 13,764% | **6,730%** | 5,26% | +1,47 p.p. | 402 | 5.928 |
-| DAPQ28 | 15/08/2028 | 424 | 7,060% | 13,810% | **6,305%** | 4,83% | +1,47 p.p. | 7.760 | 539.400 |
-| DAPK29 | 15/05/2029 | 608 | 7,210% | 13,923% | **6,261%** | 4,58% | +1,68 p.p. | 9.311 | 354.674 |
-| DAPQ30 | 15/08/2030 | 922 | 7,460% | 14,088% | **6,168%** | 4,38% | +1,79 p.p. | 10.055 | 457.724 |
-| DAPK31 | 15/05/2031 | 1.108 | 7,515% | 14,165% | **6,185%** | — | — | 21.312 | 175.201 |
-| DAPQ32 | 16/08/2032 | 1.426 | 7,575% | 14,328% | **6,278%** | — | — | 5.416 | 401.970 |
-| DAPK33 | 16/05/2033 | 1.613 | 7,495% | 14,350% | **6,377%** | — | — | 5.247 | 274.216 |
-| DAPK35 | 15/05/2035 | 2.112 | 7,450% | 14,401% | **6,469%** | — | — | 6.082 | 451.217 |
-| DAPK37 | 15/05/2037 | 2.613 | 7,290% | 14,406% | **6,633%** | — | — | 2.669 | 148.988 |
-| DAPQ40 | 15/08/2040 | 3.431 | 7,180% | 14,313% | **6,655%** | — | — | 4.174 | 169.181 |
+| DAPF27 ⚠️ | 15/01/2027 | 26 | 4,378% | 13,668% | **8,900%** | 5,23% | +3,67 p.p. | 1.061 | 37.738 |
+| DAPG27 ⚠️ | 15/02/2027 | 45 | 2,625% | 13,679% | **10,771%** | 5,27% | +5,50 p.p. | 0 | 460 |
+| DAPH27 ⚠️ | 15/03/2027 | 65 | 1,190% | 13,698% | **12,361%** | 5,28% | +7,08 p.p. | 0 | 823 |
+| DAPJ27 ⚠️ | 15/04/2027 | 87 | 2,010% | 13,713% | **11,472%** | 5,29% | +6,18 p.p. | 0 | 65 |
+| DAPK27 ⚠️ | 17/05/2027 | 108 | 3,800% | 13,726% | **9,563%** | 5,30% | +4,27 p.p. | 10.704 | 481.500 |
+| DAPF28 | 17/01/2028 | 278 | 6,700% | 13,794% | **6,648%** | 5,26% | +1,39 p.p. | 606 | 6.331 |
+| DAPQ28 | 15/08/2028 | 423 | 7,005% | 13,882% | **6,427%** | 4,83% | +1,60 p.p. | 30.509 | 539.811 |
+| DAPK29 | 15/05/2029 | 607 | 7,200% | 14,065% | **6,404%** | 4,58% | +1,82 p.p. | 10.499 | 353.308 |
+| DAPQ30 | 15/08/2030 | 921 | 7,460% | 14,252% | **6,321%** | 4,38% | +1,94 p.p. | 8.786 | 459.039 |
+| DAPK31 | 15/05/2031 | 1.107 | 7,520% | 14,326% | **6,330%** | — | — | 28.167 | 174.910 |
+| DAPQ32 | 16/08/2032 | 1.425 | 7,600% | 14,455% | **6,371%** | — | — | 11.939 | 397.664 |
+| DAPK33 | 16/05/2033 | 1.612 | 7,535% | 14,498% | **6,475%** | — | — | 8.624 | 274.938 |
+| DAPK35 | 15/05/2035 | 2.111 | 7,475% | 14,530% | **6,564%** | — | — | 13.714 | 453.452 |
+| DAPK37 | 15/05/2037 | 2.612 | 7,315% | 14,501% | **6,697%** | — | — | 2.566 | 148.965 |
+| DAPQ40 | 15/08/2040 | 3.430 | 7,210% | 14,416% | **6,722%** | — | — | 2.377 | 169.932 |
 
 
 *As duas últimas colunas medem coisas diferentes e vale separá-las: **contratos no dia** é o que foi negociado hoje, **em aberto** é o que está posicionado. Linha com posição grande e volume zero tem preço de ajuste carregado, não preço formado hoje — é o caso mais traiçoeiro, porque parece cheia. Travessão em *em aberto* quer dizer que a B3 ainda não publicou a posição daquele pregão, e não que ela seja zero.*
 
 > [!warning] Vencimentos sem posição que sustente o preço
-> Estes continuam na tabela, com o número à vista, mas **não entram na média que aparece no topo da página**: **DAPF28** (5.928 em aberto).
-> O corte é relativo ao próprio dia: menos de 10% da mediana de posição em aberto, que hoje é 175.201 contratos. Preço de contrato sem posição é ajuste carregado de pregões anteriores, não preço formado agora — e entrava na conta com o mesmo peso de um vértice com meio milhão de contratos.
+> Estes continuam na tabela, com o número à vista, mas **não entram na média que aparece no topo da página**: **DAPF28** (6.331 em aberto).
+> O corte é relativo ao próprio dia: menos de 10% da mediana de posição em aberto, que hoje é 174.910 contratos. Preço de contrato sem posição é ajuste carregado de pregões anteriores, não preço formado agora — e entrava na conta com o mesmo peso de um vértice com meio milhão de contratos.
 > Eles ficam visíveis de propósito: quem comparar esta tabela com a curva da B3 precisa achar todos os vencimentos aqui, e entender por que alguns não contam, em vez de estranhar uma ausência.
 
 
@@ -96,11 +96,11 @@ Esse número não é opinião de analista: é o preço em que as duas pontas fec
 >
 > É por isso que a implícita curta oscila de 5% para 9% entre vencimentos vizinhos sem que nada tenha mudado no mundo. Eles estão na tabela para mostrar o formato da curva, e ficam **fora de qualquer conclusão** desta página.
 
-- *DAPZ26 ficou sem par: fora das pontas da curva de DI (18 a 3524 dias úteis).*
-- *DAPK45 ficou sem par: fora das pontas da curva de DI (18 a 3524 dias úteis).*
-- *DAPQ50 ficou sem par: fora das pontas da curva de DI (18 a 3524 dias úteis).*
-- *DAPK55 ficou sem par: fora das pontas da curva de DI (18 a 3524 dias úteis).*
-- *DAPQ60 ficou sem par: fora das pontas da curva de DI (18 a 3524 dias úteis).*
+- *DAPZ26 ficou sem par: fora das pontas da curva de DI (17 a 3523 dias úteis).*
+- *DAPK45 ficou sem par: fora das pontas da curva de DI (17 a 3523 dias úteis).*
+- *DAPQ50 ficou sem par: fora das pontas da curva de DI (17 a 3523 dias úteis).*
+- *DAPK55 ficou sem par: fora das pontas da curva de DI (17 a 3523 dias úteis).*
+- *DAPQ60 ficou sem par: fora das pontas da curva de DI (17 a 3523 dias úteis).*
 
 *O Focus projeta IPCA até 2030. Vencimentos além disso aparecem com a implícita medida e sem comparação — porque não existe consenso publicado para aquele prazo, e inventar um seria pior que deixar em branco.*
 
@@ -108,7 +108,7 @@ Esse número não é opinião de analista: é o preço em que as duas pontas fec
 ### O que fazer com isso
 
 **Medido:** nos vencimentos não contaminados, a diferença entre a implícita e o caminho do
-Focus vai de 1,47 p.p. a 1,79 p.p., e a maior está em **DAPQ30** (15/08/2030), com 1,79 p.p..
+Focus vai de 1,60 p.p. a 1,94 p.p., e a maior está em **DAPQ30** (15/08/2030), com 1,94 p.p..
 
 **Interpretação, e aqui é leitura de risco e não previsão:** uma diferença dessa ordem não
 se explica só por prêmio. Ela diz que o mercado está disposto a pagar caro por proteção
@@ -144,7 +144,7 @@ não é opinião de ninguém sobre o futuro — é uma conta de arbitragem:
 dólar futuro = dólar à vista × (1 + juro em real) / (1 + juro em dólar)
 ```
 
-A razão é simples. Quem tem reais aplica hoje a 13,661% ao ano no vértice curto do DI. Quem tem
+A razão é simples. Quem tem reais aplica hoje a 13,662% ao ano no vértice curto do DI. Quem tem
 dólares aplica a muito menos no exterior. Se o dólar futuro **não** subisse pela diferença
 entre as duas taxas, daria para pegar reais emprestados, comprar dólar à vista, vender no
 futuro e travar lucro sem risco. Como esse lucro não existe por muito tempo, o futuro sobe
@@ -153,29 +153,29 @@ pelo diferencial — **por construção, não por previsão**.
 É daí que vem o nome **carrego** (ou *carry*): o futuro já traz embutido o custo de
 carregar a posição até o vencimento.
 
-*Dólar de venda do Banco Central (PTAX) em 07/12/2026: **R\$ 5,6706** — aqui só como referência. As contas da tabela **não** usam a PTAX: ela é fixada por volta do meio-dia e o ajuste dos futuros é do fechamento, e misturar os dois horários produz carrego absurdo nos dias em que o dólar anda forte à tarde.*
+*Dólar de venda do Banco Central (PTAX) em 08/12/2026: **R\$ 5,7726** — aqui só como referência. As contas da tabela **não** usam a PTAX: ela é fixada por volta do meio-dia e o ajuste dos futuros é do fechamento, e misturar os dois horários produz carrego absurdo nos dias em que o dólar anda forte à tarde.*
 
-*Todas as contas da tabela partem do vencimento mais curto, o **DOLF27** (04/01/2027), a R\$ 5,6940: é ajuste contra ajuste, do mesmo instante. Por isso a linha dele sai sem número — ele é a régua.*
+*Todas as contas da tabela partem do vencimento mais curto, o **DOLF27** (04/01/2027), a R\$ 5,7484: é ajuste contra ajuste, do mesmo instante. Por isso a linha dele sai sem número — ele é a régua.*
 
 
 | contrato | vencimento | ajuste (R\$/US\$) | depreciação ao ano desde a âncora | DI do mesmo prazo | juro em dólar a termo | contratos no dia |
 |---|---|---|---|---|---|---|
-| DOLF27 | 04/01/2027 | R\$ 5,6940 | — | 13,661% | — | 228.070 |
-| DOLG27 | 01/02/2027 | R\$ 5,7272 | 7,87% | 13,670% | 5,62% | 675 |
-| DOLH27 | 01/03/2027 | R\$ 5,7542 | 7,10% | 13,688% | 5,71% | 0 |
-| DOLJ27 | 01/04/2027 | R\$ 5,7907 | 7,32% | 13,727% | 5,76% | 0 |
-| DOLK27 | 03/05/2027 | R\$ 5,8229 | 7,11% | 13,724% | 5,80% | 0 |
-| DOLM27 | 01/06/2027 | R\$ 5,8544 | 7,09% | 13,736% | 5,87% | 0 |
-| DOLN27 | 01/07/2027 | R\$ 5,8923 | 7,27% | 13,780% | 5,92% | 0 |
-| DOLQ27 | 02/08/2027 | R\$ 5,9258 | 7,18% | 13,761% | 5,99% | 0 |
-| DOLU27 | 01/09/2027 | R\$ 5,9619 | 7,24% | 13,775% | 6,06% | 0 |
-| DOLV27 | 01/10/2027 | R\$ 5,9933 | 7,17% | 13,763% | 6,14% | 0 |
-| DOLX27 | 01/11/2027 | R\$ 6,0233 | 7,06% | 13,746% | 6,15% | 0 |
-| DOLZ27 | 01/12/2027 | R\$ 6,0586 | 7,08% | 13,814% | 6,16% | 0 |
-| DOLF28 | 03/01/2028 | R\$ 6,0921 | 7,01% | 13,761% | 6,21% | 0 |
-| DOLJ28 | 03/04/2028 | R\$ 6,1961 | 7,02% | 13,777% | 6,28% | 0 |
-| DOLN28 | 03/07/2028 | R\$ 6,2950 | 6,94% | 13,779% | 6,34% | 0 |
-| DOLV28 | 02/10/2028 | R\$ 6,4071 | 6,99% | 13,839% | 6,44% | 0 |
+| DOLF27 | 04/01/2027 | R\$ 5,7484 | — | 13,662% | — | 275.315 |
+| DOLG27 | 01/02/2027 | R\$ 5,7821 | 7,93% | 13,671% | 5,57% | 30 |
+| DOLH27 | 01/03/2027 | R\$ 5,8092 | 7,10% | 13,685% | 5,70% | 0 |
+| DOLJ27 | 01/04/2027 | R\$ 5,8460 | 7,32% | 13,709% | 5,74% | 0 |
+| DOLK27 | 03/05/2027 | R\$ 5,8785 | 7,11% | 13,716% | 5,79% | 0 |
+| DOLM27 | 01/06/2027 | R\$ 5,9108 | 7,11% | 13,735% | 5,85% | 0 |
+| DOLN27 | 01/07/2027 | R\$ 5,9483 | 7,26% | 13,761% | 5,91% | 0 |
+| DOLQ27 | 02/08/2027 | R\$ 5,9827 | 7,19% | 13,770% | 5,99% | 0 |
+| DOLU27 | 01/09/2027 | R\$ 6,0189 | 7,24% | 13,766% | 6,05% | 0 |
+| DOLV27 | 01/10/2027 | R\$ 6,0521 | 7,21% | 13,777% | 6,12% | 0 |
+| DOLX27 | 01/11/2027 | R\$ 6,0826 | 7,09% | 13,774% | 6,14% | 0 |
+| DOLZ27 | 01/12/2027 | R\$ 6,1151 | 7,06% | 13,777% | 6,15% | 0 |
+| DOLF28 | 03/01/2028 | R\$ 6,1518 | 7,04% | 13,787% | 6,21% | 0 |
+| DOLJ28 | 03/04/2028 | R\$ 6,2572 | 7,04% | 13,823% | 6,30% | 0 |
+| DOLN28 | 03/07/2028 | R\$ 6,3609 | 7,00% | 13,854% | 6,35% | 0 |
+| DOLV28 | 02/10/2028 | R\$ 6,4764 | 7,07% | 13,908% | 6,43% | 0 |
 
 *… e 9 vencimentos mais longos, no arquivo para download.*
 
@@ -195,18 +195,18 @@ que erraria um mês inteiro de carrego.
 
 | ano | contrato | futuro | Focus (30 dias) | Focus (5 dias) | futuro − Focus | ganho no período se o Focus acertar | o mesmo ao ano |
 |---|---|---|---|---|---|---|---|
-| 2026 | DOLF27 | R\$ 5,6940 | R\$ 5,6000 | R\$ 5,6000 | +R\$ 0,0940 | +1,7% | +24,2% |
-| 2027 | DOLF28 | R\$ 6,0921 | R\$ 5,5000 | R\$ 5,5301 | +R\$ 0,5921 | +10,8% | +10,0% |
-| 2028 | DOLF29 | R\$ 6,5041 | R\$ 5,5900 | R\$ 5,6000 | +R\$ 0,9141 | +16,4% | +7,6% |
-| 2029 | DOLF30 | R\$ 6,9821 | R\$ 5,6000 | R\$ 5,6050 | +R\$ 1,3821 | +24,7% | +7,4% |
-| 2030 | DOLF31 | R\$ 7,5036 | R\$ 5,6000 | R\$ 5,6440 | +R\$ 1,9036 | +34,0% | +7,4% |
+| 2026 | DOLF27 | R\$ 5,7484 | R\$ 5,6000 | R\$ 5,6000 | +R\$ 0,1484 | +2,6% | +42,4% |
+| 2027 | DOLF28 | R\$ 6,1518 | R\$ 5,5000 | R\$ 5,5301 | +R\$ 0,6518 | +11,9% | +11,0% |
+| 2028 | DOLF29 | R\$ 6,5795 | R\$ 5,5900 | R\$ 5,6000 | +R\$ 0,9895 | +17,7% | +8,2% |
+| 2029 | DOLF30 | R\$ 7,0718 | R\$ 5,6000 | R\$ 5,6050 | +R\$ 1,4718 | +26,3% | +7,9% |
+| 2030 | DOLF31 | R\$ 7,6109 | R\$ 5,6000 | R\$ 5,6440 | +R\$ 2,0109 | +35,9% | +7,8% |
 
 
 ### O que fazer com isso
 
-**Medido:** a curva de dólar embute depreciação de **7,04% ao ano** nos vencimentos longos. O
+**Medido:** a curva de dólar embute depreciação de **7,13% ao ano** nos vencimentos longos. O
 Focus projeta o dólar saindo de R\$ 5,60 em 2026 para R\$ 5,60 em 2030, o que equivale a **0,00% ao ano**.
-As duas coisas discordam em torno de 7,04 p.p. ao ano.
+As duas coisas discordam em torno de 7,13 p.p. ao ano.
 
 **O que isso NÃO é:** não é o mercado discordando do Focus sobre o dólar. O futuro é
 aritmética do diferencial de juros — ele subiria do mesmo jeito se todo mundo no mercado
@@ -218,8 +218,8 @@ desvalorização" é ler carrego como previsão.
 *carry trade*, a operação mais clássica e mais lucrativa do Brasil em períodos calmos — e
 a que mais destrói capital nos outros.
 
-A conta é essa: vendendo o contrato **DOLF31** a R\$ 7,50, se o dólar terminar 2030 nos R\$ 5,60 que o Focus
-projeta, o ganho é de **34,0% no período** — cerca de 7,4% ao ano. Enquanto nada acontece,
+A conta é essa: vendendo o contrato **DOLF31** a R\$ 7,61, se o dólar terminar 2030 nos R\$ 5,60 que o Focus
+projeta, o ganho é de **35,9% no período** — cerca de 7,8% ao ano. Enquanto nada acontece,
 recebe-se o carrego todo mês. É dinheiro parecendo fácil, e é exatamente aí que está o
 problema.
 
@@ -278,7 +278,7 @@ que decidem se o estudo vai valer alguma coisa daqui a um ano:
 - **Um buraco não contamina o dia seguinte.** Como cada linha carrega o seu próprio
   "ontem", um pregão que falte no arquivo não vira um salto falso na série.
 
-Hoje há **36 pregões** na série — pouco para concluir qualquer coisa, e é exatamente por isso que a coleta começa antes da pergunta. O arquivo está aqui: <a href="serie-macro.csv" target="_blank" download type="text/csv">⬇ Baixar serie-macro.csv</a>.
+Hoje há **37 pregões** na série — pouco para concluir qualquer coisa, e é exatamente por isso que a coleta começa antes da pergunta. O arquivo está aqui: <a href="serie-macro.csv" target="_blank" download type="text/csv">⬇ Baixar serie-macro.csv</a>.
 
 > [!tip] As três páginas
 > - [Juros: o que o mercado paga × o que os economistas esperam](/juros/) — a curva de DI contra o Focus de Selic, ano a ano

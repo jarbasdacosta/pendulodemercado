@@ -1,9 +1,9 @@
 ---
 title: "🌾 Trigo · Chicago SRW Wheat (ZW, CBOT)"
-date: 2026-12-08
+date: 2026-12-09
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025 · CFTC de 01/12/2026 · página gerada em 08/12/2026 19:07*
+*USDA de 11/2026 · CONAB, safra 2025 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:17*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -269,10 +269,10 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 Trigo SRW em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **−58.384 contratos**, os comerciais com **+57.786** e os pequenos com +598: **grandes abaixo dos comerciais**, há 11 semanas seguidas, desde o relatório de 22/09/2026.
 
-Contra a série inteira do legado (1509 semanas, desde 06/01/1998), 21% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
+Contra a série inteira do legado (1508 semanas, desde 06/01/1998), 21% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
 
 > [!note] Este é outro recorte da mesma CFTC
-> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
 ![Trigo SRW em Chicago: comerciais, grandes e pequenos](graficos/agro_trigo_cot_20261201.png)
 

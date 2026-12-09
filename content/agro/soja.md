@@ -1,9 +1,9 @@
 ---
 title: "🌱 Soja · Soybeans (ZS, CBOT)"
-date: 2026-12-08
+date: 2026-12-09
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 08/12/2026 19:06*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:17*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -21,36 +21,36 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Minicontrato de Soja do CME Group · SJC
 
-*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 08/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**US\$ 27,66** no vencimento mais próximo
-(29/12/2026, 22 dias), -0,26% no pregão.
-Posição em aberto somando todos os vencimentos: **5.385 contratos**
-(+31,0% no dia).
+**US\$ 27,88** no vencimento mais próximo
+(29/12/2026, 21 dias), +0,78% no pregão.
+Posição em aberto somando todos os vencimentos: **5.284 contratos**
+(-1,9% no dia).
 
 Cada contrato equivale a **450 unidades**, então um contrato vale hoje
-**US\$ 12.448**. É esse número que dimensiona risco, não
+**US\$ 12.545**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 29/12/2026 | SJCF27 | 22 | **US\$ 27,66** | -0,26% | 1.564 | US\$ 12.448 |
-| 25/02/2027 | SJCH27 | 80 | **US\$ 27,61** | -0,52% | 1.828 | US\$ 12.426 |
-| 29/04/2027 | SJCK27 | 143 | **US\$ 27,72** | -0,51% | 1.818 | US\$ 12.473 |
-| 29/06/2027 | SJCN27 | 204 | **US\$ 27,77** | -0,55% | 175 | US\$ 12.498 |
+| 29/12/2026 | SJCF27 | 21 | **US\$ 27,88** | +0,78% | 1.557 | US\$ 12.545 |
+| 25/02/2027 | SJCH27 | 79 | **US\$ 27,78** | +0,62% | 1.839 | US\$ 12.502 |
+| 29/04/2027 | SJCK27 | 142 | **US\$ 27,85** | +0,48% | 1.713 | US\$ 12.532 |
+| 29/06/2027 | SJCN27 | 203 | **US\$ 27,88** | +0,40% | 175 | US\$ 12.547 |
 
 
-A curva do minicontrato de Soja do CME Group está **plana** (+0,4% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
+A curva do minicontrato de Soja do CME Group está **plana** (0,0% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
 
 **Contra CME Group (Chicago).** A B3 publica, para cada vencimento do minicontrato de soja do cme group, o preço do contrato de soja em CME Group — cotado em centavos de dólar por bushel. Convertendo para a mesma unidade do contrato daqui:
 
 
 | Vencimento | Dias | YK lá fora | Convertido | Ajuste na B3 | Diferença |
 |---|---|---|---|---|---|
-| 29/12/2026 | 22 | 1.254,75 | US\$ 27,66 | US\$ 27,66 | 0,00% |
-| 25/02/2027 | 80 | 1.252,50 | US\$ 27,61 | US\$ 27,61 | 0,00% |
-| 29/04/2027 | 143 | 1.257,25 | US\$ 27,72 | US\$ 27,72 | 0,00% |
-| 29/06/2027 | 204 | 1.259,75 | US\$ 27,77 | US\$ 27,77 | 0,00% |
+| 29/12/2026 | 21 | 1.264,50 | US\$ 27,88 | US\$ 27,88 | 0,00% |
+| 25/02/2027 | 79 | 1.260,25 | US\$ 27,78 | US\$ 27,78 | 0,00% |
+| 29/04/2027 | 142 | 1.263,25 | US\$ 27,85 | US\$ 27,85 | 0,00% |
+| 29/06/2027 | 203 | 1.264,75 | US\$ 27,88 | US\$ 27,88 | 0,00% |
 
 
 
@@ -303,10 +303,10 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 Soja em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+167.992 contratos**, os comerciais com **−149.181** e os pequenos com −18.811: **grandes acima dos comerciais**, há 61 semanas seguidas, desde o relatório de 07/10/2025.
 
-Contra a série inteira do legado (1509 semanas, desde 06/01/1998), 61% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
+Contra a série inteira do legado (1508 semanas, desde 06/01/1998), 61% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
 
 > [!note] Este é outro recorte da mesma CFTC
-> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
 ![Soja em Chicago: comerciais, grandes e pequenos](graficos/agro_soja_cot_20261201.png)
 

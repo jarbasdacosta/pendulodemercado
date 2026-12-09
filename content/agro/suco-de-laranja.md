@@ -1,9 +1,9 @@
 ---
 title: "🍊 Suco de laranja · Orange Juice FCOJ (OJ, ICE)"
-date: 2026-12-08
+date: 2026-12-09
 ---
 
-*USDA de 01/2026 · CFTC de 01/12/2026 · página gerada em 08/12/2026 19:07*
+*USDA de 01/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:18*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -198,10 +198,10 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 Suco de laranja concentrado em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **−1.681 contratos**, os comerciais com **+1.679** e os pequenos com +2: **grandes abaixo dos comerciais**, há 6 semanas seguidas, desde o relatório de 27/10/2026.
 
-Contra a série inteira do legado (1944 semanas, desde 15/01/1986), 12% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
+Contra a série inteira do legado (1942 semanas, desde 15/01/1986), 12% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
 
 > [!note] Este é outro recorte da mesma CFTC
-> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
 ![Suco de laranja concentrado em Nova York: comerciais, grandes e pequenos](graficos/agro_suco-de-laranja_cot_20261201.png)
 

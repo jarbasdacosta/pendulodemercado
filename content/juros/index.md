@@ -1,10 +1,10 @@
 ---
 title: "📉 Juros: o que o mercado paga × o que os economistas esperam"
-date: 2026-12-08
-pregao: 2026-12-07
+date: 2026-12-09
+pregao: 2026-12-08
 ---
 
-*Curva da B3 de 07/12/2026 · Focus de 04/12/2026 · atualizado em 08/12/2026 19:04*
+*Curva da B3 de 08/12/2026 · Focus de 04/12/2026 · atualizado em 09/12/2026 03:17*
 
 
 <!-- NOTAS-INICIO -->
@@ -45,79 +45,79 @@ diferença e mostra onde ela está maior.
 
 | Ano | Mercado (DI a termo) | Focus mediana 30d | Focus média 30d | Focus mediana 5du | Focus média 5du | Mercado − mediana | Reuniões |
 |---|---|---|---|---|---|---|---|
-| **2027** | 13,77% | 13,47% | 13,43% | 13,50% | 13,43% | +0,30 p.p. | 8 |
-| **2028** | 13,91% | 12,07% | 12,04% | 12,00% | 12,03% | +1,84 p.p. | 7 |
-| **2029** | 14,45% | — | — | — | — | — | 0 |
-| **2030** | 14,53% | — | — | — | — | — | 0 |
-| **2031** | 14,80% | — | — | — | — | — | 0 |
-| **2032** | 14,69% | — | — | — | — | — | 0 |
-| **2033** | 14,33% | — | — | — | — | — | 0 |
-| **2034** | 14,70% | — | — | — | — | — | 0 |
-| **2035** | 14,63% | — | — | — | — | — | 0 |
-| **2036** | 14,56% | — | — | — | — | — | 0 |
-| **2037** | 13,72% | — | — | — | — | — | 0 |
-| **2038** | 14,01% | — | — | — | — | — | 0 |
-| **2039** | 14,10% | — | — | — | — | — | 0 |
-| **2040** | 14,19% | — | — | — | — | — | 0 |
+| **2027** | 13,80% | 13,47% | 13,43% | 13,50% | 13,43% | +0,33 p.p. | 8 |
+| **2028** | 14,14% | 12,07% | 12,04% | 12,00% | 12,03% | +2,07 p.p. | 7 |
+| **2029** | 14,63% | — | — | — | — | — | 0 |
+| **2030** | 14,68% | — | — | — | — | — | 0 |
+| **2031** | 14,81% | — | — | — | — | — | 0 |
+| **2032** | 14,91% | — | — | — | — | — | 0 |
+| **2033** | 14,72% | — | — | — | — | — | 0 |
+| **2034** | 14,66% | — | — | — | — | — | 0 |
+| **2035** | 14,42% | — | — | — | — | — | 0 |
+| **2036** | 14,51% | — | — | — | — | — | 0 |
+| **2037** | 13,95% | — | — | — | — | — | 0 |
+| **2038** | 14,11% | — | — | — | — | — | 0 |
+| **2039** | 14,21% | — | — | — | — | — | 0 |
+| **2040** | 14,30% | — | — | — | — | — | 0 |
 
 *O Focus projeta Selic por reunião só até 2028 — nos anos seguintes (2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040) resta o que o mercado paga, sem consenso para comparar. A taxa a termo deles continua informando: é a média de CDI que o mercado aceita para aquele ano.*
 *As duas bases do Focus: a de **30 dias** é a que a imprensa divulga; a de **5 dias úteis** usa só as respostas mais recentes e vira antes. Quando as duas se afastam, o consenso está mudando de ideia — e a de 5 dias é a que conta primeiro.*
 
-**2027**: mercado em **13,77%** contra 13,47% do consenso, **0,30 p.p. acima** — prêmio modesto, dentro do que costuma aparecer em ano próximo, onde sobra pouco a descobrir.
+**2027**: mercado em **13,80%** contra 13,47% do consenso, **0,33 p.p. acima** — prêmio modesto, dentro do que costuma aparecer em ano próximo, onde sobra pouco a descobrir.
 
-**2028**: mercado em **13,91%** contra 12,07% do consenso, **1,84 p.p. acima** — prêmio relevante: o mercado está cobrando caro para aceitar o cenário do consenso.
+**2028**: mercado em **14,14%** contra 12,07% do consenso, **2,07 p.p. acima** — prêmio relevante: o mercado está cobrando caro para aceitar o cenário do consenso.
 
 ## A curva de DI de hoje
 Cada linha é um vencimento. A taxa é a média de CDI que o mercado aceita de hoje até aquela data — não é a Selic prevista para aquele dia.
 
 | Vencimento | Contrato | Dias úteis | Taxa (% a.a.) | PU (ajuste) | PU no dia (p.b.) | Em aberto |
 |---|---|---|---|---|---|---|
-| 04/01/2027 | DI1F27 | 18 | 13,661% | 99.089,53 | +0,0 | 8.953.789 |
-| 01/02/2027 | DI1G27 | 38 | 13,670% | 98.086,44 | +0,0 | 795.325 |
-| 01/03/2027 | DI1H27 | 56 | 13,688% | 97.189,42 | +0,1 | 656.168 |
-| 01/04/2027 | DI1J27 | 78 | 13,727% | 96.096,79 | -0,3 | 3.392.003 |
-| 03/05/2027 | DI1K27 | 99 | 13,724% | 95.073,20 | +0,2 | 380.550 |
-| 01/06/2027 | DI1M27 | 119 | 13,736% | 94.103,06 | +0,2 | 210.578 |
-| 01/07/2027 | DI1N27 | 141 | 13,780% | 93.031,45 | -1,0 | 3.456.760 |
-| 02/08/2027 | DI1Q27 | 163 | 13,761% | 91.998,78 | +0,3 | 150.074 |
-| 01/09/2027 | DI1U27 | 185 | 13,775% | 90.960,85 | -0,5 | 132.940 |
-| 01/10/2027 | DI1V27 | 206 | 13,763% | 89.995,62 | +0,8 | 1.434.193 |
-| 01/11/2027 | DI1X27 | 226 | 13,746% | 89.091,25 | +1,2 | 128.004 |
-| 01/12/2027 | DI1Z27 | 246 | 13,814% | 88.133,76 | -4,8 | 158.893 |
-| 03/01/2028 | DI1F28 | 269 | 13,761% | 87.142,35 | +0,4 | 5.252.540 |
-| 03/04/2028 | DI1J28 | 332 | 13,777% | 84.362,70 | -0,2 | 690.232 |
-| 03/07/2028 | DI1N28 | 393 | 13,779% | 81.765,44 | +0,6 | 1.057.428 |
-| 02/10/2028 | DI1V28 | 457 | 13,839% | 79.052,68 | -5,0 | 766.696 |
-| 01/11/2028 | DI1X28 | 478 | 13,828% | 78.217,74 | -3,1 | 49.237 |
-| 01/12/2028 | DI1Z28 | 497 | 13,835% | 77.448,25 | -0,8 | 51.914 |
-| 02/01/2029 | DI1F29 | 517 | 13,834% | 76.657,22 | +1,7 | 4.024.317 |
-| 02/04/2029 | DI1J29 | 578 | 13,895% | 74.199,00 | +4,3 | 232.364 |
-| 02/07/2029 | DI1N29 | 641 | 13,950% | 71.736,23 | +7,3 | 2.385.419 |
-| 01/10/2029 | DI1V29 | 705 | 13,960% | 69.379,04 | +16,6 | 166.439 |
-| 01/11/2029 | DI1X29 | 727 | 13,992% | 68.536,50 | +14,6 | 18.891 ⚠️ |
-| 03/12/2029 | DI1Z29 | 746 | 14,013% | 67.826,12 | +12,4 | 18.889 ⚠️ |
-| 02/01/2030 | DI1F30 | 766 | 14,033% | 67.088,06 | +10,3 | 1.985.642 |
-| 01/04/2030 | DI1J30 | 827 | 14,014% | 65.024,60 | +24,1 | 102.941 |
-| 01/07/2030 | DI1N30 | 889 | 14,105% | 62.782,97 | +14,1 | 159.765 |
-| 01/10/2030 | DI1V30 | 955 | 14,072% | 60.716,89 | +35,1 | 70.597 |
-| 02/01/2031 | DI1F31 | 1.018 | 14,157% | 58.574,42 | +20,0 | 2.808.943 |
-| 01/04/2031 | DI1J31 | 1.079 | 14,163% | 56.714,09 | +29,1 | 94.831 |
-| 01/07/2031 | DI1N31 | 1.140 | 14,167% | 54.915,80 | +39,1 | 71.634 |
-| 01/10/2031 | DI1V31 | 1.206 | 14,191% | 52.989,56 | +41,4 | 47.923 |
-| 02/01/2032 | DI1F32 | 1.270 | 14,284% | 51.023,69 | +21,4 | 1.396.780 |
-| 03/01/2033 | DI1F33 | 1.522 | 14,351% | 44.488,64 | +27,2 | 819.191 |
-| 02/01/2034 | DI1F34 | 1.773 | 14,348% | 38.933,23 | +57,0 | 358.458 |
-| 02/01/2035 | DI1F35 | 2.021 | 14,391% | 34.017,83 | +43,8 | 807.246 |
-| 02/01/2036 | DI1F36 | 2.270 | 14,417% | 29.724,93 | +17,6 | 109.256 |
-| 02/01/2037 | DI1F37 | 2.523 | 14,431% | 25.933,80 | +16,0 | 352.951 |
-| 04/01/2038 | DI1F38 | 2.772 | 14,367% | 22.839,78 | +70,7 | 54.855 |
-| 03/01/2039 | DI1F39 | 3.023 | 14,337% | 20.044,23 | +77,1 | 46.279 ⚠️ |
-| 02/01/2040 | DI1F40 | 3.274 | 14,319% | 17.576,07 | +83,5 | 48.713 |
-| 02/01/2041 | DI1F41 | 3.524 | 14,310% | 15.407,88 | +89,9 | 24.643 ⚠️ |
+| 04/01/2027 | DI1F27 | 17 | 13,662% | 99.139,83 | -0,0 | 8.966.245 |
+| 01/02/2027 | DI1G27 | 37 | 13,671% | 98.136,19 | -0,0 | 818.177 |
+| 01/03/2027 | DI1H27 | 55 | 13,685% | 97.239,47 | +0,1 | 631.404 |
+| 01/04/2027 | DI1J27 | 77 | 13,709% | 96.150,51 | +0,5 | 3.349.442 |
+| 03/05/2027 | DI1K27 | 98 | 13,716% | 95.124,33 | +0,3 | 376.012 |
+| 01/06/2027 | DI1M27 | 118 | 13,735% | 94.151,52 | +0,1 | 215.948 |
+| 01/07/2027 | DI1N27 | 140 | 13,761% | 93.087,75 | +1,0 | 3.441.892 |
+| 02/08/2027 | DI1Q27 | 162 | 13,770% | 92.041,18 | -0,5 | 148.239 |
+| 01/09/2027 | DI1U27 | 184 | 13,766% | 91.012,70 | +0,6 | 134.252 |
+| 01/10/2027 | DI1V27 | 205 | 13,777% | 90.032,67 | -1,0 | 1.437.509 |
+| 01/11/2027 | DI1X27 | 225 | 13,774% | 89.117,21 | -2,2 | 127.882 |
+| 01/12/2027 | DI1Z27 | 245 | 13,777% | 88.206,91 | +3,2 | 160.224 |
+| 03/01/2028 | DI1F28 | 268 | 13,787% | 87.165,76 | -2,4 | 5.269.570 |
+| 03/04/2028 | DI1J28 | 331 | 13,823% | 84.361,11 | -5,3 | 693.549 |
+| 03/07/2028 | DI1N28 | 392 | 13,854% | 81.723,53 | -10,2 | 1.068.765 |
+| 02/10/2028 | DI1V28 | 456 | 13,908% | 79.006,67 | -10,9 | 764.359 |
+| 01/11/2028 | DI1X28 | 477 | 13,917% | 78.142,26 | -14,7 | 49.645 |
+| 01/12/2028 | DI1Z28 | 496 | 13,940% | 77.347,60 | -18,1 | 51.998 |
+| 02/01/2029 | DI1F29 | 516 | 13,956% | 76.528,61 | -21,8 | 4.014.097 |
+| 02/04/2029 | DI1J29 | 577 | 14,030% | 74.036,23 | -27,0 | 236.789 |
+| 02/07/2029 | DI1N29 | 640 | 14,099% | 71.535,62 | -33,0 | 2.379.818 |
+| 01/10/2029 | DI1V29 | 704 | 14,136% | 69.116,41 | -42,9 | 166.325 |
+| 01/11/2029 | DI1X29 | 726 | 14,148% | 68.302,49 | -39,2 | 18.962 ⚠️ |
+| 03/12/2029 | DI1Z29 | 745 | 14,161% | 67.601,67 | -38,2 | 19.567 ⚠️ |
+| 02/01/2030 | DI1F30 | 765 | 14,175% | 66.869,92 | -37,6 | 1.998.899 |
+| 01/04/2030 | DI1J30 | 826 | 14,200% | 64.711,78 | -53,2 | 102.935 |
+| 01/07/2030 | DI1N30 | 888 | 14,242% | 62.550,81 | -42,0 | 159.719 |
+| 01/10/2030 | DI1V30 | 954 | 14,262% | 60.367,09 | -62,7 | 70.586 |
+| 02/01/2031 | DI1F31 | 1.017 | 14,299% | 58.311,92 | -49,9 | 2.824.758 |
+| 01/04/2031 | DI1J31 | 1.078 | 14,310% | 56.432,41 | -54,7 | 94.843 |
+| 01/07/2031 | DI1N31 | 1.139 | 14,342% | 54.565,62 | -68,8 | 71.950 |
+| 01/10/2031 | DI1V31 | 1.205 | 14,371% | 52.619,67 | -74,8 | 48.292 |
+| 02/01/2032 | DI1F32 | 1.269 | 14,400% | 50.790,59 | -50,7 | 1.388.554 |
+| 03/01/2033 | DI1F33 | 1.521 | 14,484% | 44.201,11 | -69,7 | 821.081 |
+| 02/01/2034 | DI1F34 | 1.772 | 14,518% | 38.549,14 | -103,7 | 359.771 |
+| 02/01/2035 | DI1F35 | 2.020 | 14,535% | 33.694,48 | -100,1 | 818.826 |
+| 02/01/2036 | DI1F36 | 2.269 | 14,522% | 29.496,20 | -82,0 | 109.767 |
+| 02/01/2037 | DI1F37 | 2.522 | 14,521% | 25.744,32 | -78,1 | 352.631 |
+| 04/01/2038 | DI1F38 | 2.771 | 14,470% | 22.626,87 | -98,2 | 54.855 |
+| 03/01/2039 | DI1F39 | 3.022 | 14,440% | 19.839,50 | -107,2 | 46.279 ⚠️ |
+| 02/01/2040 | DI1F40 | 3.273 | 14,422% | 17.380,91 | -116,1 | 48.713 |
+| 02/01/2041 | DI1F41 | 3.523 | 14,413% | 15.223,17 | -124,9 | 24.643 ⚠️ |
 
 
 **Onde o mercado está, de fato.** A coluna *Em aberto* é o número de contratos em posição no fim do pregão. Ela importa porque os vencimentos da tabela não têm o mesmo peso: preço de contrato com posição pequena é preço que quase ninguém sustentou com dinheiro.
-**Medido hoje.** A posição se concentra em DI1F27 (8.953.789), DI1F28 (5.252.540), DI1F29 (4.024.317), que juntos somam **41,5%** dos 43.924.291 contratos em aberto na curva. Os 4 vencimento(s) com posição abaixo de 46.472 contratos (20% da mediana da curva) estão marcados com ⚠️ na coluna *Em aberto*: **DI1X29**, **DI1Z29**, **DI1F39**, **DI1F41**.
+**Medido hoje.** A posição se concentra em DI1F27 (8.966.245), DI1F28 (5.269.570), DI1F29 (4.014.097), que juntos somam **41,5%** dos 43.937.772 contratos em aberto na curva. Os 4 vencimento(s) com posição abaixo de 47.357 contratos (20% da mediana da curva) estão marcados com ⚠️ na coluna *Em aberto*: **DI1X29**, **DI1Z29**, **DI1F39**, **DI1F41**.
 **Leitura.** Concentração assim é normal no DI: a liquidez se junta em poucos vértices, e os demais vencimentos existem mais para fechar a curva do que para negociar. Na prática, um movimento de taxa num vencimento magro diz menos sobre expectativa do que o mesmo movimento num vértice cheio, e interpolar entre dois pontos magros é interpolar entre dois preços frouxos. Isto é leitura de risco, não recomendação: o risco é de quem opera.
 *⚠️ na coluna **Em aberto** marca vencimento com posição muito abaixo da mediana da curva: a taxa dele existe e está medida, mas foi formada por pouca gente com dinheiro em risco. O corte é relativo ao próprio dia, e não a um número fixo, porque a liquidez do DI muda de lugar conforme o vencimento se aproxima. Travessão quer dizer que a B3 ainda não publicou a posição daquele dia — ela sai só na manhã seguinte ao pregão —, e não que a posição seja zero.*
 
@@ -142,8 +142,8 @@ dizer que o mercado está pagando bem para quem aceitar o risco de ela não subi
 diferentes, e confundi-las é a forma mais rápida de perder dinheiro em juro.
 
 **Onde olhar primeiro:** **2028** é o ano com a maior diferença — o mercado
-precifica 13,91% contra 12,07% da mediana do Focus,
-1,84 p.p. de distância. É ali que o prêmio está mais gordo, e também onde o erro dói
+precifica 14,14% contra 12,07% da mediana do Focus,
+2,07 p.p. de distância. É ali que o prêmio está mais gordo, e também onde o erro dói
 mais se o consenso estiver certo e você estiver do lado contrário.
 
 **O que acompanhar, semana a semana.** Esta diferença muda toda segunda, quando sai o Focus,
@@ -176,7 +176,7 @@ inflação e o dólar têm a mesma estrutura, e os três números se movem junto
 ---
 
 *Fontes: curva de DI do **Boletim Diário do Mercado da B3** (42 vencimentos no pregão
-de 07/12/2026) e **API de Expectativas do Banco Central**
+de 08/12/2026) e **API de Expectativas do Banco Central**
 (olinda.bcb.gov.br, licença ODbL), pesquisa de 04/12/2026.
 Os dias úteis de cada vencimento são extraídos do próprio PU publicado pela B3
 (`du = 252·ln(100000/PU)/ln(1+taxa)`), e não de um calendário externo — o calendário local

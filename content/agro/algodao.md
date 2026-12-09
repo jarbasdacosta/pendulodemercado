@@ -1,9 +1,9 @@
 ---
 title: "🧵 Algodão · Cotton No. 2 (CT, ICE)"
-date: 2026-12-08
+date: 2026-12-09
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 08/12/2026 19:07*
+*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:18*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -265,10 +265,10 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 Algodão nº 2 em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+75.864 contratos**, os comerciais com **−82.015** e os pequenos com +6.151: **grandes acima dos comerciais**, há 38 semanas seguidas, desde o relatório de 17/03/2026.
 
-Contra a série inteira do legado (1944 semanas, desde 15/01/1986), 75% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **comprados**.
+Contra a série inteira do legado (1942 semanas, desde 15/01/1986), 75% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **comprados**.
 
 > [!note] Este é outro recorte da mesma CFTC
-> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
 ![Algodão nº 2 em Nova York: comerciais, grandes e pequenos](graficos/agro_algodao_cot_20261201.png)
 

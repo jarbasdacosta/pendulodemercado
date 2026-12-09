@@ -1,9 +1,9 @@
 ---
 title: "🍬 Açúcar · Sugar No. 11 (SB, ICE)"
-date: 2026-12-08
+date: 2026-12-09
 ---
 
-*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 08/12/2026 19:07*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 03:18*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -19,38 +19,38 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Etanol Hidratado · ETH
 
-*Dados da B3 de 07/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 08/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**R\$ 3.197,50** no vencimento mais próximo
-(30/12/2026, 23 dias), +1,52% no pregão.
-Posição em aberto somando todos os vencimentos: **19.378 contratos**
-(+0,9% no dia).
+**R\$ 3.180,00** no vencimento mais próximo
+(30/12/2026, 22 dias), -0,55% no pregão.
+Posição em aberto somando todos os vencimentos: **19.698 contratos**
+(+1,7% no dia).
 
 Cada contrato equivale a **30 unidades**, então um contrato vale hoje
-**R\$ 95.925**. É esse número que dimensiona risco, não
+**R\$ 95.400**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 30/12/2026 | ETHZ26 | 23 | **R\$ 3.197,50** | +1,52% | 4.790 | R\$ 95.925 |
-| 29/01/2027 | ETHF27 | 53 | **R\$ 3.258,50** | +1,51% | 6.651 | R\$ 97.755 |
-| 26/02/2027 | ETHG27 | 81 | **R\$ 3.248,00** | +1,55% | 4.940 | R\$ 97.440 |
-| 31/03/2027 | ETHH27 | 114 | **R\$ 3.100,00** | +1,24% | 1.547 | R\$ 93.000 |
-| 30/06/2027 | ETHM27 | 205 | **R\$ 2.600,00** | +0,93% | 205 | R\$ 78.000 |
-| 30/07/2027 | ETHN27 | 235 | **R\$ 2.600,00** | +0,93% | 205 | R\$ 78.000 |
-| 31/08/2027 | ETHQ27 | 267 | **R\$ 2.600,00** | +0,93% | 205 | R\$ 78.000 |
-| 30/09/2027 | ETHU27 | 297 | **R\$ 2.663,00** | +1,52% | 205 | R\$ 79.890 |
-| 29/10/2027 | ETHV27 | 326 | **R\$ 2.703,50** | +1,52% | 105 | R\$ 81.105 |
-| 30/11/2027 | ETHX27 | 358 | **R\$ 2.759,50** | +1,53% | 105 | R\$ 82.785 |
-| 30/12/2027 | ETHZ27 | 388 | **R\$ 2.813,00** | +1,53% | 105 | R\$ 84.390 |
-| 31/01/2028 | ETHF28 | 420 | **R\$ 2.843,00** | +1,54% | 105 | R\$ 85.290 |
-| 25/02/2028 | ETHG28 | 445 | **R\$ 2.843,00** | +1,54% | 105 | R\$ 85.290 |
-| 31/03/2028 | ETHH28 | 480 | **R\$ 2.795,50** | +1,53% | 105 | R\$ 83.865 |
+| 30/12/2026 | ETHZ26 | 22 | **R\$ 3.180,00** | -0,55% | 4.782 | R\$ 95.400 |
+| 29/01/2027 | ETHF27 | 52 | **R\$ 3.242,00** | -0,51% | 6.807 | R\$ 97.260 |
+| 26/02/2027 | ETHG27 | 80 | **R\$ 3.251,50** | +0,11% | 5.022 | R\$ 97.545 |
+| 31/03/2027 | ETHH27 | 113 | **R\$ 3.094,00** | -0,19% | 1.547 | R\$ 92.820 |
+| 30/06/2027 | ETHM27 | 204 | **R\$ 2.595,00** | -0,19% | 235 | R\$ 77.850 |
+| 30/07/2027 | ETHN27 | 234 | **R\$ 2.595,00** | -0,19% | 235 | R\$ 77.850 |
+| 31/08/2027 | ETHQ27 | 266 | **R\$ 2.595,00** | -0,19% | 235 | R\$ 77.850 |
+| 30/09/2027 | ETHU27 | 296 | **R\$ 2.657,50** | -0,21% | 205 | R\$ 79.725 |
+| 29/10/2027 | ETHV27 | 325 | **R\$ 2.698,00** | -0,20% | 105 | R\$ 80.940 |
+| 30/11/2027 | ETHX27 | 357 | **R\$ 2.754,00** | -0,20% | 105 | R\$ 82.620 |
+| 30/12/2027 | ETHZ27 | 387 | **R\$ 2.807,50** | -0,20% | 105 | R\$ 84.225 |
+| 31/01/2028 | ETHF28 | 419 | **R\$ 2.837,50** | -0,19% | 105 | R\$ 85.125 |
+| 25/02/2028 | ETHG28 | 444 | **R\$ 2.837,50** | -0,19% | 105 | R\$ 85.125 |
+| 31/03/2028 | ETHH28 | 479 | **R\$ 2.790,00** | -0,20% | 105 | R\$ 83.700 |
 
 
-A curva do etanol Hidratado **vira em 30/06/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
+A curva do etanol Hidratado **vira em 26/02/2027**: sobe até ali e muda de direção depois. Forma assim quase sempre é calendário de safra — aperto numa janela do ano e folga na seguinte. O ponto de virada é a informação: é onde o mercado está dizendo que a oferta muda.
 
-**Base: R\$ 127,00 (+4,1%)** — o vencimento mais curto está acima do físico (R\$ 3.070,50, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** etanol hidratado, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 3.074,00 (*ETANOL - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ 107,00 (+3,5%)** — o vencimento mais curto está acima do físico (R\$ 3.073,00, *Cotação de Etanol - Preço a vista R\$/m3*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** etanol hidratado, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 3.072,00 (*ETANOL - Média das últimas cinco cotações R\$/m3*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 
@@ -255,10 +255,10 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 Açúcar nº 11 em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+120.380 contratos**, os comerciais com **−170.843** e os pequenos com +50.463: **grandes acima dos comerciais**, há 17 semanas seguidas, desde o relatório de 11/08/2026.
 
-Contra a série inteira do legado (1943 semanas, desde 15/01/1986), 48% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
+Contra a série inteira do legado (1941 semanas, desde 15/01/1986), 48% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
 
 > [!note] Este é outro recorte da mesma CFTC
-> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. O dado é semanal: sai na sexta com o retrato da terça.
+> O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
 ![Açúcar nº 11 em Nova York: comerciais, grandes e pequenos](graficos/agro_acucar_cot_20261201.png)
 
