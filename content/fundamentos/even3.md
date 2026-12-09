@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `EVEN CONSTRUTORA E INCORPORADORA S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 17:16*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 17:18*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -24,6 +24,42 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 > [!warning] Leitura de risco, não recomendação
 > Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Balanço patrimonial no modelo de Fleuriet — 3T26
+
+*R$ milhões, balanço de 30/09/2026. As contas do balanço entregue à CVM, reagrupadas pelo ritmo com que giram: **Tesouraria** (o dinheiro e a dívida de curto prazo), **NCG** (o que gira com a operação) e **CDG** (o permanente e quem o financia). O saldo da tesouraria e o da NCG são ativo menos passivo; o do CDG é passivo mais PL menos ativo. Sempre T = CDG − NCG.*
+
+
+|  | Ativo | R$ mi | Subtotal | Passivo + PL | R$ mi | Subtotal | Saldo |
+|---|---|---|---|---|---|---|---|
+| **Tesouraria** | Caixa e equivalentes | 0,7 |  | Empréstimos e financiamentos | 226,0 |  |  |
+|  | Aplicações financeiras | 731,7 |  | Dividendos a pagar | 0,0 |  |  |
+|  |  |  | **732,4** |  |  | **226,0** | **T 506,4** |
+| **NCG** | Contas a receber | 766,7 |  | Fornecedores | 42,1 |  |  |
+|  | Estoques | 2.200,7 |  | Provisões | 37,8 |  |  |
+|  | Outros ativos circulantes | 44,9 |  | Outras obrigações de curto prazo | 475,6 |  |  |
+|  |  |  | **3.012,3** |  |  | **555,4** | **NCG 2.456,9** |
+| **CDG** | Realizável a longo prazo | 1.186,0 |  | Empréstimos e financiamentos (longo prazo) | 1.245,3 |  |  |
+|  | Investimentos | 197,7 |  | Outros passivos de longo prazo | 800,4 |  |  |
+|  | Imobilizado | 18,7 |  | Patrimônio líquido | 2.320,3 |  |  |
+|  | Intangível | 0,3 |  |  |  |  |  |
+|  |  |  | **1.402,7** |  |  | **4.365,9** | **CDG 2.963,2** |
+| **Total** |  |  | **5.147,3** |  |  | **5.147,3** | T = CDG − NCG = 506,4 |
+
+
+**Aplicação e fontes dos recursos** — *o mesmo balanço lido como quem aplicou e quem financiou. Operacional = NCG + imobilizado + intangível; extraoperacional = caixa e aplicações, realizável a longo prazo e investimentos.*
+
+
+| Aplicação dos recursos | R$ mi | % do total | Fontes dos recursos | R$ mi | % do total |
+|---|---|---|---|---|---|
+| Ativo operacional líquido | 2.475,8 | 53,92% | Capital de terceiros de curto prazo (oneroso) | 226,0 | 4,92% |
+| ↳ NCG | 2.456,9 |  | Capital de terceiros de longo prazo | 2.045,6 | 44,55% |
+| ↳ Imobilizado + intangível | 18,9 |  | **Total do capital de terceiros** | **2.271,6** | **49,47%** |
+| Ativo extraoperacional | 2.116,1 | 46,08% | Capital próprio (patrimônio líquido) | 2.320,3 | 50,53% |
+| **Total** | **4.591,9** | **100%** | **Total** | **4.591,9** | **100%** |
+
+
+*Fornecedores, salários e impostos a pagar não entram como fonte: estão dentro da NCG, que é a parte da operação que eles já financiam.*
 
 ## Indicadores
 
