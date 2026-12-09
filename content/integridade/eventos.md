@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*36 mudança(s) registrada(s) · página escrita em 09/12/2026 18:30*
+*37 mudança(s) registrada(s) · página escrita em 09/12/2026 19:09*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (10 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 09/12/2026 19:09 | Grade M15 do MT5 | divergência em: IBOV → sem divergência | 0 barra(s) fora do lugar em 0 de 27 arquivos · medido em 09/12/2026 às 19h09 |
 | 09/12/2026 16:49 | Fundamentos: balanços da CVM | Passou a ser acompanhado: sem divergência | 1.228 companhias · ativo≠passivo 7 · escala corrigida 337 entregas · sem correção 101 companhias · arquivo da CVM de 09/12/2026 às 10h52 · medido em 09/12/2026 às 16h49 |
 | 09/12/2026 10:16 | Grade M15 do MT5 | sem divergência → divergência em: IBOV | 4 barra(s) fora do lugar em 1 de 27 arquivos · medido em 09/12/2026 às 10h16 |
 | 09/12/2026 08:41 | Régua de linhas em todo o acervo | divergência em: AnalyticalFramework2 03/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) → divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) | 2.428 arquivos de 68 tabelas medidos · 2 em alarme · 31 perda(s) definitiva(s) · 17 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 09/12/2026 às 08h41 |

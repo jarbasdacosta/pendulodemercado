@@ -3,7 +3,7 @@ title: "🌱 Farelo de soja · Soybean Meal (ZM, CBOT)"
 date: 2026-12-09
 ---
 
-*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 08:41*
+*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 19:08*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.

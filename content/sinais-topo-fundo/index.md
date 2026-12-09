@@ -1,16 +1,16 @@
 ---
 title: 📍 Sinais
-date: 2026-12-08
+date: 2026-12-09
 tags: [sinais]
 description: Candles de Oliver Velez + RSI, CCI, MACD-V e Bollinger no Ibovespa
-pregao: 2026-12-08
+pregao: 2026-12-09
 ---
 
 Candles de Oliver Velez + RSI, CCI, MACD-V e Bollinger — só os sinais que tiveram vantagem estatística no Ibovespa (2000–2026), em cada tempo gráfico. É um módulo **separado** do Sinal IMA (IMA + LPPL). Clique no código de um sinal para vê-lo marcado no gráfico. Baseado no trabalho de Oliver Velez (candles), J. Welles Wilder (RSI), Donald Lambert (CCI), John Bollinger (Bandas) e Alex Spiroglou (MACD-V), adaptado e testado no Ibovespa por Jarbas Daniel da Costa.
 
 📘 [Tutorial — como ler e usar](sinais-topo-fundo/tutorial) · 📋 [Todos os sinais (fortes e moderados)](sinais-topo-fundo/todos-os-sinais)
 
-> [!note] Nenhum sinal no fechamento de 08/12/2026
+> [!note] Nenhum sinal no fechamento de 09/12/2026
 > Os blocos 🔥 aparecem aqui (e na página inicial) no dia em que surge um sinal **forte**.
 
 > [!info]- Sinal moderado em formação (clique para ver)
@@ -82,7 +82,7 @@ Os moderados ficam em [Todos os sinais](sinais-topo-fundo/todos-os-sinais).
 | Diário | **BT+RSI** (73%), **BT+CCI** (57%), **FD+RSI** (71%) | — |
 | H4 | — | — |
 
-*Atualizado em 08/12/2026 19:01 BRT (último pregão fechado: 08/12/2026). Dados: Yahoo (^BVSP); semanal e mensal reamostrados do diário; H4 do 60 min.*
+*Atualizado em 09/12/2026 19:01 BRT (último pregão fechado: 09/12/2026). Dados: Yahoo (^BVSP); semanal e mensal reamostrados do diário; H4 do 60 min.*
 
 > [!quote]- Aviso
 > Estudo estatístico. Não constitui recomendação de investimento.

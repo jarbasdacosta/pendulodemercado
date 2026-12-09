@@ -1,7 +1,7 @@
 ---
 title: "📈 Tendência MME9"
 date: 2026-12-09
-pregao: 2026-12-08
+pregao: 2026-12-09
 tags: [operacoes]
 description: "Só compra, diário e semanal: rompimento do candle que fecha acima da MME9"
 ---
@@ -57,13 +57,13 @@ description: "Só compra, diário e semanal: rompimento do candle que fecha acim
 
 > [!example] 📈 Tendência MME9 — só compra · 🧪 em teste ao vivo desde 23/10/2026
 >
-> 🌊 **Contexto do IMA para compras:** 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 1% · ζ Fundo 46% em 08/12 · *informa, não filtra*
+> 🌊 **Contexto do IMA para compras:** 🎯 **amplitude saiu da região de fundo** em 11/11 — ζ Topo 0% · ζ Fundo 45% em 09/12 · *informa, não filtra*
 >
 > **Placar ao vivo:** 1 operação(ões) encerrada(s), 0 com lucro, soma -2,5%
 >
 > | Tempo | Situação | Próximo passo | Histórico (ao ano · maior queda) |
 > |---|---|---|---|
-> | **Diário** | — fora<br><small>fechou abaixo da MME9 (167.726 × 170.610)</small> | espera fechar acima da MME9 | +12,9% · 35% <small>(comprar e segurar: +8,7% · 60%)</small> |
+> | **Diário** | — fora<br><small>fechou abaixo da MME9 (168.112 × 170.111)</small> | espera fechar acima da MME9 | +12,9% · 35% <small>(comprar e segurar: +8,7% · 60%)</small> |
 > | **Semanal** | — fora<br><small>fechou abaixo da MME9 (170.285 × 176.972)</small> | espera fechar acima da MME9 | +8,4% · 29% <small>(comprar e segurar: +8,8% · 57%)</small> |
 >
 > **Últimas operações** (antes do teste ao vivo = simuladas no histórico)
@@ -77,9 +77,9 @@ description: "Só compra, diário e semanal: rompimento do candle que fecha acim
 > | Semanal | 04/08/26 a 178.719 | 10/08/26 a 172.131 | **-3,7%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 > | Diário | 31/07/26 a 177.159 | 07/08/26 a 175.515 | **-0,9%** | rompeu a mínima do candle que fechou abaixo da MME9 |
 >
-> 🌡️ **Radar de grande queda:** 9% (liga em 30%) · fora da zona de grande queda. *Só contexto: no estudo ele achou a região dos grandes fundos, mas avisa cedo demais para servir de compra.*
+> 🌡️ **Radar de grande queda:** 7% (liga em 30%) · fora da zona de grande queda. *Só contexto: no estudo ele achou a região dos grandes fundos, mas avisa cedo demais para servir de compra.*
 >
-> <small>Atualizado 08/12 19:01. Histórico desde 2000, índice à vista, custo 0,05% por operação, sem impostos (no WIN o comprado paga o carrego dos juros).</small>
+> <small>Atualizado 09/12 19:02. Histórico desde 2000, índice à vista, custo 0,05% por operação, sem impostos (no WIN o comprado paga o carrego dos juros).</small>
 >
 > *Regra: um candle **fecha acima da MME9** → compra se o preço passar da máxima dele em até 3 candles. Um candle **fecha abaixo da MME9** → zera se o preço passar da mínima dele em até 3 candles. Stop de segurança 10% abaixo da entrada. No semanal o sinal só conta com a semana fechada, mas a ordem pode executar em qualquer dia. Funcionou com médias de 5 a 50 (não é ajuste fino), mas o histórico não é teste fora da amostra: o placar ao vivo é o que vale. [Metodologia](metodologia/regras-de-operacao#tendência-mme9). Leitura educacional do método, não recomendação.*
 

@@ -1,7 +1,7 @@
 ---
 title: "📋 Últimas operações"
 date: 2026-12-09
-pregao: 2026-12-08
+pregao: 2026-12-09
 tags: [operacoes]
 description: "Operações recentes de todas as regras de compra"
 ---

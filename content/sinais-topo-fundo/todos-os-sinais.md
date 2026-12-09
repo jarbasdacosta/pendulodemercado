@@ -1,9 +1,9 @@
 ---
 title: Todos os sinais
-date: 2026-12-08
+date: 2026-12-09
 tags: [sinais]
 description: Histórico dos sinais de topo e fundo por tempo gráfico
-pregao: 2026-12-08
+pregao: 2026-12-09
 ---
 
 Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas com 🔥 = sinal **forte**. [← Voltar aos sinais de hoje](sinais-topo-fundo/)
@@ -89,4 +89,4 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 
 *⚠ **não validado**: o sinal não passou no teste de robustez — exige lift ≥ 1,3 em cada metade da história e percentil ≥ 90 contra 300 deslocamentos aleatórios do próprio sinal. Continua publicado por transparência, com a ressalva.*
 
-*Atualizado em 08/12/2026 19:01 BRT.*
+*Atualizado em 09/12/2026 19:01 BRT.*

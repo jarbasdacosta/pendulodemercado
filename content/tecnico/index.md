@@ -1,29 +1,29 @@
 ---
 title: 📈 Gráficos
-date: 2026-12-08
-pregao: 2026-12-08
+date: 2026-12-09
+pregao: 2026-12-09
 tags: [tecnico]
 description: Ibovespa no mensal, semanal e diário com médias, Bollinger, MACD-V, CCI e RSI
 ---
 
-Ibovespa com **MME(9)**, **MMA(20)**, **MMA(50)**, **MMA(200)** e **Bollinger(20,2)**, mais **MACD-V**, **CCI(20)** e **RSI(14)**, com os **Sinais de Topo e Fundo** marcados nos candles. Fechamento de **08/12/2026**; o semanal e o mensal mostram o candle atual ainda em formação.
+Ibovespa com **MME(9)**, **MMA(20)**, **MMA(50)**, **MMA(200)** e **Bollinger(20,2)**, mais **MACD-V**, **CCI(20)** e **RSI(14)**, com os **Sinais de Topo e Fundo** marcados nos candles. Fechamento de **09/12/2026**; o semanal e o mensal mostram o candle atual ainda em formação.
 
 **Atalhos:** [Mensal](#mensal) · [Semanal](#semanal) · [Diário](#diário)
 
 ## Mensal
 
-![Ibovespa Mensal](graficos/tecnico_mensal_20261208.png)
+![Ibovespa Mensal](graficos/tecnico_mensal_20261209.png)
 
 | Indicador | Valor | Posição | Direção (vs. candle anterior) |
 |---|---|---|---|
-| MME(9) | 173.728 | 🔴 preço abaixo (−3,5%) | ↘ caindo |
-| MMA(20) | 165.642 | 🟢 preço acima (+1,3%) | ↗ subindo |
-| MMA(50) | 139.154 | 🟢 preço acima (+20,5%) | ↗ subindo |
-| MMA(200) | 90.659 | 🟢 preço acima (+85,0%) | ↗ subindo |
-| Bollinger(20,2) | 129.283 – 202.001 | dentro das bandas (%B 53%) | →← fechando |
-| MACD-V | 88,9 (média 130,1) | 🔴 abaixo da média (sinal) | 🟥 ↘ caindo |
-| CCI(20) | 8,7 (MME9 70,4) | 🔴 abaixo da MME9 · acima de zero | ↘ caindo |
-| RSI(14) | 54,3 | neutro · acima de 50 | ↘ caindo |
+| MME(9) | 173.805 | 🔴 preço abaixo (−3,3%) | ↘ caindo |
+| MMA(20) | 165.662 | 🟢 preço acima (+1,5%) | ↗ subindo |
+| MMA(50) | 139.161 | 🟢 preço acima (+20,8%) | ↗ subindo |
+| MMA(200) | 90.661 | 🟢 preço acima (+85,4%) | ↗ subindo |
+| Bollinger(20,2) | 129.298 – 202.026 | dentro das bandas (%B 53%) | →← fechando |
+| MACD-V | 89,1 (média 130,1) | 🔴 abaixo da média (sinal) | 🟥 ↘ caindo |
+| CCI(20) | 10,3 (MME9 70,7) | 🔴 abaixo da MME9 · acima de zero | ↘ caindo |
+| RSI(14) | 54,6 | neutro · acima de 50 | ↘ caindo |
 
 **Sinais de Topo e Fundo marcados no gráfico** (▲ fundo · ▼ topo · maior = forte · vazado = em formação) — [como ler](sinais-topo-fundo/tutorial)
 
@@ -40,18 +40,18 @@ Ibovespa com **MME(9)**, **MMA(20)**, **MMA(50)**, **MMA(200)** e **Bollinger(20
 
 ## Semanal
 
-![Ibovespa Semanal](graficos/tecnico_semanal_20261208.png)
+![Ibovespa Semanal](graficos/tecnico_semanal_20261209.png)
 
 | Indicador | Valor | Posição | Direção (vs. candle anterior) |
 |---|---|---|---|
-| MME(9) | 175.123 | 🔴 preço abaixo (−4,2%) | ↘ caindo |
-| MMA(20) | 180.337 | 🔴 preço abaixo (−7,0%) | ↘ caindo |
-| MMA(50) | 179.433 | 🔴 preço abaixo (−6,5%) | ↗ subindo |
-| MMA(200) | 140.434 | 🟢 preço acima (+19,4%) | ↗ subindo |
-| Bollinger(20,2) | 153.915 – 206.759 | dentro das bandas (%B 26%) | ↔ abrindo |
-| MACD-V | -17,5 (média 32,2) | 🔴 abaixo da média (sinal) | 🟥 ↘ caindo |
-| CCI(20) | -76,4 (MME9 -23,5) | 🔴 abaixo da MME9 · abaixo de zero | ↘ caindo |
-| RSI(14) | 43,6 | neutro · abaixo de 50 | ↘ caindo |
+| MME(9) | 175.200 | 🔴 preço abaixo (−4,0%) | ↘ caindo |
+| MMA(20) | 180.356 | 🔴 preço abaixo (−6,8%) | ↘ caindo |
+| MMA(50) | 179.441 | 🔴 preço abaixo (−6,3%) | ↗ subindo |
+| MMA(200) | 140.436 | 🟢 preço acima (+19,7%) | ↗ subindo |
+| Bollinger(20,2) | 153.971 – 206.741 | dentro das bandas (%B 27%) | ↔ abrindo |
+| MACD-V | -17,1 (média 32,2) | 🔴 abaixo da média (sinal) | 🟥 ↘ caindo |
+| CCI(20) | -74,3 (MME9 -23,1) | 🔴 abaixo da MME9 · abaixo de zero | ↘ caindo |
+| RSI(14) | 43,8 | neutro · abaixo de 50 | ↘ caindo |
 
 **Sinais de Topo e Fundo marcados no gráfico** (▲ fundo · ▼ topo · maior = forte · vazado = em formação) — [como ler](sinais-topo-fundo/tutorial)
 
@@ -81,18 +81,18 @@ Ibovespa com **MME(9)**, **MMA(20)**, **MMA(50)**, **MMA(200)** e **Bollinger(20
 
 ## Diário
 
-![Ibovespa Diário](graficos/tecnico_diario_20261208.png)
+![Ibovespa Diário](graficos/tecnico_diario_20261209.png)
 
 | Indicador | Valor | Posição | Direção (vs. candle anterior) |
 |---|---|---|---|
-| MME(9) | 170.610 | 🔴 preço abaixo (−1,7%) | ↘ caindo |
-| MMA(20) | 170.617 | 🔴 preço abaixo (−1,7%) | ↘ caindo |
-| MMA(50) | 182.266 | 🔴 preço abaixo (−8,0%) | ↘ caindo |
-| MMA(200) | 180.280 | 🔴 preço abaixo (−7,0%) | ↘ caindo |
-| Bollinger(20,2) | 162.956 – 178.278 | dentro das bandas (%B 31%) | ↔ abrindo |
-| MACD-V | -75,2 (média -69,9) | 🔴 abaixo da média (sinal) | 🟥 ↘ caindo |
-| CCI(20) | -62,8 (MME9 1,1) | 🔴 abaixo da MME9 · abaixo de zero | ↘ caindo |
-| RSI(14) | 39,9 | neutro · abaixo de 50 | ↘ caindo |
+| MME(9) | 170.111 | 🔴 preço abaixo (−1,2%) | ↘ caindo |
+| MMA(20) | 170.455 | 🔴 preço abaixo (−1,4%) | ↘ caindo |
+| MMA(50) | 181.959 | 🔴 preço abaixo (−7,6%) | ↘ caindo |
+| MMA(200) | 180.168 | 🔴 preço abaixo (−6,7%) | ↘ caindo |
+| Bollinger(20,2) | 162.727 – 178.184 | dentro das bandas (%B 35%) | ↔ abrindo |
+| MACD-V | -76,1 (média -66,9) | 🔴 abaixo da média (sinal) | 🟥 ↘ caindo |
+| CCI(20) | -49,7 (MME9 -9,1) | 🔴 abaixo da MME9 · abaixo de zero | ↗ subindo |
+| RSI(14) | 40,7 | neutro · abaixo de 50 | ↗ subindo |
 
 **Sinais de Topo e Fundo marcados no gráfico** (▲ fundo · ▼ topo · maior = forte · vazado = em formação) — [como ler](sinais-topo-fundo/tutorial)
 
@@ -122,4 +122,4 @@ Ibovespa com **MME(9)**, **MMA(20)**, **MMA(50)**, **MMA(200)** e **Bollinger(20
 
 <small>Direção = valor de hoje comparado com o do candle anterior (no semanal e no mensal, com o candle em formação). MACD-V: 🟩 verde subindo · 🟢 verde sem brilho · 🔴 vermelho sem brilho · 🟥 vermelho caindo. CCI: aqua subindo · magenta caindo · azul ≥ +200 · vermelho ≤ −200 · linha amarela = MME9 do CCI.</small>
 
-*Atualizado em 08/12/2026 19:07 BRT. Dados: Yahoo (^BVSP); semanal e mensal montados do diário.*
+*Atualizado em 09/12/2026 19:09 BRT. Dados: Yahoo (^BVSP); semanal e mensal montados do diário.*
