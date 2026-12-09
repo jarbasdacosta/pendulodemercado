@@ -81,7 +81,7 @@ description: "Compra depois de um sinal de fundo: Nadaraya no diário, semáforo
 > | 15 min · IMA ζ Fundo 90% | 07/10/26 11:15 a 205.220 | 14/10/26 16:15 a 206.404 | **+0,6%** | limite de 132 velas |
 > | 15 min · IMA ζ Fundo 90% | 24/09/26 13:00 a 184.397 | 30/09/26 10:00 a 186.084 | **+0,9%** | ζ Topo cruzou 45% |
 >
-> <small>Atualizado 08/12 19:01 · checado no pregão às 15:45. Nota: ✅ passou no teste fora da amostra (walk-forward 2008–2026) · 🧪 em teste (H4 e 15 min, com aviso no Telegram) · 🧪 na tabela = operação do teste ao vivo.</small>
+> <small>Atualizado 08/12 19:01 · checado no pregão às 16:00. Nota: ✅ passou no teste fora da amostra (walk-forward 2008–2026) · 🧪 em teste (H4 e 15 min, com aviso no Telegram) · 🧪 na tabela = operação do teste ao vivo.</small>
 >
 > *Regras: depois de um sinal de fundo, o Diário entra quando o Nadaraya vira para cima; o Semanal e o H4 entram quando um fundo do semáforo fica fixo. O 15 min compra quando o ζ Fundo do IMA cruza 90% e sai quando o ζ Topo cruza 45% ou em 132 velas, sem stop. Stop e saída de cada regra na [metodologia](metodologia/regras-de-operacao#entradas-do-método). Nenhuma regra de venda passou no teste. Os números do histórico têm viés de escolha (overfitting); o placar ao vivo é o que vale. Leitura educacional do método, não recomendação.*
 
