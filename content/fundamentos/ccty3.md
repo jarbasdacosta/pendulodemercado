@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 31/12/2025 (4T25), entregue à CVM em 13/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 30/11/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 31/12/2025 (4T25), entregue à CVM em 13/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 30/11/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Alto risco** (tipo VI de Fleuriet) no balanço de 31/12/2025, há 1 trimestre seguido. NCG de R$ −1 mi, CDG de R$ −1 mi e saldo de tesouraria (T) de R$ 0 mi; o termômetro T/|NCG| está em 0,00. O CDG é negativo, mas sobra caixa (T positivo) porque clientes e fornecedores financiam a operação (NCG negativa).
 
-**Alavancagem.** Estável: sem geração de caixa (EBITDA de 12 meses negativo) para pagar a dívida. Em 4 trimestres a dívida líquida variou R$ 0 mi (0,00% do ativo); hoje está em — vezes o EBITDA de 12 meses — nível **sem geração de caixa**.
+**Alavancagem.** Estável: sem geração de caixa (EBITDA de 12 meses negativo) para pagar a dívida. Em 4 trimestres a dívida líquida variou R$ 0 mi (0,00% do ativo); hoje está em — vezes o EBITDA contábil de 12 meses — nível **sem geração de caixa**.
 
 **Interpretação.** A folga depende do ciclo operacional: uma queda de vendas inverte a NCG e consome esse caixa depressa.
 
@@ -43,6 +43,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | −151,79% | ROIC | −141,86% |
 | Liquidez corrente | 0,00 | Dívida bruta / PL | 0,00 |
 | Dívida líquida / EBITDA | — | Dívida líquida / PL | 0,00 |
+| Dívida que vence em 12 meses | — | Dívida líquida com arrendamento / EBITDA | — |
 | Receita 12 meses | R$ 0,0 bi | Lucro líquido 12 meses | R$ -0,0 bi |
 
 
@@ -75,19 +76,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4T25 | 0 | 0 | 0 | 0 | −3 | — | 0,00 | 0,00% | 0 | 0 | Estável |
-| 3T25 | 0 | 0 | 0 | 0 | −1 | — | 0,00 | +0,14% | 0 | 0 | Estável |
-| 2T25 | 0 | 0 | 0 | 0 | 0 | — | 0,00 | +0,10% | 0 | 0 | Estável |
-| 1T25 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | — |
-| 4T24 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | — |
-| 3T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — |
-| 2T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — |
-| 1T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4T25 | 0 | 0 | 0 | 0 | −3 | — | 0,00 | — | 0,00% | 0 | 0 | Estável |
+| 3T25 | 0 | 0 | 0 | 0 | −1 | — | 0,00 | — | +0,14% | 0 | 0 | Estável |
+| 2T25 | 0 | 0 | 0 | 0 | 0 | — | 0,00 | — | +0,10% | 0 | 0 | Estável |
+| 1T25 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | 0 | 0 | — |
+| 4T24 | 0 | 0 | 0 | 0 | 0 | — | — | — | — | 0 | 0 | — |
+| 3T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — | — |
+| 2T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — | — |
+| 1T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — | — |
 
 
 ## Resultado (DRE resumida)

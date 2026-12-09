@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `OCEANPACT SERVIÇOS MARITIMOS S.A.` · setor: Petróleo e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -16,11 +16,11 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/09/2026, há 1 trimestre seguido. NCG de R$ 624 mi, CDG de R$ 24 mi e saldo de tesouraria (T) de R$ −600 mi; o termômetro T/|NCG| está em −0,96. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
 
-**Efeito tesoura.** Em 4 trimestres o T piorou 10,36% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha.
+**Efeito tesoura.** Em 4 trimestres o T piorou 10,36% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha. Hoje 22,09% da dívida bruta vence em até 12 meses.
 
-**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 3.901 mi (+36,15% do ativo); hoje está em 6,72 vezes o EBITDA de 12 meses — nível **muito alta**.
+**Alavancagem.** Alavancando: a relação com a geração de caixa está distorcida por aquisição recente; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 3.901 mi (+36,15% do ativo); hoje está em 6,72 vezes o EBITDA contábil de 12 meses — **sem nível: aquisição recente**. O trimestre de 30/09/2026 trouxe um salto do ativo (+210,33%) e da dívida bruta (+189,67%): o balanço já carrega o que foi comprado, mas o EBITDA de 12 meses só alcança esse negócio depois de 4 trimestres. Até lá a DL/EBITDA exagera o nível, e a página não o classifica.
 
-**Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir. Dívida subindo em cima de dívida já alta é o pior par do medidor: cada trimestre de juros altos custa mais.
+**Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir.
 
 **O que não fazer.** Tomar crescimento de vendas como notícia boa sem olhar se a NCG cresce junto — é o caminho da tesoura.
 
@@ -45,6 +45,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 3,58% | ROIC | 2,74% |
 | Liquidez corrente | 1,01 | Dívida bruta / PL | 1,46 |
 | Dívida líquida / EBITDA | 6,72 | Dívida líquida / PL | 1,29 |
+| Dívida que vence em 12 meses | 22,09% | Dívida líquida com arrendamento / EBITDA | 6,72 |
 | Receita 12 meses | R$ 2,5 bi | Lucro líquido 12 meses | R$ 0,1 bi |
 
 
@@ -77,19 +78,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 5.733 | 666 | 5.067 | 5.067 | 754 | 6,72 | 1,29 | +36,15% | 287 | −453 | Alavancando |
-| 2T26 | 1.979 | 356 | 1.623 | 1.623 | 790 | 2,05 | 1,57 | +10,73% | 0 | −772 | Alavancando |
-| 1T26 | 2.011 | 530 | 1.480 | 1.480 | 687 | 2,16 | 1,48 | +8,09% | 0 | −579 | Alavancando |
-| 4T25 | 2.084 | 713 | 1.371 | 1.371 | 652 | 2,10 | 1,35 | +5,93% | 0 | −601 | Alavancando |
-| 3T25 | 1.818 | 653 | 1.166 | 1.166 | 624 | 1,87 | 1,21 | +4,56% | 0 | −889 | Alavancando |
-| 2T25 | 1.552 | 302 | 1.250 | 1.250 | 513 | 2,44 | 1,36 | +10,18% | 292 | −525 | Alavancando |
-| 1T25 | 1.628 | 422 | 1.206 | 1.206 | 521 | 2,31 | 1,28 | +8,34% | 381 | −522 | Alavancando |
-| 4T24 | 1.699 | 534 | 1.165 | 1.165 | 539 | 2,16 | 1,17 | +7,94% | 435 | −514 | Alavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 5.733 | 666 | 5.067 | 5.067 | 754 | 6,72 | 1,29 | 22,09% | +36,15% | 287 | −453 | Alavancando |
+| 2T26 | 1.979 | 356 | 1.623 | 1.623 | 790 | 2,05 | 1,57 | 5,73% | +10,73% | 0 | −772 | Alavancando |
+| 1T26 | 2.011 | 530 | 1.480 | 1.480 | 687 | 2,16 | 1,48 | 8,66% | +8,09% | 0 | −579 | Alavancando |
+| 4T25 | 2.084 | 713 | 1.371 | 1.371 | 652 | 2,10 | 1,35 | 8,63% | +5,93% | 0 | −601 | Alavancando |
+| 3T25 | 1.818 | 653 | 1.166 | 1.166 | 624 | 1,87 | 1,21 | 7,44% | +4,56% | 0 | −889 | Alavancando |
+| 2T25 | 1.552 | 302 | 1.250 | 1.250 | 513 | 2,44 | 1,36 | 18,40% | +10,18% | 292 | −525 | Alavancando |
+| 1T25 | 1.628 | 422 | 1.206 | 1.206 | 521 | 2,31 | 1,28 | 17,60% | +8,34% | 381 | −522 | Alavancando |
+| 4T24 | 1.699 | 534 | 1.165 | 1.165 | 539 | 2,16 | 1,17 | 16,13% | +7,94% | 435 | −514 | Alavancando |
 
 
 ## Resultado (DRE resumida)

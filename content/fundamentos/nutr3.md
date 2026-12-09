@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `NUTRIPLANT INDUSTRIA E COMERCIO S.A.` · setor: Agricultura (Açúcar, Álcool e Cana)*
 
-*Balanço de 30/06/2026 (2T26), entregue à CVM em 11/08/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/06/2026 (2T26), entregue à CVM em 11/08/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -16,9 +16,9 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/06/2026, há 8 trimestres seguidos. NCG de R$ 44 mi, CDG de R$ 30 mi e saldo de tesouraria (T) de R$ −14 mi; o termômetro T/|NCG| está em −0,32. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
 
-**Efeito tesoura.** Em 4 trimestres o T piorou 7,46% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha.
+**Efeito tesoura.** Em 4 trimestres o T piorou 7,46% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha. Hoje 85,99% da dívida bruta vence em até 12 meses: é dívida para rolar agora, e o risco é de renovação, mais do que de tamanho.
 
-**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 7 mi (+5,75% do ativo); hoje está em 1,35 vezes o EBITDA de 12 meses — nível **moderada**.
+**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 7 mi (+5,75% do ativo); hoje está em 1,35 vezes o EBITDA contábil de 12 meses — nível **moderada**.
 
 **Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir.
 
@@ -45,6 +45,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 7,56% | ROIC | 11,05% |
 | Liquidez corrente | 1,62 | Dívida bruta / PL | 0,36 |
 | Dívida líquida / EBITDA | 1,35 | Dívida líquida / PL | 0,33 |
+| Dívida que vence em 12 meses | 85,99% | Dívida líquida com arrendamento / EBITDA | 1,35 |
 | Receita 12 meses | R$ 0,2 bi | Lucro líquido 12 meses | R$ 0,0 bi |
 
 
@@ -77,19 +78,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2T26 | 19 | 2 | 17 | 17 | 12 | 1,35 | 0,33 | +5,75% | 0 | 0 | Alavancando |
-| 1T26 | 22 | 3 | 20 | 20 | 12 | 1,67 | 0,39 | +7,15% | 0 | 0 | Alavancando |
-| 4T25 | 22 | 3 | 19 | 19 | 9 | 2,16 | 0,37 | +7,53% | 0 | 0 | Alavancando |
-| 3T25 | 22 | 2 | 20 | 20 | 13 | 1,50 | 0,45 | +8,56% | 0 | 0 | Alavancando |
-| 2T25 | 15 | 6 | 10 | 10 | 15 | 0,62 | 0,22 | +11,32% | 0 | 0 | Alavancando |
-| 1T25 | 13 | 2 | 11 | 11 | 15 | 0,73 | 0,25 | +3,82% | 0 | 0 | Alavancando |
-| 4T24 | 11 | 2 | 9 | 9 | 19 | 0,47 | 0,20 | +5,45% | 0 | 0 | Alavancando |
-| 3T24 | 13 | 4 | 9 | 9 | 17 | 0,52 | 0,21 | +2,20% | 0 | 0 | Alavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2T26 | 19 | 2 | 17 | 17 | 12 | 1,35 | 0,33 | 85,99% | +5,75% | 0 | 0 | Alavancando |
+| 1T26 | 22 | 3 | 20 | 20 | 12 | 1,67 | 0,39 | 82,73% | +7,15% | 0 | 0 | Alavancando |
+| 4T25 | 22 | 3 | 19 | 19 | 9 | 2,16 | 0,37 | 77,60% | +7,53% | 0 | 0 | Alavancando |
+| 3T25 | 22 | 2 | 20 | 20 | 13 | 1,50 | 0,45 | 82,93% | +8,56% | 0 | 0 | Alavancando |
+| 2T25 | 15 | 6 | 10 | 10 | 15 | 0,62 | 0,22 | 69,56% | +11,32% | 0 | 0 | Alavancando |
+| 1T25 | 13 | 2 | 11 | 11 | 15 | 0,73 | 0,25 | 77,01% | +3,82% | 0 | 0 | Alavancando |
+| 4T24 | 11 | 2 | 9 | 9 | 19 | 0,47 | 0,20 | 90,23% | +5,45% | 0 | 0 | Alavancando |
+| 3T24 | 13 | 4 | 9 | 9 | 17 | 0,52 | 0,21 | 98,80% | +2,20% | 0 | 0 | Alavancando |
 
 
 ## Resultado (DRE resumida)

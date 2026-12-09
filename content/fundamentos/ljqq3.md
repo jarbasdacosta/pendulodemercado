@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `LOJAS QUERO QUERO S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 28 trimestres seguidos. NCG de R$ 835 mi, CDG de R$ 1.035 mi e saldo de tesouraria (T) de R$ 201 mi; o termômetro T/|NCG| está em 0,24. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
 
-**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ 20 mi (+0,55% do ativo); hoje está em 0,34 vezes o EBITDA de 12 meses — nível **baixa**.
+**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ 20 mi (+0,55% do ativo); hoje está em 0,34 vezes o EBITDA contábil de 12 meses — nível **baixa**.
 
 **Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
 
@@ -43,6 +43,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | −82,54% | ROIC | −0,41% |
 | Liquidez corrente | 1,64 | Dívida bruta / PL | 2,21 |
 | Dívida líquida / EBITDA | 0,34 | Dívida líquida / PL | 0,20 |
+| Dívida que vence em 12 meses | 38,57% | Dívida líquida com arrendamento / EBITDA | 3,80 |
 | Receita 12 meses | R$ 2,9 bi | Lucro líquido 12 meses | R$ -0,2 bi |
 
 
@@ -75,19 +76,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 542 | 494 | 49 | 543 | 143 | 0,34 | 0,20 | +0,55% | 216 | −238 | Estável |
-| 2T26 | 555 | 602 | −47 | 450 | 144 | −0,33 | −0,16 | +2,19% | 397 | −339 | Alavancando |
-| 1T26 | 568 | 773 | −205 | 301 | 140 | −1,46 | −0,60 | −9,58% | 397 | −376 | Desalavancando |
-| 4T25 | 582 | 600 | −18 | 493 | 157 | −0,11 | −0,04 | +2,67% | 397 | −396 | Alavancando |
-| 3T25 | 560 | 531 | 29 | 548 | 180 | 0,16 | 0,06 | +3,03% | 179 | −241 | Alavancando |
-| 2T25 | 497 | 625 | −128 | 408 | 203 | −0,63 | −0,26 | +2,10% | 0 | −148 | Alavancando |
-| 1T25 | 500 | 331 | 169 | 700 | 186 | 0,91 | 0,32 | −0,06% | 112 | −141 | Estável |
-| 4T24 | 535 | 653 | −118 | 408 | 242 | −0,49 | −0,22 | −2,38% | 162 | −131 | Desalavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 542 | 494 | 49 | 543 | 143 | 0,34 | 0,20 | 38,57% | +0,55% | 216 | −238 | Estável |
+| 2T26 | 555 | 602 | −47 | 450 | 144 | −0,33 | −0,16 | 31,05% | +2,19% | 397 | −339 | Alavancando |
+| 1T26 | 568 | 773 | −205 | 301 | 140 | −1,46 | −0,60 | 21,22% | −9,58% | 397 | −376 | Desalavancando |
+| 4T25 | 582 | 600 | −18 | 493 | 157 | −0,11 | −0,04 | 16,37% | +2,67% | 397 | −396 | Alavancando |
+| 3T25 | 560 | 531 | 29 | 548 | 180 | 0,16 | 0,06 | 31,84% | +3,03% | 179 | −241 | Alavancando |
+| 2T25 | 497 | 625 | −128 | 408 | 203 | −0,63 | −0,26 | 46,55% | +2,10% | 0 | −148 | Alavancando |
+| 1T25 | 500 | 331 | 169 | 700 | 186 | 0,91 | 0,32 | 39,41% | −0,06% | 112 | −141 | Estável |
+| 4T24 | 535 | 653 | −118 | 408 | 242 | −0,49 | −0,22 | 36,69% | −2,38% | 162 | −131 | Desalavancando |
 
 
 ## Resultado (DRE resumida)

@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `CIA HABITASUL DE PARTICIPACOES` · setor: Emp. Adm. Part. - Crédito Imobiliário*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 04/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 04/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Péssima · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo IV) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -16,9 +16,9 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Péssima** (tipo IV de Fleuriet) no balanço de 30/09/2026, há 5 trimestres seguidos. NCG de R$ 32 mi, CDG de R$ −239 mi e saldo de tesouraria (T) de R$ −271 mi; o termômetro T/|NCG| está em −8,59. O CDG é negativo (parte do ativo permanente é financiada com curto prazo) e a operação ainda consome giro (NCG positiva): tudo isso fecha com dívida de curto prazo.
 
-**Efeito tesoura.** Em 4 trimestres o T piorou 12,22% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha.
+**Efeito tesoura.** Em 4 trimestres o T piorou 12,22% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha. Hoje 91,11% da dívida bruta vence em até 12 meses: é dívida para rolar agora, e o risco é de renovação, mais do que de tamanho.
 
-**Alavancagem.** Desalavancando: a dívida em relação à geração de caixa caiu; sem amortização líquida: a queda veio de caixa acumulado. Em 4 trimestres a dívida líquida variou R$ −59 mi (−3,48% do ativo); hoje está em 2,88 vezes o EBITDA de 12 meses — nível **alta**.
+**Alavancagem.** Desalavancando: a dívida em relação à geração de caixa caiu; sem amortização líquida: a queda veio de caixa acumulado. Em 4 trimestres a dívida líquida variou R$ −59 mi (−3,48% do ativo); hoje está em 2,88 vezes o EBITDA contábil de 12 meses — nível **alta**.
 
 **Interpretação.** O risco está no balanço: a empresa depende de rolar dívida. Múltiplo baixo aqui costuma ser o preço do risco, não pechincha. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir. A desalavancagem em curso é o que pode tirar a empresa desta estrutura: vale acompanhar se o T acompanha a queda da dívida.
 
@@ -45,6 +45,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 14,09% | ROIC | 5,02% |
 | Liquidez corrente | 0,33 | Dívida bruta / PL | 0,32 |
 | Dívida líquida / EBITDA | 2,88 | Dívida líquida / PL | 0,30 |
+| Dívida que vence em 12 meses | 91,11% | Dívida líquida com arrendamento / EBITDA | 2,88 |
 | Receita 12 meses | R$ 0,0 bi | Lucro líquido 12 meses | R$ 0,1 bi |
 
 
@@ -77,19 +78,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 208 | 15 | 193 | 193 | 67 | 2,88 | 0,30 | −3,48% | 0 | 0 | Desalavancando |
-| 2T26 | 206 | 25 | 181 | 181 | 69 | 2,63 | 0,28 | −2,92% | 0 | 1 | Desalavancando |
-| 1T26 | 198 | 25 | 173 | 173 | 82 | 2,11 | 0,26 | −3,40% | 0 | 1 | Desalavancando |
-| 4T25 | 190 | 14 | 175 | 175 | 79 | 2,23 | 0,27 | −3,54% | 0 | 1 | Desalavancando |
-| 3T25 | 263 | 11 | 252 | 252 | 19 | 13,30 | 0,38 | +1,34% | 0 | 1 | Estável |
-| 2T25 | 294 | 65 | 230 | 230 | 21 | 10,95 | 0,35 | +1,04% | 0 | 0 | Estável |
-| 1T25 | 282 | 51 | 230 | 230 | 12 | 18,64 | 0,36 | +1,47% | 0 | 0 | Estável |
-| 4T24 | 271 | 38 | 234 | 234 | 8 | 28,18 | 0,37 | +3,08% | 0 | 0 | Alavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 208 | 15 | 193 | 193 | 67 | 2,88 | 0,30 | 91,11% | −3,48% | 0 | 0 | Desalavancando |
+| 2T26 | 206 | 25 | 181 | 181 | 69 | 2,63 | 0,28 | 15,11% | −2,92% | 0 | 1 | Desalavancando |
+| 1T26 | 198 | 25 | 173 | 173 | 82 | 2,11 | 0,26 | 11,99% | −3,40% | 0 | 1 | Desalavancando |
+| 4T25 | 190 | 14 | 175 | 175 | 79 | 2,23 | 0,27 | 7,82% | −3,54% | 0 | 1 | Desalavancando |
+| 3T25 | 263 | 11 | 252 | 252 | 19 | 13,30 | 0,38 | 3,56% | +1,34% | 0 | 1 | Estável |
+| 2T25 | 294 | 65 | 230 | 230 | 21 | 10,95 | 0,35 | 13,13% | +1,04% | 0 | 0 | Estável |
+| 1T25 | 282 | 51 | 230 | 230 | 12 | 18,64 | 0,36 | 9,25% | +1,47% | 0 | 0 | Estável |
+| 4T24 | 271 | 38 | 234 | 234 | 8 | 28,18 | 0,37 | 5,86% | +3,08% | 0 | 0 | Alavancando |
 
 
 ## Resultado (DRE resumida)

@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `TRACK & FIELD CO S.A.` · setor: Têxtil e Vestuário*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/09/2026, há 1 trimestre seguido. NCG de R$ 487 mi, CDG de R$ 480 mi e saldo de tesouraria (T) de R$ −6 mi; o termômetro T/|NCG| está em −0,01. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
 
-**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ −15 mi (−1,39% do ativo); hoje está em 0,49 vezes o EBITDA de 12 meses — nível **baixa**.
+**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ −15 mi (−1,39% do ativo); hoje está em 0,49 vezes o EBITDA contábil de 12 meses — nível **baixa**.
 
 **Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida.
 
@@ -43,6 +43,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 34,10% | ROIC | 19,74% |
 | Liquidez corrente | 2,92 | Dívida bruta / PL | 0,29 |
 | Dívida líquida / EBITDA | 0,49 | Dívida líquida / PL | 0,21 |
+| Dívida que vence em 12 meses | 10,45% | Dívida líquida com arrendamento / EBITDA | 0,49 |
 | Receita 12 meses | R$ 1,1 bi | Lucro líquido 12 meses | R$ 0,2 bi |
 
 
@@ -75,19 +76,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 182 | 48 | 134 | 134 | 275 | 0,49 | 0,21 | −1,39% | 0 | 0 | Estável |
-| 2T26 | 172 | 50 | 121 | 121 | 267 | 0,45 | 0,20 | −0,12% | 0 | 0 | Estável |
-| 1T26 | 179 | 64 | 115 | 115 | 257 | 0,45 | 0,20 | +1,84% | 0 | 0 | Estável |
-| 4T25 | 171 | 35 | 136 | 136 | 252 | 0,54 | 0,24 | +0,80% | 0 | 0 | Estável |
-| 3T25 | 169 | 21 | 149 | 149 | 242 | 0,61 | 0,28 | +8,56% | 0 | 0 | Alavancando |
-| 2T25 | 146 | 24 | 123 | 123 | 230 | 0,53 | 0,24 | +9,00% | 0 | 0 | Alavancando |
-| 1T25 | 147 | 50 | 97 | 97 | 215 | 0,45 | 0,20 | +9,14% | 0 | 0 | Alavancando |
-| 4T24 | 151 | 23 | 128 | 128 | 198 | 0,64 | 0,27 | +9,75% | 0 | 0 | Alavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 182 | 48 | 134 | 134 | 275 | 0,49 | 0,21 | 10,45% | −1,39% | 0 | 0 | Estável |
+| 2T26 | 172 | 50 | 121 | 121 | 267 | 0,45 | 0,20 | 10,19% | −0,12% | 0 | 0 | Estável |
+| 1T26 | 179 | 64 | 115 | 115 | 257 | 0,45 | 0,20 | 10,02% | +1,84% | 0 | 0 | Estável |
+| 4T25 | 171 | 35 | 136 | 136 | 252 | 0,54 | 0,24 | 9,95% | +0,80% | 0 | 0 | Estável |
+| 3T25 | 169 | 21 | 149 | 149 | 242 | 0,61 | 0,28 | 10,56% | +8,56% | 0 | 0 | Alavancando |
+| 2T25 | 146 | 24 | 123 | 123 | 230 | 0,53 | 0,24 | 11,36% | +9,00% | 0 | 0 | Alavancando |
+| 1T25 | 147 | 50 | 97 | 97 | 215 | 0,45 | 0,20 | 11,23% | +9,14% | 0 | 0 | Alavancando |
+| 4T24 | 151 | 23 | 128 | 128 | 198 | 0,64 | 0,27 | 10,50% | +9,75% | 0 | 0 | Alavancando |
 
 
 ## Resultado (DRE resumida)

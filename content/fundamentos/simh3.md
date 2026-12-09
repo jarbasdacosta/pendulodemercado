@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `SIMPAR S.A.` · setor: Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 7 trimestres seguidos. NCG de R$ 553 mi, CDG de R$ 5.316 mi e saldo de tesouraria (T) de R$ 4.763 mi; o termômetro T/|NCG| está em 8,61. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
 
-**Alavancagem.** Estável: a dívida em relação à geração de caixa caiu. Em 4 trimestres a dívida líquida variou R$ 358 mi (+0,38% do ativo); hoje está em 3,22 vezes o EBITDA de 12 meses — nível **alta**.
+**Alavancagem.** Estável: a dívida em relação à geração de caixa caiu. Em 4 trimestres a dívida líquida variou R$ 358 mi (+0,38% do ativo); hoje está em 3,22 vezes o EBITDA contábil de 12 meses — nível **alta**.
 
 **Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
 
@@ -43,6 +43,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 1,68% | ROIC | 10,48% |
 | Liquidez corrente | 1,20 | Dívida bruta / PL | 9,89 |
 | Dívida líquida / EBITDA | 3,22 | Dívida líquida / PL | 7,65 |
+| Dívida que vence em 12 meses | 14,15% | Dívida líquida com arrendamento / EBITDA | 3,22 |
 | Receita 12 meses | R$ 44,9 bi | Lucro líquido 12 meses | R$ 0,1 bi |
 
 
@@ -75,19 +76,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 58.381 | 13.177 | 45.203 | 45.203 | 14.054 | 3,22 | 7,65 | +0,38% | 14.918 | 0 | Estável |
-| 2T26 | 58.008 | 13.969 | 44.039 | 44.039 | 13.598 | 3,24 | 7,48 | −2,29% | 14.135 | 0 | Desalavancando |
-| 1T26 | 60.399 | 15.347 | 45.052 | 45.052 | 13.315 | 3,38 | 10,59 | −0,51% | 14.517 | 0 | Estável |
-| 4T25 | 59.073 | 14.252 | 44.822 | 44.822 | 13.052 | 3,43 | 9,93 | +1,61% | 14.195 | 0 | Estável |
-| 3T25 | 57.436 | 12.590 | 44.845 | 44.845 | 11.813 | 3,80 | 14,23 | +4,23% | 11.860 | 0 | Alavancando |
-| 2T25 | 58.517 | 12.381 | 46.136 | 46.136 | 11.500 | 4,01 | 13,73 | +7,49% | 15.263 | 0 | Alavancando |
-| 1T25 | 59.241 | 13.735 | 45.506 | 45.506 | 11.186 | 4,07 | 16,11 | +10,46% | 15.561 | 0 | Alavancando |
-| 4T24 | 57.398 | 14.005 | 43.393 | 43.393 | 10.715 | 4,05 | 15,77 | +10,79% | 15.563 | 0 | Alavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 58.381 | 13.177 | 45.203 | 45.203 | 14.054 | 3,22 | 7,65 | 14,15% | +0,38% | 14.918 | 0 | Estável |
+| 2T26 | 58.008 | 13.969 | 44.039 | 44.039 | 13.598 | 3,24 | 7,48 | 13,35% | −2,29% | 14.135 | 0 | Desalavancando |
+| 1T26 | 60.399 | 15.347 | 45.052 | 45.052 | 13.315 | 3,38 | 10,59 | 14,15% | −0,51% | 14.517 | 0 | Estável |
+| 4T25 | 59.073 | 14.252 | 44.822 | 44.822 | 13.052 | 3,43 | 9,93 | 16,27% | +1,61% | 14.195 | 0 | Estável |
+| 3T25 | 57.436 | 12.590 | 44.845 | 44.845 | 11.813 | 3,80 | 14,23 | 14,10% | +4,23% | 11.860 | 0 | Alavancando |
+| 2T25 | 58.517 | 12.381 | 46.136 | 46.136 | 11.500 | 4,01 | 13,73 | 12,58% | +7,49% | 15.263 | 0 | Alavancando |
+| 1T25 | 59.241 | 13.735 | 45.506 | 45.506 | 11.186 | 4,07 | 16,11 | 13,70% | +10,46% | 15.561 | 0 | Alavancando |
+| 4T24 | 57.398 | 14.005 | 43.393 | 43.393 | 10.715 | 4,05 | 15,77 | 13,14% | +10,79% | 15.563 | 0 | Alavancando |
 
 
 ## Resultado (DRE resumida)

@@ -6,7 +6,7 @@ tags: [fundamentos]
 description: "Escolha a ação: balanço, DRE e DFC pelo modelo de Fleuriet, efeito tesoura, alavancagem e múltiplos de cada empresa listada"
 ---
 
-*Cotações do pregão de 08/12/2026 · balanços da CVM até o último domingo · cálculo de 09/12/2026 15:57 · página gerada em 09/12/2026 15:57*
+*Cotações do pregão de 08/12/2026 · balanços da CVM até o último domingo · cálculo de 09/12/2026 16:13 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">33 em efeito tesoura</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">de 234 empresas não financeiras no modelo de Fleuriet, pelo último balanço de cada uma</div></div>
 
@@ -86,7 +86,6 @@ Para abrir uma empresa, use a busca do site (o ticker basta) ou a lista por seto
 | [AGRO3](agro3) | Insatisfatória | Alavancando | 12,06 | −2,50% | — | 3T26 |
 | [HBOR3](hbor3) | Insatisfatória | Alavancando | 11,43 | −3,10% | 0,03 | 3T26 |
 | [DOHL4](dohl4) | Sólida | Alavancando | 10,20 | −4,30% | 43,14 | 3T26 |
-| [OPCT3](opct3) | Insatisfatória | Alavancando | 6,72 | −10,36% | 28,39 | 3T26 |
 | [SOJA3](soja3) | Sólida | Alavancando | 6,07 | −4,40% | 37,66 | 3T26 |
 | [EVEN3](even3) | Sólida | Alavancando | 5,97 | −4,21% | 4,61 | 3T26 |
 | [PCAR3](pcar3) | Muito ruim | Alavancando | 5,93 | −20,91% | — | 3T26 |
@@ -103,7 +102,6 @@ Para abrir uma empresa, use a busca do site (o ticker basta) ou a lista por seto
 | [REDE3](rede3) | Sólida | Alavancando | 3,63 | −0,49% | 11,57 | 3T26 |
 | [CEEB5](ceeb5) | Sólida | Alavancando | 3,63 | +8,80% | 0,01 | 3T26 |
 | [LOGG3](logg3) | Insatisfatória | Alavancando | 3,57 | −5,93% | 0,00 | 3T26 |
-| [ORVR3](orvr3) | Sólida | Alavancando | 3,52 | +1,19% | 181,57 | 3T26 |
 | [SUZB3](suzb3) | Sólida | Alavancando | 3,39 | −1,77% | 7,69 | 3T26 |
 | [EKTR4](ektr4) | Sólida | Alavancando | 3,23 | +12,77% | 9,25 | 3T26 |
 | [BEEF3](beef3) | Excelente | Alavancando | 3,21 | −2,23% | — | 3T26 |

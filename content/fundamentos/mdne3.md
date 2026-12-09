@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `MOURA DUBEUX ENGENHARIA S/A` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 23 trimestres seguidos. NCG de R$ 1.524 mi, CDG de R$ 1.726 mi e saldo de tesouraria (T) de R$ 202 mi; o termômetro T/|NCG| está em 0,13. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
 
-**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ 94 mi (+1,37% do ativo); hoje está em 0,57 vezes o EBITDA de 12 meses — nível **baixa**.
+**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ 94 mi (+1,37% do ativo); hoje está em 0,57 vezes o EBITDA contábil de 12 meses — nível **baixa**.
 
 **Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
 
@@ -43,6 +43,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 24,29% | ROIC | 13,65% |
 | Liquidez corrente | 2,20 | Dívida bruta / PL | 0,40 |
 | Dívida líquida / EBITDA | 0,57 | Dívida líquida / PL | 0,14 |
+| Dívida que vence em 12 meses | 28,86% | Dívida líquida com arrendamento / EBITDA | 0,57 |
 | Receita 12 meses | R$ 2,8 bi | Lucro líquido 12 meses | R$ 0,6 bi |
 
 
@@ -75,19 +76,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 976 | 636 | 340 | 340 | 593 | 0,57 | 0,14 | +1,37% | 105 | 8 | Estável |
-| 2T26 | 940 | 884 | 56 | 56 | 571 | 0,10 | 0,02 | −1,83% | 105 | 8 | Estável |
-| 1T26 | 907 | 824 | 84 | 84 | 538 | 0,16 | 0,04 | −0,68% | 105 | 8 | Estável |
-| 4T25 | 876 | 552 | 324 | 324 | 463 | 0,70 | 0,21 | +3,91% | 105 | 8 | Alavancando |
-| 3T25 | 809 | 562 | 246 | 246 | 380 | 0,65 | 0,14 | +3,32% | 75 | −46 | Alavancando |
-| 2T25 | 498 | 317 | 182 | 182 | 345 | 0,53 | 0,11 | +2,05% | 75 | −46 | Alavancando |
-| 1T25 | 529 | 403 | 126 | 126 | 293 | 0,43 | 0,08 | +0,44% | 75 | −46 | Estável |
-| 4T24 | 511 | 405 | 107 | 107 | 258 | 0,41 | 0,07 | +1,69% | 75 | −46 | Estável |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 976 | 636 | 340 | 340 | 593 | 0,57 | 0,14 | 28,86% | +1,37% | 105 | 8 | Estável |
+| 2T26 | 940 | 884 | 56 | 56 | 571 | 0,10 | 0,02 | 18,26% | −1,83% | 105 | 8 | Estável |
+| 1T26 | 907 | 824 | 84 | 84 | 538 | 0,16 | 0,04 | 15,05% | −0,68% | 105 | 8 | Estável |
+| 4T25 | 876 | 552 | 324 | 324 | 463 | 0,70 | 0,21 | 18,36% | +3,91% | 105 | 8 | Alavancando |
+| 3T25 | 809 | 562 | 246 | 246 | 380 | 0,65 | 0,14 | 4,30% | +3,32% | 75 | −46 | Alavancando |
+| 2T25 | 498 | 317 | 182 | 182 | 345 | 0,53 | 0,11 | 7,12% | +2,05% | 75 | −46 | Alavancando |
+| 1T25 | 529 | 403 | 126 | 126 | 293 | 0,43 | 0,08 | 2,39% | +0,44% | 75 | −46 | Estável |
+| 4T24 | 511 | 405 | 107 | 107 | 258 | 0,41 | 0,07 | 0,03% | +1,69% | 75 | −46 | Estável |
 
 
 ## Resultado (DRE resumida)

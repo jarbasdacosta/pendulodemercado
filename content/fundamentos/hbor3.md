@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `HELBOR EMPREENDIMENTOS S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -16,9 +16,9 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/09/2026, há 22 trimestres seguidos. NCG de R$ 2.431 mi, CDG de R$ 1.965 mi e saldo de tesouraria (T) de R$ −466 mi; o termômetro T/|NCG| está em −0,19. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
 
-**Efeito tesoura.** Em 4 trimestres o T piorou 3,10% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha.
+**Efeito tesoura.** Em 4 trimestres o T piorou 3,10% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha. Hoje 31,36% da dívida bruta vence em até 12 meses.
 
-**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 321 mi (+4,76% do ativo); hoje está em 11,43 vezes o EBITDA de 12 meses — nível **muito alta**.
+**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 321 mi (+4,76% do ativo); hoje está em 11,43 vezes o EBITDA contábil de 12 meses — nível **muito alta**.
 
 **Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir. Dívida subindo em cima de dívida já alta é o pior par do medidor: cada trimestre de juros altos custa mais.
 
@@ -45,6 +45,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 0,35% | ROIC | 1,78% |
 | Liquidez corrente | 2,30 | Dívida bruta / PL | 1,41 |
 | Dívida líquida / EBITDA | 11,43 | Dívida líquida / PL | 1,28 |
+| Dívida que vence em 12 meses | 31,36% | Dívida líquida com arrendamento / EBITDA | 11,43 |
 | Receita 12 meses | R$ 1,1 bi | Lucro líquido 12 meses | R$ 0,0 bi |
 
 
@@ -77,19 +78,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 2.039 | 189 | 1.850 | 1.850 | 162 | 11,43 | 1,28 | +4,76% | 0 | −594 | Alavancando |
-| 2T26 | 2.012 | 239 | 1.773 | 1.773 | 150 | 11,84 | 1,22 | +3,60% | 0 | −600 | Alavancando |
-| 1T26 | 1.957 | 288 | 1.669 | 1.669 | 137 | 12,19 | 1,15 | +2,61% | 0 | −745 | Alavancando |
-| 4T25 | 1.865 | 250 | 1.615 | 1.615 | 146 | 11,06 | 1,12 | +1,58% | 0 | −989 | Estável |
-| 3T25 | 1.855 | 326 | 1.529 | 1.529 | 201 | 7,60 | 1,05 | −3,72% | 0 | −1.019 | Desalavancando |
-| 2T25 | 1.740 | 210 | 1.530 | 1.530 | 234 | 6,53 | 1,05 | −3,45% | 0 | −1.262 | Desalavancando |
-| 1T25 | 1.720 | 226 | 1.494 | 1.494 | 266 | 5,61 | 1,02 | −2,32% | 0 | −1.351 | Desalavancando |
-| 4T24 | 1.992 | 481 | 1.511 | 1.511 | 280 | 5,40 | 1,04 | −2,01% | 0 | −1.159 | Desalavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 2.039 | 189 | 1.850 | 1.850 | 162 | 11,43 | 1,28 | 31,36% | +4,76% | 0 | −594 | Alavancando |
+| 2T26 | 2.012 | 239 | 1.773 | 1.773 | 150 | 11,84 | 1,22 | 28,41% | +3,60% | 0 | −600 | Alavancando |
+| 1T26 | 1.957 | 288 | 1.669 | 1.669 | 137 | 12,19 | 1,15 | 26,46% | +2,61% | 0 | −745 | Alavancando |
+| 4T25 | 1.865 | 250 | 1.615 | 1.615 | 146 | 11,06 | 1,12 | 28,69% | +1,58% | 0 | −989 | Estável |
+| 3T25 | 1.855 | 326 | 1.529 | 1.529 | 201 | 7,60 | 1,05 | 31,42% | −3,72% | 0 | −1.019 | Desalavancando |
+| 2T25 | 1.740 | 210 | 1.530 | 1.530 | 234 | 6,53 | 1,05 | 30,13% | −3,45% | 0 | −1.262 | Desalavancando |
+| 1T25 | 1.720 | 226 | 1.494 | 1.494 | 266 | 5,61 | 1,02 | 32,20% | −2,32% | 0 | −1.351 | Desalavancando |
+| 4T24 | 1.992 | 481 | 1.511 | 1.511 | 280 | 5,40 | 1,04 | 41,98% | −2,01% | 0 | −1.159 | Desalavancando |
 
 
 ## Resultado (DRE resumida)

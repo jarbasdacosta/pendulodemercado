@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `INTERNATIONAL MEAL COMPANY ALIMENTACAO S.A.` · setor: Alimentos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Muito ruim** (tipo V de Fleuriet) no balanço de 30/09/2026, há 3 trimestres seguidos. NCG de R$ −53 mi, CDG de R$ −60 mi e saldo de tesouraria (T) de R$ −6 mi; o termômetro T/|NCG| está em −0,12. CDG, NCG e T negativos: parte do ativo permanente é financiada por fornecedores e por dívida de curto prazo. Em empresa de capital intensivo com caixa operacional forte isso pode ser escolha de estrutura; mesmo assim o balanço não tem folga.
 
-**Alavancagem.** Desalavancando: a dívida em relação à geração de caixa ficou parecida; amortizando dívida: pagou mais do que captou. Em 4 trimestres a dívida líquida variou R$ −74 mi (−3,82% do ativo); hoje está em 0,94 vezes o EBITDA de 12 meses — nível **baixa**.
+**Alavancagem.** Desalavancando: a dívida em relação à geração de caixa ficou parecida; amortizando dívida: pagou mais do que captou. Em 4 trimestres a dívida líquida variou R$ −74 mi (−3,82% do ativo); hoje está em 0,94 vezes o EBITDA contábil de 12 meses — nível **baixa**.
 
 **Interpretação.** Quem decide é o caixa operacional: se o FCO de 12 meses cobre com folga o T negativo, o risco é administrado; se não cobre, é a estrutura mais frágil das seis. A desalavancagem em curso é o que pode tirar a empresa desta estrutura: vale acompanhar se o T acompanha a queda da dívida.
 
@@ -43,6 +43,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 0,00% | ROIC | 2,32% |
 | Liquidez corrente | 0,86 | Dívida bruta / PL | 0,54 |
 | Dívida líquida / EBITDA | 0,94 | Dívida líquida / PL | 0,26 |
+| Dívida que vence em 12 meses | 32,14% | Dívida líquida com arrendamento / EBITDA | 2,97 |
 | Receita 12 meses | R$ 1,6 bi | Lucro líquido 12 meses | R$ 0,0 bi |
 
 
@@ -75,19 +76,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 404 | 212 | 191 | 603 | 203 | 0,94 | 0,26 | −3,82% | 0 | −171 | Desalavancando |
-| 2T26 | 402 | 210 | 193 | 639 | 205 | 0,94 | 0,26 | −2,71% | 0 | −226 | Desalavancando |
-| 1T26 | 398 | 205 | 193 | 665 | 211 | 0,92 | 0,25 | −9,77% | 0 | −221 | Desalavancando |
-| 4T25 | 470 | 171 | 299 | 813 | 237 | 1,26 | 0,35 | −2,71% | 0 | −162 | Desalavancando |
-| 3T25 | 469 | 204 | 265 | 772 | 242 | 1,10 | 0,29 | −3,79% | 0 | −126 | Desalavancando |
-| 2T25 | 545 | 298 | 247 | 787 | 259 | 0,96 | 0,26 | −3,64% | 0 | −63 | Desalavancando |
-| 1T25 | 587 | 194 | 393 | 1.036 | 305 | 1,29 | 0,40 | +2,51% | 0 | −63 | Alavancando |
-| 4T24 | 579 | 218 | 361 | 1.050 | 298 | 1,21 | 0,35 | +2,34% | 0 | −67 | Alavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 404 | 212 | 191 | 603 | 203 | 0,94 | 0,26 | 32,14% | −3,82% | 0 | −171 | Desalavancando |
+| 2T26 | 402 | 210 | 193 | 639 | 205 | 0,94 | 0,26 | 54,47% | −2,71% | 0 | −226 | Desalavancando |
+| 1T26 | 398 | 205 | 193 | 665 | 211 | 0,92 | 0,25 | 54,20% | −9,77% | 0 | −221 | Desalavancando |
+| 4T25 | 470 | 171 | 299 | 813 | 237 | 1,26 | 0,35 | 49,98% | −2,71% | 0 | −162 | Desalavancando |
+| 3T25 | 469 | 204 | 265 | 772 | 242 | 1,10 | 0,29 | 39,78% | −3,79% | 0 | −126 | Desalavancando |
+| 2T25 | 545 | 298 | 247 | 787 | 259 | 0,96 | 0,26 | 31,58% | −3,64% | 0 | −63 | Desalavancando |
+| 1T25 | 587 | 194 | 393 | 1.036 | 305 | 1,29 | 0,40 | 36,00% | +2,51% | 0 | −63 | Alavancando |
+| 4T24 | 579 | 218 | 361 | 1.050 | 298 | 1,21 | 0,35 | 27,59% | +2,34% | 0 | −67 | Alavancando |
 
 
 ## Resultado (DRE resumida)

@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `AUTOMOB PARTICIPAÇÕES S.A.` · setor: Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -16,9 +16,9 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/09/2026, há 2 trimestres seguidos. NCG de R$ 1.091 mi, CDG de R$ 978 mi e saldo de tesouraria (T) de R$ −113 mi; o termômetro T/|NCG| está em −0,10. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
 
-**Efeito tesoura.** Em 4 trimestres o T piorou 3,50% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha.
+**Efeito tesoura.** Em 4 trimestres o T piorou 3,50% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha. Hoje 12,83% da dívida bruta vence em até 12 meses.
 
-**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ −12 mi (−0,14% do ativo); hoje está em 4,92 vezes o EBITDA de 12 meses — nível **muito alta**.
+**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ −12 mi (−0,14% do ativo); hoje está em 4,92 vezes o EBITDA contábil de 12 meses — nível **muito alta**.
 
 **Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir.
 
@@ -45,6 +45,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | −8,36% | ROIC | 4,91% |
 | Liquidez corrente | 1,27 | Dívida bruta / PL | 1,62 |
 | Dívida líquida / EBITDA | 4,92 | Dívida líquida / PL | 1,46 |
+| Dívida que vence em 12 meses | 12,83% | Dívida líquida com arrendamento / EBITDA | 4,92 |
 | Receita 12 meses | R$ 13,4 bi | Lucro líquido 12 meses | R$ -0,2 bi |
 
 
@@ -77,19 +78,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 2.941 | 294 | 2.647 | 2.647 | 538 | 4,92 | 1,46 | −0,14% | 592 | 0 | Estável |
-| 2T26 | 2.940 | 240 | 2.700 | 2.700 | 437 | 6,17 | 1,45 | −0,64% | 1.520 | 0 | Estável |
-| 1T26 | 3.003 | 488 | 2.515 | 2.515 | 428 | 5,88 | 1,28 | −1,06% | 1.676 | 0 | Estável |
-| 4T25 | 2.940 | 266 | 2.674 | 2.674 | 426 | 6,28 | 1,32 | +1,87% | 1.116 | 0 | Estável |
-| 3T25 | 3.080 | 421 | 2.659 | 2.659 | 535 | 4,97 | 1,28 | +28,60% | 1.116 | 0 | Alavancando |
-| 2T25 | 3.028 | 274 | 2.754 | 2.754 | 488 | 5,64 | 1,23 | +26,75% | 134 | 0 | Alavancando |
-| 1T25 | 3.453 | 848 | 2.604 | 2.604 | 287 | 9,08 | 1,15 | +25,43% | 127 | 0 | Alavancando |
-| 4T24 | 3.353 | 837 | 2.517 | 2.517 | 153 | 16,49 | 1,09 | +23,39% | 0 | 0 | Alavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 2.941 | 294 | 2.647 | 2.647 | 538 | 4,92 | 1,46 | 12,83% | −0,14% | 592 | 0 | Estável |
+| 2T26 | 2.940 | 240 | 2.700 | 2.700 | 437 | 6,17 | 1,45 | 14,38% | −0,64% | 1.520 | 0 | Estável |
+| 1T26 | 3.003 | 488 | 2.515 | 2.515 | 428 | 5,88 | 1,28 | 7,12% | −1,06% | 1.676 | 0 | Estável |
+| 4T25 | 2.940 | 266 | 2.674 | 2.674 | 426 | 6,28 | 1,32 | 8,42% | +1,87% | 1.116 | 0 | Estável |
+| 3T25 | 3.080 | 421 | 2.659 | 2.659 | 535 | 4,97 | 1,28 | 6,73% | +28,60% | 1.116 | 0 | Alavancando |
+| 2T25 | 3.028 | 274 | 2.754 | 2.754 | 488 | 5,64 | 1,23 | 4,63% | +26,75% | 134 | 0 | Alavancando |
+| 1T25 | 3.453 | 848 | 2.604 | 2.604 | 287 | 9,08 | 1,15 | 19,50% | +25,43% | 127 | 0 | Alavancando |
+| 4T24 | 3.353 | 837 | 2.517 | 2.517 | 153 | 16,49 | 1,09 | 19,73% | +23,39% | 0 | 0 | Alavancando |
 
 
 ## Resultado (DRE resumida)

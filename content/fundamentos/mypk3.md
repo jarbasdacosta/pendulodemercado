@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `IOCHPE MAXION S.A.` · setor: Máquinas, Equipamentos, Veículos e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 18 trimestres seguidos. NCG de R$ 1.541 mi, CDG de R$ 3.160 mi e saldo de tesouraria (T) de R$ 1.618 mi; o termômetro T/|NCG| está em 1,05. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
 
-**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ −280 mi (−1,87% do ativo); hoje está em 2,48 vezes o EBITDA de 12 meses — nível **moderada**.
+**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ −280 mi (−1,87% do ativo); hoje está em 2,48 vezes o EBITDA contábil de 12 meses — nível **moderada**.
 
 **Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
 
@@ -43,6 +43,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | 1,00% | ROIC | 7,56% |
 | Liquidez corrente | 1,77 | Dívida bruta / PL | 1,39 |
 | Dívida líquida / EBITDA | 2,48 | Dívida líquida / PL | 0,92 |
+| Dívida que vence em 12 meses | 4,53% | Dívida líquida com arrendamento / EBITDA | 2,48 |
 | Receita 12 meses | R$ 15,7 bi | Lucro líquido 12 meses | R$ 0,0 bi |
 
 
@@ -75,19 +76,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 5.630 | 1.904 | 3.726 | 3.726 | 1.505 | 2,48 | 0,92 | −1,87% | 0 | −275 | Estável |
-| 2T26 | 5.664 | 1.868 | 3.796 | 3.796 | 1.535 | 2,47 | 0,93 | −0,81% | 0 | 228 | Estável |
-| 1T26 | 5.707 | 1.866 | 3.841 | 3.841 | 1.616 | 2,38 | 0,94 | −0,34% | 0 | −24 | Estável |
-| 4T25 | 5.632 | 1.600 | 4.032 | 4.032 | 1.493 | 2,70 | 0,93 | +0,74% | 0 | −700 | Estável |
-| 3T25 | 5.631 | 1.625 | 4.006 | 4.006 | 1.514 | 2,65 | 0,95 | +0,90% | 750 | −700 | Estável |
-| 2T25 | 5.595 | 1.679 | 3.917 | 3.917 | 1.417 | 2,76 | 0,91 | −1,24% | 750 | 20 | Estável |
-| 1T25 | 5.824 | 1.933 | 3.891 | 3.891 | 1.376 | 2,83 | 0,90 | −0,50% | 750 | −924 | Estável |
-| 4T24 | 6.389 | 2.463 | 3.925 | 3.925 | 1.524 | 2,58 | 0,86 | +0,77% | 750 | −750 | Estável |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 5.630 | 1.904 | 3.726 | 3.726 | 1.505 | 2,48 | 0,92 | 4,53% | −1,87% | 0 | −275 | Estável |
+| 2T26 | 5.664 | 1.868 | 3.796 | 3.796 | 1.535 | 2,47 | 0,93 | 4,68% | −0,81% | 0 | 228 | Estável |
+| 1T26 | 5.707 | 1.866 | 3.841 | 3.841 | 1.616 | 2,38 | 0,94 | 4,90% | −0,34% | 0 | −24 | Estável |
+| 4T25 | 5.632 | 1.600 | 4.032 | 4.032 | 1.493 | 2,70 | 0,93 | 6,33% | +0,74% | 0 | −700 | Estável |
+| 3T25 | 5.631 | 1.625 | 4.006 | 4.006 | 1.514 | 2,65 | 0,95 | 6,94% | +0,90% | 750 | −700 | Estável |
+| 2T25 | 5.595 | 1.679 | 3.917 | 3.917 | 1.417 | 2,76 | 0,91 | 6,34% | −1,24% | 750 | 20 | Estável |
+| 1T25 | 5.824 | 1.933 | 3.891 | 3.891 | 1.376 | 2,83 | 0,90 | 8,74% | −0,50% | 750 | −924 | Estável |
+| 4T24 | 6.389 | 2.463 | 3.925 | 3.925 | 1.524 | 2,58 | 0,86 | 9,62% | +0,77% | 750 | −750 | Estável |
 
 
 ## Resultado (DRE resumida)

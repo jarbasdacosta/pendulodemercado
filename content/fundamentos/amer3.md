@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `AMERICANAS S.A. - EM RECUPERAÇÃO JUDICIAL` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:57*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 16:13*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -16,9 +16,9 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/09/2026, há 1 trimestre seguido. NCG de R$ 2.227 mi, CDG de R$ 2.115 mi e saldo de tesouraria (T) de R$ −112 mi; o termômetro T/|NCG| está em −0,05. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
 
-**Efeito tesoura.** Em 4 trimestres o T piorou 2,20% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha.
+**Efeito tesoura.** Em 4 trimestres o T piorou 2,20% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha. Hoje 8,85% da dívida bruta vence em até 12 meses.
 
-**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 542 mi (+3,66% do ativo); hoje está em 4,12 vezes o EBITDA de 12 meses — nível **muito alta**.
+**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 542 mi (+3,66% do ativo); hoje está em 4,12 vezes o EBITDA contábil de 12 meses — nível **muito alta**.
 
 **Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir. Dívida subindo em cima de dívida já alta é o pior par do medidor: cada trimestre de juros altos custa mais.
 
@@ -45,6 +45,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | ROE | −8,96% | ROIC | −3,32% |
 | Liquidez corrente | 1,48 | Dívida bruta / PL | 0,61 |
 | Dívida líquida / EBITDA | 4,12 | Dívida líquida / PL | 0,49 |
+| Dívida que vence em 12 meses | 8,85% | Dívida líquida com arrendamento / EBITDA | 11,55 |
 | Receita 12 meses | R$ 13,0 bi | Lucro líquido 12 meses | R$ -0,3 bi |
 
 
@@ -77,19 +78,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 2.328 | 454 | 1.874 | 5.256 | 455 | 4,12 | 0,49 | +3,66% | 0 | 0 | Alavancando |
-| 2T26 | 2.152 | 456 | 1.696 | 5.108 | 911 | 1,86 | 0,41 | +4,04% | 0 | 0 | Alavancando |
-| 1T26 | 2.069 | 550 | 1.519 | 5.044 | 1.108 | 1,37 | 0,34 | +3,43% | 0 | 0 | Alavancando |
-| 4T25 | 1.995 | 1.054 | 941 | 4.524 | 1.086 | 0,87 | 0,20 | +1,90% | 0 | 0 | Estável |
-| 3T25 | 1.907 | 575 | 1.332 | 4.947 | 515 | 2,59 | 0,28 | +4,31% | 0 | 0 | Alavancando |
-| 2T25 | 1.883 | 775 | 1.108 | 5.208 | 583 | 1,90 | 0,25 | −143,38% | 0 | 0 | Desalavancando |
-| 1T25 | 1.827 | 863 | 964 | 5.137 | 222 | 4,34 | 0,22 | −132,99% | 0 | 0 | Desalavancando |
-| 4T24 | 1.782 | 1.150 | 632 | 4.818 | 1.654 | 0,38 | 0,13 | −108,15% | 0 | 0 | Desalavancando |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 2.328 | 454 | 1.874 | 5.256 | 455 | 4,12 | 0,49 | 8,85% | +3,66% | 0 | 0 | Alavancando |
+| 2T26 | 2.152 | 456 | 1.696 | 5.108 | 911 | 1,86 | 0,41 | 0,60% | +4,04% | 0 | 0 | Alavancando |
+| 1T26 | 2.069 | 550 | 1.519 | 5.044 | 1.108 | 1,37 | 0,34 | 0,00% | +3,43% | 0 | 0 | Alavancando |
+| 4T25 | 1.995 | 1.054 | 941 | 4.524 | 1.086 | 0,87 | 0,20 | 0,00% | +1,90% | 0 | 0 | Estável |
+| 3T25 | 1.907 | 575 | 1.332 | 4.947 | 515 | 2,59 | 0,28 | 0,00% | +4,31% | 0 | 0 | Alavancando |
+| 2T25 | 1.883 | 775 | 1.108 | 5.208 | 583 | 1,90 | 0,25 | 2,66% | −143,38% | 0 | 0 | Desalavancando |
+| 1T25 | 1.827 | 863 | 964 | 5.137 | 222 | 4,34 | 0,22 | 2,74% | −132,99% | 0 | 0 | Desalavancando |
+| 4T24 | 1.782 | 1.150 | 632 | 4.818 | 1.654 | 0,38 | 0,13 | 2,75% | −108,15% | 0 | 0 | Desalavancando |
 
 
 ## Resultado (DRE resumida)
