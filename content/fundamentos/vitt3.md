@@ -1,0 +1,135 @@
+---
+title: "📊 VITT3"
+date: 2026-12-09
+pregao: 2026-12-08
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de VITT3, trimestre a trimestre"
+---
+
+*Razão social na CVM: `VITTIA S.A.` · setor: Agricultura (Açúcar, Álcool e Cana)*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/09/2026, há 27 trimestres seguidos. NCG de R$ 429 mi, CDG de R$ 354 mi e saldo de tesouraria (T) de R$ −75 mi; o termômetro T/|NCG| está em −0,18. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
+
+**Alavancagem.** Estável: a dívida em relação à geração de caixa ficou parecida. Em 4 trimestres a dívida líquida variou R$ 14 mi (+1,45% do ativo); hoje está em 1,82 vezes o EBITDA de 12 meses — nível **moderada**.
+
+**Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida.
+
+**O que não fazer.** Tomar crescimento de vendas como notícia boa sem olhar se a NCG cresce junto — é o caminho da tesoura.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 2,66 (08/12/2026) | Valor de mercado | R$ 0,4 bi |
+| P/L | 6,92 | P/VP | 0,67 |
+| EV/EBITDA | 6,60 | EV/EBIT | 9,20 |
+| P/EBIT | 6,67 | PSR | 0,53 |
+| P/Ativo | 0,44 | P/Capital de giro | 1,17 |
+| Dividend yield (pago em 12 meses) | 6,15% | LPA | R$ 0,38 |
+| VPA | R$ 3,99 | Margem bruta | 29,49% |
+| Margem EBIT | 8,01% | Margem líquida | 7,73% |
+| ROE | 9,63% | ROIC | 5,26% |
+| Liquidez corrente | 2,58 | Dívida bruta / PL | 0,36 |
+| Dívida líquida / EBITDA | 1,82 | Dívida líquida / PL | 0,25 |
+| Receita 12 meses | R$ 0,8 bi | Lucro líquido 12 meses | R$ 0,1 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 513 | 84 | 429 | 354 | 65 | 141 | −75 | −0,18 | 199 | Insatisfatória |
+| 2T26 | 435 | 88 | 348 | 292 | 107 | 162 | −55 | −0,16 | 153 | Insatisfatória |
+| 1T26 | 551 | 68 | 483 | 336 | 50 | 198 | −148 | −0,31 | 216 | Insatisfatória |
+| 4T25 | 528 | 60 | 468 | 359 | 48 | 157 | −109 | −0,23 | 206 | Insatisfatória |
+| 3T25 | 491 | 85 | 407 | 326 | 76 | 157 | −81 | −0,20 | 179 | Insatisfatória ✂️ |
+| 2T25 | 467 | 97 | 370 | 329 | 64 | 105 | −41 | −0,11 | 166 | Insatisfatória |
+| 1T25 | 604 | 85 | 518 | 389 | 18 | 148 | −129 | −0,25 | 232 | Insatisfatória |
+| 4T24 | 532 | 62 | 469 | 369 | 59 | 159 | −101 | −0,21 | 215 | Insatisfatória |
+
+
+
+![VITT3: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_vitt3_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 223 | 65 | 158 | 158 | 87 | 1,82 | 0,25 | +1,45% | 214 | −202 | Estável |
+| 2T26 | 226 | 107 | 119 | 119 | 92 | 1,30 | 0,20 | −3,10% | 115 | −105 | Desalavancando |
+| 1T26 | 249 | 50 | 199 | 199 | 88 | 2,25 | 0,31 | −5,33% | 122 | −140 | Desalavancando |
+| 4T25 | 181 | 48 | 133 | 133 | 98 | 1,36 | 0,21 | −4,52% | 118 | −140 | Desalavancando |
+| 3T25 | 220 | 76 | 144 | 144 | 89 | 1,61 | 0,23 | +0,62% | 153 | −132 | Estável |
+| 2T25 | 211 | 64 | 148 | 148 | 107 | 1,38 | 0,25 | −0,05% | 161 | −132 | Estável |
+| 1T25 | 269 | 18 | 250 | 250 | 109 | 2,29 | 0,40 | +4,65% | 174 | −127 | Alavancando |
+| 4T24 | 233 | 59 | 175 | 175 | 110 | 1,58 | 0,27 | +6,07% | 223 | −195 | Alavancando |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 282 | 93 | 44 | 0 | 34 | 12,08% |
+| 2T26 | 114 | 18 | −26 | 0 | −18 | −15,71% |
+| 1T26 | 122 | 35 | −12 | 2 | −6 | −5,32% |
+| 4T25 | 258 | 83 | 56 | 2 | 50 | 19,31% |
+| 3T25 | 325 | 105 | 49 | −1 | 39 | 12,14% |
+| 2T25 | 99 | 14 | −30 | −2 | −21 | −21,38% |
+| 1T25 | 138 | 42 | −3 | 1 | −2 | −1,42% |
+| 4T24 | 256 | 94 | 48 | 2 | 46 | 18,13% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | −42 | −7 | −7 | 9 | 149 | −136 | 0 | −41 | 58 |
+| 2T26 | 117 | −9 | −9 | −53 | 0 | −26 | −14 | 56 | 53 |
+| 1T26 | −15 | −6 | −6 | 22 | 65 | −21 | −11 | 2 | 62 |
+| 4T25 | 5 | −9 | −9 | −24 | 0 | −19 | 0 | −28 | 57 |
+| 3T25 | 34 | −10 | −10 | −12 | 50 | −39 | −12 | 12 | 54 |
+| 2T25 | 118 | −9 | −10 | −64 | 7 | −61 | −2 | 46 | 70 |
+| 1T25 | −46 | −5 | −5 | 14 | 61 | −21 | −20 | −37 | 59 |
+| 4T24 | −20 | −6 | −6 | 20 | 35 | −11 | 0 | −5 | 59 |
+
+
+## Baixar a série completa
+
+[Planilha de VITT3](dados/vitt3.csv): todos os trimestres desde 31/12/2019, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

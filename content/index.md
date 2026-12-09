@@ -79,8 +79,9 @@ Cada grupo responde uma pergunta diferente. [Por onde começar](por-onde-comecar
 - **4 · Para onde vai o dinheiro** — fluxo e oferta: 🌎 [Capital estrangeiro](estrangeiros/) · 🗽 [Ações que foram para Nova York](adr/) · 💰 [Ofertas de ações](ofertas)
 - **5 · Quem está posicionado** — tensão acumulada: ⚖️ [Aluguel de ações](posicionamento/aluguel) · 📑 [Contratos em aberto](posicionamento/derivativos)
 - **6 · Agro** — commodities agrícolas: 🌾 [Resumo das commodities](agro/) · ☕ [Café](agro/cafe) · 🌱 [Soja](agro/soja) · 🌱 [Farelo de soja](agro/farelo-de-soja) · 🌱 [Óleo de soja](agro/oleo-de-soja) · 🌽 [Milho](agro/milho) · 🌾 [Trigo](agro/trigo) · 🍚 [Arroz](agro/arroz) · 🍬 [Açúcar](agro/acucar) · 🧵 [Algodão](agro/algodao) · 🐂 [Boi](agro/boi) · 🍊 [Suco de laranja](agro/suco-de-laranja) · 🍫 [Cacau](agro/cacau)
-- **7 · O que já aconteceu** — o registro, para conferir: 🔔 [Linha do tempo](linha-do-tempo/) · 🌊 [Histórico do IMA](historico) · [Método anterior](historico-anterior)
-- **8 · Como isso funciona** — método e testes: 📚 [Metodologia](metodologia/) · [Sinal IMA](metodologia/crise) · [Regras](metodologia/regras-de-operacao) · 🧪 [O que não passou](metodologia/o-que-nao-passou)
+- **7 · Fundamentos** — o balanço de cada empresa listada: 📊 [Escolher a ação](fundamentos/), com o modelo de Fleuriet, o efeito tesoura, a alavancagem e os múltiplos
+- **8 · O que já aconteceu** — o registro, para conferir: 🔔 [Linha do tempo](linha-do-tempo/) · 🌊 [Histórico do IMA](historico) · [Método anterior](historico-anterior)
+- **9 · Como isso funciona** — método e testes: 📚 [Metodologia](metodologia/) · [Sinal IMA](metodologia/crise) · [Regras](metodologia/regras-de-operacao) · 🧪 [O que não passou](metodologia/o-que-nao-passou)
 
 ---
 *Pêndulo de Mercado · entre o pânico e a euforia, onde o mercado está. Sinal IMA baseado no trabalho do Prof. Marco Antonio Leonel Caetano (IMA Wavelet, [Caetano & Yoneyama, Physica-A 2007](https://doi.org/10.1016/j.physa.2007.03.054)) e do Prof. Didier Sornette (LPPL, ETH-Zurich); Sinais de Topo e Fundo baseados no trabalho de Oliver Velez, J. Welles Wilder, Donald Lambert, John Bollinger e Alex Spiroglou. Adaptado, testado no Ibovespa e mantido por Jarbas Daniel da Costa. Os autores citados não participam do produto. · [Metodologia](metodologia/) · [Histórico](historico)*

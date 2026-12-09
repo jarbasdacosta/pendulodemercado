@@ -1,0 +1,135 @@
+---
+title: "📊 BMKS3"
+date: 2026-12-09
+pregao: 2026-12-08
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BMKS3, trimestre a trimestre"
+---
+
+*Razão social na CVM: `BICICLETAS MONARK S.A.` · setor: Brinquedos e Lazer*
+
+*Balanço de 31/03/2026 (1T26), entregue à CVM em 15/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 31/03/2026, há 62 trimestres seguidos. NCG de R$ 14 mi, CDG de R$ 163 mi e saldo de tesouraria (T) de R$ 148 mi; o termômetro T/|NCG| está em 10,44. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
+
+**Alavancagem.** Estável: sem geração de caixa (EBITDA de 12 meses negativo) para pagar a dívida. Em 4 trimestres a dívida líquida variou R$ 1 mi (+0,51% do ativo); hoje está em — vezes o EBITDA de 12 meses — nível **caixa líquido**.
+
+**Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
+
+**O que não fazer.** Ignorar a direção do T: estrutura sólida que vira insatisfatória começa com o T caindo.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 08/12/2026; contas de 12 meses até 31/03/2026.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 333,85 (08/12/2026) | Valor de mercado | R$ 0,2 bi |
+| P/L | 2,55 | P/VP | 0,73 |
+| EV/EBITDA | — | EV/EBIT | — |
+| P/EBIT | — | PSR | 11,36 |
+| P/Ativo | 0,60 | P/Capital de giro | 0,93 |
+| Dividend yield (pago em 12 meses) | 39,56% | LPA | R$ 130,97 |
+| VPA | R$ 454,44 | Margem bruta | 28,02% |
+| Margem EBIT | −188,07% | Margem líquida | 445,49% |
+| ROE | 28,82% | ROIC | −37,60% |
+| Liquidez corrente | 9,61 | Dívida bruta / PL | 0,01 |
+| Dívida líquida / EBITDA | — | Dívida líquida / PL | −0,79 |
+| Receita 12 meses | R$ 0,0 bi | Lucro líquido 12 meses | R$ 0,1 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1T26 | 17 | 2 | 14 | 163 | 165 | 16 | 148 | 10,44 | 383 | Sólida |
+| 4T25 | 17 | 4 | 13 | 159 | 162 | 16 | 145 | 10,84 | 333 | Sólida |
+| 3T25 | 31 | 1 | 30 | 214 | 187 | 2 | 184 | 6,14 | 763 | Sólida |
+| 2T25 | 124 | 49 | 75 | 228 | 156 | 4 | 152 | 2,02 | 1.833 | Sólida |
+| 1T25 | 14 | 3 | 12 | 173 | 168 | 6 | 162 | 14,04 | 265 | Sólida |
+| 4T24 | 14 | 3 | 11 | 170 | 165 | 6 | 159 | 13,95 | 272 | Sólida |
+| 3T24 | 16 | 3 | 13 | 169 | 159 | 2 | 156 | 11,98 | 295 | Sólida |
+| 2T24 | 15 | 2 | 12 | 167 | 158 | 4 | 154 | 12,62 | 280 | Sólida |
+
+
+
+![BMKS3: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_bmks3_20260331_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1T26 | 2 | 165 | −163 | −163 | −23 | — | −0,79 | +0,51% | 0 | 0 | Estável |
+| 4T25 | 3 | 162 | −159 | −159 | −23 | — | −0,84 | +0,51% | 0 | 0 | Estável |
+| 3T25 | 3 | 187 | −183 | −183 | −20 | — | −0,75 | −10,96% | 0 | 0 | Desalavancando |
+| 2T25 | 4 | 156 | −153 | −153 | 1 | −143,87 | −0,59 | +0,27% | 0 | 0 | Estável |
+| 1T25 | 4 | 168 | −164 | −164 | 4 | −41,39 | −0,79 | +1,48% | 0 | 0 | Estável |
+| 4T24 | 4 | 165 | −160 | −160 | 4 | −37,57 | −0,79 | +1,25% | 0 | 0 | Estável |
+| 3T24 | 5 | 159 | −154 | −154 | 3 | −44,44 | −0,76 | +1,48% | 0 | 0 | Estável |
+| 2T24 | 5 | 158 | −153 | −153 | 4 | −43,66 | −0,77 | −0,12% | 0 | 0 | Estável |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 1T26 | 2 | 1 | −1 | 6 | 4 | 167,90% |
+| 4T25 | 4 | 1 | −2 | 7 | 3 | 93,58% |
+| 3T25 | 4 | 1 | −21 | 7 | −14 | −347,37% |
+| 2T25 | 4 | 1 | −1 | 102 | 66 | 1.874,08% |
+| 1T25 | 3 | 1 | 0 | 5 | 3 | 96,20% |
+| 4T24 | 3 | 1 | 1 | 4 | 4 | 124,59% |
+| 3T24 | 5 | 1 | 0 | 4 | 3 | 67,79% |
+| 2T24 | 4 | 1 | 2 | 4 | 5 | 105,69% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 1T26 | 3 | 0 | 0 | 0 | — | — | 0 | 3 | 1 |
+| 4T25 | 21 | 0 | 0 | −46 | — | — | −45 | −25 | 1 |
+| 3T25 | 32 | 0 | 0 | −2 | — | — | −1 | 30 | 47 |
+| 2T25 | 2 | 0 | 0 | −14 | — | — | −13 | −11 | 63 |
+| 1T25 | 4 | 0 | 0 | 0 | — | — | 0 | 3 | −1 |
+| 4T24 | 7 | 0 | 0 | 0 | — | — | 0 | 6 | −1 |
+| 3T24 | 3 | 0 | 0 | −2 | — | — | −2 | 0 | −2 |
+| 2T24 | 2 | 0 | 0 | −16 | — | — | −16 | −14 | −2 |
+
+
+## Baixar a série completa
+
+[Planilha de BMKS3](dados/bmks3.csv): todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

@@ -1,0 +1,135 @@
+---
+title: "📊 CCTY3"
+date: 2026-12-09
+pregao: 2026-11-30
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CCTY3, trimestre a trimestre"
+---
+
+*Razão social na CVM: `BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
+
+*Balanço de 31/12/2025 (4T25), entregue à CVM em 13/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 30/11/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Alto risco** (tipo VI de Fleuriet) no balanço de 31/12/2025, há 1 trimestre seguido. NCG de R$ −1 mi, CDG de R$ −1 mi e saldo de tesouraria (T) de R$ 0 mi; o termômetro T/|NCG| está em 0,00. O CDG é negativo, mas sobra caixa (T positivo) porque clientes e fornecedores financiam a operação (NCG negativa).
+
+**Alavancagem.** Estável: sem geração de caixa (EBITDA de 12 meses negativo) para pagar a dívida. Em 4 trimestres a dívida líquida variou R$ 0 mi (0,00% do ativo); hoje está em — vezes o EBITDA de 12 meses — nível **sem geração de caixa**.
+
+**Interpretação.** A folga depende do ciclo operacional: uma queda de vendas inverte a NCG e consome esse caixa depressa.
+
+**O que não fazer.** Tratar o caixa como livre para dividendo ou recompra: ele pertence ao ciclo.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 30/11/2026; contas de 12 meses até 31/12/2025.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 4,15 (30/11/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | — | P/VP | 0,40 |
+| EV/EBITDA | — | EV/EBIT | — |
+| P/EBIT | — | PSR | — |
+| P/Ativo | 0,13 | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −15,76 |
+| VPA | R$ 10,38 | Margem bruta | — |
+| Margem EBIT | — | Margem líquida | — |
+| ROE | −151,79% | ROIC | −141,86% |
+| Liquidez corrente | 0,00 | Dívida bruta / PL | 0,00 |
+| Dívida líquida / EBITDA | — | Dívida líquida / PL | 0,00 |
+| Receita 12 meses | R$ 0,0 bi | Lucro líquido 12 meses | R$ -0,0 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 4T25 | 0 | 1 | −1 | −1 | 0 | 0 | 0 | 0,00 | — | Alto risco |
+| 3T25 | 3 | 1 | 2 | 2 | 0 | 0 | 0 | 0,00 | — | Sólida |
+| 2T25 | 3 | 0 | 3 | 3 | 0 | 0 | 0 | 0,00 | — | Sólida |
+| 1T25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — |
+| 4T24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | — | — |
+| 3T24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0,35 | — | Alto risco |
+| 2T24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0,06 | — | Alto risco |
+| 1T24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1,00 | — | Excelente |
+
+
+
+![CCTY3: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_ccty3_20251231_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4T25 | 0 | 0 | 0 | 0 | −3 | — | 0,00 | 0,00% | 0 | 0 | Estável |
+| 3T25 | 0 | 0 | 0 | 0 | −1 | — | 0,00 | +0,14% | 0 | 0 | Estável |
+| 2T25 | 0 | 0 | 0 | 0 | 0 | — | 0,00 | +0,10% | 0 | 0 | Estável |
+| 1T25 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | — |
+| 4T24 | 0 | 0 | 0 | 0 | 0 | — | — | — | 0 | 0 | — |
+| 3T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — |
+| 2T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — |
+| 1T24 | 0 | 0 | 0 | 0 | — | — | — | — | — | — | — |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 4T25 | 0 | 0 | −2 | 0 | −2 | — |
+| 3T25 | 0 | 0 | −1 | 0 | −1 | — |
+| 2T25 | 0 | 0 | 0 | 0 | 0 | — |
+| 1T25 | 0 | 0 | 0 | 0 | 0 | — |
+| 4T24 | 0 | 0 | 0 | 0 | 0 | — |
+| 3T24 | 0 | 0 | 0 | 0 | 0 | — |
+| 2T24 | 0 | 0 | 0 | 0 | 0 | — |
+| 1T24 | 0 | 0 | 0 | 0 | 0 | — |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 4T25 | 0 | 0 | — | 0 | — | — | — | 0 | −3 |
+| 3T25 | −1 | 0 | — | 1 | — | — | — | 0 | −1 |
+| 2T25 | 0 | 0 | — | 0 | — | — | — | 0 | 0 |
+| 1T25 | 0 | 0 | — | 0 | — | — | — | 0 | 0 |
+| 4T24 | 0 | 0 | — | 0 | — | — | — | 0 | 0 |
+| 3T24 | 0 | 0 | — | 0 | — | — | — | 0 | — |
+| 2T24 | 0 | 0 | — | 0 | — | — | — | 0 | — |
+| 1T24 | 0 | 0 | — | 0 | — | — | — | 0 | — |
+
+
+## Baixar a série completa
+
+[Planilha de CCTY3](dados/ccty3.csv): todos os trimestres desde 31/12/2023, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

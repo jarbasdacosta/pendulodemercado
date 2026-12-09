@@ -1,0 +1,138 @@
+---
+title: "📊 WHRL4 · WHRL3"
+date: 2026-12-09
+pregao: 2026-12-08
+aliases: [whrl3]
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de WHRL4, trimestre a trimestre"
+---
+
+*Razão social na CVM: `WHIRLPOOL S.A.` · setor: Máquinas, Equipamentos, Veículos e Peças*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Muito ruim** (tipo V de Fleuriet) no balanço de 30/09/2026, há 3 trimestres seguidos. NCG de R$ −155 mi, CDG de R$ −1.087 mi e saldo de tesouraria (T) de R$ −931 mi; o termômetro T/|NCG| está em −5,99. CDG, NCG e T negativos: parte do ativo permanente é financiada por fornecedores e por dívida de curto prazo. Em empresa de capital intensivo com caixa operacional forte isso pode ser escolha de estrutura; mesmo assim o balanço não tem folga.
+
+**Efeito tesoura.** Em 4 trimestres o T piorou 10,27% do ativo e a NCG cresceu mais que o CDG: o giro está sendo financiado com dívida de curto prazo, cada trimestre mais. É o padrão que antecede pedido de aumento de capital, venda de ativo ou crise de liquidez quando o crédito fecha.
+
+**Alavancagem.** Alavancando: a dívida em relação à geração de caixa subiu; com dívida nova: captou mais do que amortizou. Em 4 trimestres a dívida líquida variou R$ 1.018 mi (+10,40% do ativo); hoje está em 1,15 vezes o EBITDA de 12 meses — nível **moderada**.
+
+**Interpretação.** Quem decide é o caixa operacional: se o FCO de 12 meses cobre com folga o T negativo, o risco é administrado; se não cobre, é a estrutura mais frágil das seis. Com a tesoura aberta, o lado é de cautela: a estrutura piora enquanto o T não voltar a subir.
+
+**O que não fazer.** Contar com a estrutura para atravessar um ano ruim: ela não tem colchão.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 2,64 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | 0,03 | P/VP | 0,00 |
+| EV/EBITDA | 1,15 | EV/EBIT | 1,74 |
+| P/EBIT | 0,01 | PSR | 0,00 |
+| P/Ativo | 0,00 | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | 4.746,37% | LPA | R$ 83,29 |
+| VPA | R$ 1.294,46 | Margem bruta | 16,56% |
+| Margem EBIT | 4,13% | Margem líquida | 1,02% |
+| ROE | 6,43% | ROIC | 11,79% |
+| Liquidez corrente | 0,84 | Dívida bruta / PL | 0,89 |
+| Dívida líquida / EBITDA | 1,15 | Dívida líquida / PL | 0,45 |
+| Receita 12 meses | R$ 12,2 bi | Lucro líquido 12 meses | R$ 0,1 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 4.800 | 4.956 | −155 | −1.087 | 855 | 1.786 | −931 | −5,99 | −5 | Muito ruim ✂️ |
+| 2T26 | 4.579 | 4.914 | −335 | −740 | 1.944 | 2.349 | −405 | −1,21 | −10 | Muito ruim ✂️ |
+| 1T26 | 4.415 | 4.860 | −445 | −610 | 1.961 | 2.126 | −165 | −0,37 | −13 | Muito ruim ✂️ |
+| 4T25 | 4.517 | 5.498 | −981 | −603 | 2.633 | 2.255 | 378 | 0,39 | −28 | Alto risco |
+| 3T25 | 4.608 | 4.968 | −360 | −287 | 2.162 | 2.089 | 73 | 0,20 | −10 | Alto risco |
+| 2T25 | 4.371 | 5.027 | −656 | −163 | 2.378 | 1.885 | 493 | 0,75 | −18 | Alto risco |
+| 1T25 | 4.050 | 5.329 | −1.278 | 424 | 2.875 | 1.173 | 1.703 | 1,33 | −35 | Excelente |
+| 4T24 | 4.103 | 5.960 | −1.857 | 378 | 3.377 | 1.141 | 2.235 | 1,20 | −52 | Excelente |
+
+
+
+![WHRL4: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_whrl4_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 1.731 | 855 | 876 | 1.043 | 764 | 1,15 | 0,45 | +10,40% | 242 | −73 | Alavancando |
+| 2T26 | 2.300 | 1.944 | 356 | 521 | 1.200 | 0,30 | 0,18 | +8,86% | 485 | −73 | Alavancando |
+| 1T26 | 2.077 | 1.961 | 116 | 289 | 1.307 | 0,09 | 0,06 | +19,09% | 1.241 | −73 | Alavancando |
+| 4T25 | 2.201 | 2.633 | −431 | −242 | 1.410 | −0,31 | −0,24 | +17,83% | 1.287 | 0 | Alavancando |
+| 3T25 | 2.020 | 2.162 | −142 | 64 | 1.513 | −0,09 | −0,07 | +15,67% | 1.045 | 245 | Alavancando |
+| 2T25 | 1.820 | 2.378 | −558 | −340 | 1.284 | −0,43 | −0,25 | +6,28% | 802 | 38 | Alavancando |
+| 1T25 | 1.113 | 2.875 | −1.762 | −1.533 | 1.221 | −1,44 | −0,64 | −12,68% | 46 | −143 | Desalavancando |
+| 4T24 | 1.091 | 3.377 | −2.285 | −2.069 | 1.277 | −1,79 | −0,85 | −14,72% | 0 | −165 | Desalavancando |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 2.936 | 368 | −148 | −188 | −58 | −1,99% |
+| 2T26 | 2.981 | 459 | 211 | −91 | 90 | 3,01% |
+| 1T26 | 2.772 | 493 | 209 | −118 | 71 | 2,57% |
+| 4T25 | 3.531 | 704 | 233 | −148 | 26 | 0,72% |
+| 3T25 | 2.985 | 547 | 308 | −155 | 110 | 3,68% |
+| 2T25 | 3.076 | 576 | 313 | −137 | 125 | 4,05% |
+| 1T25 | 2.970 | 544 | 312 | −64 | 191 | 6,42% |
+| 4T24 | 3.851 | 666 | 336 | −88 | 278 | 7,23% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | −393 | −97 | −106 | −599 | — | — | 0 | −1.089 | 215 |
+| 2T26 | −78 | −120 | −108 | 182 | — | — | −60 | −17 | 232 |
+| 1T26 | −448 | −73 | −67 | −151 | — | −73 | 0 | −672 | −192 |
+| 4T25 | 830 | −104 | −114 | −255 | 242 | — | −113 | 471 | −72 |
+| 3T25 | −147 | −121 | −131 | 51 | 243 | — | −130 | −216 | 19 |
+| 2T25 | −607 | −63 | −63 | 172 | 756 | — | −524 | −497 | 79 |
+| 1T25 | −471 | −31 | −24 | 1 | 46 | — | 0 | −501 | 552 |
+| 4T24 | 823 | −31 | −88 | −56 | — | 245 | −274 | 735 | 564 |
+
+
+## Baixar a série completa
+
+[Planilha de WHRL4](dados/whrl4.csv): todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

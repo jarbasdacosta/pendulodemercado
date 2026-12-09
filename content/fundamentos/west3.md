@@ -1,0 +1,135 @@
+---
+title: "📊 WEST3"
+date: 2026-12-09
+pregao: 2026-12-08
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de WEST3, trimestre a trimestre"
+---
+
+*Razão social na CVM: `WESTWING COMÉRCIO VAREJISTA S.A.` · setor: Comércio (Atacado e Varejo)*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 1 trimestre seguido. NCG de R$ 10 mi, CDG de R$ 46 mi e saldo de tesouraria (T) de R$ 36 mi; o termômetro T/|NCG| está em 3,50. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
+
+**Alavancagem.** Alavancando: sem geração de caixa (EBITDA de 12 meses negativo) para pagar a dívida; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 64 mi (+30,20% do ativo); hoje está em — vezes o EBITDA de 12 meses — nível **caixa líquido**.
+
+**Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
+
+**O que não fazer.** Ignorar a direção do T: estrutura sólida que vira insatisfatória começa com o T caindo.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 3,72 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | — | P/VP | 0,29 |
+| EV/EBITDA | — | EV/EBIT | — |
+| P/EBIT | — | PSR | 0,28 |
+| P/Ativo | 0,19 | P/Capital de giro | 0,89 |
+| Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −1,32 |
+| VPA | R$ 12,80 | Margem bruta | 40,10% |
+| Margem EBIT | −21,03% | Margem líquida | −10,05% |
+| ROE | −10,32% | ROIC | −18,13% |
+| Liquidez corrente | 1,91 | Dívida bruta / PL | 0,07 |
+| Dívida líquida / EBITDA | — | Dívida líquida / PL | −0,21 |
+| Receita 12 meses | R$ 0,1 bi | Lucro líquido 12 meses | R$ -0,0 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 57 | 47 | 10 | 46 | 41 | 5 | 36 | 3,50 | 25 | Sólida |
+| 2T26 | 53 | 107 | −54 | 51 | 108 | 4 | 104 | 1,95 | −126 | Excelente |
+| 1T26 | 62 | 53 | 9 | 114 | 110 | 4 | 105 | 12,32 | 20 | Sólida |
+| 4T25 | 63 | 64 | −1 | 116 | 121 | 4 | 117 | 168,12 | −2 | Excelente |
+| 3T25 | 78 | 57 | 21 | 119 | 102 | 4 | 98 | 4,74 | 51 | Sólida |
+| 2T25 | 63 | 53 | 10 | 113 | 107 | 4 | 103 | 10,02 | 24 | Sólida |
+| 1T25 | 63 | 53 | 10 | 114 | 110 | 6 | 104 | 10,89 | 21 | Sólida |
+| 4T24 | 61 | 60 | 1 | 120 | 127 | 8 | 119 | 106,85 | 2 | Sólida |
+
+
+
+![WEST3: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_west3_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 10 | 41 | −30 | −30 | −15 | — | −0,21 | +30,20% | 0 | 0 | Alavancando |
+| 2T26 | 9 | 108 | −100 | −100 | −16 | — | −0,67 | −0,19% | 0 | 0 | Estável |
+| 1T26 | 10 | 110 | −100 | −100 | −14 | — | −0,46 | +0,10% | 0 | 0 | Estável |
+| 4T25 | 11 | 121 | −111 | −111 | −19 | — | −0,50 | +1,89% | 0 | 0 | Estável |
+| 3T25 | 7 | 102 | −95 | −95 | −18 | — | −0,43 | +6,39% | 0 | 0 | Alavancando |
+| 2T25 | 8 | 107 | −99 | −99 | −16 | — | −0,45 | +5,53% | 0 | 0 | Alavancando |
+| 1T25 | 10 | 110 | −100 | −100 | −18 | — | −0,45 | +5,36% | 0 | 0 | Alavancando |
+| 4T24 | 10 | 127 | −116 | −116 | −26 | — | −0,51 | +2,25% | 0 | 0 | Alavancando |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 30 | 13 | −4 | 1 | −3 | −8,85% |
+| 2T26 | 34 | 14 | −15 | 4 | −11 | −31,66% |
+| 1T26 | 36 | 15 | −6 | 4 | −1 | −2,35% |
+| 4T25 | 46 | 17 | −6 | 6 | 0 | −0,87% |
+| 3T25 | 37 | 15 | −5 | 6 | 2 | 5,08% |
+| 2T25 | 35 | 14 | −7 | 5 | −3 | −7,90% |
+| 1T25 | 33 | 14 | −12 | 4 | −9 | −25,94% |
+| 4T24 | 42 | 14 | −5 | 3 | −2 | −4,70% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | −6 | 0 | 0 | −61 | — | — | — | −68 | 1 |
+| 2T26 | 1 | −1 | −1 | −1 | — | — | — | −1 | 6 |
+| 1T26 | −10 | 0 | 0 | −1 | — | — | — | −12 | 8 |
+| 4T25 | 19 | 2 | — | −2 | — | — | — | 19 | 1 |
+| 3T25 | −2 | −1 | −1 | −2 | — | — | — | −5 | −1 |
+| 2T25 | 0 | 0 | −1 | −3 | — | — | — | −3 | −2 |
+| 1T25 | −13 | −1 | −1 | −2 | — | — | — | −16 | −7 |
+| 4T24 | 4 | 1 | — | −3 | — | — | — | 1 | −11 |
+
+
+## Baixar a série completa
+
+[Planilha de WEST3](dados/west3.csv): todos os trimestres desde 31/12/2019, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

@@ -1,0 +1,135 @@
+---
+title: "📊 TCSA3"
+date: 2026-12-09
+pregao: 2026-12-08
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TCSA3, trimestre a trimestre"
+---
+
+*Razão social na CVM: `TECNISA S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Insatisfatória** (tipo III de Fleuriet) no balanço de 30/09/2026, há 3 trimestres seguidos. NCG de R$ 77 mi, CDG de R$ 20 mi e saldo de tesouraria (T) de R$ −56 mi; o termômetro T/|NCG| está em −0,73. O CDG é positivo, mas não cobre a NCG: a diferença é financiada com dívida de curto prazo (T negativo).
+
+**Alavancagem.** Desalavancando: sem amortização líquida: a queda veio de caixa acumulado. Em 4 trimestres a dívida líquida variou R$ −220 mi (−31,39% do ativo); hoje está em 3,41 vezes o EBITDA de 12 meses — nível **alta**.
+
+**Interpretação.** O risco é de liquidez: juros altos e crédito caro pesam mais aqui do que em empresa sólida. A desalavancagem em curso é o que pode tirar a empresa desta estrutura: vale acompanhar se o T acompanha a queda da dívida.
+
+**O que não fazer.** Tomar crescimento de vendas como notícia boa sem olhar se a NCG cresce junto — é o caminho da tesoura.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 5,59 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | — | P/VP | 0,00 |
+| EV/EBITDA | 3,42 | EV/EBIT | 51,78 |
+| P/EBIT | 0,07 | PSR | 0,00 |
+| P/Ativo | 0,00 | P/Capital de giro | 0,02 |
+| Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −981,88 |
+| VPA | R$ 3.158,15 | Margem bruta | −0,11% |
+| Margem EBIT | 4,04% | Margem líquida | −51,45% |
+| ROE | −31,09% | ROIC | 0,71% |
+| Liquidez corrente | 1,12 | Dívida bruta / PL | 1,32 |
+| Dívida líquida / EBITDA | 3,41 | Dívida líquida / PL | 1,26 |
+| Receita 12 meses | R$ 0,1 bi | Lucro líquido 12 meses | R$ -0,1 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 173 | 96 | 77 | 20 | 14 | 70 | −56 | −0,73 | 196 | Insatisfatória |
+| 2T26 | 176 | 109 | 67 | 26 | 33 | 73 | −41 | −0,61 | 127 | Insatisfatória |
+| 1T26 | 246 | 114 | 132 | 128 | 46 | 50 | −4 | −0,03 | 244 | Insatisfatória |
+| 4T25 | 278 | 136 | 141 | 151 | 216 | 206 | 10 | 0,07 | 237 | Sólida |
+| 3T25 | 264 | 164 | 99 | −75 | 48 | 222 | −174 | −1,76 | 129 | Péssima ✂️ |
+| 2T25 | 266 | 184 | 82 | −397 | 74 | 552 | −479 | −5,85 | 104 | Péssima ✂️ |
+| 1T25 | 307 | 211 | 96 | 32 | 145 | 208 | −63 | −0,66 | 80 | Insatisfatória ✂️ |
+| 4T24 | 383 | 184 | 200 | 140 | 162 | 222 | −60 | −0,30 | 153 | Insatisfatória |
+
+
+
+![TCSA3: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_tcsa3_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 307 | 14 | 293 | 293 | 86 | 3,41 | 1,26 | −31,39% | 0 | 0 | Desalavancando |
+| 2T26 | 310 | 33 | 277 | 277 | 103 | 2,70 | 1,11 | −30,45% | 0 | 0 | Desalavancando |
+| 1T26 | 555 | 46 | 509 | 509 | −11 | — | 1,96 | +6,10% | 0 | 0 | Alavancando |
+| 4T25 | 711 | 216 | 495 | 495 | −10 | — | 1,73 | −1,76% | 0 | 0 | Estável |
+| 3T25 | 562 | 48 | 513 | 513 | −50 | — | 1,66 | +0,20% | 0 | 0 | Estável |
+| 2T25 | 573 | 74 | 499 | 499 | −89 | — | 1,56 | −3,47% | 0 | 0 | Desalavancando |
+| 1T25 | 593 | 145 | 448 | 448 | −68 | — | 1,18 | −8,99% | 0 | 0 | Desalavancando |
+| 4T24 | 678 | 162 | 516 | 516 | −70 | — | 1,35 | −7,65% | 0 | 0 | Desalavancando |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 32 | 1 | −3 | −13 | −17 | −53,99% |
+| 2T26 | 27 | 0 | 8 | −19 | −11 | −41,41% |
+| 1T26 | 27 | 3 | 5 | −25 | −21 | −76,13% |
+| 4T25 | 55 | −4 | −4 | −19 | −24 | −44,60% |
+| 3T25 | 81 | 3 | 9 | −15 | −8 | −10,08% |
+| 2T25 | 31 | −30 | −44 | −14 | −59 | −189,37% |
+| 1T25 | 47 | −5 | 4 | −10 | −8 | −17,22% |
+| 4T24 | 118 | −14 | −46 | −5 | −54 | −45,78% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | −17 | 8 | 0 | −3 | — | — | — | −12 | 7 |
+| 2T26 | −3 | 231 | 0 | −245 | — | — | — | −17 | 20 |
+| 1T26 | −3 | 4 | 0 | −160 | — | — | 0 | −159 | −90 |
+| 4T25 | 6 | 1 | 0 | 150 | — | — | 0 | 157 | −75 |
+| 3T25 | −12 | 2 | 0 | −13 | — | — | — | −23 | −103 |
+| 2T25 | −40 | 8 | −1 | −25 | — | — | — | −57 | −139 |
+| 1T25 | 59 | 20 | −1 | −88 | — | — | 0 | −9 | −113 |
+| 4T24 | 1 | 8 | −1 | −27 | — | — | 0 | −18 | −114 |
+
+
+## Baixar a série completa
+
+[Planilha de TCSA3](dados/tcsa3.csv): todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

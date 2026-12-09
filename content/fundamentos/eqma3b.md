@@ -1,0 +1,135 @@
+---
+title: "📊 EQMA3B"
+date: 2026-12-09
+pregao: 2026-12-07
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de EQMA3B, trimestre a trimestre"
+---
+
+*Razão social na CVM: `EQUATORIAL MARANHÃO DISTRIBUIDORA DE ENERGIA S.A.` · setor: Energia Elétrica*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 07/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 8 trimestres seguidos. NCG de R$ 699 mi, CDG de R$ 1.325 mi e saldo de tesouraria (T) de R$ 626 mi; o termômetro T/|NCG| está em 0,89. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
+
+**Alavancagem.** Alavancando: a dívida em relação à geração de caixa ficou parecida; com dívida nova: captou mais do que amortizou. Em 4 trimestres a dívida líquida variou R$ 419 mi (+3,35% do ativo); hoje está em 1,82 vezes o EBITDA de 12 meses — nível **moderada**.
+
+**Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
+
+**O que não fazer.** Ignorar a direção do T: estrutura sólida que vira insatisfatória começa com o T caindo.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 07/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 30,50 (07/12/2026) | Valor de mercado | — |
+| P/L | — | P/VP | — |
+| EV/EBITDA | — | EV/EBIT | — |
+| P/EBIT | — | PSR | — |
+| P/Ativo | — | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | — | LPA | R$ 6,15 |
+| VPA | R$ 31,60 | Margem bruta | 33,18% |
+| Margem EBIT | 20,71% | Margem líquida | 13,16% |
+| ROE | 19,48% | ROIC | 11,90% |
+| Liquidez corrente | 1,70 | Dívida bruta / PL | 0,88 |
+| Dívida líquida / EBITDA | 1,82 | Dívida líquida / PL | 0,70 |
+| Receita 12 meses | R$ 7,7 bi | Lucro líquido 12 meses | R$ 1,0 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 2.317 | 1.618 | 699 | 1.325 | 907 | 282 | 626 | 0,89 | 33 | Sólida |
+| 2T26 | 2.248 | 1.421 | 828 | 943 | 366 | 251 | 115 | 0,14 | 40 | Sólida |
+| 1T26 | 1.989 | 1.336 | 653 | 993 | 740 | 400 | 340 | 0,52 | 33 | Sólida |
+| 4T25 | 1.934 | 1.431 | 503 | 702 | 582 | 382 | 200 | 0,40 | 26 | Sólida |
+| 3T25 | 2.005 | 1.584 | 421 | 606 | 894 | 709 | 185 | 0,44 | 23 | Sólida |
+| 2T25 | 1.794 | 1.411 | 383 | 714 | 1.024 | 692 | 332 | 0,87 | 21 | Sólida |
+| 1T25 | 1.649 | 1.170 | 479 | 810 | 1.170 | 839 | 331 | 0,69 | 27 | Sólida |
+| 4T24 | 1.816 | 1.449 | 367 | 895 | 1.585 | 1.058 | 528 | 1,44 | 21 | Sólida |
+
+
+
+![EQMA3B: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_eqma3b_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 4.540 | 907 | 3.632 | 3.634 | 2.001 | 1,82 | 0,70 | +3,35% | 514 | −206 | Alavancando |
+| 2T26 | 4.284 | 366 | 3.917 | 3.918 | 1.829 | 2,14 | 0,79 | +6,89% | 254 | −210 | Alavancando |
+| 1T26 | 4.323 | 740 | 3.583 | 3.584 | 1.819 | 1,97 | 0,76 | +3,85% | 678 | −668 | Alavancando |
+| 4T25 | 4.105 | 582 | 3.524 | 3.524 | 1.660 | 2,12 | 0,80 | +4,94% | 709 | −1.152 | Alavancando |
+| 3T25 | 4.106 | 894 | 3.213 | 3.213 | 1.524 | 2,11 | 0,74 | +2,74% | 1.656 | −1.151 | Alavancando |
+| 2T25 | 4.130 | 1.024 | 3.106 | 3.106 | 1.576 | 1,97 | 0,73 | +6,26% | 1.660 | −1.143 | Alavancando |
+| 1T25 | 4.307 | 1.170 | 3.137 | 3.137 | 1.384 | 2,27 | 0,74 | +7,50% | 1.240 | −682 | Alavancando |
+| 4T24 | 4.561 | 1.585 | 2.976 | 2.976 | 1.342 | 2,22 | 0,73 | +7,07% | 947 | −352 | Alavancando |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 1.966 | 628 | 386 | −95 | 258 | 13,12% |
+| 2T26 | 1.994 | 627 | 414 | −114 | 251 | 12,60% |
+| 1T26 | 1.737 | 634 | 426 | −97 | 272 | 15,68% |
+| 4T25 | 1.982 | 659 | 364 | −126 | 229 | 11,56% |
+| 3T25 | 1.777 | 442 | 218 | −71 | 104 | 5,87% |
+| 2T25 | 1.686 | 522 | 417 | −101 | 276 | 16,38% |
+| 1T25 | 1.532 | 465 | 270 | −93 | 142 | 9,28% |
+| 4T24 | 1.706 | 453 | 235 | −42 | 225 | 13,18% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 630 | −395 | — | 202 | 255 | −53 | 0 | 437 | 831 |
+| 2T26 | −41 | −11 | — | −196 | −4 | −52 | −140 | −248 | 674 |
+| 1T26 | 333 | −310 | — | 211 | 262 | −51 | 0 | 233 | 826 |
+| 4T25 | 322 | 154 | — | −501 | 0 | −51 | −450 | −25 | 693 |
+| 3T25 | 261 | −470 | — | −61 | −4 | −57 | 0 | −270 | 1.132 |
+| 2T25 | 130 | 182 | — | −89 | 420 | −509 | 0 | 223 | 816 |
+| 1T25 | 94 | 133 | — | −243 | 293 | −536 | 0 | −16 | 672 |
+| 4T24 | 324 | −1.162 | — | 899 | 947 | −49 | 0 | 61 | 658 |
+
+
+## Baixar a série completa
+
+[Planilha de EQMA3B](dados/eqma3b.csv): todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

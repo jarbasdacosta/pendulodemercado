@@ -1,0 +1,136 @@
+---
+title: "📊 CRPG5 · CRPG6"
+date: 2026-12-09
+pregao: 2026-12-07
+aliases: [crpg6]
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CRPG5, trimestre a trimestre"
+---
+
+*Razão social na CVM: `TRONOX PIGMENTOS DO BRASIL S.A.` · setor: Petroquímicos e Borracha*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 07/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 41 trimestres seguidos. NCG de R$ 254 mi, CDG de R$ 285 mi e saldo de tesouraria (T) de R$ 31 mi; o termômetro T/|NCG| está em 0,12. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
+
+**Alavancagem.** Alavancando: sem geração de caixa (EBITDA de 12 meses negativo) para pagar a dívida; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 49 mi (+4,78% do ativo); hoje está em — vezes o EBITDA de 12 meses — nível **caixa líquido**.
+
+**Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
+
+**O que não fazer.** Ignorar a direção do T: estrutura sólida que vira insatisfatória começa com o T caindo.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 07/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 8,00 (07/12/2026) | Valor de mercado | R$ 0,2 bi |
+| P/L | — | P/VP | 0,47 |
+| EV/EBITDA | — | EV/EBIT | — |
+| P/EBIT | — | PSR | 0,22 |
+| P/Ativo | 0,23 | P/Capital de giro | 0,81 |
+| Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −4,22 |
+| VPA | R$ 16,84 | Margem bruta | −4,52% |
+| Margem EBIT | −11,37% | Margem líquida | −11,82% |
+| ROE | −25,05% | ROIC | −17,02% |
+| Liquidez corrente | 1,62 | Dívida bruta / PL | 0,02 |
+| Dívida líquida / EBITDA | — | Dívida líquida / PL | −0,07 |
+| Receita 12 meses | R$ 1,0 bi | Lucro líquido 12 meses | R$ -0,1 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 702 | 448 | 254 | 285 | 42 | 11 | 31 | 0,12 | 88 | Sólida |
+| 2T26 | 585 | 413 | 172 | 248 | 81 | 5 | 76 | 0,44 | 64 | Sólida |
+| 1T26 | 569 | 314 | 256 | 288 | 40 | 7 | 33 | 0,13 | 110 | Sólida |
+| 4T25 | 399 | 278 | 121 | 307 | 195 | 9 | 186 | 1,53 | 55 | Sólida |
+| 3T25 | 496 | 242 | 254 | 330 | 88 | 12 | 76 | 0,30 | 120 | Sólida |
+| 2T25 | 464 | 200 | 264 | 355 | 104 | 13 | 91 | 0,35 | 130 | Sólida |
+| 1T25 | 400 | 160 | 240 | 367 | 140 | 13 | 127 | 0,53 | 122 | Sólida |
+| 4T24 | 366 | 146 | 220 | 388 | 181 | 13 | 168 | 0,77 | 120 | Sólida |
+
+
+
+![CRPG5: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_crpg5_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 10 | 42 | −32 | −32 | −83 | — | −0,07 | +4,78% | 0 | 0 | Alavancando |
+| 2T26 | 2 | 81 | −79 | −79 | −81 | — | −0,15 | +1,67% | 0 | 0 | Estável |
+| 1T26 | 4 | 40 | −36 | −36 | −64 | — | −0,06 | +9,98% | 0 | 0 | Alavancando |
+| 4T25 | 6 | 195 | −188 | −188 | −45 | — | −0,33 | −2,04% | 0 | 0 | Desalavancando |
+| 3T25 | 7 | 88 | −81 | −81 | −6 | — | −0,14 | +1,02% | 0 | 0 | Estável |
+| 2T25 | 8 | 104 | −96 | −96 | 6 | −15,22 | −0,16 | +2,89% | 0 | 0 | Alavancando |
+| 1T25 | 10 | 140 | −130 | −130 | −5 | — | −0,22 | −1,78% | 0 | 0 | Estável |
+| 4T24 | 11 | 181 | −169 | −169 | −4 | — | −0,29 | +3,33% | 0 | 0 | Alavancando |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 278 | −8 | −26 | −3 | −29 | −10,57% |
+| 2T26 | 302 | −11 | −28 | −4 | −32 | −10,56% |
+| 1T26 | 233 | −15 | −27 | 7 | −20 | −8,58% |
+| 4T25 | 224 | −12 | −37 | −4 | −41 | −18,41% |
+| 3T25 | 209 | −11 | −23 | −4 | −27 | −12,76% |
+| 2T25 | 171 | 4 | −9 | 15 | 7 | 4,32% |
+| 1T25 | 190 | 5 | −8 | 2 | −6 | −3,26% |
+| 4T24 | 192 | 17 | 3 | −3 | 1 | 0,72% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | −102 | 66 | −6 | −2 | — | — | 0 | −39 | −88 |
+| 2T26 | 54 | 11 | −11 | −2 | — | — | 0 | 63 | −86 |
+| 1T26 | −145 | 121 | −10 | −2 | — | — | 0 | −27 | −47 |
+| 4T25 | 109 | −92 | −2 | −2 | — | — | 0 | 14 | −34 |
+| 3T25 | −4 | 28 | −12 | −2 | — | — | 0 | 21 | 7 |
+| 2T25 | −23 | 27 | −13 | −2 | — | — | 0 | 2 | 24 |
+| 1T25 | −27 | 31 | −17 | −2 | — | — | 0 | 2 | −95 |
+| 4T24 | 80 | −104 | −18 | 16 | — | — | 0 | −8 | −92 |
+
+
+## Baixar a série completa
+
+[Planilha de CRPG5](dados/crpg5.csv): todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

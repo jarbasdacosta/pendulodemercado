@@ -186,7 +186,11 @@ propósito: para eles a B3 divulga como referência a curva do mercado externo (
 FOB Santos), em centavo de libra e centavo de bushel. Subtrair isso de um ajuste em reais
 daria um número grande e sem significado, então a página bloqueia a conta e diz por quê.
 
-## 7 · O que já aconteceu
+## 7 · Fundamentos
+
+O balanço de cada empresa listada, reorganizado pelo modelo dinâmico de Fleuriet: necessidade de capital de giro, capital de giro, saldo de tesouraria, as seis estruturas, o efeito tesoura, o medidor de alavancagem e os múltiplos. 📊 [Escolher a ação](fundamentos/)
+
+## 8 · O que já aconteceu
 
 **A pergunta:** o que este site disse antes, e estava certo?
 
@@ -201,7 +205,7 @@ errado e o método antigo que foi substituído.
 **Como usar:** para conferir. É o grupo que permite você duvidar do resto do site com dados na
 mão, em vez de confiar na palavra.
 
-## 8 · Como isso funciona
+## 9 · Como isso funciona
 
 **A pergunta:** de onde vêm esses números, e o que já foi testado e reprovado?
 

@@ -1,0 +1,135 @@
+---
+title: "📊 BLAU3"
+date: 2026-12-09
+pregao: 2026-12-08
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BLAU3, trimestre a trimestre"
+---
+
+*Razão social na CVM: `BLAU FARMACÊUTICA S.A.` · setor: Farmacêutico e Higiene*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 26 trimestres seguidos. NCG de R$ 819 mi, CDG de R$ 1.512 mi e saldo de tesouraria (T) de R$ 694 mi; o termômetro T/|NCG| está em 0,85. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
+
+**Alavancagem.** Desalavancando: a dívida em relação à geração de caixa caiu; sem amortização líquida: a queda veio de caixa acumulado. Em 4 trimestres a dívida líquida variou R$ −302 mi (−7,12% do ativo); hoje está em −0,17 vezes o EBITDA de 12 meses — nível **caixa líquido**.
+
+**Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
+
+**O que não fazer.** Ignorar a direção do T: estrutura sólida que vira insatisfatória começa com o T caindo.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 10,13 (08/12/2026) | Valor de mercado | R$ 2,3 bi |
+| P/L | 11,65 | P/VP | 0,97 |
+| EV/EBITDA | 5,57 | EV/EBIT | 6,92 |
+| P/EBIT | 7,13 | PSR | 1,28 |
+| P/Ativo | 0,55 | P/Capital de giro | 1,53 |
+| Dividend yield (pago em 12 meses) | 2,77% | LPA | R$ 0,87 |
+| VPA | R$ 10,43 | Margem bruta | 42,06% |
+| Margem EBIT | 17,88% | Margem líquida | 10,95% |
+| ROE | 8,33% | ROIC | 9,32% |
+| Liquidez corrente | 2,91 | Dívida bruta / PL | 0,39 |
+| Dívida líquida / EBITDA | −0,17 | Dívida líquida / PL | −0,03 |
+| Receita 12 meses | R$ 1,8 bi | Lucro líquido 12 meses | R$ 0,2 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 1.296 | 477 | 819 | 1.512 | 1.009 | 315 | 694 | 0,85 | 162 | Sólida |
+| 2T26 | 1.268 | 408 | 860 | 1.486 | 885 | 259 | 626 | 0,73 | 173 | Sólida |
+| 1T26 | 1.286 | 323 | 962 | 1.140 | 542 | 364 | 178 | 0,18 | 196 | Sólida |
+| 4T25 | 1.282 | 383 | 899 | 1.129 | 615 | 386 | 229 | 0,26 | 190 | Sólida |
+| 3T25 | 1.658 | 434 | 1.224 | 1.290 | 311 | 246 | 65 | 0,05 | 249 | Sólida |
+| 2T25 | 1.328 | 418 | 910 | 1.112 | 298 | 95 | 202 | 0,22 | 185 | Sólida |
+| 1T25 | 1.205 | 421 | 784 | 1.137 | 442 | 89 | 353 | 0,45 | 160 | Sólida |
+| 4T24 | 1.183 | 465 | 719 | 1.138 | 493 | 73 | 420 | 0,58 | 147 | Sólida |
+
+
+
+![BLAU3: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_blau3_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 941 | 1.009 | −68 | −68 | 404 | −0,17 | −0,03 | −7,12% | 291 | −168 | Desalavancando |
+| 2T26 | 853 | 885 | −32 | −32 | 384 | −0,08 | −0,01 | −5,90% | 41 | 0 | Desalavancando |
+| 1T26 | 560 | 542 | 18 | 18 | 403 | 0,04 | 0,01 | −1,38% | 41 | 0 | Estável |
+| 4T25 | 599 | 615 | −16 | −16 | 424 | −0,04 | −0,01 | −2,26% | 41 | 0 | Desalavancando |
+| 3T25 | 545 | 311 | 234 | 234 | 472 | 0,50 | 0,10 | +3,23% | 0 | 0 | Alavancando |
+| 2T25 | 504 | 298 | 206 | 206 | 482 | 0,43 | 0,09 | +0,63% | 0 | 0 | Estável |
+| 1T25 | 510 | 442 | 67 | 109 | 445 | 0,15 | 0,03 | −2,62% | 0 | 0 | Desalavancando |
+| 4T24 | 559 | 493 | 66 | 66 | 381 | 0,17 | 0,03 | −3,96% | 0 | 0 | Desalavancando |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 506 | 219 | 108 | −20 | 69 | 13,62% |
+| 2T26 | 487 | 212 | 83 | −18 | 56 | 11,41% |
+| 1T26 | 435 | 180 | 85 | −33 | 36 | 8,34% |
+| 4T25 | 389 | 153 | 49 | −4 | 37 | 9,60% |
+| 3T25 | 475 | 193 | 92 | 47 | 106 | 22,21% |
+| 2T25 | 465 | 187 | 104 | −13 | 63 | 13,59% |
+| 1T25 | 373 | 149 | 111 | 4 | 91 | 24,31% |
+| 4T24 | 456 | 182 | 102 | −11 | 57 | 12,50% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 187 | −217 | −94 | 35 | 250 | −168 | −9 | 5 | 213 |
+| 2T26 | 179 | −450 | −105 | 258 | — | — | −17 | −10 | 230 |
+| 1T26 | 33 | 40 | −37 | −61 | — | — | −3 | 11 | 253 |
+| 4T25 | 74 | −72 | −130 | −4 | 41 | 0 | −35 | 2 | 284 |
+| 3T25 | 139 | −141 | −117 | −5 | — | 0 | −25 | −16 | 317 |
+| 2T25 | 31 | 42 | −116 | −63 | — | — | 0 | 12 | 281 |
+| 1T25 | 47 | 17 | −56 | −49 | — | — | −22 | 13 | 240 |
+| 4T24 | 173 | −131 | −98 | −29 | — | 0 | −15 | 13 | 209 |
+
+
+## Baixar a série completa
+
+[Planilha de BLAU3](dados/blau3.csv): todos os trimestres desde 31/12/2017, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.

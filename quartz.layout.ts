@@ -80,6 +80,7 @@ const menuCelular = Component.Explorer({
       "ofertas",
       "posicionamento",
       "agro",
+      "fundamentos",
       "linha-do-tempo",
       "historico",
       "historico-anterior",
@@ -276,7 +277,26 @@ const grupos = [
   ),
 
   grupo(
-    "7 · O que já aconteceu",
+    "7 · Fundamentos",
+    (node) => {
+      const dentro = ["fundamentos"]
+      const s = node.slug ?? ""
+      return dentro.some((d) => s === d || s.startsWith(d + "/"))
+    },
+    (a, b) => {
+      const ordem = ["fundamentos"]
+      const ia = ordem.indexOf(a.slugSegment)
+      const ib = ordem.indexOf(b.slugSegment)
+      if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib)
+      return a.displayName.localeCompare(b.displayName, undefined, {
+        numeric: true,
+        sensitivity: "base",
+      })
+    },
+  ),
+
+  grupo(
+    "8 · O que já aconteceu",
     (node) => {
       const dentro = ["linha-do-tempo", "autopsias", "historico", "historico-anterior"]
       const s = node.slug ?? ""
@@ -304,7 +324,7 @@ const grupos = [
   ),
 
   grupo(
-    "8 · Como isso funciona",
+    "9 · Como isso funciona",
     (node) => {
       const dentro = ["metodologia", "integridade", "horarios"]
       const s = node.slug ?? ""

@@ -1,0 +1,135 @@
+---
+title: "📊 HETA4"
+date: 2026-12-09
+pregao: 2026-12-08
+tags: [fundamentos]
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de HETA4, trimestre a trimestre"
+---
+
+*Razão social na CVM: `HERCULES S.A. FABRICA DE TALHERES` · setor: Metalurgia e Siderurgia*
+
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 15:37*
+
+<div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
+
+## Leitura do último balanço
+
+**Medido.** Estrutura **Alto risco** (tipo VI de Fleuriet) no balanço de 30/09/2026, há 40 trimestres seguidos. NCG de R$ −4 mi, CDG de R$ −4 mi e saldo de tesouraria (T) de R$ 0 mi; o termômetro T/|NCG| está em 0,00. O CDG é negativo, mas sobra caixa (T positivo) porque clientes e fornecedores financiam a operação (NCG negativa).
+
+**Alavancagem.** Estável: a dívida em relação à geração de caixa subiu. Em 4 trimestres a dívida líquida variou R$ 0 mi (−0,01% do ativo); hoje está em 94,27 vezes o EBITDA de 12 meses — nível **muito alta**.
+
+**Interpretação.** A folga depende do ciclo operacional: uma queda de vendas inverte a NCG e consome esse caixa depressa.
+
+**O que não fazer.** Tratar o caixa como livre para dividendo ou recompra: ele pertence ao ciclo.
+
+> [!warning] Leitura de risco, não recomendação
+> Os números acima são medidos do balanço entregue à CVM; a interpretação é a leitura do modelo dinâmico de Fleuriet e do medidor de alavancagem. Decidir comprar, vender ou ficar de fora — e o risco disso — é de quem opera.
+
+## Indicadores
+
+*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+
+
+| Indicador | Valor | Indicador | Valor |
+|---|---|---|---|
+| Cotação | R$ 5,40 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | 5,86 | P/VP | — |
+| EV/EBITDA | 95,07 | EV/EBIT | 95,07 |
+| P/EBIT | 0,80 | PSR | 0,68 |
+| P/Ativo | 0,24 | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,92 |
+| VPA | R$ −685,50 | Margem bruta | 100,00% |
+| Margem EBIT | 85,14% | Margem líquida | 11,62% |
+| ROE | — | ROIC | — |
+| Liquidez corrente | 0,33 | Dívida bruta / PL | — |
+| Dívida líquida / EBITDA | 94,27 | Dívida líquida / PL | — |
+| Receita 12 meses | R$ 0,0 bi | Lucro líquido 12 meses | R$ 0,0 bi |
+
+
+## Modelo dinâmico de Fleuriet — trimestre a trimestre
+
+*R$ milhões. O mais recente em cima; a série inteira está na planilha, no fim da página.*
+
+
+| Trimestre | Ativo cíclico | Passivo cíclico | NCG | CDG | Ativo financeiro | Passivo financeiro | T | Termômetro T/NCG | NCG em dias | Estrutura |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 2 | 6 | −4 | −4 | 0 | 0 | 0 | 0,00 | −353 | Alto risco |
+| 2T26 | 1 | 6 | −5 | −5 | 0 | 0 | 0 | 0,00 | −375 | Alto risco |
+| 1T26 | 1 | 6 | −5 | −5 | 0 | 0 | 0 | 0,00 | −364 | Alto risco |
+| 4T25 | 3 | 5 | −2 | −2 | 0 | 0 | 0 | 0,01 | −163 | Alto risco |
+| 3T25 | 2 | 4 | −2 | −2 | 0 | 0 | 0 | 0,01 | −173 | Alto risco |
+| 2T25 | 1 | 5 | −4 | −4 | 0 | 0 | 0 | 0,00 | −336 | Alto risco |
+| 1T25 | 2 | 5 | −4 | −3 | 0 | 0 | 0 | 0,01 | −303 | Alto risco |
+| 4T24 | 1 | 5 | −4 | −4 | 0 | 0 | 0 | 0,00 | −341 | Alto risco |
+
+
+
+![HETA4: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_heta4_20260930_v1.png)
+
+> [!info]- Como ler o modelo de Fleuriet
+> O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
+>
+> **NCG** = ativo cíclico − passivo cíclico: quanto a operação prende de dinheiro. **CDG** = (passivo não circulante + PL) − ativo não circulante: quanto de recurso de longo prazo sobra para o giro. **T** = CDG − NCG = ativo financeiro − passivo financeiro: a folga (ou o buraco) da tesouraria.
+>
+> Seis estruturas pelo sinal de CDG, NCG e T: I Excelente (+, −, +), II Sólida (+, +, +), III Insatisfatória (+, +, −), IV Péssima (−, +, −), V Muito ruim (−, −, −), VI Alto risco (−, −, +). O **termômetro** T/|NCG| mede o tamanho da folga em relação ao giro. **Efeito tesoura** ✂️: T negativo, a NCG crescendo mais que o CDG em 4 trimestres e o T piorando pelo menos 2% do ativo.
+
+## Alavancagem
+
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando).*
+
+
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 325 | 0 | 325 | 325 | 3 | 94,27 | — | −0,01% | 0 | 0 | Estável |
+| 2T26 | 325 | 0 | 325 | 325 | 4 | 83,98 | — | −0,01% | 0 | 0 | Estável |
+| 1T26 | 325 | 0 | 325 | 325 | 4 | 81,76 | — | +0,17% | 0 | 0 | Estável |
+| 4T25 | 325 | 0 | 325 | 325 | 4 | 78,44 | — | +0,02% | 0 | 0 | Estável |
+| 3T25 | 325 | 0 | 325 | 325 | 4 | 80,42 | — | −0,10% | 0 | 0 | Estável |
+| 2T25 | 325 | 0 | 325 | 325 | 4 | 85,10 | — | −0,11% | 0 | 0 | Estável |
+| 1T25 | 325 | 0 | 325 | 325 | 4 | 89,24 | — | −0,24% | 0 | 0 | Estável |
+| 4T24 | 325 | 0 | 325 | 325 | 3 | 93,03 | — | −0,11% | 0 | 0 | Estável |
+
+
+## Resultado (DRE resumida)
+
+*R$ milhões, do trimestre. 1º a 3º trimestres pela linha que a própria empresa declara no ITR; o 4º é o ano (DFP) menos 9 meses.*
+
+
+| Trimestre | Receita | Lucro bruto | EBIT | Resultado financeiro | Lucro líquido | Margem líquida |
+|---|---|---|---|---|---|---|
+| 3T26 | 1 | 1 | 1 | −1 | 0 | −6,48% |
+| 2T26 | 1 | 1 | 1 | 0 | 0 | 41,95% |
+| 1T26 | 1 | 1 | 1 | −1 | 0 | −11,53% |
+| 4T25 | 1 | 1 | 1 | −1 | 0 | 14,31% |
+| 3T25 | 1 | 1 | 1 | −1 | 0 | 20,74% |
+| 2T25 | 1 | 1 | 1 | −1 | 0 | 35,69% |
+| 1T25 | 1 | 1 | 1 | −1 | 0 | 8,59% |
+| 4T24 | 1 | 1 | 1 | 0 | 0 | 28,80% |
+
+
+## Caixa (DFC resumida)
+
+*R$ milhões, do trimestre. Autofinanciamento de 12 meses = lucro + depreciação − dividendos pagos.*
+
+
+| Trimestre | Caixa das operações | Investimento | dos quais imobilizado e intangível | Financiamento | Captações | Amortizações | Dividendos pagos | Variação do caixa | Autofinanciamento 12m |
+|---|---|---|---|---|---|---|---|---|---|
+| 3T26 | 0 | 0 | — | 0 | — | — | — | 0 | 0 |
+| 2T26 | 0 | 0 | — | 0 | — | — | — | 0 | 1 |
+| 1T26 | 0 | 0 | — | 0 | — | — | — | 0 | 1 |
+| 4T25 | 0 | 0 | — | 0 | — | — | — | 0 | 1 |
+| 3T25 | 0 | 0 | — | 0 | — | — | — | 0 | 1 |
+| 2T25 | 0 | 0 | — | 0 | — | — | — | 0 | 1 |
+| 1T25 | 0 | 0 | — | 0 | — | — | — | 0 | 1 |
+| 4T24 | 0 | 0 | — | 0 | — | — | — | 0 | 1 |
+
+
+## Baixar a série completa
+
+[Planilha de HETA4](dados/heta4.csv): todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+
+## De onde vêm os números e quando atualizam
+
+- **Balanços:** CVM, dados abertos do ITR (trimestral) e da DFP (anual). A CVM atualiza o arquivo uma vez por semana, no domingo de manhã; esta página é refeita no domingo às 09h17.
+- **Cotação:** COTAHIST da B3, lote padrão. O pregão de cada dia entra no acervo às 07h37 do dia seguinte, e esta página é refeita às 08h17, de terça a sábado.
+- Bancos e seguradoras ficam fora do modelo de Fleuriet e da dívida líquida: o balanço deles não separa circulante de não circulante.
