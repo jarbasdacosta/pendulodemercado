@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `WESTWING COMÉRCIO VAREJISTA S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h06 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 17:27*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h06 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 17:41*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -16,7 +16,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 **Medido.** Estrutura **Sólida** (tipo II de Fleuriet) no balanço de 30/09/2026, há 1 trimestre seguido. NCG de R$ 10 mi, CDG de R$ 46 mi e saldo de tesouraria (T) de R$ 36 mi; o termômetro T/|NCG| está em 3,50. O CDG cobre a necessidade de capital de giro e ainda sobra caixa (T positivo): a empresa financia o giro com recursos próprios e de longo prazo.
 
-**Alavancagem.** Alavancando: sem geração de caixa (EBITDA de 12 meses negativo) para pagar a dívida; sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 64 mi (+30,20% do ativo); hoje está em — vezes o EBITDA contábil de 12 meses — nível **caixa líquido**.
+**Alavancagem.** Alavancando: sem dívida nova líquida: a dívida líquida subiu por queima de caixa, juros ou câmbio. Em 4 trimestres a dívida líquida variou R$ 64 mi (+30,20% do ativo); hoje está em −7,78 anos do fluxo de caixa operacional de 12 meses (R$ 4 mi) para pagar a dívida líquida — nível **caixa líquido**.
 
 **Interpretação.** A estrutura aguenta crescer sem depender de crédito de curto prazo.
 
@@ -78,8 +78,8 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | Margem EBIT | −21,03% | Margem líquida | −10,05% |
 | ROE | −10,32% | ROIC | −18,13% |
 | Liquidez corrente | 1,91 | Dívida bruta / PL | 0,07 |
-| Dívida líquida / EBITDA | — | Dívida líquida / PL | −0,21 |
-| Dívida que vence em 12 meses | 44,68% | Dívida líquida com arrendamento / EBITDA | — |
+| Dívida líquida / FCO 12 meses (anos) | −7,78 | Dívida líquida / PL | −0,21 |
+| Dívida que vence em 12 meses | 44,68% | Dívida líquida com arrendamento / FCO 12 meses (anos) | −7,78 |
 | Receita 12 meses | R$ 0,1 bi | Lucro líquido 12 meses | R$ -0,0 bi |
 
 
@@ -101,7 +101,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 
 
-![WEST3: efeito tesoura, dívida líquida e DL/EBITDA](graficos/fund_west3_20260930_v1.png)
+![WEST3: efeito tesoura, dívida líquida e DL/FCO](graficos/fund_west3_20260930_v1_fco.png)
 
 > [!info]- Como ler o modelo de Fleuriet
 > O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
@@ -112,19 +112,19 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Alavancagem
 
-*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). O EBITDA é o contábil (EBIT + depreciação e amortização do balanço entregue à CVM): a alavancagem que a empresa divulga costuma usar o EBITDA ajustado ou o critério do covenant das debêntures e pode sair bem menor.*
+*R$ milhões. Dívida líquida = empréstimos e financiamentos − caixa − aplicações de curto prazo; processo pela variação em 4 trimestres sobre o ativo (≥ +2% alavancando, ≤ −2% desalavancando). FCO 12m = fluxo de caixa operacional de 4 trimestres (o caixa que a operação gerou de fato, depois dos impostos pagos e da variação do capital de giro). **DL/FCO = anos de FCO para pagar a dívida líquida**; nível: baixa abaixo de 2 anos, moderada até 4, alta até 6,7, muito alta acima (as faixas da razão FCO/dívida da metodologia corporativa da S&P: 50%, 25% e 15%). A alavancagem que a empresa divulga costuma usar o EBITDA ajustado e sai menor: o FCO das listadas é, na mediana, 75% do EBITDA contábil.*
 
 
-| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | EBITDA 12m | DL/EBITDA | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
+| Trimestre | Dívida bruta | Caixa e aplicações | Dívida líquida | Com arrendamento | FCO 12m | DL/FCO (anos) | DL/PL | Vence em 12 meses (% da bruta) | Variação da DL em 4T (% do ativo) | Captações 12m | Amortizações 12m | Processo |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3T26 | 10 | 41 | −30 | −30 | −15 | — | −0,21 | 44,68% | +30,20% | 0 | 0 | Alavancando |
-| 2T26 | 9 | 108 | −100 | −100 | −16 | — | −0,67 | 48,54% | −0,19% | 0 | 0 | Estável |
-| 1T26 | 10 | 110 | −100 | −100 | −14 | — | −0,46 | 43,43% | +0,10% | 0 | 0 | Estável |
-| 4T25 | 11 | 121 | −111 | −111 | −19 | — | −0,50 | 39,07% | +1,89% | 0 | 0 | Estável |
-| 3T25 | 7 | 102 | −95 | −95 | −18 | — | −0,43 | 48,44% | +6,39% | 0 | 0 | Alavancando |
-| 2T25 | 8 | 107 | −99 | −99 | −16 | — | −0,45 | 52,11% | +5,53% | 0 | 0 | Alavancando |
-| 1T25 | 10 | 110 | −100 | −100 | −18 | — | −0,45 | 63,52% | +5,36% | 0 | 0 | Alavancando |
-| 4T24 | 10 | 127 | −116 | −116 | −26 | — | −0,51 | 80,74% | +2,25% | 0 | 0 | Alavancando |
+| 3T26 | 10 | 41 | −30 | −30 | 4 | −7,78 | −0,21 | 44,68% | +30,20% | 0 | 0 | Alavancando |
+| 2T26 | 9 | 108 | −100 | −100 | 8 | −12,89 | −0,67 | 48,54% | −0,19% | 0 | 0 | Estável |
+| 1T26 | 10 | 110 | −100 | −100 | 7 | −15,38 | −0,46 | 43,43% | +0,10% | 0 | 0 | Estável |
+| 4T25 | 11 | 121 | −111 | −111 | 3 | −33,67 | −0,50 | 39,07% | +1,89% | 0 | 0 | Estável |
+| 3T25 | 7 | 102 | −95 | −95 | −13 | — | −0,43 | 48,44% | +6,39% | 0 | 0 | Alavancando |
+| 2T25 | 8 | 107 | −99 | −99 | −10 | — | −0,45 | 52,11% | +5,53% | 0 | 0 | Alavancando |
+| 1T25 | 10 | 110 | −100 | −100 | −10 | — | −0,45 | 63,52% | +5,36% | 0 | 0 | Alavancando |
+| 4T24 | 10 | 127 | −116 | −116 | −1 | — | −0,51 | 80,74% | +2,25% | 0 | 0 | Alavancando |
 
 
 ## Resultado (DRE resumida)
