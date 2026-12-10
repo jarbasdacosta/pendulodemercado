@@ -1,9 +1,9 @@
 ---
 title: "🍫 Cacau · Cocoa (CC, ICE)"
-date: 2026-12-09
+date: 2026-12-10
 ---
 
-*CFTC de 01/12/2026 · página gerada em 09/12/2026 19:09*
+*CFTC de 01/12/2026 · página gerada em 10/12/2026 03:22*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.

@@ -1,6 +1,6 @@
 ---
 title: "🔎 Auditoria · o que mudou e quando"
-date: 2026-12-09
+date: 2026-12-10
 description: "Cada mudança de situação das conferências da auditoria, com data e hora"
 tags: [integridade]
 ---
@@ -9,12 +9,14 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*37 mudança(s) registrada(s) · página escrita em 09/12/2026 19:09*
+*39 mudança(s) registrada(s) · página escrita em 10/12/2026 03:23*
 
-<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (10 KB)</a>
+<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (11 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 10/12/2026 03:23 | Conteúdo fora da curva | divergência em: ConsolidatedTradesEquities → sem divergência | pregão 09/12/2026 · abaixo da metade da mediana e também do menor dos dez pregões de referência |
+| 10/12/2026 03:23 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) → divergência em: BTBLendingOpenPosition 09/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) | 2.483 arquivos de 68 tabelas medidos · 4 em alarme · 31 perda(s) definitiva(s) · 17 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 10/12/2026 às 03h22 |
 | 09/12/2026 19:09 | Grade M15 do MT5 | divergência em: IBOV → sem divergência | 0 barra(s) fora do lugar em 0 de 27 arquivos · medido em 09/12/2026 às 19h09 |
 | 09/12/2026 16:49 | Fundamentos: balanços da CVM | Passou a ser acompanhado: sem divergência | 1.228 companhias · ativo≠passivo 7 · escala corrigida 337 entregas · sem correção 101 companhias · arquivo da CVM de 09/12/2026 às 10h52 · medido em 09/12/2026 às 16h49 |
 | 09/12/2026 10:16 | Grade M15 do MT5 | sem divergência → divergência em: IBOV | 4 barra(s) fora do lugar em 1 de 27 arquivos · medido em 09/12/2026 às 10h16 |

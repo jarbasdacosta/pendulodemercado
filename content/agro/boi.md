@@ -1,9 +1,9 @@
 ---
 title: "🐂 Boi e carne bovina · Live Cattle (LE, CME)"
-date: 2026-12-09
+date: 2026-12-10
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 09/12/2026 19:09*
+*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 10/12/2026 03:22*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -19,31 +19,31 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Boi Gordo · BGI
 
-*Dados da B3 de 08/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 09/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**R\$ 393,25** no vencimento mais próximo
-(30/12/2026, 22 dias), -1,23% no pregão.
-Posição em aberto somando todos os vencimentos: **39.427 contratos**
-(-0,3% no dia).
+**R\$ 392,80** no vencimento mais próximo
+(30/12/2026, 21 dias), -0,11% no pregão.
+Posição em aberto somando todos os vencimentos: **39.533 contratos**
+(+0,3% no dia).
 
 Cada contrato equivale a **330 unidades**, então um contrato vale hoje
-**R\$ 129.772**. É esse número que dimensiona risco, não
+**R\$ 129.624**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 30/12/2026 | BGIZ26 | 22 | **R\$ 393,25** | -1,23% | 17.160 | R\$ 129.772 |
-| 29/01/2027 | BGIF27 | 52 | **R\$ 401,30** | -0,86% | 11.173 | R\$ 132.429 |
-| 26/02/2027 | BGIG27 | 80 | **R\$ 404,35** | -0,70% | 5.582 | R\$ 133.436 |
-| 31/03/2027 | BGIH27 | 113 | **R\$ 404,45** | -0,69% | 4.255 | R\$ 133.468 |
-| 30/04/2027 | BGIJ27 | 143 | **R\$ 401,75** | -0,57% | 410 | R\$ 132.578 |
-| 31/05/2027 | BGIK27 | 174 | **R\$ 399,90** | -0,56% | 651 | R\$ 131.967 |
-| 29/10/2027 | BGIV27 | 325 | **R\$ 409,00** | -0,55% | 196 | R\$ 134.970 |
+| 30/12/2026 | BGIZ26 | 21 | **R\$ 392,80** | -0,11% | 16.561 | R\$ 129.624 |
+| 29/01/2027 | BGIF27 | 51 | **R\$ 399,90** | -0,35% | 11.431 | R\$ 131.967 |
+| 26/02/2027 | BGIG27 | 79 | **R\$ 402,60** | -0,43% | 5.866 | R\$ 132.858 |
+| 31/03/2027 | BGIH27 | 112 | **R\$ 402,50** | -0,48% | 4.344 | R\$ 132.825 |
+| 30/04/2027 | BGIJ27 | 142 | **R\$ 400,70** | -0,26% | 436 | R\$ 132.231 |
+| 31/05/2027 | BGIK27 | 173 | **R\$ 399,00** | -0,23% | 700 | R\$ 131.670 |
+| 29/10/2027 | BGIV27 | 324 | **R\$ 408,45** | -0,13% | 195 | R\$ 134.788 |
 
 
 A curva do boi Gordo **sobe 4,0%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ -4,76 (-1,2%)** — o vencimento mais curto está abaixo do físico (R\$ 398,01, *Cotação de Boi Gordo - Preço de  fechamento*). A bolsa está pagando **menos** que o balcão. Travar preço no futuro aqui significa aceitar desconto contra o que o mercado físico paga hoje — quem produz costuma preferir vender à vista. Para quem **compra**, é o lado bom: a mercadoria futura sai mais barata que a imediata. O valor usado na liquidação é outro: R\$ 398,31 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ -5,01 (-1,3%)** — o vencimento mais curto está abaixo do físico (R\$ 397,81, *Cotação de Boi Gordo - Preço de  fechamento*). A bolsa está pagando **menos** que o balcão. Travar preço no futuro aqui significa aceitar desconto contra o que o mercado físico paga hoje — quem produz costuma preferir vender à vista. Para quem **compra**, é o lado bom: a mercadoria futura sai mais barata que a imediata. O valor usado na liquidação é outro: R\$ 398,21 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 

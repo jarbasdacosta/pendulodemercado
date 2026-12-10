@@ -1,12 +1,12 @@
 ---
 title: "🔎 Auditoria"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 description: "O que foi conferido, contra qual fonte e quando — medido na hora, tabela por tabela e página por página"
 tags: [integridade]
 ---
 
-*Pregão conferido: **08/12/2026**, com 60 tabelas no acervo · página gerada em 09/12/2026 19:09*
+*Pregão conferido: **09/12/2026**, com 55 tabelas no acervo · página gerada em 10/12/2026 03:22*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -16,14 +16,14 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 
 | o que | situação |
 |---|---|
-| Tabelas do boletim conferidas | **54** de 60 guardadas |
+| Tabelas do boletim conferidas | **49** de 55 guardadas |
 | Tabelas incompletas | **nenhuma** |
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
-| Tabelas com conteúdo fora da curva | **1** — veja a seção 1 |
+| Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 666 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 09/12 19:09 |
+| Página escrita mais recentemente | 10/12 03:22 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -32,38 +32,36 @@ A B3 publica, no próprio boletim, a lista de tickers de cada tabela. Essa lista
 
 A conferência é por **conjunto**, não por contagem de linhas: várias tabelas trazem muitas linhas para o mesmo ticker. Ticker faltando é fatia da tabela que nunca chegou — foi assim que a tabela de negócios de ações ficou semanas com 22 mil tickers ausentes sem ninguém notar. O que isto **não** prova é que todas as linhas de cada ticker vieram: com o que a B3 publica, cobertura de conjunto é o teto do que dá para afirmar.
 
-### Completas (54)
+### Completas (49)
 
 Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repetem aqui.
 
 | tabela | linhas | tickers obtidos | declarados pela B3 |
 |---|---:|---:|---:|
-| `AnalyticalFramework2` | 459 | 459 | 459 |
-| `BTBLendingOpenPosition` | 2.894 | 1.018 | 1.018 |
-| `BTBLoanBalance` | 4.760 | 1.662 | 1.662 |
-| `BTBTrade` | 44.390 | 520 | 520 |
+| `AnalyticalFramework2` | 1 | 1 | 1 |
+| `BTBLendingOpenPosition` | 993 | 993 | 993 |
+| `BTBTrade` | 49.007 | 560 | 560 |
 | `CNLDistrionCoffeLocation` | 1 | 1 | 1 |
 | `CNLHarvestCoffeApprov` | 1 | 1 | 1 |
 | `CNLValidLotsSettle` | 1 | 1 | 1 |
 | `COEInventory` | 1 | 1 | 1 |
 | `COERegistration` | 1 | 1 | 1 |
-| `ConsolidatedTradesDerivatives` | 7.544 | 7.544 | 7.544 |
+| `ConsolidatedTradesDerivatives` | 7.553 | 7.553 | 7.553 |
 | `ConsolidatedTradesDerivativesAfter` | 53 | 53 | 53 |
-| `ConsolidatedTradesEquities` | 2.478 | 2.478 | 2.478 |
-| `ConsolidatedTradesRVAfter` | 36 | 36 | 36 |
+| `ConsolidatedTradesEquities` | 3.243 | 3.243 | 3.243 |
+| `ConsolidatedTradesRVAfter` | 30 | 30 | 30 |
 | `Custody` | 57 | 57 | 57 |
 | `DailyAverageDerivatives2` | 9 | 9 | 9 |
 | `DailyAverageStocks` | 9 | 9 | 9 |
-| `DeadlineDepositSecurities` | 62 | 62 | 62 |
+| `DeadlineDepositSecurities` | 27 | 27 | 27 |
 | `DebenturesBusiness` | 80 | 80 | 80 |
 | `DerivativesMtM` | 5 | 5 | 5 |
-| `DerivativesOperation2` | 82 | 82 | 82 |
+| `DerivativesOperation2` | 84 | 84 | 84 |
 | `DistrionCoffeLocation` | 17 | 17 | 17 |
-| `EconomicIndicators` | 443 | 64 | 64 |
+| `EconomicIndicators` | 442 | 64 | 64 |
 | `EletronicTerm` | 1 | 1 | 1 |
-| `FlexibleOptions` | 863 | 115 | 115 |
-| `Forward` | 4 | 4 | 4 |
-| `ForwardMarket` | 142 | 76 | 76 |
+| `FlexibleOptions` | 806 | 112 | 112 |
+| `ForwardMarket` | 141 | 86 | 86 |
 | `FugibleCustody` | 2 | 2 | 2 |
 | `HarvestCoffeApprov` | 2 | 2 | 2 |
 | `HistoricalExchange` | 1 | 1 | 1 |
@@ -73,22 +71,19 @@ Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repet
 | `InCash` | 5 | 5 | 5 |
 | `InCashMarketBiggestHighs` | 10 | 10 | 10 |
 | `InCashMarketBiggestLow` | 10 | 10 | 10 |
-| `InstrumentsDerivatives` | 9.459 | 9.459 | 9.459 |
-| `MarginScenarios` | 136.539 | 7.104 | 7.104 |
+| `InstrumentsDerivatives` | 9.500 | 9.500 | 9.500 |
+| `MarginScenarios` | 139.497 | 7.105 | 7.105 |
+| `NegotiStrategi` | 79 | 11 | 11 |
 | `OTCInventoryCCP` | 3 | 3 | 3 |
 | `OTCInventoryWCCP` | 4 | 4 | 4 |
 | `OTCRegistrationCCP` | 3 | 3 | 3 |
 | `OTCRegistrationWCCP` | 4 | 4 | 4 |
-| `OpenPositionsEquities` | 39.316 | 39.316 | 39.316 |
-| `OptionsPurshase` | 5 | 5 | 5 |
-| `OptionsSelling` | 5 | 5 | 5 |
-| `ProventionCreditVariable` | 31 | 31 | 31 |
-| `Register` | 16 | 16 | 16 |
-| `Renewals` | 2.261 | 70 | 70 |
+| `OpenPositionsEquities` | 39.683 | 39.683 | 39.683 |
+| `ProventionCreditVariable` | 33 | 33 | 33 |
+| `Renewals` | 150.590 | 715 | 715 |
 | `SaleOff` | 12 | 12 | 12 |
 | `SharesInvesVolum` | 5 | 5 | 5 |
 | `SharesInvesVolumMonthly` | 5 | 5 | 5 |
-| `Stock` | 43 | 43 | 43 |
 | `StocksOperationSummary` | 55 | 55 | 55 |
 | `SwapFlex` | 1 | 1 | 1 |
 | `ValidLotsSettle` | 1 | 1 | 1 |
@@ -99,8 +94,8 @@ A conferência acima compara o arquivo com a lista de tickers que o próprio arq
 
 | tabela | linhas no dia | referência | linhas | piso (70%) | |
 |---|---:|---|---:|---:|---|
-| `OpenPositionsEquities` | 39.316 | 07/12/2026 | 38.919 | 27.243 | ok |
-| `ConsolidatedTradesDerivatives` | 764 | 07/12/2026 | 763 | 534 | ok |
+| `OpenPositionsEquities` | 39.683 | 08/12/2026 | 39.316 | 27.521 | ok |
+| `ConsolidatedTradesDerivatives` | 750 | 08/12/2026 | 764 | 534 | ok |
 
 ### Alguma tabela veio magra demais?
 
@@ -108,9 +103,7 @@ As duas conferências acima têm pontos cegos: a primeira compara o arquivo com 
 
 Esta terceira pergunta não precisa saber nada sobre cada tabela: compara o volume do dia com a **mediana dos últimos dez dias dela mesma**, e acusa quem ficou abaixo de metade. Vale para todas, inclusive as que ainda não deram problema.
 
-| tabela | linhas no dia | linhas no pregão anterior | do normal |
-|---|---:|---:|---:|
-| `ConsolidatedTradesEquities` | 2.478 | 12.149 | 8% |
+Nenhuma tabela do pregão conferido ficou abaixo da metade do seu próprio normal.
 
 ## 2 · Páginas publicadas
 
@@ -120,10 +113,10 @@ Pregão mais recente declarado por alguma página: **09/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `autopsias/index.md` | 19/11 14:39 | 20.2 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 17.1 |
-| `espectro/index.md` | 04/12 21:10 | 4.9 |
-| `ofertas.md` | 05/12 07:15 | 4.5 |
+| `autopsias/index.md` | 19/11 14:39 | 20.5 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 17.4 |
+| `espectro/index.md` | 04/12 21:10 | 5.3 |
+| `ofertas.md` | 05/12 07:15 | 4.8 |
 
 ### Página sem data de dado declarada
 
@@ -238,9 +231,9 @@ A B3 mantém esses arquivos por cerca de 21 pregões. O acervo só cresce para f
 
 ## 5 · Boletim contra o arquivo consolidado da B3
 
-### 0 divergências de alarme em 1.957 papéis
+### 0 divergências de alarme em 1.881 papéis
 
-Pregão de 08/12/2026, conferido em 09/12/2026 às 03h18. A B3 publica os negócios consolidados por dois caminhos: o Boletim Diário, que este site arquiva, e o arquivo regulatório `TradeInformationConsolidatedFile` (Status do Arquivo: Final, 10.009 papéis). Aqui os dois são comparados papel a papel.
+Pregão de 09/12/2026, conferido em 10/12/2026 às 03h22. A B3 publica os negócios consolidados por dois caminhos: o Boletim Diário, que este site arquiva, e o arquivo regulatório `TradeInformationConsolidatedFile` (Status do Arquivo: Final, 10.764 papéis). Aqui os dois são comparados papel a papel.
 
 | o que foi comparado | papéis com diferença | leitura |
 |---|---|---|
@@ -250,25 +243,27 @@ Pregão de 08/12/2026, conferido em 09/12/2026 às 03h18. A B3 publica os negóc
 | número de negócios (ações e opções) | 0 | informativo |
 | preço médio (ações e opções) | 0 | informativo |
 | volume financeiro (ações e opções) | 0 | informativo |
-| volume financeiro (derivativos, em 7.532 papéis) | 48 | informativo |
-| preço (derivativos) | 11 | informativo |
+| volume financeiro (derivativos, em 7.523 papéis) | 40 | informativo |
+| preço (derivativos) | 4 | informativo |
 
-Derivativos com preço diferente: `BITZ26`, `DITF28`, `DITF30`, `DITF31`, `DITF33`, `DITF35`, `DITN27`, `DITN28`, `ETRZ26`, `GLDZ26`, `SOLZ26`.
+Derivativos com preço diferente: `BITZ26`, `DITF31`, `ETRZ26`, `SOLZ26`.
 
 **Por que só o preço é alarme.** Medido em quatro pregões (01 a 04/12/2026): o mínimo, o máximo e o último preço das ações e opções nunca divergiram entre as duas fontes, em cerca de 13 mil papéis por dia. Já a quantidade, o número de negócios, o preço médio e o volume divergem em alguns papéis mesmo com as duas fontes fechadas — num dia o boletim somou o after market na quantidade de 311 papéis, noutro contou um negócio a mais em 20 BDRs, em dois dias não houve diferença. Nos derivativos, o volume dos contratos de taxa difere por um fator que muda a cada dia, e os futuros de bitcoin, éter, solana e ouro têm no boletim outro último preço e mais negócios. A causa dessas diferenças não foi medida; por isso elas ficam à vista, contadas, sem virar alarme.
 
 ## 6 · Régua de linhas em todo o acervo
 
-### 2 arquivos em alarme
+### 4 arquivos em alarme
 
-Medido em 09/12/2026 às 19h09: **2.428 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 08/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 10/12/2026 às 03h22: **2.483 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 09/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
 | tabela | pregão | linhas | defeito | pregões desde então |
 |---|---|---:|---|---:|
-| `ConsolidatedTradesEquities` | 07/12/2026 | 12.149 | encolhido: o normal é perto de 63.977 | 1 |
-| `ConsolidatedTradesEquities` | 08/12/2026 | 2.478 | encolhido: o normal é perto de 63.977 | 0 |
+| `BTBLendingOpenPosition` | 09/12/2026 | 993 | encolhido: o normal é perto de 2.941 | 0 |
+| `ConsolidatedTradesEquities` | 07/12/2026 | 12.149 | encolhido: o normal é perto de 63.977 | 2 |
+| `ConsolidatedTradesEquities` | 08/12/2026 | 2.478 | encolhido: o normal é perto de 63.977 | 1 |
+| `ConsolidatedTradesEquities` | 09/12/2026 | 3.243 | encolhido: o normal é perto de 63.977 | 0 |
 
 A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as tabelas: já foi medida tabela que some com 20 e tabela que ainda vem com 22. Quem tenta refazer e recebe vazio registra a perda; passados 25 pregões, a régua registra sozinha.
 
@@ -285,7 +280,7 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 ## 7 · Grade M15 do MT5
 
-**0 barra(s) fora do lugar** em 0 de 27 arquivos M15 · medido em 09/12/2026 às 19h09
+**0 barra(s) fora do lugar** em 0 de 27 arquivos M15 · medido em 10/12/2026 às 03h23
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 
@@ -347,7 +342,7 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Boletim contra o arquivo consolidado da B3 | sem divergência | 06/12/2026 14:47 |
 | Conteúdo fora da curva — magro é o arquivo do dia abaixo da metade da mediana e também do menor dos dez pregões anteriores | divergência em: ConsolidatedTradesEquities | 08/12/2026 03:19 |
 | Fundamentos: balanços da CVM | sem divergência | 09/12/2026 16:49 |
-| Grade M15 do MT5 | divergência em: IBOV | 09/12/2026 10:16 |
+| Grade M15 do MT5 | sem divergência | 09/12/2026 19:09 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) | 09/12/2026 08:41 |
@@ -355,7 +350,7 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**36 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**37 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 
