@@ -1,14 +1,14 @@
 ---
 title: "📊 PNVL3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PNVL3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h52 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h52 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,15 +41,15 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 11,79 (08/12/2026) | Valor de mercado | R$ 1,8 bi |
-| P/L | 11,85 | P/VP | 1,31 |
-| EV/EBITDA | 5,31 | EV/EBIT | 9,76 |
-| P/EBIT | 5,97 | PSR | 0,29 |
+| Cotação | R$ 11,77 (09/12/2026) | Valor de mercado | R$ 1,8 bi |
+| P/L | 11,83 | P/VP | 1,31 |
+| EV/EBITDA | 5,31 | EV/EBIT | 9,75 |
+| P/EBIT | 5,96 | PSR | 0,29 |
 | P/Ativo | 0,47 | P/Capital de giro | 1,95 |
 | Dividend yield (pago em 12 meses) | 2,04% | LPA | R$ 1,00 |
 | VPA | R$ 8,99 | Margem bruta | 32,30% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 HETA4"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de HETA4, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `HERCULES S.A. FABRICA DE TALHERES` · setor: Metalurgia e Siderurgia*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h28 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h28 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,40 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
-| P/L | 5,86 | P/VP | — |
-| EV/EBITDA | 95,07 | EV/EBIT | 95,07 |
-| P/EBIT | 0,80 | PSR | 0,68 |
-| P/Ativo | 0,24 | P/Capital de giro | — |
+| Cotação | R$ 6,00 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | 6,51 | P/VP | — |
+| EV/EBITDA | 95,16 | EV/EBIT | 95,16 |
+| P/EBIT | 0,89 | PSR | 0,76 |
+| P/Ativo | 0,27 | P/Capital de giro | — |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,92 |
 | VPA | R$ −685,50 | Margem bruta | 100,00% |
 | Margem EBIT | 85,14% | Margem líquida | 11,62% |

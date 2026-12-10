@@ -1,14 +1,14 @@
 ---
 title: "📊 UGPA3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de UGPA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `ULTRAPAR PARTICIPACOES S.A.` · setor: Emp. Adm. Part. - Petróleo e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h55 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h55 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 30,78 (08/12/2026) | Valor de mercado | R$ 33,4 bi |
-| P/L | 6,23 | P/VP | 1,73 |
-| EV/EBITDA | 3,88 | EV/EBIT | 4,66 |
-| P/EBIT | 3,31 | PSR | 0,21 |
-| P/Ativo | 0,63 | P/Capital de giro | 4,04 |
-| Dividend yield (pago em 12 meses) | 7,09% | LPA | R$ 4,94 |
+| Cotação | R$ 31,77 (09/12/2026) | Valor de mercado | R$ 34,5 bi |
+| P/L | 6,43 | P/VP | 1,78 |
+| EV/EBITDA | 3,97 | EV/EBIT | 4,77 |
+| P/EBIT | 3,42 | PSR | 0,21 |
+| P/Ativo | 0,65 | P/Capital de giro | 4,17 |
+| Dividend yield (pago em 12 meses) | 6,87% | LPA | R$ 4,94 |
 | VPA | R$ 17,81 | Margem bruta | 9,96% |
 | Margem EBIT | 6,28% | Margem líquida | 3,34% |
 | ROE | 27,74% | ROIC | 18,99% |

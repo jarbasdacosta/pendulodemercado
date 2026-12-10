@@ -1,15 +1,14 @@
 ---
-title: "📊 PATI4 · PATI3"
-date: 2026-12-09
-pregao: 2026-11-24
-aliases: [fundamentos/pati3]
+title: "📊 PATI3"
+date: 2026-12-10
+pregao: 2026-11-27
 tags: [fundamentos]
-description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PATI4, trimestre a trimestre"
+description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PATI3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `PANATLANTICA S.A.` · setor: Metalurgia e Siderurgia*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 15h28 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 24/11/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 15h28 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 27/11/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 24/11/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 27/11/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 35,45 (24/11/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 29,01 (27/11/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,01 | P/VP | 0,00 |
 | EV/EBITDA | 0,77 | EV/EBIT | 0,91 |
 | P/EBIT | 0,01 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 9.315,73% | LPA | R$ 2.083,65 |
+| Dividend yield (pago em 12 meses) | 9.404,30% | LPA | R$ 2.083,65 |
 | VPA | R$ 28.305,70 | Margem bruta | 11,97% |
 | Margem EBIT | 5,33% | Margem líquida | 2,51% |
 | ROE | 7,36% | ROIC | 9,05% |
@@ -80,7 +79,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 
 
-![PATI4: efeito tesoura, dívida líquida e DL/FCO](graficos/fund_pati4_20260930_v1_fco.png)
+![PATI3: efeito tesoura, dívida líquida e DL/FCO](graficos/fund_pati3_20260930_v1_fco.png)
 
 > [!info]- Como ler o modelo de Fleuriet
 > O balanço é reorganizado pelo ritmo das contas. **Cíclicas** giram com a operação (clientes, estoques, fornecedores, salários, impostos). **Erráticas** (financeiras) são caixa, aplicações, empréstimos de curto prazo, dividendos a pagar e arrendamento de curto prazo. **Permanentes** são o longo prazo e o patrimônio líquido.
@@ -145,7 +144,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Baixar a série completa
 
-<a href="dados/pati4.csv" target="_blank" download type="text/csv">⬇ Planilha de PATI4</a>: todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
+<a href="dados/pati3.csv" target="_blank" download type="text/csv">⬇ Planilha de PATI3</a>: todos os trimestres desde 31/12/2010, em R$ mil, separador ponto e vírgula.
 
 ## De onde vêm os números e quando atualizam
 

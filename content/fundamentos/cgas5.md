@@ -1,7 +1,7 @@
 ---
 title: "📊 CGAS5 · CGAS3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/cgas3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CGAS5, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `CIA GAS DE SAO PAULO - COMGAS` · setor: Emp. Adm. Part. - Saneamento, Serv. Água e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 23h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 23h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 112,00 (08/12/2026) | Valor de mercado | R$ 15,3 bi |
-| P/L | 9,84 | P/VP | 7,40 |
-| EV/EBITDA | 6,55 | EV/EBIT | 8,15 |
-| P/EBIT | 5,15 | PSR | 1,54 |
-| P/Ativo | 0,94 | P/Capital de giro | 5,77 |
-| Dividend yield (pago em 12 meses) | 10,75% | LPA | R$ 11,70 |
+| Cotação | R$ 111,01 (09/12/2026) | Valor de mercado | R$ 15,2 bi |
+| P/L | 9,82 | P/VP | 7,38 |
+| EV/EBITDA | 6,54 | EV/EBIT | 8,14 |
+| P/EBIT | 5,14 | PSR | 1,54 |
+| P/Ativo | 0,94 | P/Capital de giro | 5,76 |
+| Dividend yield (pago em 12 meses) | 10,77% | LPA | R$ 11,70 |
 | VPA | R$ 15,57 | Margem bruta | 35,02% |
 | Margem EBIT | 29,93% | Margem líquida | 15,67% |
 | ROE | 75,18% | ROIC | 17,88% |

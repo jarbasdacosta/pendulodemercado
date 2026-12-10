@@ -1,14 +1,14 @@
 ---
 title: "📊 CEGR3"
-date: 2026-12-09
-pregao: 2026-11-26
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CEGR3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `CIA DISTRIB DE GAS DO RIO DE JANEIRO-CEG` · setor: Saneamento, Serv. Água e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 às 09h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 26/11/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 às 09h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 26/11/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 95,50 (26/11/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 94,90 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,03 | P/VP | 0,01 |
 | EV/EBITDA | −0,07 | EV/EBIT | −0,07 |
 | P/EBIT | 0,02 | PSR | 0,01 |
 | P/Ativo | 0,00 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 65,59% | LPA | R$ 2.748,20 |
+| Dividend yield (pago em 12 meses) | 66,01% | LPA | R$ 2.748,20 |
 | VPA | R$ 10.170,25 | Margem bruta | 35,54% |
 | Margem EBIT | 24,42% | Margem líquida | 15,09% |
 | ROE | 27,02% | ROIC | 30,03% |

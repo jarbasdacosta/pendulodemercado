@@ -1,14 +1,14 @@
 ---
 title: "📊 INTB3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de INTB3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `INTELBRAS S.A. IND. DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 17,19 (08/12/2026) | Valor de mercado | R$ 5,6 bi |
-| P/L | 12,05 | P/VP | 1,67 |
-| EV/EBITDA | 7,54 | EV/EBIT | 9,15 |
-| P/EBIT | 10,38 | PSR | 1,22 |
-| P/Ativo | 0,99 | P/Capital de giro | 2,18 |
-| Dividend yield (pago em 12 meses) | 6,85% | LPA | R$ 1,43 |
+| Cotação | R$ 17,00 (09/12/2026) | Valor de mercado | R$ 5,6 bi |
+| P/L | 11,91 | P/VP | 1,65 |
+| EV/EBITDA | 7,45 | EV/EBIT | 9,04 |
+| P/EBIT | 10,27 | PSR | 1,21 |
+| P/Ativo | 0,97 | P/Capital de giro | 2,15 |
+| Dividend yield (pago em 12 meses) | 6,93% | LPA | R$ 1,43 |
 | VPA | R$ 10,29 | Margem bruta | 31,80% |
 | Margem EBIT | 11,77% | Margem líquida | 10,14% |
 | ROE | 13,87% | ROIC | 13,13% |

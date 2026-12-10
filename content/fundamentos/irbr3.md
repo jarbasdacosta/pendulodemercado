@@ -1,13 +1,13 @@
 ---
 title: "📊 IRBR3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 ---
 
 *Razão social na CVM: `IRB - BRASIL RESSEGUROS S.A.` · setor: Seguradoras e Corretoras*
 
-*Balanço de 30/09/2026, entregue à CVM em 12/11/2026 às 20h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026, entregue à CVM em 12/11/2026 às 20h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#9c9c9c">Fora do modelo de Fleuriet</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">instituição financeira: o modelo Fleuriet e a dívida líquida não se aplicam</div></div>
 
@@ -16,9 +16,9 @@ tags: [fundamentos]
 
 | Indicador | Valor |
 |---|---|
-| Cotação | R$ 63,08 |
+| Cotação | R$ 62,63 |
 | Valor de mercado | R$ 5,1 bi |
-| P/VP | 1,06 |
+| P/VP | 1,05 |
 | P/L | — |
 | ROE | −6,17% |
 | Dividend yield (pago em 12 meses) | 0,67% |

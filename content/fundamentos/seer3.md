@@ -1,14 +1,14 @@
 ---
 title: "📊 SEER3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SEER3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `SER EDUCACIONAL S.A.` · setor: Educação*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h05 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h05 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 11,71 (08/12/2026) | Valor de mercado | R$ 1,5 bi |
-| P/L | 19,01 | P/VP | 0,99 |
-| EV/EBITDA | 2,54 | EV/EBIT | 3,70 |
-| P/EBIT | 3,02 | PSR | 0,65 |
-| P/Ativo | 0,45 | P/Capital de giro | 4,50 |
-| Dividend yield (pago em 12 meses) | 5,81% | LPA | R$ 0,62 |
+| Cotação | R$ 11,57 (09/12/2026) | Valor de mercado | R$ 1,5 bi |
+| P/L | 18,78 | P/VP | 0,98 |
+| EV/EBITDA | 2,52 | EV/EBIT | 3,66 |
+| P/EBIT | 2,99 | PSR | 0,64 |
+| P/Ativo | 0,44 | P/Capital de giro | 4,44 |
+| Dividend yield (pago em 12 meses) | 5,88% | LPA | R$ 0,62 |
 | VPA | R$ 11,78 | Margem bruta | 59,94% |
 | Margem EBIT | 21,49% | Margem líquida | 3,42% |
 | ROE | 5,23% | ROIC | 17,76% |

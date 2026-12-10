@@ -1,14 +1,14 @@
 ---
 title: "📊 PDTC3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PDTC3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `PADTEC HOLDING S.A.` · setor: Emp. Adm. Part. - Telecomunicações*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 22h14 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 22h14 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,15 +39,15 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 1,60 (08/12/2026) | Valor de mercado | R$ 0,1 bi |
-| P/L | 17,31 | P/VP | 0,85 |
-| EV/EBITDA | 6,07 | EV/EBIT | 8,77 |
-| P/EBIT | 3,18 | PSR | 0,44 |
+| Cotação | R$ 1,61 (09/12/2026) | Valor de mercado | R$ 0,1 bi |
+| P/L | 17,42 | P/VP | 0,85 |
+| EV/EBITDA | 6,08 | EV/EBIT | 8,79 |
+| P/EBIT | 3,20 | PSR | 0,44 |
 | P/Ativo | 0,19 | P/Capital de giro | 0,53 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,09 |
 | VPA | R$ 1,89 | Margem bruta | 38,58% |

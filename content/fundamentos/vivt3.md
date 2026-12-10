@@ -1,14 +1,14 @@
 ---
 title: "📊 VIVT3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de VIVT3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `TELEFÔNICA BRASIL S.A` · setor: Telecomunicações*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Péssima · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo IV) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,17 +41,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 34,57 (08/12/2026) | Valor de mercado | R$ 110,5 bi |
-| P/L | 15,41 | P/VP | 1,65 |
-| EV/EBITDA | 4,68 | EV/EBIT | 11,00 |
-| P/EBIT | 9,77 | PSR | 1,76 |
-| P/Ativo | 0,86 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 2,55% | LPA | R$ 2,24 |
+| Cotação | R$ 35,08 (09/12/2026) | Valor de mercado | R$ 112,1 bi |
+| P/L | 15,64 | P/VP | 1,68 |
+| EV/EBITDA | 4,74 | EV/EBIT | 11,15 |
+| P/EBIT | 9,92 | PSR | 1,78 |
+| P/Ativo | 0,87 | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | 2,52% | LPA | R$ 2,24 |
 | VPA | R$ 20,89 | Margem bruta | 45,68% |
 | Margem EBIT | 17,99% | Margem líquida | 11,40% |
 | ROE | 10,74% | ROIC | 9,24% |

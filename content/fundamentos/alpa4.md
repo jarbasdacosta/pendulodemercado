@@ -1,7 +1,7 @@
 ---
 title: "📊 ALPA4 · ALPA3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/alpa3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ALPA4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `ALPARGATAS S.A.` · setor: Têxtil e Vestuário*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 06/11/2026 às 18h03 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 06/11/2026 às 18h03 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 10,80 (08/12/2026) | Valor de mercado | R$ 6,8 bi |
-| P/L | 9,62 | P/VP | 1,78 |
-| EV/EBITDA | 6,91 | EV/EBIT | 9,09 |
-| P/EBIT | 8,62 | PSR | 1,37 |
-| P/Ativo | 0,99 | P/Capital de giro | 4,12 |
-| Dividend yield (pago em 12 meses) | 4,97% | LPA | R$ 1,04 |
+| Cotação | R$ 10,81 (09/12/2026) | Valor de mercado | R$ 6,8 bi |
+| P/L | 9,59 | P/VP | 1,77 |
+| EV/EBITDA | 6,89 | EV/EBIT | 9,06 |
+| P/EBIT | 8,59 | PSR | 1,37 |
+| P/Ativo | 0,99 | P/Capital de giro | 4,11 |
+| Dividend yield (pago em 12 meses) | 4,98% | LPA | R$ 1,04 |
 | VPA | R$ 5,61 | Margem bruta | 52,99% |
 | Margem EBIT | 15,90% | Margem líquida | 14,25% |
 | ROE | 18,49% | ROIC | 12,42% |

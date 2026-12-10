@@ -1,14 +1,14 @@
 ---
 title: "📊 ROMI3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ROMI3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `ROMI S.A.` · setor: Máquinas, Equipamentos, Veículos e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 20/10/2026 às 21h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 20/10/2026 às 21h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,55 (08/12/2026) | Valor de mercado | R$ 0,5 bi |
-| P/L | 5,72 | P/VP | 0,41 |
-| EV/EBITDA | 7,35 | EV/EBIT | 15,64 |
-| P/EBIT | 7,74 | PSR | 0,43 |
+| Cotação | R$ 5,58 (09/12/2026) | Valor de mercado | R$ 0,5 bi |
+| P/L | 5,75 | P/VP | 0,41 |
+| EV/EBITDA | 7,37 | EV/EBIT | 15,68 |
+| P/EBIT | 7,79 | PSR | 0,43 |
 | P/Ativo | 0,19 | P/Capital de giro | 0,65 |
-| Dividend yield (pago em 12 meses) | 6,20% | LPA | R$ 0,97 |
+| Dividend yield (pago em 12 meses) | 6,16% | LPA | R$ 0,97 |
 | VPA | R$ 13,59 | Margem bruta | 27,13% |
 | Margem EBIT | 5,56% | Margem líquida | 7,53% |
 | ROE | 7,14% | ROIC | 2,46% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 AGRO3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de AGRO3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BRASILAGRO - CIA BRAS DE PROP AGRICOLAS` · setor: Agricultura (Açúcar, Álcool e Cana)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 22h03 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 22h03 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,16 +41,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 15,64 (08/12/2026) | Valor de mercado | R$ 1,6 bi |
-| P/L | — | P/VP | 0,77 |
-| EV/EBITDA | 27,82 | EV/EBIT | 125,45 |
-| P/EBIT | 71,06 | PSR | 1,61 |
-| P/Ativo | 0,40 | P/Capital de giro | 3,61 |
+| Cotação | R$ 15,48 (09/12/2026) | Valor de mercado | R$ 1,5 bi |
+| P/L | — | P/VP | 0,76 |
+| EV/EBITDA | 27,66 | EV/EBIT | 124,72 |
+| P/EBIT | 70,34 | PSR | 1,59 |
+| P/Ativo | 0,40 | P/Capital de giro | 3,57 |
 | Dividend yield (pago em 12 meses) | −0,00% | LPA | R$ 0,00 |
 | VPA | R$ 20,34 | Margem bruta | 17,76% |
 | Margem EBIT | 2,26% | Margem líquida | 0,00% |

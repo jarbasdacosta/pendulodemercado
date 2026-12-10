@@ -1,14 +1,14 @@
 ---
 title: "📊 SUZB3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SUZB3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `SUZANO S.A.` · setor: Papel e Celulose*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h35 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h35 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 51,95 (08/12/2026) | Valor de mercado | R$ 64,0 bi |
-| P/L | 7,69 | P/VP | 1,24 |
-| EV/EBITDA | 6,22 | EV/EBIT | 14,48 |
-| P/EBIT | 6,59 | PSR | 1,23 |
-| P/Ativo | 0,34 | P/Capital de giro | 2,19 |
-| Dividend yield (pago em 12 meses) | 2,16% | LPA | R$ 6,75 |
+| Cotação | R$ 50,57 (09/12/2026) | Valor de mercado | R$ 62,3 bi |
+| P/L | 7,49 | P/VP | 1,21 |
+| EV/EBITDA | 6,15 | EV/EBIT | 14,30 |
+| P/EBIT | 6,41 | PSR | 1,19 |
+| P/Ativo | 0,33 | P/Capital de giro | 2,13 |
+| Dividend yield (pago em 12 meses) | 2,22% | LPA | R$ 6,75 |
 | VPA | R$ 41,92 | Margem bruta | 26,68% |
 | Margem EBIT | 18,61% | Margem líquida | 15,94% |
 | ROE | 16,11% | ROIC | 4,78% |

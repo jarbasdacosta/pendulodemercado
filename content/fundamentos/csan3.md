@@ -1,14 +1,14 @@
 ---
 title: "📊 CSAN3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CSAN3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `COSAN S.A.` · setor: Agricultura (Açúcar, Álcool e Cana)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 21h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 21h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 3,65 (08/12/2026) | Valor de mercado | R$ 14,4 bi |
-| P/L | — | P/VP | 2,79 |
-| EV/EBITDA | 9,00 | EV/EBIT | 20,62 |
-| P/EBIT | 4,68 | PSR | 0,35 |
-| P/Ativo | 0,11 | P/Capital de giro | 1,07 |
-| Dividend yield (pago em 12 meses) | 10,01% | LPA | R$ −1,91 |
+| Cotação | R$ 3,43 (09/12/2026) | Valor de mercado | R$ 13,5 bi |
+| P/L | — | P/VP | 2,62 |
+| EV/EBITDA | 8,88 | EV/EBIT | 20,34 |
+| P/EBIT | 4,40 | PSR | 0,33 |
+| P/Ativo | 0,10 | P/Capital de giro | 1,01 |
+| Dividend yield (pago em 12 meses) | 10,65% | LPA | R$ −1,91 |
 | VPA | R$ 1,31 | Margem bruta | 34,54% |
 | Margem EBIT | 7,56% | Margem líquida | −18,47% |
 | ROE | −145,45% | ROIC | 2,49% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 BMKS3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BMKS3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BICICLETAS MONARK S.A.` · setor: Brinquedos e Lazer*
 
-*Balanço de 31/03/2026 (1T26), entregue à CVM em 15/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 31/03/2026 (1T26), entregue à CVM em 15/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 31/03/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 31/03/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 333,85 (08/12/2026) | Valor de mercado | R$ 0,2 bi |
-| P/L | 2,55 | P/VP | 0,73 |
+| Cotação | R$ 332,50 (09/12/2026) | Valor de mercado | R$ 0,2 bi |
+| P/L | 2,54 | P/VP | 0,73 |
 | EV/EBITDA | — | EV/EBIT | — |
-| P/EBIT | — | PSR | 11,36 |
+| P/EBIT | — | PSR | 11,31 |
 | P/Ativo | 0,60 | P/Capital de giro | 0,93 |
-| Dividend yield (pago em 12 meses) | 39,56% | LPA | R$ 130,97 |
+| Dividend yield (pago em 12 meses) | 39,72% | LPA | R$ 130,97 |
 | VPA | R$ 454,44 | Margem bruta | 28,02% |
 | Margem EBIT | −188,07% | Margem líquida | 445,49% |
 | ROE | 28,82% | ROIC | −37,60% |

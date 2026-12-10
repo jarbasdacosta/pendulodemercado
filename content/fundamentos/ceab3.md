@@ -1,14 +1,14 @@
 ---
 title: "📊 CEAB3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CEAB3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `C&A MODAS S.A.` · setor: Têxtil e Vestuário*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 19h45 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 19h45 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,17 +41,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 7,71 (08/12/2026) | Valor de mercado | R$ 2,3 bi |
-| P/L | 3,44 | P/VP | 0,58 |
-| EV/EBITDA | 1,33 | EV/EBIT | 2,22 |
-| P/EBIT | 2,04 | PSR | 0,28 |
-| P/Ativo | 0,26 | P/Capital de giro | 1,80 |
-| Dividend yield (pago em 12 meses) | 10,59% | LPA | R$ 2,24 |
+| Cotação | R$ 7,83 (09/12/2026) | Valor de mercado | R$ 2,3 bi |
+| P/L | 3,50 | P/VP | 0,59 |
+| EV/EBITDA | 1,35 | EV/EBIT | 2,25 |
+| P/EBIT | 2,07 | PSR | 0,29 |
+| P/Ativo | 0,26 | P/Capital de giro | 1,83 |
+| Dividend yield (pago em 12 meses) | 10,43% | LPA | R$ 2,24 |
 | VPA | R$ 13,31 | Margem bruta | 56,45% |
 | Margem EBIT | 13,89% | Margem líquida | 8,23% |
 | ROE | 16,83% | ROIC | 17,85% |

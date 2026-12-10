@@ -1,14 +1,14 @@
 ---
 title: "📊 CAML3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CAML3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `CAMIL ALIMENTOS S.A.` · setor: Alimentos*
 
-*Balanço de 31/08/2026 (31/08/2026), entregue à CVM em 08/10/2026 às 18h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 31/08/2026 (31/08/2026), entregue à CVM em 08/10/2026 às 18h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 31/08/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 31/08/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,36 (08/12/2026) | Valor de mercado | R$ 1,8 bi |
-| P/L | 25,16 | P/VP | 0,60 |
-| EV/EBITDA | 7,15 | EV/EBIT | 10,85 |
-| P/EBIT | 3,20 | PSR | 0,17 |
-| P/Ativo | 0,16 | P/Capital de giro | 0,58 |
-| Dividend yield (pago em 12 meses) | 5,47% | LPA | R$ 0,21 |
+| Cotação | R$ 5,21 (09/12/2026) | Valor de mercado | R$ 1,8 bi |
+| P/L | 24,45 | P/VP | 0,58 |
+| EV/EBITDA | 7,09 | EV/EBIT | 10,76 |
+| P/EBIT | 3,11 | PSR | 0,16 |
+| P/Ativo | 0,15 | P/Capital de giro | 0,56 |
+| Dividend yield (pago em 12 meses) | 5,63% | LPA | R$ 0,21 |
 | VPA | R$ 8,95 | Margem bruta | 23,40% |
 | Margem EBIT | 5,25% | Margem líquida | 0,67% |
 | ROE | 2,38% | ROIC | 5,08% |

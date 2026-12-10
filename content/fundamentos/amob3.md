@@ -1,14 +1,14 @@
 ---
 title: "📊 AMOB3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de AMOB3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `AUTOMOB PARTICIPAÇÕES S.A.` · setor: Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 22h26 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 22h26 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,16 +41,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 9,96 (08/12/2026) | Valor de mercado | R$ 0,4 bi |
+| Cotação | R$ 9,83 (09/12/2026) | Valor de mercado | R$ 0,4 bi |
 | P/L | — | P/VP | 0,21 |
-| EV/EBITDA | 5,62 | EV/EBIT | 9,11 |
-| P/EBIT | 1,14 | PSR | 0,03 |
-| P/Ativo | 0,04 | P/Capital de giro | 0,39 |
+| EV/EBITDA | 5,61 | EV/EBIT | 9,10 |
+| P/EBIT | 1,12 | PSR | 0,03 |
+| P/Ativo | 0,04 | P/Capital de giro | 0,38 |
 | Dividend yield (pago em 12 meses) | 0,19% | LPA | R$ −4,00 |
 | VPA | R$ 47,80 | Margem bruta | 14,72% |
 | Margem EBIT | 2,48% | Margem líquida | −1,13% |

@@ -1,7 +1,7 @@
 ---
 title: "📊 WHRL4 · WHRL3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/whrl3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de WHRL4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `WHIRLPOOL S.A.` · setor: Máquinas, Equipamentos, Veículos e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h05 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h05 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -42,17 +42,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,64 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 2,76 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,03 | P/VP | 0,00 |
 | EV/EBITDA | 1,15 | EV/EBIT | 1,74 |
 | P/EBIT | 0,01 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 4.746,37% | LPA | R$ 83,29 |
+| Dividend yield (pago em 12 meses) | 4.699,46% | LPA | R$ 83,29 |
 | VPA | R$ 1.294,46 | Margem bruta | 16,56% |
 | Margem EBIT | 4,13% | Margem líquida | 1,02% |
 | ROE | 6,43% | ROIC | 11,79% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 SIMH3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SIMH3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `SIMPAR S.A.` · setor: Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 20h02 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 20h02 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 6,06 (08/12/2026) | Valor de mercado | R$ 3,5 bi |
-| P/L | 35,71 | P/VP | 0,60 |
+| Cotação | R$ 6,02 (09/12/2026) | Valor de mercado | R$ 3,5 bi |
+| P/L | 35,47 | P/VP | 0,60 |
 | EV/EBITDA | 3,47 | EV/EBIT | 5,56 |
 | P/EBIT | 0,40 | PSR | 0,08 |
-| P/Ativo | 0,04 | P/Capital de giro | 0,67 |
-| Dividend yield (pago em 12 meses) | 42,67% | LPA | R$ 0,17 |
+| P/Ativo | 0,04 | P/Capital de giro | 0,66 |
+| Dividend yield (pago em 12 meses) | 42,95% | LPA | R$ 0,17 |
 | VPA | R$ 10,12 | Margem bruta | 27,10% |
 | Margem EBIT | 19,52% | Margem líquida | 0,22% |
 | ROE | 1,68% | ROIC | 10,48% |

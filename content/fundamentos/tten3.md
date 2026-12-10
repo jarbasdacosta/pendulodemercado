@@ -1,14 +1,14 @@
 ---
 title: "📊 TTEN3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TTEN3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `TRÊS TENTOS AGROINDUSTRIAL S/A` · setor: Agricultura (Açúcar, Álcool e Cana)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h21 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h21 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 10,96 (08/12/2026) | Valor de mercado | R$ 5,5 bi |
-| P/L | 9,29 | P/VP | 1,05 |
-| EV/EBITDA | 9,39 | EV/EBIT | 11,68 |
-| P/EBIT | 7,79 | PSR | 0,29 |
-| P/Ativo | 0,35 | P/Capital de giro | 2,15 |
-| Dividend yield (pago em 12 meses) | 1,66% | LPA | R$ 1,18 |
+| Cotação | R$ 10,80 (09/12/2026) | Valor de mercado | R$ 5,4 bi |
+| P/L | 9,16 | P/VP | 1,04 |
+| EV/EBITDA | 9,30 | EV/EBIT | 11,57 |
+| P/EBIT | 7,68 | PSR | 0,28 |
+| P/Ativo | 0,34 | P/Capital de giro | 2,12 |
+| Dividend yield (pago em 12 meses) | 1,68% | LPA | R$ 1,18 |
 | VPA | R$ 10,42 | Margem bruta | 16,91% |
 | Margem EBIT | 3,68% | Margem líquida | 3,08% |
 | ROE | 11,32% | ROIC | 5,84% |

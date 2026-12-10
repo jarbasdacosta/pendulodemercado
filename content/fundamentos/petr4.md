@@ -1,7 +1,7 @@
 ---
 title: "📊 PETR4 · PETR3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/petr3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PETR4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `PETROLEO BRASILEIRO S.A. PETROBRAS` · setor: Petróleo e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 20h24 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 20h24 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 40,59 (08/12/2026) | Valor de mercado | R$ 563,0 bi |
-| P/L | 4,01 | P/VP | 1,12 |
-| EV/EBITDA | 2,98 | EV/EBIT | 4,28 |
-| P/EBIT | 2,79 | PSR | 0,95 |
-| P/Ativo | 0,42 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 6,31% | LPA | R$ 10,89 |
+| Cotação | R$ 41,18 (09/12/2026) | Valor de mercado | R$ 570,8 bi |
+| P/L | 4,06 | P/VP | 1,13 |
+| EV/EBITDA | 3,00 | EV/EBIT | 4,32 |
+| P/EBIT | 2,83 | PSR | 0,97 |
+| P/Ativo | 0,43 | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | 6,23% | LPA | R$ 10,89 |
 | VPA | R$ 39,16 | Margem bruta | 52,09% |
 | Margem EBIT | 34,17% | Margem líquida | 23,80% |
 | ROE | 27,82% | ROIC | 16,52% |

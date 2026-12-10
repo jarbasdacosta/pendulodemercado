@@ -1,14 +1,14 @@
 ---
 title: "📊 TIMS3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TIMS3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `TIM S.A.` · setor: Telecomunicações*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 19h00 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 19h00 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 21,59 (08/12/2026) | Valor de mercado | R$ 51,3 bi |
-| P/L | 15,59 | P/VP | 2,03 |
-| EV/EBITDA | 3,48 | EV/EBIT | 7,25 |
-| P/EBIT | 7,73 | PSR | 1,85 |
-| P/Ativo | 0,90 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 9,36% | LPA | R$ 1,38 |
+| Cotação | R$ 21,77 (09/12/2026) | Valor de mercado | R$ 51,7 bi |
+| P/L | 15,72 | P/VP | 2,05 |
+| EV/EBITDA | 3,51 | EV/EBIT | 7,31 |
+| P/EBIT | 7,79 | PSR | 1,86 |
+| P/Ativo | 0,91 | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | 9,28% | LPA | R$ 1,38 |
 | VPA | R$ 10,62 | Margem bruta | 54,75% |
 | Margem EBIT | 23,91% | Margem líquida | 11,86% |
 | ROE | 13,04% | ROIC | 19,88% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 ESPA3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ESPA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MPM CORPÓREOS S.A.` · setor: Serviços Médicos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,40 (08/12/2026) | Valor de mercado | R$ 0,2 bi |
-| P/L | 16,24 | P/VP | 0,22 |
-| EV/EBITDA | 3,06 | EV/EBIT | 5,18 |
-| P/EBIT | 1,22 | PSR | 0,18 |
+| Cotação | R$ 5,48 (09/12/2026) | Valor de mercado | R$ 0,2 bi |
+| P/L | 16,48 | P/VP | 0,23 |
+| EV/EBITDA | 3,07 | EV/EBIT | 5,19 |
+| P/EBIT | 1,24 | PSR | 0,18 |
 | P/Ativo | 0,09 | P/Capital de giro | 0,54 |
-| Dividend yield (pago em 12 meses) | 7,20% | LPA | R$ 0,33 |
+| Dividend yield (pago em 12 meses) | 7,10% | LPA | R$ 0,33 |
 | VPA | R$ 24,15 | Margem bruta | 32,95% |
 | Margem EBIT | 14,33% | Margem líquida | 1,08% |
 | ROE | 1,38% | ROIC | 7,02% |

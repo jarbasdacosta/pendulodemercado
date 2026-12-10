@@ -1,14 +1,14 @@
 ---
 title: "📊 FLRY3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de FLRY3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `FLEURY S.A.` · setor: Serviços Médicos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h00 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h00 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 22,25 (08/12/2026) | Valor de mercado | R$ 12,1 bi |
-| P/L | 15,43 | P/VP | 2,21 |
-| EV/EBITDA | 6,66 | EV/EBIT | 10,94 |
-| P/EBIT | 8,54 | PSR | 1,33 |
-| P/Ativo | 0,82 | P/Capital de giro | 4,03 |
-| Dividend yield (pago em 12 meses) | 6,38% | LPA | R$ 1,44 |
+| Cotação | R$ 21,92 (09/12/2026) | Valor de mercado | R$ 11,9 bi |
+| P/L | 15,21 | P/VP | 2,18 |
+| EV/EBITDA | 6,58 | EV/EBIT | 10,82 |
+| P/EBIT | 8,42 | PSR | 1,31 |
+| P/Ativo | 0,81 | P/Capital de giro | 3,97 |
+| Dividend yield (pago em 12 meses) | 6,47% | LPA | R$ 1,44 |
 | VPA | R$ 10,07 | Margem bruta | 27,30% |
 | Margem EBIT | 15,59% | Margem líquida | 8,63% |
 | ROE | 14,32% | ROIC | 10,42% |

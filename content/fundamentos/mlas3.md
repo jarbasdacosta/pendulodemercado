@@ -1,14 +1,14 @@
 ---
 title: "📊 MLAS3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MLAS3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `GRUPO MULTILASER S.A.` · setor: Comunicação e Informática*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 20h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 20h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,23 (08/12/2026) | Valor de mercado | R$ 1,8 bi |
-| P/L | 14,57 | P/VP | 0,54 |
-| EV/EBITDA | 3,09 | EV/EBIT | 3,62 |
-| P/EBIT | 5,69 | PSR | 0,46 |
-| P/Ativo | 0,32 | P/Capital de giro | 0,79 |
-| Dividend yield (pago em 12 meses) | 2,27% | LPA | R$ 0,15 |
+| Cotação | R$ 2,22 (09/12/2026) | Valor de mercado | R$ 1,8 bi |
+| P/L | 14,51 | P/VP | 0,54 |
+| EV/EBITDA | 3,06 | EV/EBIT | 3,60 |
+| P/EBIT | 5,66 | PSR | 0,46 |
+| P/Ativo | 0,32 | P/Capital de giro | 0,78 |
+| Dividend yield (pago em 12 meses) | 2,28% | LPA | R$ 0,15 |
 | VPA | R$ 4,13 | Margem bruta | 29,90% |
 | Margem EBIT | 8,10% | Margem líquida | 3,16% |
 | ROE | 3,71% | ROIC | 7,80% |

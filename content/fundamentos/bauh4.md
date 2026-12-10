@@ -1,14 +1,14 @@
 ---
 title: "📊 BAUH4"
-date: 2026-12-09
-pregao: 2026-11-24
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BAUH4, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `EXCELSIOR ALIMENTOS S.A.` · setor: Alimentos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h12 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 24/11/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h12 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 24/11/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 95,10 (24/11/2026) | Valor de mercado | R$ 0,5 bi |
-| P/L | 22,47 | P/VP | 3,14 |
-| EV/EBITDA | 16,12 | EV/EBIT | 21,72 |
-| P/EBIT | 25,84 | PSR | 1,76 |
-| P/Ativo | 2,31 | P/Capital de giro | 7,21 |
+| Cotação | R$ 95,00 (09/12/2026) | Valor de mercado | R$ 0,5 bi |
+| P/L | 22,45 | P/VP | 3,13 |
+| EV/EBITDA | 16,10 | EV/EBIT | 21,70 |
+| P/EBIT | 25,82 | PSR | 1,75 |
+| P/Ativo | 2,30 | P/Capital de giro | 7,20 |
 | Dividend yield (pago em 12 meses) | 1,08% | LPA | R$ 4,23 |
 | VPA | R$ 30,32 | Margem bruta | 23,76% |
 | Margem EBIT | 6,79% | Margem líquida | 7,82% |

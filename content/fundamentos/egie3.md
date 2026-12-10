@@ -1,14 +1,14 @@
 ---
 title: "📊 EGIE3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de EGIE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `ENGIE BRASIL ENERGIA S.A.` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 19h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 19h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 25,84 (08/12/2026) | Valor de mercado | R$ 36,6 bi |
-| P/L | 9,30 | P/VP | 1,72 |
-| EV/EBITDA | 7,52 | EV/EBIT | 9,35 |
-| P/EBIT | 5,52 | PSR | 2,61 |
-| P/Ativo | 0,59 | P/Capital de giro | 19,75 |
-| Dividend yield (pago em 12 meses) | 6,54% | LPA | R$ 2,78 |
+| Cotação | R$ 25,72 (09/12/2026) | Valor de mercado | R$ 36,4 bi |
+| P/L | 9,26 | P/VP | 1,71 |
+| EV/EBITDA | 7,50 | EV/EBIT | 9,32 |
+| P/EBIT | 5,50 | PSR | 2,60 |
+| P/Ativo | 0,59 | P/Capital de giro | 19,65 |
+| Dividend yield (pago em 12 meses) | 6,57% | LPA | R$ 2,78 |
 | VPA | R$ 15,05 | Margem bruta | 46,07% |
 | Margem EBIT | 47,31% | Margem líquida | 28,10% |
 | ROE | 18,46% | ROIC | 9,15% |

@@ -1,7 +1,7 @@
 ---
 title: "📊 POMO4 · POMO3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/pomo3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de POMO4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `MARCOPOLO S.A.` · setor: Máquinas, Equipamentos, Veículos e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 3,21 (08/12/2026) | Valor de mercado | R$ 3,9 bi |
-| P/L | 3,66 | P/VP | 0,91 |
-| EV/EBITDA | 4,23 | EV/EBIT | 4,85 |
-| P/EBIT | 3,31 | PSR | 0,44 |
-| P/Ativo | 0,39 | P/Capital de giro | 1,43 |
-| Dividend yield (pago em 12 meses) | 28,99% | LPA | R$ 0,86 |
+| Cotação | R$ 3,05 (09/12/2026) | Valor de mercado | R$ 3,7 bi |
+| P/L | 3,50 | P/VP | 0,88 |
+| EV/EBITDA | 4,11 | EV/EBIT | 4,71 |
+| P/EBIT | 3,18 | PSR | 0,42 |
+| P/Ativo | 0,37 | P/Capital de giro | 1,37 |
+| Dividend yield (pago em 12 meses) | 30,25% | LPA | R$ 0,86 |
 | VPA | R$ 3,44 | Margem bruta | 22,79% |
 | Margem EBIT | 13,20% | Margem líquida | 11,97% |
 | ROE | 24,98% | ROIC | 12,67% |

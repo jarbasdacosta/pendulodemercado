@@ -1,14 +1,14 @@
 ---
 title: "📊 GMAT3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de GMAT3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `GRUPO MATEUS S.A.` · setor: Emp. Adm. Part. - Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h33 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h33 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,23 (08/12/2026) | Valor de mercado | R$ 9,7 bi |
-| P/L | 4,26 | P/VP | 0,85 |
-| EV/EBITDA | 4,17 | EV/EBIT | 5,60 |
-| P/EBIT | 5,01 | PSR | 0,24 |
-| P/Ativo | 0,39 | P/Capital de giro | 1,62 |
+| Cotação | R$ 4,10 (09/12/2026) | Valor de mercado | R$ 9,4 bi |
+| P/L | 4,13 | P/VP | 0,82 |
+| EV/EBITDA | 4,05 | EV/EBIT | 5,44 |
+| P/EBIT | 4,86 | PSR | 0,23 |
+| P/Ativo | 0,38 | P/Capital de giro | 1,57 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,99 |
 | VPA | R$ 5,00 | Margem bruta | 22,86% |
 | Margem EBIT | 4,79% | Margem líquida | 5,63% |

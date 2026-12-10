@@ -1,14 +1,14 @@
 ---
 title: "📊 IFCM3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de IFCM3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `INFRACOMMERCE CXAAS S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 00h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 00h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,13 +39,13 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 0,75 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
-| P/L | — | P/VP | 0,16 |
+| Cotação | R$ 0,68 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | — | P/VP | 0,14 |
 | EV/EBITDA | — | EV/EBIT | — |
 | P/EBIT | — | PSR | 0,03 |
 | P/Ativo | 0,02 | P/Capital de giro | 0,08 |

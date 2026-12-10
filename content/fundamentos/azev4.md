@@ -1,7 +1,7 @@
 ---
 title: "📊 AZEV4 · AZEV3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/azev3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de AZEV4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `AZEVEDO E TRAVASSOS S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,16 +40,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 0,60 (08/12/2026) | Valor de mercado | R$ 0,4 bi |
-| P/L | — | P/VP | 3,77 |
+| Cotação | R$ 0,64 (09/12/2026) | Valor de mercado | R$ 0,5 bi |
+| P/L | — | P/VP | 4,81 |
 | EV/EBITDA | — | EV/EBIT | — |
-| P/EBIT | — | PSR | 0,61 |
-| P/Ativo | 0,33 | P/Capital de giro | 92,65 |
+| P/EBIT | — | PSR | 0,78 |
+| P/Ativo | 0,42 | P/Capital de giro | 118,03 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,00 |
 | VPA | R$ 0,93 | Margem bruta | 16,61% |
 | Margem EBIT | −47,22% | Margem líquida | 0,00% |

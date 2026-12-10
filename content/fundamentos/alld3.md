@@ -1,14 +1,14 @@
 ---
 title: "📊 ALLD3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ALLD3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `ALLIED TECNOLOGIA S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h24 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h24 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 7,67 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 7,60 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | — | P/VP | 0,00 |
 | EV/EBITDA | −0,86 | EV/EBIT | −1,06 |
 | P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 5.070,59% | LPA | R$ 0,00 |
+| Dividend yield (pago em 12 meses) | 5.117,29% | LPA | R$ 0,00 |
 | VPA | R$ 16.761,70 | Margem bruta | 12,36% |
 | Margem EBIT | 3,20% | Margem líquida | 0,00% |
 | ROE | 0,00% | ROIC | 8,36% |

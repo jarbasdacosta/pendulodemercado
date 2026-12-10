@@ -1,7 +1,7 @@
 ---
 title: "📊 RENT4 · RENT3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/rent3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de RENT4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `LOCALIZA RENT A CAR S.A.` · setor: Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 20h21 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 20h21 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 26,80 (08/12/2026) | Valor de mercado | R$ 30,3 bi |
-| P/L | 7,05 | P/VP | 1,10 |
-| EV/EBITDA | 4,11 | EV/EBIT | 6,44 |
-| P/EBIT | 3,04 | PSR | 0,63 |
-| P/Ativo | 0,33 | P/Capital de giro | 6,93 |
-| Dividend yield (pago em 12 meses) | 7,23% | LPA | R$ 3,88 |
+| Cotação | R$ 27,18 (09/12/2026) | Valor de mercado | R$ 30,6 bi |
+| P/L | 7,14 | P/VP | 1,11 |
+| EV/EBITDA | 4,13 | EV/EBIT | 6,48 |
+| P/EBIT | 3,07 | PSR | 0,64 |
+| P/Ativo | 0,34 | P/Capital de giro | 7,01 |
+| Dividend yield (pago em 12 meses) | 7,15% | LPA | R$ 3,88 |
 | VPA | R$ 24,95 | Margem bruta | 28,08% |
 | Margem EBIT | 20,81% | Margem líquida | 8,96% |
 | ROE | 15,57% | ROIC | 10,70% |

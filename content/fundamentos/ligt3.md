@@ -1,14 +1,14 @@
 ---
 title: "📊 LIGT3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de LIGT3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `LIGHT S.A.` · setor: Emp. Adm. Part. - Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h47 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h47 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,55 (08/12/2026) | Valor de mercado | R$ 4,1 bi |
-| P/L | — | P/VP | 0,36 |
-| EV/EBITDA | 7,31 | EV/EBIT | 26,67 |
-| P/EBIT | 10,92 | PSR | 0,26 |
-| P/Ativo | 0,13 | P/Capital de giro | 2,54 |
+| Cotação | R$ 2,42 (09/12/2026) | Valor de mercado | R$ 3,9 bi |
+| P/L | — | P/VP | 0,35 |
+| EV/EBITDA | 7,16 | EV/EBIT | 26,12 |
+| P/EBIT | 10,36 | PSR | 0,25 |
+| P/Ativo | 0,13 | P/Capital de giro | 2,41 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,00 |
 | VPA | R$ 7,01 | Margem bruta | 16,25% |
 | Margem EBIT | 2,38% | Margem líquida | 0,00% |

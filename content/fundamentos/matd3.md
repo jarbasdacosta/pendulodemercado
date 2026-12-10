@@ -1,14 +1,14 @@
 ---
 title: "📊 MATD3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MATD3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `HOSPITAL MATER DEI S.A.` · setor: Serviços Médicos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,10 (08/12/2026) | Valor de mercado | R$ 1,7 bi |
-| P/L | 10,06 | P/VP | 1,09 |
-| EV/EBITDA | 4,45 | EV/EBIT | 5,68 |
-| P/EBIT | 3,99 | PSR | 0,70 |
-| P/Ativo | 0,41 | P/Capital de giro | 1,99 |
-| Dividend yield (pago em 12 meses) | 2,94% | LPA | R$ 0,51 |
+| Cotação | R$ 5,13 (09/12/2026) | Valor de mercado | R$ 1,7 bi |
+| P/L | 10,12 | P/VP | 1,09 |
+| EV/EBITDA | 4,47 | EV/EBIT | 5,70 |
+| P/EBIT | 4,02 | PSR | 0,70 |
+| P/Ativo | 0,41 | P/Capital de giro | 2,00 |
+| Dividend yield (pago em 12 meses) | 2,93% | LPA | R$ 0,51 |
 | VPA | R$ 4,69 | Margem bruta | 30,75% |
 | Margem EBIT | 17,49% | Margem líquida | 6,94% |
 | ROE | 10,81% | ROIC | 12,23% |

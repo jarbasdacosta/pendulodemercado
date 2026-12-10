@@ -1,14 +1,14 @@
 ---
 title: "📊 MEAL3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MEAL3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `INTERNATIONAL MEAL COMPANY ALIMENTACAO S.A.` · setor: Alimentos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 19h36 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 19h36 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 0,80 (08/12/2026) | Valor de mercado | R$ 25,2 bi |
-| P/L | — | P/VP | 33,70 |
-| EV/EBITDA | 125,44 | EV/EBIT | 770,73 |
-| P/EBIT | 764,93 | PSR | 15,62 |
-| P/Ativo | 13,04 | P/Capital de giro | — |
+| Cotação | R$ 0,78 (09/12/2026) | Valor de mercado | R$ 24,6 bi |
+| P/L | — | P/VP | 32,85 |
+| EV/EBITDA | 122,33 | EV/EBIT | 751,61 |
+| P/EBIT | 745,81 | PSR | 15,23 |
+| P/Ativo | 12,71 | P/Capital de giro | — |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,00 |
 | VPA | R$ 0,02 | Margem bruta | 33,99% |
 | Margem EBIT | 2,04% | Margem líquida | 0,00% |

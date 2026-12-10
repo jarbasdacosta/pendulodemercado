@@ -1,14 +1,14 @@
 ---
 title: "📊 ORVR3"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ORVR3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `ORIZON VALORIZAÇÃO DE RESÍDUOS S.A.` · setor: Saneamento, Serv. Água e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 23h29 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 23h29 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 18,29 (08/12/2026) | Valor de mercado | R$ 10,0 bi |
-| P/L | 181,57 | P/VP | 2,06 |
-| EV/EBITDA | 16,79 | EV/EBIT | 29,59 |
-| P/EBIT | 23,38 | PSR | 4,35 |
-| P/Ativo | 0,85 | P/Capital de giro | 6,95 |
+| Cotação | R$ 18,37 (09/12/2026) | Valor de mercado | R$ 10,1 bi |
+| P/L | 182,37 | P/VP | 2,07 |
+| EV/EBITDA | 16,85 | EV/EBIT | 29,69 |
+| P/EBIT | 23,48 | PSR | 4,37 |
+| P/Ativo | 0,85 | P/Capital de giro | 6,98 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,10 |
 | VPA | R$ 8,89 | Margem bruta | 34,46% |
 | Margem EBIT | 18,62% | Margem líquida | 2,40% |

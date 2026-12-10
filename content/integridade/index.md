@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **09/12/2026**, com 55 tabelas no acervo · página gerada em 10/12/2026 03:22*
+*Pregão conferido: **09/12/2026**, com 58 tabelas no acervo · página gerada em 10/12/2026 08:17*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -16,14 +16,14 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 
 | o que | situação |
 |---|---|
-| Tabelas do boletim conferidas | **49** de 55 guardadas |
+| Tabelas do boletim conferidas | **52** de 58 guardadas |
 | Tabelas incompletas | **nenhuma** |
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 666 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 10/12 03:22 |
+| Página escrita mais recentemente | 10/12 08:17 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -32,7 +32,7 @@ A B3 publica, no próprio boletim, a lista de tickers de cada tabela. Essa lista
 
 A conferência é por **conjunto**, não por contagem de linhas: várias tabelas trazem muitas linhas para o mesmo ticker. Ticker faltando é fatia da tabela que nunca chegou — foi assim que a tabela de negócios de ações ficou semanas com 22 mil tickers ausentes sem ninguém notar. O que isto **não** prova é que todas as linhas de cada ticker vieram: com o que a B3 publica, cobertura de conjunto é o teto do que dá para afirmar.
 
-### Completas (49)
+### Completas (52)
 
 Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repetem aqui.
 
@@ -40,6 +40,7 @@ Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repet
 |---|---:|---:|---:|
 | `AnalyticalFramework2` | 1 | 1 | 1 |
 | `BTBLendingOpenPosition` | 993 | 993 | 993 |
+| `BTBLoanBalance` | 4.754 | 1.660 | 1.660 |
 | `BTBTrade` | 49.007 | 560 | 560 |
 | `CNLDistrionCoffeLocation` | 1 | 1 | 1 |
 | `CNLHarvestCoffeApprov` | 1 | 1 | 1 |
@@ -80,10 +81,12 @@ Bateram exatamente com o alvo da B3. As incompletas estão acima e não se repet
 | `OTCRegistrationWCCP` | 4 | 4 | 4 |
 | `OpenPositionsEquities` | 39.683 | 39.683 | 39.683 |
 | `ProventionCreditVariable` | 33 | 33 | 33 |
+| `Register` | 15 | 15 | 15 |
 | `Renewals` | 150.590 | 715 | 715 |
 | `SaleOff` | 12 | 12 | 12 |
 | `SharesInvesVolum` | 5 | 5 | 5 |
 | `SharesInvesVolumMonthly` | 5 | 5 | 5 |
+| `Stock` | 43 | 43 | 43 |
 | `StocksOperationSummary` | 55 | 55 | 55 |
 | `SwapFlex` | 1 | 1 | 1 |
 | `ValidLotsSettle` | 1 | 1 | 1 |
@@ -113,10 +116,10 @@ Pregão mais recente declarado por alguma página: **09/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `autopsias/index.md` | 19/11 14:39 | 20.5 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 17.4 |
-| `espectro/index.md` | 04/12 21:10 | 5.3 |
-| `ofertas.md` | 05/12 07:15 | 4.8 |
+| `autopsias/index.md` | 19/11 14:39 | 20.7 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 17.6 |
+| `espectro/index.md` | 04/12 21:10 | 5.5 |
+| `ofertas.md` | 05/12 07:15 | 5.0 |
 
 ### Página sem data de dado declarada
 
@@ -210,9 +213,9 @@ Barras de 1 minuto dos contratos de índice, montadas dos negócios individuais 
 
 | o que | situação |
 |---|---|
-| Pregões arquivados | **34**, de 19/10/2026 a 08/12/2026 |
-| Tamanho | 712 KB |
-| Pregões parciais | **5** |
+| Pregões arquivados | **35**, de 19/10/2026 a 09/12/2026 |
+| Tamanho | 727 KB |
+| Pregões parciais | **6** |
 | Dias úteis sem arquivo na faixa | **1** |
 
 A B3 mantém esses arquivos por cerca de 21 pregões. O acervo só cresce para frente: o que não for guardado a tempo some, e por isso ele começa em 19/10/2026 e não antes.
@@ -226,6 +229,7 @@ A B3 mantém esses arquivos por cerca de 21 pregões. O acervo só cresce para f
 | 05/11/2026 | `WINZ26` | 10:24 | 18:31 |
 | 25/11/2026 | `WINZ26` | 09:47 | 18:31 |
 | 08/12/2026 | `WINZ26` | 09:03 | 14:12 |
+| 09/12/2026 | `WINZ26` | 10:09 | 18:31 |
 
 **Dia útil sem arquivo:** 28/10/2026. Houve pregão nesse dia — ele está no boletim diário —, mas o arquivo de negócios não existe no site da B3. Não é falha de coleta.
 
@@ -254,7 +258,7 @@ Derivativos com preço diferente: `BITZ26`, `DITF31`, `ETRZ26`, `SOLZ26`.
 
 ### 4 arquivos em alarme
 
-Medido em 10/12/2026 às 03h22: **2.483 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 09/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 10/12/2026 às 08h17: **2.486 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 09/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -280,26 +284,26 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 ## 7 · Grade M15 do MT5
 
-**0 barra(s) fora do lugar** em 0 de 27 arquivos M15 · medido em 10/12/2026 às 03h23
+**0 barra(s) fora do lugar** em 0 de 27 arquivos M15 · medido em 10/12/2026 às 08h17
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 
 
 ## 8 · Fundamentos: balanços da CVM
 
-**1.228 companhias, 42.800 trimestres até o 3T26 · 259 tickers com página · arquivo mais novo da CVM (DFP 2025) de 09/12/2026 às 10h52 · medido em 09/12/2026 às 18h23**
+**1.228 companhias, 42.800 trimestres até o 3T26 · 259 tickers com página · arquivo mais novo da CVM (DFP 2025) de 09/12/2026 às 10h52 · medido em 10/12/2026 às 08h17**
 
 A página Fundamentos lê os balanços que as companhias entregam à CVM. Esta seção diz o que, nesses arquivos, veio errado da fonte e o que a camada de dados fez com isso. As regras moram no `fundamentos_trim` e no `fundamentos_motor`; aqui elas são só contadas.
 
-**O que não está conferido:** a CVM não republica o arquivo a cada entrega. O ITR 2026 em uso é de 06/12/2026 às 07h50 e traz entregas até 04/12/2026. O sistema de entregas da CVM (RAD) é consultado a cada rodada — a última em 09/12/2026 às 18h22 — e o que foi entregue depois disso aparece abaixo como pendente, com data e hora. Os números de uma entrega pendente só entram quando a CVM publicar o arquivo de novo, e até lá a página do ticker mostra o trimestre anterior sem avisar.
+**O que não está conferido:** a CVM não republica o arquivo a cada entrega. O ITR 2026 em uso é de 06/12/2026 às 07h50 e traz entregas até 04/12/2026. O sistema de entregas da CVM (RAD) é consultado a cada rodada — a última em 10/12/2026 às 08h17 — e o que foi entregue depois disso aparece abaixo como pendente, com data e hora. Os números de uma entrega pendente só entram quando a CVM publicar o arquivo de novo, e até lá a página do ticker mostra o trimestre anterior sem avisar.
 
 | conferência | resultado |
 |---|---|
-| Arquivo da CVM | ITR 2026 de 06/12/2026 às 07h50; DFP 2026 de 06/12/2026 às 07h15; DFP 2025 de 09/12/2026 às 10h52 · o mais novo há 0 dia(s) · última pergunta à CVM em 09/12/2026 às 18h22 · entrega mais recente: 04/12/2026 |
+| Arquivo da CVM | ITR 2026 de 06/12/2026 às 07h50; DFP 2026 de 06/12/2026 às 07h15; DFP 2025 de 09/12/2026 às 10h52 · o mais novo há 0 dia(s) · última pergunta à CVM em 10/12/2026 às 08h17 · entrega mais recente: 04/12/2026 |
 | Ativo total igual ao passivo total | **7** entrega(s) com diferença em 42.800 · nenhuma no último trimestre de ticker com página |
 | Escala trocada pela empresa (a entrega vai e volta 1.000 vezes): corrigida | 337 entregas em 84 companhias multiplicadas por 1.000 · com página: PDTC3, PGMN3, PINE3, PINE4, SAUD3, TECN3 |
 | Escala que muda num sentido só (estreia de holding, ou erro que a regra não decide): não corrigida | 101 companhias · conferidas uma a uma e achadas reais: B1003, CCTY3 · com página, só em trimestres antigos (aparecem apenas na planilha da série): HBSA3, WEST3, VAMO3 |
-| Entregas no RAD (sistema onde as companhias entregam) contra o arquivo aberto | 660 documentos ativos de ITR e DFP entregues desde 11/09/2026 · 659 de 660 (99,8%) achados no arquivo aberto pelo número do documento · o arquivo aberto perdeu 1 · **0 pendente(s)** · consultado em 09/12/2026 às 18h22 |
+| Entregas no RAD (sistema onde as companhias entregam) contra o arquivo aberto | 661 documentos ativos de ITR e DFP entregues desde 11/09/2026 · 659 de 660 (99,8%) achados no arquivo aberto pelo número do documento · o arquivo aberto perdeu 1 · **1 pendente(s)** · com página: TPIS3 · consultado em 10/12/2026 às 08h17 |
 | Fora do modelo Fleuriet no último balanço de cada companhia (inclui as que pararam de entregar) | instituição financeira: 211 · plano de contas fora do padrão das empresas não financeiras: 6 · balanço na CVM com ativo diferente do passivo: 4 |
 | DRE do trimestre: subtração de acumulados contra a linha que a empresa declara | receita diverge em 1.369 de 21.151 (6,5%) · lucro diverge em 1.887 de 20.964 (9,0%) · vale a linha declarada; a diferença é reapresentação ou mudança de entidade |
 
@@ -319,6 +323,7 @@ Entregas no RAD que o arquivo aberto ainda não tem (pendentes) ou não tem mais
 
 | companhia | ticker | tipo | trimestre | entregue em | versão | situação |
 |---|---|---|---|---|---:|---|
+| TPI - TRIUNFO PARTICIP. E INVEST. S.A. | TPIS3 | ITR | 2T26 | 09/12/2026 às 19h47 | 1 (apresentação) | pendente |
 | ALTHAIA S.A. INDÚSTRIA FARMACÊUTICA | — | ITR | 3T26 | 09/11/2026 às 19h09 | 1 (apresentação) | **perdida** |
 
 Tickers com página e escala que muda num sentido só:
@@ -340,17 +345,17 @@ Estes eventos ficam aqui e não na Linha do Tempo, que é o journal de mercado.
 | conferência | situação agora | desde |
 |---|---|---|
 | Boletim contra o arquivo consolidado da B3 | sem divergência | 06/12/2026 14:47 |
-| Conteúdo fora da curva — magro é o arquivo do dia abaixo da metade da mediana e também do menor dos dez pregões anteriores | divergência em: ConsolidatedTradesEquities | 08/12/2026 03:19 |
+| Conteúdo fora da curva — magro é o arquivo do dia abaixo da metade da mediana e também do menor dos dez pregões anteriores | sem divergência | 10/12/2026 03:23 |
 | Fundamentos: balanços da CVM | sem divergência | 09/12/2026 16:49 |
 | Grade M15 do MT5 | sem divergência | 09/12/2026 19:09 |
 | Páginas declarando pregão que não existiu | sem divergência | 02/12/2026 10:35 |
 | Páginas sem data no cabeçalho | sem divergência | 02/12/2026 19:06 |
-| Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) | 09/12/2026 08:41 |
+| Régua de linhas em todo o acervo | divergência em: BTBLendingOpenPosition 09/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) | 10/12/2026 03:23 |
 | Sinal de que o pregão aconteceu — só em 2 tabelas: OpenPositionsEquities, ConsolidatedTradesDerivatives | sem divergência | 02/12/2026 10:23 |
 | Tabelas incompletas | sem divergência | 06/12/2026 15:26 |
 | Tabelas sem alvo publicado pela B3 | divergência em: AverageChart, DIover, INDEXES, IndicesB3, Previa, PreviaQuadrimestral | 06/12/2026 14:47 |
 
-**37 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
+**39 mudança(s) registrada(s)**, a mais antiga de 02/12/2026 10:23. [**Ver o que mudou e quando**](eventos) — a lista inteira, do mais recente para o mais antigo, com planilha para baixar.
 
 ## Como isto é medido
 

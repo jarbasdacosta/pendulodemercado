@@ -1,14 +1,14 @@
 ---
 title: "📊 MGEL4"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MGEL4, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MANGELS INDUSTRIAL S.A.` · setor: Emp. Adm. Part. - Metalurgia e Siderurgia*
 
-*Balanço de 30/06/2026 (2T26), entregue à CVM em 13/08/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/06/2026 (2T26), entregue à CVM em 13/08/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Péssima · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo IV) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,15 +41,15 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/06/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/06/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,06 (08/12/2026) | Valor de mercado | R$ 0,0 bi |
-| P/L | 0,73 | P/VP | 0,48 |
-| EV/EBITDA | 4,99 | EV/EBIT | 6,27 |
-| P/EBIT | 0,34 | PSR | 0,03 |
+| Cotação | R$ 5,00 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | 0,72 | P/VP | 0,47 |
+| EV/EBITDA | 4,99 | EV/EBIT | 6,26 |
+| P/EBIT | 0,33 | PSR | 0,03 |
 | P/Ativo | 0,04 | P/Capital de giro | — |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 6,95 |
 | VPA | R$ 10,54 | Margem bruta | 13,09% |

@@ -1,7 +1,7 @@
 ---
 title: "📊 IGTI11 · IGTI3 · IGTI4"
-date: 2026-12-09
-pregao: 2026-12-08
+date: 2026-12-10
+pregao: 2026-12-09
 aliases: [fundamentos/igti3, fundamentos/igti4]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de IGTI11, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `IGUATEMI S.A.` · setor: Emp. Adm. Part. - Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 19h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 08/12/2026 · página gerada em 09/12/2026 18:22*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 19h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 08/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 23,22 (08/12/2026) | Valor de mercado | R$ 6,5 bi |
-| P/L | 12,61 | P/VP | 1,22 |
-| EV/EBITDA | 5,03 | EV/EBIT | 5,57 |
-| P/EBIT | 4,39 | PSR | 4,18 |
-| P/Ativo | 0,65 | P/Capital de giro | 3,16 |
-| Dividend yield (pago em 12 meses) | 3,06% | LPA | R$ 0,43 |
+| Cotação | R$ 23,25 (09/12/2026) | Valor de mercado | R$ 6,9 bi |
+| P/L | 13,24 | P/VP | 1,28 |
+| EV/EBITDA | 5,22 | EV/EBIT | 5,79 |
+| P/EBIT | 4,61 | PSR | 4,39 |
+| P/Ativo | 0,68 | P/Capital de giro | 3,32 |
+| Dividend yield (pago em 12 meses) | 2,91% | LPA | R$ 0,43 |
 | VPA | R$ 4,46 | Margem bruta | 73,58% |
 | Margem EBIT | 95,26% | Margem líquida | 33,15% |
 | ROE | 9,64% | ROIC | 13,79% |
