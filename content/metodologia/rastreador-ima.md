@@ -5,7 +5,7 @@ tags: [metodologia]
 description: "O que foi testado para seguir tendência com o ζ de 15 min e a regra que foi a teste ao vivo"
 ---
 
-*Atualizado em 10/12/2026 às 18h15. Ano a ano e risco lidos do estudo `candidato_f90_v1.csv` (rodado em 09/12/2026 às 08h35); situação ao vivo do `entradas.json`. Pontos de WIN, já com 15 pontos de custo por operação (ida e volta); R$ 0,20 por ponto por contrato.*
+*Atualizado em 10/12/2026 às 18h25. Ano a ano e risco lidos do estudo `candidato_f90_v1.csv` (rodado em 09/12/2026 às 08h35); situação ao vivo do `entradas.json`. Pontos de WIN, já com 15 pontos de custo por operação (ida e volta); R$ 0,20 por ponto por contrato.*
 
 ## 📈 +34.529 pontos de WIN em 152 operações
 
