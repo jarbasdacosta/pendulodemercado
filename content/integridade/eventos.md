@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*39 mudança(s) registrada(s) · página escrita em 10/12/2026 08:17*
+*40 mudança(s) registrada(s) · página escrita em 10/12/2026 08:42*
 
-<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (11 KB)</a>
+<a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (12 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 10/12/2026 08:42 | Régua de linhas em todo o acervo | divergência em: BTBLendingOpenPosition 09/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) → divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) | 2.486 arquivos de 68 tabelas medidos · 3 em alarme · 31 perda(s) definitiva(s) · 17 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 10/12/2026 às 08h42 |
 | 10/12/2026 03:23 | Conteúdo fora da curva | divergência em: ConsolidatedTradesEquities → sem divergência | pregão 09/12/2026 · abaixo da metade da mediana e também do menor dos dez pregões de referência |
 | 10/12/2026 03:23 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido) → divergência em: BTBLendingOpenPosition 09/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) | 2.483 arquivos de 68 tabelas medidos · 4 em alarme · 31 perda(s) definitiva(s) · 17 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 10/12/2026 às 03h22 |
 | 09/12/2026 19:09 | Grade M15 do MT5 | divergência em: IBOV → sem divergência | 0 barra(s) fora do lugar em 0 de 27 arquivos · medido em 09/12/2026 às 19h09 |

@@ -4,7 +4,7 @@ date: 2026-12-10
 pregao: 2026-12-09
 ---
 
-*Curva da B3 de 09/12/2026 · Focus de 04/12/2026 · atualizado em 10/12/2026 03:21*
+*Curva da B3 de 09/12/2026 · Focus de 04/12/2026 · atualizado em 10/12/2026 08:40*
 
 
 <!-- NOTAS-INICIO -->
