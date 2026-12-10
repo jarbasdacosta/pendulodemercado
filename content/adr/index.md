@@ -4,7 +4,7 @@ date: 2026-12-10
 pregao: 2026-12-09
 ---
 
-*Dados da B3 de 09/12/2026 · atualizado em 10/12/2026 08:42*
+*Dados da B3 de 09/12/2026 · atualizado em 10/12/2026 19:07*
 
 
 <!-- NOTAS-INICIO -->

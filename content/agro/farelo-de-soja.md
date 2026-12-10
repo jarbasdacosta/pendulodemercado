@@ -3,14 +3,14 @@ title: "🌱 Farelo de soja · Soybean Meal (ZM, CBOT)"
 date: 2026-12-10
 ---
 
-*USDA de 11/2026 · CFTC de 01/12/2026 · página gerada em 10/12/2026 08:41*
+*USDA de 12/2026 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **302.609** (+2,91% contra 2025/26) e consumo de **298.159** (+3,30%), em mil t. O estoque final, 20.008, cobre **6,7% do consumo de um ano**; 78% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **302.643** (+2,78% contra 2025/26) e consumo de **298.134** (+3,42%), em mil t. O estoque final, 20.053, cobre **6,7% do consumo de um ano**; 81% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+149.044 contratos**, 25,75% da posição aberta. Nas últimas 156 semanas, 96% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 93%: nível histórico **muito comprados**.
 
@@ -24,11 +24,11 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, +2,91%, com 17 altas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +16,44%, com 5 altas maiores entre as 23 variações anteriores. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, +2,78%, com 18 altas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +16,44%, com 5 altas maiores entre as 23 variações anteriores. Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
-Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+Estimativa do USDA datada de **12/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
 ![Farelo de soja: produção, consumo e estoque/uso no mundo](graficos/agro_farelo-de-soja_mundo_20261201.png)
 
@@ -36,13 +36,13 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
 |---|---|---|---|---|---|
-| 2026/27 | 302.609 | 298.159 | 90.108 | 20.008 | 6,7% |
-| 2025/26 | 294.055 | 288.627 | 86.616 | 19.490 | 6,8% |
-| 2024/25 | 281.809 | 272.946 | 82.888 | 18.019 | 6,6% |
-| 2023/24 | 259.875 | 255.039 | 74.223 | 14.311 | 5,6% |
-| 2022/23 | 248.440 | 247.012 | 67.066 | 14.157 | 5,7% |
-| 2021/22 | 247.994 | 245.810 | 68.840 | 16.523 | 6,7% |
-| 2020/21 | 249.747 | 245.639 | 69.792 | 16.071 | 6,5% |
+| 2026/27 | 302.643 | 298.134 | 90.133 | 20.053 | 6,7% |
+| 2025/26 | 294.454 | 288.281 | 86.602 | 19.491 | 6,8% |
+| 2024/25 | 281.829 | 272.946 | 82.882 | 18.039 | 6,6% |
+| 2023/24 | 259.914 | 255.059 | 74.223 | 14.308 | 5,6% |
+| 2022/23 | 248.440 | 247.022 | 67.066 | 14.136 | 5,7% |
+| 2021/22 | 247.974 | 245.800 | 68.840 | 16.511 | 6,7% |
+| 2020/21 | 249.786 | 245.679 | 69.792 | 16.070 | 6,5% |
 | 2019/20 | 245.308 | 240.384 | 68.247 | 16.097 | 6,7% |
 | 2018/19 | 234.004 | 230.486 | 68.056 | 15.131 | 6,6% |
 | 2017/18 | 232.781 | 228.925 | 65.795 | 16.184 | 7,1% |
@@ -54,8 +54,8 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| China | 87.912 | 29,1% |
-| Estados Unidos | 59.693 | 19,7% |
+| China | 87.912 | 29,0% |
+| Estados Unidos | 59.459 | 19,6% |
 | Brasil | 50.011 | 16,5% |
 | Argentina | 33.495 | 11,1% |
 | União Europeia | 11.730 | 3,9% |
@@ -68,9 +68,9 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 |---|---|---|
 | Argentina | 30.000 | 33,3% |
 | Brasil | 27.300 | 30,3% |
-| Estados Unidos | 20.593 | 22,9% |
+| Estados Unidos | 20.593 | 22,8% |
+| Paraguai | 2.200 | 2,4% |
 | Bolívia | 2.025 | 2,2% |
-| Paraguai | 2.000 | 2,2% |
 | Turquia | 1.350 | 1,5% |
 
 
@@ -79,11 +79,11 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 | País | Mil t | Parte do mundo |
 |---|---|---|
 | China | 86.850 | 29,1% |
-| Estados Unidos | 39.946 | 13,4% |
+| Estados Unidos | 39.719 | 13,3% |
 | União Europeia | 31.567 | 10,6% |
 | Brasil | 23.000 | 7,7% |
 | México | 8.745 | 2,9% |
-| Vietnã | 8.250 | 2,8% |
+| Vietnã | 8.100 | 2,7% |
 
 
 **Estoque final**
@@ -91,11 +91,11 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 | País | Mil t | Parte do mundo |
 |---|---|---|
 | Brasil | 3.949 | 19,7% |
-| Argentina | 3.074 | 15,4% |
-| União Europeia | 1.588 | 7,9% |
+| Argentina | 3.047 | 15,2% |
+| União Europeia | 1.563 | 7,8% |
 | China | 1.255 | 6,3% |
 | Turquia | 717 | 3,6% |
-| Vietnã | 615 | 3,1% |
+| Vietnã | 665 | 3,3% |
 
 
 ### O Brasil nas contas do USDA
@@ -114,7 +114,23 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ### Revisões do USDA
 
-Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+Na coleta de 10/12/2026 o USDA mudou **139 número(s)** desta commodity (arquivo do USDA de 10/12/2026). Os maiores, em mil t:
+
+| País | Safra | Medida | Antes | Depois | Variação |
+|---|---|---|---|---|---|
+| Índia | 2026/27 | Consumo | 7.175 | 7.475 | +4,18% |
+| Vietnã | 2025/26 | Consumo | 7.545 | 7.245 | −3,98% |
+| Vietnã | 2025/26 | Importação | 5.600 | 5.300 | −5,36% |
+| Estados Unidos | 2026/27 | Produção | 59.693 | 59.459 | −0,39% |
+| União Europeia | 2025/26 | Importação | 20.300 | 20.070 | −1,13% |
+| Paraguai | 2026/27 | Produção | 2.727 | 2.954 | +8,32% |
+| Estados Unidos | 2026/27 | Consumo | 39.946 | 39.719 | −0,57% |
+| Índia | 2025/26 | Consumo | 7.155 | 7.380 | +3,14% |
+| Índia | 2026/27 | Exportação | 1.000 | 800 | −20,00% |
+| Paraguai | 2026/27 | Exportação | 2.000 | 2.200 | +10,00% |
+
+
+1 coleta(s) com revisão guardada(s) desde 04/12/2026.
 
 ## Compradores e vendedores — CFTC
 

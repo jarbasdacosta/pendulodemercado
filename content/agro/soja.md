@@ -3,14 +3,14 @@ title: "🌱 Soja · Soybeans (ZS, CBOT)"
 date: 2026-12-10
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 08:41*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **442.496** (+3,08% contra 2025/26) e consumo de **442.802** (+2,25%), em mil t. O estoque final, 123.503, cobre **27,9% do consumo de um ano**; 70% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **442.824** (+2,94% contra 2025/26) e consumo de **442.688** (+2,09%), em mil t. O estoque final, 124.059, cobre **28,0% do consumo de um ano**; 70% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **180.407 mil t** em 2025/26, +5,21% contra 2024/25.
 
@@ -65,11 +65,11 @@ Nada fora do comum pelos critérios abaixo.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, +3,08%, com 14 altas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +11,59%, com 11 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +5,21%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +13,35%, com 31 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, +2,94%, com 14 altas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +11,67%, com 11 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +5,21%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +13,35%, com 31 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,65%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,03%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
-Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+Estimativa do USDA datada de **12/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
 ![Soja: produção, consumo e estoque/uso no mundo](graficos/agro_soja_mundo_20261201.png)
 
@@ -77,13 +77,13 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
 |---|---|---|---|---|---|
-| 2026/27 | 442.496 | 442.802 | 192.551 | 123.503 | 27,9% |
-| 2025/26 | 429.260 | 433.053 | 186.628 | 124.982 | 28,9% |
-| 2024/25 | 428.232 | 412.128 | 184.330 | 126.013 | 30,6% |
-| 2023/24 | 396.536 | 383.864 | 177.845 | 115.094 | 30,0% |
-| 2022/23 | 378.210 | 366.880 | 171.761 | 101.768 | 27,7% |
-| 2021/22 | 360.631 | 366.118 | 154.421 | 93.698 | 25,6% |
-| 2020/21 | 369.626 | 367.134 | 165.176 | 98.839 | 26,9% |
+| 2026/27 | 442.824 | 442.688 | 193.105 | 124.059 | 28,0% |
+| 2025/26 | 430.157 | 433.634 | 187.024 | 125.110 | 28,9% |
+| 2024/25 | 428.299 | 412.120 | 184.330 | 126.058 | 30,6% |
+| 2023/24 | 396.536 | 383.914 | 177.845 | 115.024 | 30,0% |
+| 2022/23 | 378.210 | 366.880 | 171.761 | 101.747 | 27,7% |
+| 2021/22 | 360.631 | 366.093 | 154.421 | 93.671 | 25,6% |
+| 2020/21 | 369.626 | 367.184 | 165.176 | 98.789 | 26,9% |
 | 2019/20 | 341.728 | 360.259 | 165.823 | 95.214 | 26,4% |
 | 2018/19 | 363.451 | 345.646 | 149.222 | 114.250 | 33,1% |
 | 2017/18 | 343.632 | 340.282 | 153.403 | 99.744 | 29,3% |
@@ -99,7 +99,7 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 | Estados Unidos | 124.478 | 28,1% |
 | Argentina | 50.000 | 11,3% |
 | China | 21.000 | 4,7% |
-| Paraguai | 11.100 | 2,5% |
+| Paraguai | 11.500 | 2,6% |
 | Índia | 10.700 | 2,4% |
 
 
@@ -107,12 +107,12 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| Brasil | 118.000 | 61,3% |
-| Estados Unidos | 46.811 | 24,3% |
+| Brasil | 118.000 | 61,1% |
+| Estados Unidos | 47.355 | 24,5% |
 | Paraguai | 7.350 | 3,8% |
 | Argentina | 6.750 | 3,5% |
 | Canadá | 5.700 | 3,0% |
-| Uruguai | 2.800 | 1,5% |
+| Uruguai | 2.800 | 1,4% |
 
 
 **Consumo**
@@ -120,30 +120,30 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 | País | Mil t | Parte do mundo |
 |---|---|---|
 | China | 136.000 | 30,7% |
-| Estados Unidos | 78.758 | 17,8% |
+| Estados Unidos | 78.214 | 17,7% |
 | Brasil | 69.600 | 15,7% |
 | Argentina | 49.650 | 11,2% |
-| União Europeia | 16.370 | 3,7% |
-| Índia | 11.850 | 2,7% |
+| União Europeia | 16.320 | 3,7% |
+| Índia | 11.950 | 2,7% |
 
 
 **Estoque final**
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| China | 44.258 | 35,8% |
-| Brasil | 37.281 | 30,2% |
-| Argentina | 23.741 | 19,2% |
+| China | 44.258 | 35,7% |
+| Brasil | 37.381 | 30,1% |
+| Argentina | 23.730 | 19,1% |
 | Estados Unidos | 8.166 | 6,6% |
-| União Europeia | 1.300 | 1,1% |
-| México | 724 | 0,6% |
+| União Europeia | 1.236 | 1,0% |
+| Índia | 846 | 0,7% |
 
 
 ### O Brasil nas contas do USDA
 
 | Safra | Produção | Consumo | Exportação | Estoque final |
 |---|---|---|---|---|
-| 2026/27 | 186.000 | 69.600 | 118.000 | 37.281 |
+| 2026/27 | 186.000 | 69.600 | 118.000 | 37.381 |
 | 2025/26 | 180.500 | 66.900 | 114.460 | 37.881 |
 | 2024/25 | 172.500 | 62.162 | 103.142 | 37.688 |
 | 2023/24 | 154.500 | 58.255 | 104.170 | 29.761 |
@@ -155,7 +155,23 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ### Revisões do USDA
 
-Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+Na coleta de 10/12/2026 o USDA mudou **115 número(s)** desta commodity (arquivo do USDA de 10/12/2026). Os maiores, em mil t:
+
+| País | Safra | Medida | Antes | Depois | Variação |
+|---|---|---|---|---|---|
+| Paraguai | 2025/26 | Produção | 12.100 | 12.700 | +4,96% |
+| Estados Unidos | 2026/27 | Consumo | 78.758 | 78.214 | −0,69% |
+| Estados Unidos | 2026/27 | Exportação | 46.811 | 47.355 | +1,16% |
+| Paraguai | 2025/26 | Exportação | 8.200 | 8.600 | +4,88% |
+| Paraguai | 2026/27 | Produção | 11.100 | 11.500 | +3,60% |
+| Paraguai | 2026/27 | Consumo | 3.710 | 4.020 | +8,36% |
+| Índia | 2026/27 | Importação | 900 | 1.200 | +33,33% |
+| Paquistão | 2026/27 | Importação | 3.300 | 3.600 | +9,09% |
+| Canadá | 2026/27 | Estoque final | 399 | 663 | +66,17% |
+| Índia | 2025/26 | Produção | 11.027 | 11.291 | +2,39% |
+
+
+1 coleta(s) com revisão guardada(s) desde 04/12/2026.
 
 ## Brasil — CONAB
 

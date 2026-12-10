@@ -1,9 +1,9 @@
 ---
 title: Todos os sinais
-date: 2026-12-09
+date: 2026-12-10
 tags: [sinais]
 description: Histórico dos sinais de topo e fundo por tempo gráfico
-pregao: 2026-12-09
+pregao: 2026-12-10
 ---
 
 Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas com 🔥 = sinal **forte**. [← Voltar aos sinais de hoje](sinais-topo-fundo/)
@@ -48,7 +48,7 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 
 ## Diário
 
-Últimos 250 candles: 15 sinais, **3 fortes**.
+Últimos 250 candles: 13 sinais, **3 fortes**.
 
 | Candle | Tipo | Sinal | Força | Acerto (n) | vs. acaso |
 |---|---|---|---|---|---|
@@ -65,8 +65,6 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 | **21/05/2026** | 🟢 FUNDO | **[BT+RSI](tecnico/#diário)** — Bottom tail + RSI≤30 | 🔥 **FORTE** | **73%** <small>(40 casos)</small> | 3,2× |
 | 17/04/2026 | 🟠 TOPO (proteção) | **[TT+RSI](tecnico/#diário)** — Top tail + RSI≥70 | moderado | 35% <small>(58 casos)</small> | 1,6× |
 | 08/12/2025 | 🟠 TOPO (proteção) | **[TT+RSI](tecnico/#diário)** — Top tail + RSI≥70 | moderado | 35% <small>(58 casos)</small> | 1,6× |
-| 05/12/2025 | 🟠 TOPO (proteção) | **[FD+CCI](tecnico/#diário)** — Fechou fora→dentro da BB superior + CCI≥200 | moderado | 40% <small>(54 casos)</small> | 1,7× |
-| 05/12/2025 | 🟠 TOPO (proteção) | **[S180+CCI](tecnico/#diário)** — Bear 180 + CCI≥200 | moderado | 50% <small>(6 casos)</small> | 2,3× |
 
 ## H4
 
@@ -89,4 +87,4 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 
 *⚠ **não validado**: o sinal não passou no teste de robustez — exige lift ≥ 1,3 em cada metade da história e percentil ≥ 90 contra 300 deslocamentos aleatórios do próprio sinal. Continua publicado por transparência, com a ressalva.*
 
-*Atualizado em 09/12/2026 19:01 BRT.*
+*Atualizado em 10/12/2026 19:01 BRT.*

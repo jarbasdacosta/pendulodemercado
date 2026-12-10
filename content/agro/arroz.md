@@ -3,14 +3,14 @@ title: "🍚 Arroz · Rough Rice (ZR, CBOT)"
 date: 2026-12-10
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 08:41*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **533.185** (−2,28% contra 2025/26) e consumo de **535.905** (+1,02%), em mil t (beneficiado). O estoque final, 199.819, cobre **37,3% do consumo de um ano**; 89% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **531.339** (−2,84% contra 2025/26) e consumo de **535.935** (+0,73%), em mil t (beneficiado). O estoque final, 196.922, cobre **36,7% do consumo de um ano**; 85% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **11.076 mil t** em 2025/26, −13,17% contra 2024/25.
 
@@ -21,17 +21,17 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Fora do comum
 
-- **Produção mundial muito diferente da anterior**: para 2026/27 o USDA estima −2,28% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior.
+- **Produção mundial muito diferente da anterior**: para 2026/27 o USDA estima −2,84% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior.
 - **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −2,28%, com 1 queda maior entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +1,83%, com 19 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, −13,17%, com 4 quedas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +10,39%, com 17 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,46%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,05%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −2,84%, com 1 queda maior entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +1,47%, com 19 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, −13,17%, com 4 quedas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +10,39%, com 17 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,46%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de −0,05%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
-Estimativa do USDA datada de **11/2026**, em mil t (beneficiado). É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+Estimativa do USDA datada de **12/2026**, em mil t (beneficiado). É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
 ![Arroz: produção, consumo e estoque/uso no mundo](graficos/agro_arroz_mundo_20261201.png)
 
@@ -39,14 +39,14 @@ Estimativa do USDA datada de **11/2026**, em mil t (beneficiado). É a soma dos 
 
 | Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
 |---|---|---|---|---|---|
-| 2026/27 | 533.185 | 535.905 | 60.232 | 199.819 | 37,3% |
-| 2025/26 | 545.653 | 530.506 | 58.198 | 204.836 | 38,6% |
-| 2024/25 | 542.078 | 527.393 | 61.431 | 191.864 | 36,4% |
-| 2023/24 | 523.604 | 521.621 | 56.831 | 180.600 | 34,6% |
-| 2022/23 | 516.927 | 523.239 | 55.270 | 181.656 | 34,7% |
-| 2021/22 | 514.186 | 516.551 | 57.812 | 185.715 | 36,0% |
-| 2020/21 | 509.416 | 498.391 | 51.992 | 190.180 | 38,2% |
-| 2019/20 | 498.691 | 491.938 | 43.566 | 184.036 | 37,4% |
+| 2026/27 | 531.339 | 535.935 | 59.832 | 196.922 | 36,7% |
+| 2025/26 | 546.872 | 532.077 | 57.817 | 204.215 | 38,4% |
+| 2024/25 | 542.114 | 527.583 | 61.435 | 191.770 | 36,3% |
+| 2023/24 | 523.617 | 521.684 | 56.831 | 180.520 | 34,6% |
+| 2022/23 | 516.927 | 523.239 | 55.270 | 181.616 | 34,7% |
+| 2021/22 | 514.186 | 516.601 | 57.812 | 185.670 | 35,9% |
+| 2020/21 | 509.416 | 498.341 | 51.992 | 190.180 | 38,2% |
+| 2019/20 | 498.691 | 491.988 | 43.566 | 183.986 | 37,4% |
 | 2018/19 | 498.328 | 485.221 | 44.248 | 178.241 | 36,7% |
 | 2017/18 | 495.231 | 481.322 | 47.885 | 165.056 | 34,3% |
 
@@ -57,8 +57,8 @@ Estimativa do USDA datada de **11/2026**, em mil t (beneficiado). É a soma dos 
 
 | País | Mil t (beneficiado) | Parte do mundo |
 |---|---|---|
-| China | 147.000 | 27,6% |
-| Índia | 147.000 | 27,6% |
+| China | 147.000 | 27,7% |
+| Índia | 144.000 | 27,1% |
 | Bangladesh | 36.900 | 6,9% |
 | Indonésia | 33.600 | 6,3% |
 | Vietnã | 26.100 | 4,9% |
@@ -69,11 +69,11 @@ Estimativa do USDA datada de **11/2026**, em mil t (beneficiado). É a soma dos 
 
 | País | Mil t (beneficiado) | Parte do mundo |
 |---|---|---|
-| Índia | 23.000 | 38,2% |
-| Vietnã | 8.100 | 13,4% |
-| Tailândia | 7.300 | 12,1% |
-| Paquistão | 4.800 | 8,0% |
-| Camboja | 3.600 | 6,0% |
+| Índia | 23.000 | 38,4% |
+| Vietnã | 7.700 | 12,9% |
+| Tailândia | 7.300 | 12,2% |
+| Paquistão | 5.200 | 8,7% |
+| Camboja | 3.200 | 5,3% |
 | Estados Unidos | 2.477 | 4,1% |
 
 
@@ -81,11 +81,11 @@ Estimativa do USDA datada de **11/2026**, em mil t (beneficiado). É a soma dos 
 
 | País | Mil t (beneficiado) | Parte do mundo |
 |---|---|---|
-| China | 147.300 | 27,5% |
+| China | 146.800 | 27,4% |
 | Índia | 125.000 | 23,3% |
 | Bangladesh | 38.600 | 7,2% |
 | Indonésia | 35.000 | 6,5% |
-| Vietnã | 22.100 | 4,1% |
+| Vietnã | 21.900 | 4,1% |
 | Filipinas | 17.800 | 3,3% |
 
 
@@ -93,20 +93,20 @@ Estimativa do USDA datada de **11/2026**, em mil t (beneficiado). É a soma dos 
 
 | País | Mil t (beneficiado) | Parte do mundo |
 |---|---|---|
-| China | 106.500 | 53,3% |
-| Índia | 58.000 | 29,0% |
+| China | 106.500 | 54,1% |
+| Índia | 55.000 | 27,9% |
 | Tailândia | 3.947 | 2,0% |
 | Indonésia | 3.575 | 1,8% |
-| Filipinas | 2.598 | 1,3% |
-| Paquistão | 2.563 | 1,3% |
+| Filipinas | 2.998 | 1,5% |
+| Japão | 2.437 | 1,2% |
 
 
 ### O Brasil nas contas do USDA
 
 | Safra | Produção | Consumo | Exportação | Estoque final |
 |---|---|---|---|---|
-| 2026/27 | 7.400 | 7.300 | 1.400 | 689 |
-| 2025/26 | 7.600 | 7.350 | 1.400 | 1.039 |
+| 2026/27 | 7.400 | 7.300 | 1.400 | 671 |
+| 2025/26 | 7.532 | 7.350 | 1.400 | 1.021 |
 | 2024/25 | 8.675 | 7.400 | 1.370 | 1.189 |
 | 2023/24 | 7.199 | 7.200 | 969 | 336 |
 | 2022/23 | 6.822 | 7.125 | 1.146 | 342 |
@@ -117,7 +117,23 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ### Revisões do USDA
 
-Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+Na coleta de 10/12/2026 o USDA mudou **165 número(s)** desta commodity (arquivo do USDA de 10/12/2026). Os maiores, em mil t (beneficiado):
+
+| País | Safra | Medida | Antes | Depois | Variação |
+|---|---|---|---|---|---|
+| Índia | 2026/27 | Estoque final | 58.000 | 55.000 | −5,17% |
+| Índia | 2026/27 | Produção | 147.000 | 144.000 | −2,04% |
+| Índia | 2025/26 | Consumo | 121.103 | 122.233 | +0,93% |
+| Índia | 2025/26 | Produção | 154.024 | 155.154 | +0,73% |
+| Paquistão | 2026/27 | Produção | 9.400 | 10.200 | +8,51% |
+| Paquistão | 2025/26 | Estoque final | 2.643 | 2.108 | −20,24% |
+| China | 2026/27 | Consumo | 147.300 | 146.800 | −0,34% |
+| China | 2026/27 | Importação | 3.500 | 3.000 | −14,29% |
+| Vietnã | 2026/27 | Importação | 3.600 | 3.100 | −13,89% |
+| Paquistão | 2026/27 | Estoque final | 2.563 | 2.128 | −16,97% |
+
+
+1 coleta(s) com revisão guardada(s) desde 04/12/2026.
 
 ## Brasil — CONAB
 

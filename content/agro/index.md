@@ -4,7 +4,7 @@ date: 2026-12-10
 pregao: 2026-12-09
 ---
 
-*Dados da B3 de 09/12/2026 · CFTC de 01/12/2026 · página gerada em 10/12/2026 08:42*
+*Dados da B3 de 09/12/2026 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
 
 
 <!-- NOTAS-INICIO -->
@@ -33,7 +33,7 @@ produção, estoque e fundos, fica na página dela.
 | [🌱 Soja](soja) | US\$ 27,99 (+0,40%) · SJC | plana | **neutros** · 56% da série · 3 anos: 77% | nada |
 | [🌱 Farelo de soja](farelo-de-soja) | — | — | **muito comprados** · 93% da série · 3 anos: 96% | Fundos num extremo |
 | [🌱 Óleo de soja](oleo-de-soja) | — | — | **vendidos** · 32% da série · 3 anos: 39% | nada |
-| [🌽 Milho](milho) | R\$ 68,38 (−0,71%) · CCM | sobe 18,0% | **vendidos** · 25% da série · 3 anos: 46% | nada |
+| [🌽 Milho](milho) | R\$ 68,38 (−0,71%) · CCM | sobe 18,0% | **vendidos** · 25% da série · 3 anos: 46% | Produção mundial muito diferente da anterior |
 | [🌾 Trigo](trigo) | — | — | **vendidos** · 19% da série · 3 anos: 37% | nada |
 | [🍚 Arroz](arroz) | — | — | **muito comprados** · 95% da série · 3 anos: 90% | Produção mundial muito diferente da anterior; Fundos num extremo |
 | [🍬 Açúcar](acucar) | R\$ 3.177,50 (−0,08%) · ETH | vira no meio (safra) | **neutros** · 64% da série · 3 anos: 90% | nada |

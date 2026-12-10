@@ -3,14 +3,14 @@ title: "🌾 Trigo · Chicago SRW Wheat (ZW, CBOT)"
 date: 2026-12-10
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025 · CFTC de 01/12/2026 · página gerada em 10/12/2026 08:41*
+*USDA de 12/2026 · CONAB, safra 2025 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **827.505** (−1,96% contra 2025/26) e consumo de **824.737** (+0,83%), em mil t. O estoque final, 280.818, cobre **34,0% do consumo de um ano**; 59% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **829.158** (−1,74% contra 2025/26) e consumo de **824.818** (+0,86%), em mil t. O estoque final, 282.943, cobre **34,3% do consumo de um ano**; 59% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **5.740 mil t** em 2025, −23,84% contra 2024.
 
@@ -26,11 +26,11 @@ Nada fora do comum pelos critérios abaixo.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −1,96%, com 6 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,54%, com 12 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, −23,84%, com 8 quedas maiores entre as 47 variações anteriores, e produção do Brasil (CONAB) em 3 safras, −46,94%, com 3 quedas maiores entre as 45 variações anteriores; revisão de safra da CONAB maior que 9,24%, que é o corte abaixo do qual ficaram 90% das 98 revisões desde 2017 (a última foi de −1,26%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −1,74%, com 6 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,75%, com 12 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, −23,84%, com 8 quedas maiores entre as 47 variações anteriores, e produção do Brasil (CONAB) em 3 safras, −46,94%, com 3 quedas maiores entre as 45 variações anteriores; revisão de safra da CONAB maior que 9,24%, que é o corte abaixo do qual ficaram 90% das 98 revisões desde 2017 (a última foi de −1,26%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
-Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+Estimativa do USDA datada de **12/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
 ![Trigo: produção, consumo e estoque/uso no mundo](graficos/agro_trigo_mundo_20261201.png)
 
@@ -38,11 +38,11 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
 |---|---|---|---|---|---|
-| 2026/27 | 827.505 | 824.737 | 208.658 | 280.818 | 34,0% |
-| 2025/26 | 844.029 | 817.930 | 226.030 | 282.858 | 34,6% |
-| 2024/25 | 799.022 | 799.105 | 210.856 | 260.421 | 32,6% |
-| 2023/24 | 791.592 | 797.020 | 221.626 | 269.873 | 33,9% |
-| 2022/23 | 790.286 | 781.675 | 222.143 | 274.082 | 35,1% |
+| 2026/27 | 829.158 | 824.818 | 208.458 | 282.943 | 34,3% |
+| 2025/26 | 843.804 | 817.778 | 226.362 | 282.850 | 34,6% |
+| 2024/25 | 799.000 | 798.708 | 210.842 | 260.886 | 32,7% |
+| 2023/24 | 791.592 | 797.015 | 221.626 | 269.859 | 33,9% |
+| 2022/23 | 790.286 | 781.695 | 222.143 | 274.062 | 35,1% |
 | 2021/22 | 780.860 | 787.911 | 203.826 | 274.960 | 34,9% |
 | 2020/21 | 772.759 | 776.978 | 203.642 | 285.425 | 36,7% |
 | 2019/20 | 759.933 | 739.112 | 194.592 | 298.612 | 40,4% |
@@ -57,23 +57,23 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 | País | Mil t | Parte do mundo |
 |---|---|---|
 | China | 141.000 | 17,0% |
-| União Europeia | 133.000 | 16,1% |
-| Índia | 121.000 | 14,6% |
+| União Europeia | 133.800 | 16,1% |
+| Índia | 122.064 | 14,7% |
 | Rússia | 88.000 | 10,6% |
 | Estados Unidos | 41.742 | 5,0% |
-| Canadá | 36.500 | 4,4% |
+| Canadá | 37.336 | 4,5% |
 
 
 **Exportação**
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| Rússia | 39.000 | 18,7% |
-| União Europeia | 31.000 | 14,9% |
+| Rússia | 38.000 | 18,2% |
+| União Europeia | 32.500 | 15,6% |
 | Canadá | 30.500 | 14,6% |
-| Austrália | 24.500 | 11,7% |
+| Austrália | 24.500 | 11,8% |
 | Estados Unidos | 20.412 | 9,8% |
-| Argentina | 16.500 | 7,9% |
+| Argentina | 17.500 | 8,4% |
 
 
 **Consumo**
@@ -81,10 +81,10 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 | País | Mil t | Parte do mundo |
 |---|---|---|
 | China | 149.000 | 18,1% |
-| União Europeia | 115.750 | 14,0% |
-| Índia | 111.400 | 13,5% |
+| União Europeia | 115.250 | 14,0% |
+| Índia | 111.464 | 13,5% |
 | Rússia | 41.200 | 5,0% |
-| Paquistão | 30.300 | 3,7% |
+| Paquistão | 30.500 | 3,7% |
 | Estados Unidos | 30.100 | 3,6% |
 
 
@@ -92,20 +92,20 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| China | 119.204 | 42,4% |
-| Índia | 29.500 | 10,5% |
-| Estados Unidos | 20.217 | 7,2% |
-| Rússia | 20.088 | 7,2% |
-| União Europeia | 11.720 | 4,2% |
-| Ucrânia | 7.300 | 2,6% |
+| China | 119.204 | 42,1% |
+| Índia | 31.000 | 11,0% |
+| Rússia | 21.088 | 7,5% |
+| Estados Unidos | 20.353 | 7,2% |
+| União Europeia | 12.031 | 4,3% |
+| Ucrânia | 8.300 | 2,9% |
 
 
 ### O Brasil nas contas do USDA
 
 | Safra | Produção | Consumo | Exportação | Estoque final |
 |---|---|---|---|---|
-| 2026/27 | 5.800 | 12.300 | 1.900 | 1.821 |
-| 2025/26 | 7.873 | 12.410 | 1.840 | 2.721 |
+| 2026/27 | 5.000 | 12.500 | 1.700 | 1.526 |
+| 2025/26 | 7.873 | 12.410 | 1.841 | 2.726 |
 | 2024/25 | 7.889 | 12.200 | 1.894 | 2.698 |
 | 2023/24 | 8.097 | 12.000 | 2.812 | 1.705 |
 | 2022/23 | 10.554 | 11.850 | 2.687 | 1.811 |
@@ -116,14 +116,30 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ### Revisões do USDA
 
-Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+Na coleta de 10/12/2026 o USDA mudou **139 número(s)** desta commodity (arquivo do USDA de 10/12/2026). Os maiores, em mil t:
+
+| País | Safra | Medida | Antes | Depois | Variação |
+|---|---|---|---|---|---|
+| União Europeia | 2026/27 | Exportação | 31.000 | 32.500 | +4,84% |
+| Índia | 2026/27 | Estoque final | 29.500 | 31.000 | +5,08% |
+| Índia | 2026/27 | Produção | 121.000 | 122.064 | +0,88% |
+| Argentina | 2026/27 | Exportação | 16.500 | 17.500 | +6,06% |
+| Argentina | 2026/27 | Produção | 23.000 | 24.000 | +4,35% |
+| Rússia | 2026/27 | Estoque final | 20.088 | 21.088 | +4,98% |
+| Rússia | 2026/27 | Exportação | 39.000 | 38.000 | −2,56% |
+| Ucrânia | 2026/27 | Estoque final | 7.300 | 8.300 | +13,70% |
+| Ucrânia | 2026/27 | Exportação | 11.500 | 10.500 | −8,70% |
+| Etiópia | 2026/27 | Produção | 6.800 | 5.900 | −13,24% |
+
+
+1 coleta(s) com revisão guardada(s) desde 04/12/2026.
 
 ## Brasil — CONAB
 
 Safra 2025: **5.740 mil t**, −23,84% contra 2024 (7.536 mil t). Soma das unidades da federação e, onde há, das safras do mesmo ano.
 
-> [!note] USDA e CONAB quase iguais
-> Para a safra 2025 o USDA estima **5.800 mil t** no ano 2026/27 do USDA (o trigo da safra 2025 da CONAB é o colhido em 2026) e a CONAB, **5.740 mil t**: +1,05% de diferença. São dois levantamentos independentes, com métodos e calendários próprios; a CONAB vai a campo no Brasil e o USDA estima de fora. Quando a diferença é grande, o mercado costuma andar na direção de quem revisar primeiro.
+> [!warning] USDA e CONAB não dão o mesmo número
+> Para a safra 2025 o USDA estima **5.000 mil t** no ano 2026/27 do USDA (o trigo da safra 2025 da CONAB é o colhido em 2026) e a CONAB, **5.740 mil t**: −12,89% de diferença. São dois levantamentos independentes, com métodos e calendários próprios; a CONAB vai a campo no Brasil e o USDA estima de fora. Quando a diferença é grande, o mercado costuma andar na direção de quem revisar primeiro.
 
 ![Trigo: produção e produtividade no Brasil](graficos/agro_trigo_brasil_20261201.png)
 

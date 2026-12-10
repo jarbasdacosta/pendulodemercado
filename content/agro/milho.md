@@ -3,14 +3,14 @@ title: "🌽 Milho · Corn (ZC, CBOT)"
 date: 2026-12-10
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 08:41*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **1.291.550** (−3,23% contra 2025/26) e consumo de **1.309.964** (+0,28%), em mil t. O estoque final, 281.938, cobre **21,5% do consumo de um ano**; 44% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **1.282.082** (−3,94% contra 2025/26) e consumo de **1.304.064** (−0,16%), em mil t. O estoque final, 281.358, cobre **21,6% do consumo de um ano**; 44% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **144.010 mil t** em 2025/26, +3,09% contra 2024/25.
 
@@ -51,16 +51,16 @@ O milho também é publicado em duas formas de pagamento: R\$ 66,41 à vista e R
 
 ## Fora do comum
 
-Nada fora do comum pelos critérios abaixo.
+- **Produção mundial muito diferente da anterior**: para 2026/27 o USDA estima −3,94% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior.
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,23%, com 3 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,82%, com 18 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +3,09%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +9,21%, com 25 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,90%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de +0,74%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,94%, com 1 queda maior entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,05%, com 19 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +3,09%, com 26 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +9,21%, com 25 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 2,90%, que é o corte abaixo do qual ficaram 90% das 99 revisões desde 2017 (a última foi de +0,74%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
-Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+Estimativa do USDA datada de **12/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
 ![Milho: produção, consumo e estoque/uso no mundo](graficos/agro_milho_mundo_20261201.png)
 
@@ -68,10 +68,10 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
 |---|---|---|---|---|---|
-| 2026/27 | 1.291.550 | 1.309.964 | 209.384 | 281.938 | 21,5% |
-| 2025/26 | 1.334.715 | 1.306.348 | 215.361 | 308.310 | 23,6% |
-| 2024/25 | 1.234.962 | 1.252.159 | 187.583 | 295.690 | 23,6% |
-| 2023/24 | 1.232.123 | 1.227.039 | 192.745 | 313.914 | 25,6% |
+| 2026/27 | 1.282.082 | 1.304.064 | 204.764 | 281.358 | 21,6% |
+| 2025/26 | 1.334.618 | 1.306.109 | 216.229 | 309.254 | 23,7% |
+| 2024/25 | 1.236.095 | 1.252.559 | 187.583 | 296.373 | 23,7% |
+| 2023/24 | 1.232.123 | 1.227.039 | 192.745 | 313.899 | 25,6% |
 | 2022/23 | 1.166.063 | 1.168.596 | 180.393 | 303.820 | 26,0% |
 | 2021/22 | 1.220.810 | 1.181.920 | 206.985 | 313.328 | 26,5% |
 | 2020/21 | 1.134.099 | 1.154.115 | 182.979 | 296.910 | 25,7% |
@@ -86,48 +86,48 @@ Estimativa do USDA datada de **11/2026**, em mil t. É a soma dos países do arq
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| Estados Unidos | 403.711 | 31,3% |
-| China | 307.000 | 23,8% |
-| Brasil | 141.000 | 10,9% |
+| Estados Unidos | 403.711 | 31,5% |
+| China | 307.000 | 23,9% |
+| Brasil | 141.000 | 11,0% |
 | Argentina | 57.000 | 4,4% |
-| Índia | 50.000 | 3,9% |
-| União Europeia | 47.500 | 3,7% |
+| União Europeia | 46.500 | 3,6% |
+| Índia | 46.000 | 3,6% |
 
 
 **Exportação**
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| Estados Unidos | 83.189 | 39,7% |
-| Brasil | 43.000 | 20,5% |
-| Argentina | 40.000 | 19,1% |
-| Ucrânia | 20.000 | 9,6% |
-| Rússia | 3.500 | 1,7% |
-| Canadá | 3.000 | 1,4% |
+| Estados Unidos | 80.649 | 39,4% |
+| Brasil | 43.000 | 21,0% |
+| Argentina | 40.000 | 19,5% |
+| Ucrânia | 19.000 | 9,3% |
+| Rússia | 3.200 | 1,6% |
+| Canadá | 2.800 | 1,4% |
 
 
 **Consumo**
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| Estados Unidos | 329.707 | 25,2% |
-| China | 322.000 | 24,6% |
-| Brasil | 104.000 | 7,9% |
-| União Europeia | 69.500 | 5,3% |
-| Índia | 52.200 | 4,0% |
-| México | 51.700 | 3,9% |
+| Estados Unidos | 329.707 | 25,3% |
+| China | 321.000 | 24,6% |
+| Brasil | 104.000 | 8,0% |
+| União Europeia | 69.700 | 5,3% |
+| México | 51.700 | 4,0% |
+| Índia | 51.000 | 3,9% |
 
 
 **Estoque final**
 
 | País | Mil t | Parte do mundo |
 |---|---|---|
-| China | 166.951 | 59,2% |
-| Estados Unidos | 44.667 | 15,8% |
+| China | 166.980 | 59,3% |
+| Estados Unidos | 47.207 | 16,8% |
 | Brasil | 11.104 | 3,9% |
-| Ucrânia | 7.526 | 2,7% |
-| União Europeia | 5.049 | 1,8% |
-| Argentina | 5.012 | 1,8% |
+| Ucrânia | 7.426 | 2,6% |
+| Argentina | 4.912 | 1,7% |
+| União Europeia | 4.654 | 1,7% |
 
 
 ### O Brasil nas contas do USDA
@@ -146,7 +146,23 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ### Revisões do USDA
 
-Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+Na coleta de 10/12/2026 o USDA mudou **196 número(s)** desta commodity (arquivo do USDA de 10/12/2026). Os maiores, em mil t:
+
+| País | Safra | Medida | Antes | Depois | Variação |
+|---|---|---|---|---|---|
+| Índia | 2026/27 | Produção | 50.000 | 46.000 | −8,00% |
+| Estados Unidos | 2026/27 | Estoque final | 44.667 | 47.207 | +5,69% |
+| Estados Unidos | 2026/27 | Exportação | 83.189 | 80.649 | −3,05% |
+| Índia | 2026/27 | Estoque final | 4.722 | 2.332 | −50,61% |
+| Etiópia | 2026/27 | Produção | 10.500 | 8.500 | −19,05% |
+| Etiópia | 2026/27 | Consumo | 10.450 | 9.000 | −13,88% |
+| Índia | 2026/27 | Consumo | 52.200 | 51.000 | −2,30% |
+| Angola | 2024/25 | Produção | 2.200 | 3.352 | +52,36% |
+| Ucrânia | 2026/27 | Produção | 31.800 | 30.700 | −3,46% |
+| Argentina | 2025/26 | Exportação | 45.000 | 46.000 | +2,22% |
+
+
+1 coleta(s) com revisão guardada(s) desde 04/12/2026.
 
 ## Brasil — CONAB
 

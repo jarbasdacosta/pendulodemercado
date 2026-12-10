@@ -3,14 +3,14 @@ title: "🧵 Algodão · Cotton No. 2 (CT, ICE)"
 date: 2026-12-10
 ---
 
-*USDA de 11/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 08:42*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Mundo.** Para 2026/27 o USDA estima produção de **117.479** (−3,73% contra 2025/26) e consumo de **122.746** (+1,65%), em mil fardos de 480 libras. O estoque final, 70.567, cobre **57,5% do consumo de um ano**; 41% das 27 safras desde 2000/01 tiveram relação igual ou menor.
+**Mundo.** Para 2026/27 o USDA estima produção de **115.899** (−4,85% contra 2025/26) e consumo de **122.896** (+1,14%), em mil fardos de 480 libras. O estoque final, 67.723, cobre **55,1% do consumo de um ano**; 41% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
 **Brasil.** A CONAB estima **4.144 mil t** em 2025/26, +2,04% contra 2024/25.
 
@@ -26,11 +26,11 @@ Nada fora do comum pelos critérios abaixo.
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
 
-Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −3,73%, com 7 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +4,51%, com 10 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +2,04%, com 28 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +31,55%, com 12 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 3,94%, que é o corte abaixo do qual ficaram 90% das 44 revisões desde 2017 (a última foi de +1,45%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
+Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 safras da série; fundos no décimo mais comprado ou menos comprado de 156 semanas; troca de lado entre grandes especuladores e comerciais na última semana do relatório legado; variação de safra na cauda da própria série, isto é, com no máximo 5% das variações anteriores mais extremas do mesmo lado (queda comparada com quedas, alta com altas): produção mundial (USDA) de uma safra para a outra, −4,85%, com 6 quedas maiores entre as 25 variações anteriores, e produção mundial (USDA) em 3 safras, +3,10%, com 11 altas maiores entre as 23 variações anteriores, e produção do Brasil (CONAB) de uma safra para a outra, +2,04%, com 28 altas maiores entre as 48 variações anteriores, e produção do Brasil (CONAB) em 3 safras, +31,55%, com 12 altas maiores entre as 46 variações anteriores; revisão de safra da CONAB maior que 3,94%, que é o corte abaixo do qual ficaram 90% das 44 revisões desde 2017 (a última foi de +1,45%). Revisão do USDA só passa a ser medida a partir de 04/12/2026, quando o acervo começou a guardar o valor de antes.
 
 ## Mundo — USDA
 
-Estimativa do USDA datada de **11/2026**, em mil fardos de 480 libras. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
+Estimativa do USDA datada de **12/2026**, em mil fardos de 480 libras. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
 ![Algodão: produção, consumo e estoque/uso no mundo](graficos/agro_algodao_mundo_20261201.png)
 
@@ -38,8 +38,8 @@ Estimativa do USDA datada de **11/2026**, em mil fardos de 480 libras. É a soma
 
 | Safra | Produção | Consumo | Exportação | Estoque final | Estoque ÷ consumo |
 |---|---|---|---|---|---|
-| 2026/27 | 117.479 | 122.746 | 44.819 | 70.567 | 57,5% |
-| 2025/26 | 122.029 | 120.758 | 45.898 | 75.640 | 62,6% |
+| 2026/27 | 115.899 | 122.896 | 45.444 | 67.723 | 55,1% |
+| 2025/26 | 121.809 | 121.506 | 45.972 | 74.596 | 61,4% |
 | 2024/25 | 119.533 | 118.918 | 42.366 | 75.068 | 63,1% |
 | 2023/24 | 112.410 | 114.793 | 44.130 | 73.566 | 64,1% |
 | 2022/23 | 115.943 | 112.725 | 36.554 | 75.827 | 67,3% |
@@ -56,23 +56,23 @@ Estimativa do USDA datada de **11/2026**, em mil fardos de 480 libras. É a soma
 
 | País | Mil fardos de 480 libras | Parte do mundo |
 |---|---|---|
-| China | 34.000 | 28,9% |
-| Índia | 23.500 | 20,0% |
-| Brasil | 19.000 | 16,2% |
-| Estados Unidos | 13.175 | 11,2% |
+| China | 34.000 | 29,3% |
+| Índia | 22.500 | 19,4% |
+| Brasil | 19.000 | 16,4% |
+| Estados Unidos | 12.645 | 10,9% |
 | Paquistão | 5.000 | 4,3% |
-| Austrália | 3.500 | 3,0% |
+| Austrália | 3.700 | 3,2% |
 
 
 **Exportação**
 
 | País | Mil fardos de 480 libras | Parte do mundo |
 |---|---|---|
-| Brasil | 16.000 | 35,7% |
-| Estados Unidos | 12.300 | 27,4% |
-| Austrália | 4.500 | 10,0% |
+| Brasil | 16.500 | 36,3% |
+| Estados Unidos | 12.500 | 27,5% |
+| Austrália | 4.500 | 9,9% |
 | Índia | 1.500 | 3,3% |
-| Benin | 1.150 | 2,6% |
+| Benin | 1.150 | 2,5% |
 | Grécia | 950 | 2,1% |
 
 
@@ -81,30 +81,30 @@ Estimativa do USDA datada de **11/2026**, em mil fardos de 480 libras. É a soma
 | País | Mil fardos de 480 libras | Parte do mundo |
 |---|---|---|
 | China | 42.000 | 34,2% |
-| Índia | 26.500 | 21,6% |
+| Índia | 27.000 | 22,0% |
 | Paquistão | 10.200 | 8,3% |
 | Vietnã | 8.300 | 6,8% |
 | Bangladesh | 7.400 | 6,0% |
-| Turquia | 6.800 | 5,5% |
+| Turquia | 6.700 | 5,5% |
 
 
 **Estoque final**
 
 | País | Mil fardos de 480 libras | Parte do mundo |
 |---|---|---|
-| China | 35.167 | 49,8% |
-| Índia | 9.932 | 14,1% |
-| Estados Unidos | 3.700 | 5,2% |
-| Brasil | 3.209 | 4,5% |
-| Austrália | 2.991 | 4,2% |
-| Argentina | 1.902 | 2,7% |
+| China | 35.167 | 51,9% |
+| Índia | 8.182 | 12,1% |
+| Austrália | 3.191 | 4,7% |
+| Estados Unidos | 3.000 | 4,4% |
+| Brasil | 2.809 | 4,1% |
+| Argentina | 1.902 | 2,8% |
 
 
 ### O Brasil nas contas do USDA
 
 | Safra | Produção | Consumo | Exportação | Estoque final |
 |---|---|---|---|---|
-| 2026/27 | 19.000 | 3.400 | 16.000 | 3.209 |
+| 2026/27 | 19.000 | 3.300 | 16.500 | 2.809 |
 | 2025/26 | 18.750 | 3.350 | 15.497 | 3.604 |
 | 2024/25 | 17.000 | 3.259 | 13.021 | 3.697 |
 | 2023/24 | 14.570 | 3.221 | 12.310 | 2.973 |
@@ -116,7 +116,23 @@ Fonte: **USDA**, Foreign Agricultural Service, Production, Supply and Distributi
 
 ### Revisões do USDA
 
-Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando o acervo começou a guardar o valor de antes. Uma revisão aparece aqui na coleta seguinte a um relatório novo do USDA.
+Na coleta de 10/12/2026 o USDA mudou **43 número(s)** desta commodity (arquivo do USDA de 10/12/2026). Os maiores, em mil fardos de 480 libras:
+
+| País | Safra | Medida | Antes | Depois | Variação |
+|---|---|---|---|---|---|
+| Índia | 2026/27 | Estoque final | 9.932 | 8.182 | −17,62% |
+| Índia | 2026/27 | Produção | 23.500 | 22.500 | −4,26% |
+| Índia | 2025/26 | Estoque final | 11.132 | 10.182 | −8,53% |
+| Índia | 2025/26 | Consumo | 26.250 | 27.000 | +2,86% |
+| Índia | 2026/27 | Importação | 3.300 | 4.000 | +21,21% |
+| Estados Unidos | 2026/27 | Estoque final | 3.700 | 3.000 | −18,92% |
+| Estados Unidos | 2026/27 | Produção | 13.175 | 12.645 | −4,02% |
+| Brasil | 2026/27 | Exportação | 16.000 | 16.500 | +3,12% |
+| Índia | 2026/27 | Consumo | 26.500 | 27.000 | +1,89% |
+| Brasil | 2026/27 | Estoque final | 3.209 | 2.809 | −12,46% |
+
+
+1 coleta(s) com revisão guardada(s) desde 04/12/2026.
 
 ## Brasil — CONAB
 
