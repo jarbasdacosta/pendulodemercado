@@ -1,11 +1,11 @@
 ---
 title: "⚠ O ζ no teto da escala — o que realmente acontece depois"
-date: 2026-12-09
+date: 2026-12-10
 description: "O ζ Fundo no máximo não marca o fundo: marca o começo da queda. 26 anos, com 2008 e 2020 dentro"
 tags: [espectro]
 ---
 
-*Página refeita em 09/12/2026 18:45 · medição de 09/12/2026 às 18:45 · **dados de 03/01/2000 a 09/12/2026**.*
+*Página refeita em 10/12/2026 18:45 · medição de 10/12/2026 às 18:45 · **dados de 03/01/2000 a 10/12/2026**.*
 
 ## O que aconteceu em novembro
 
@@ -33,10 +33,10 @@ Diferente de outros estudos do site, **aqui os eventos de cauda estão dentro**:
 
 | horizonte | episódios no positivo | o normal seria | mediana | mediana de um pregão qualquer | chance de ser sorte |
 |---|---|---|---|---|---|
-| 5 pregões | **12 de 20** (60%) | 54% | +1,92% | +0,33% | 0,395 |
+| 5 pregões | **12 de 20** (60%) | 54% | +1,92% | +0,33% | 0,394 |
 | 20 pregões | **11 de 20** (55%) | 56% | +1,25% | +1,07% | 0,621 |
 | 60 pregões | **11 de 19** (58%) | 60% | +2,19% | +3,17% | 0,656 |
-| 120 pregões | **15 de 19** (79%) | 62% | +6,94% | +5,32% | 0,098 |
+| 120 pregões | **15 de 19** (79%) | 62% | +6,94% | +5,32% | 0,097 |
 | 250 pregões | **11 de 18** (61%) | 64% | +17,18% | +9,45% | 0,701 |
 
 A coluna *o normal seria* é a taxa base: de todas as janelas do período, quantas foram positivas. O Ibovespa sobe mais do que cai, então ela não é 50% — e comparar com 50% faria qualquer sinal parecer bom.
@@ -63,7 +63,7 @@ A primeira versão desta medição contou o retorno a partir do **fim** de cada 
 > 
 > E o erro é sistematicamente a favor: no episódio de 2008 o fim caiu em 31/10, perto da mínima — o que faria o sinal parecer cirúrgico.
 > 
-> Em 120 pregões, medir do fim dá **94% de acerto** e p = 0,002; medir do início dá **79%** e p = 0,098. **Essa diferença é o lookahead**, não o sinal.
+> Em 120 pregões, medir do fim dá **94% de acerto** e p = 0,002; medir do início dá **79%** e p = 0,097. **Essa diferença é o lookahead**, não o sinal.
 
 ## Depois de descontar a procura
 
@@ -91,8 +91,8 @@ Foram testados cinco horizontes em dois lados: dez combinações. Corrigido por 
 | 30/06/2021 a 11/10/2021 | 72 | +0,2% | -0,9% | -10,7% | -17,0% | -22,0% |
 | 23/01/2024 a 24/01/2024 | 2 | -0,7% | +1,5% | -2,5% | +0,7% | -4,1% |
 | 07/01/2025 a 15/01/2025 | 7 | -1,5% | +3,3% | +8,2% | +14,8% | +33,7% |
-| 25/05/2026 a 24/06/2026 ⏳ | 22 | -2,9% | -3,4% | -6,2% | -2,8% | -5,2% |
-| 04/11/2026 a 09/11/2026 ⏳ | 4 | +2,7% | +1,9% | +0,3% | +0,3% | +0,3% |
+| 25/05/2026 a 24/06/2026 ⏳ | 22 | -2,9% | -3,4% | -6,2% | -2,8% | -6,7% |
+| 04/11/2026 a 09/11/2026 ⏳ | 4 | +2,7% | +1,9% | -1,2% | -1,2% | -1,2% |
 
 ⏳ = episódio recente, ainda sem os 250 pregões completos.
 
@@ -122,5 +122,5 @@ Foram testados cinco horizontes em dois lados: dez combinações. Corrigido por 
 - **Régua boba** (distância da média de 252 pregões) medida na mesma unidade, e também não se separa do acaso.
 - **Holm-Bonferroni** sobre as dez combinações testadas.
 
-Fonte: `extremo_zeta.py` sobre o ζ diário de 03/01/2000 a 09/12/2026. [O ζ diário e o intraday](diario-x-intraday) · [Grandes tombos](grandes-tombos) · [Espectro](./)
+Fonte: `extremo_zeta.py` sobre o ζ diário de 03/01/2000 a 10/12/2026. [O ζ diário e o intraday](diario-x-intraday) · [Grandes tombos](grandes-tombos) · [Espectro](./)
 
