@@ -84,9 +84,10 @@ pregao: 2026-12-09
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Cobre 🔴 | 5,50 US$/lb | -1,33% | 0,78% | -2,23% | 3,11% |
-| Petróleo Brent 🔴 | 89,62 US$/bbl | -0,09% | -6,31% | 47,28% | 47,99% |
-| Dollar Index 🟢 | 105,68 pontos | 0,99% | 1,24% | 7,53% | 7,67% |
+| Ouro 🔴 | 3.710,00 US$/oz | -2,41% | 1,21% | -14,54% | -14,42% |
+| Cobre 🔴 | 5,52 US$/lb | -1,11% | 1,00% | -2,02% | 3,33% |
+| Petróleo Brent 🔴 | 89,53 US$/bbl | -0,19% | -6,41% | 47,13% | 47,84% |
+| Dollar Index 🟢 | 105,70 pontos | 1,00% | 1,25% | 7,55% | 7,69% |
 | Juro EUA 10 anos 🔴 | 4,93 % a.a. | -1 p.b. | 1 p.b. | 77 p.b. | 75 p.b. |
 
 <small>Taxas de juro variam em **pontos-base**, não em porcentagem de si mesmas: um juro que vai de 4,16% a 5,10% subiu 94 p.b.; dizer “+22%” seria tecnicamente verdade e praticamente inútil.</small>
@@ -97,8 +98,10 @@ pregao: 2026-12-09
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Platina 🔴 | 1.288,30 US$/oz | -4,96% | -0,91% | -36,68% | -28,84% |
-| Paládio 🔴 | 894,50 US$/oz | -3,14% | 2,14% | -45,10% | -43,84% |
+| Platina 🔴 | 1.289,30 US$/oz | -4,89% | -0,83% | -36,63% | -28,79% |
+| Prata 🔴 | 43,32 US$/oz | -4,72% | 0,94% | -38,23% | -31,17% |
+| Paládio 🔴 | 898,00 US$/oz | -2,76% | 2,53% | -44,88% | -43,62% |
+| Ouro 🔴 | 3.710,00 US$/oz | -2,41% | 1,21% | -14,54% | -14,42% |
 
 ### Metais industriais
 
@@ -106,18 +109,18 @@ pregao: 2026-12-09
 |---|---|---|---|---|---|
 | Alumínio 🔴 | 2.787,00 US$/t | -3,46% | -1,41% | -4,10% | 0,85% |
 | Aço laminado 🟢 | 1.451,00 US$/t | 2,33% | 3,42% | 55,19% | 59,98% |
-| Cobre 🔴 | 5,50 US$/lb | -1,33% | 0,78% | -2,23% | 3,11% |
+| Cobre 🔴 | 5,52 US$/lb | -1,11% | 1,00% | -2,02% | 3,33% |
 | Minério de ferro 🟢 | 91,46 US$/t | 0,60% | 0,83% | -14,63% | -13,76% |
 
 ### Energia
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Gás natural 🟢 | 4,03 US$/MMBtu | 10,39% | 19,04% | 9,25% | 0,37% |
-| Óleo de aquecimento 🔴 | 3,32 US$/gal | -1,59% | -9,07% | 56,32% | 52,02% |
-| Gasolina 🔴 | 2,47 US$/gal | -0,88% | 1,37% | 44,69% | 42,45% |
-| Petróleo WTI 🔴 | 81,38 US$/bbl | -0,77% | -1,24% | 41,73% | 43,22% |
-| Petróleo Brent 🔴 | 89,62 US$/bbl | -0,09% | -6,31% | 47,28% | 47,99% |
+| Gás natural 🟢 | 4,03 US$/MMBtu | 10,33% | 18,98% | 9,20% | 0,32% |
+| Óleo de aquecimento 🔴 | 3,31 US$/gal | -1,72% | -9,19% | 56,13% | 51,83% |
+| Gasolina 🔴 | 2,46 US$/gal | -1,10% | 1,15% | 44,37% | 42,13% |
+| Petróleo WTI 🔴 | 81,34 US$/bbl | -0,82% | -1,29% | 41,66% | 43,15% |
+| Petróleo Brent 🔴 | 89,53 US$/bbl | -0,19% | -6,41% | 47,13% | 47,84% |
 
 ### Grãos
 
@@ -338,7 +341,7 @@ A B3 publica o cupom cambial dela nos vencimentos longos: `DDIZ27` +7,70% · `DD
 | **Aço laminado** | 2,33% | z 2,8 | internacional |
 | **Trigo** | 4,96% | z 2,7 | internacional |
 | **Suíno (EUA)** | 9,60% | z 4,8 | internacional |
-| **Dollar Index** | 0,99% | z 2,9 | internacional |
+| **Dollar Index** | 1,00% | z 2,9 | internacional |
 | **VIX** | 5,50% | z 2,8 | internacional |
 | **S&P 500** | -2,91% | z -3,0 | internacional |
 | **Dow Jones** | -3,13% | z -3,5 | internacional |
@@ -356,13 +359,13 @@ A B3 publica o cupom cambial dela nos vencimentos longos: `DDIZ27` +7,70% · `DD
 
 | bloco | fonte | coletado |
 |---|---|---|
-| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 10/12 às 19:10 |
-| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 10/12 às 19:10 |
-| Dólar | Banco Central · PTAX de venda (série SGS 1) | 10/12 às 19:10 |
-| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 10/12 às 19:10 |
+| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 10/12 às 20:19 |
+| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 10/12 às 20:19 |
+| Dólar | Banco Central · PTAX de venda (série SGS 1) | 10/12 às 20:19 |
+| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 10/12 às 20:19 |
 | Índices da B3 | B3 · acervo diário de índices | 10/12/2026 03:21 |
 | Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 10/12 às 19:10 |
-| O lado | medido sobre o painel do próprio site | 10/12 às 19:10 |
+| O lado | medido sobre o painel do próprio site | 10/12 às 20:19 |
 
 Os horários em que cada página do site atualiza estão em [🕐 Quando este site atualiza](/horarios).
 
