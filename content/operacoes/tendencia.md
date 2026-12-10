@@ -1,6 +1,6 @@
 ---
 title: "📈 Tendência MME9"
-date: 2026-12-09
+date: 2026-12-10
 pregao: 2026-12-09
 tags: [operacoes]
 description: "Só compra, diário e semanal: rompimento do candle que fecha acima da MME9"
