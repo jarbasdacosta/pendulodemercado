@@ -1,11 +1,11 @@
 ---
 title: "🧭 Estados e sinais do IMA intraday"
-date: 2026-12-10
+date: 2026-12-11
 tags: [metodologia]
 description: "Quando acende cada estado e sinal do IMA intraday e como eles se compõem"
 ---
 
-*Atualizado em 10/12/2026 às 19h08. Limiares lidos do `calibracao.json` e do código; estudos da rodada intraday de 10/12/2026 às 18h30. Esta página é refeita a cada rodada, então nenhum número aqui fica velho.*
+*Atualizado em 11/12/2026 às 10h15. Limiares lidos do `calibracao.json` e do código; estudos da rodada intraday de 11/12/2026 às 10h15. Esta página é refeita a cada rodada, então nenhum número aqui fica velho.*
 
 O IMA intraday lê candles de 15 minutos do Ibovespa. O IMA diário usa as mesmas regras sobre pregões, com estudos de 20 pregões, e tem a sua página.
 
@@ -46,9 +46,9 @@ Existe desde 26/10/2026, quando um pregão de −17% saiu "VERDE" com o ζ Fundo
 | ⏸ PÓS-QUEDA | 🟡/🔴 com o preço ≤ média | A queda parou acima da curva do ajuste. **Não é topo**: o preço não subiu. |
 | 🔶 ALTA PAROU | ζ Fundo ≥ 60% com o preço > média | Não há queda forte. **Também não é região de compra.** |
 
-**⏸ PÓS-QUEDA** — Medido desde 05/11/2021 até 09/12/2026, 2 pregões depois da entrada no VERMELHO: o IBOV caiu 1% ou mais em 23 de 59 casos com o preço abaixo da média e em 50 de 120 com o preço acima; numa barra qualquer, em 43% das vezes. Os números ficam perto da base: não há vantagem medida para nenhum lado. É leitura de risco, e o risco é de quem opera.
+**⏸ PÓS-QUEDA** — Medido desde 05/11/2021 até 10/12/2026, 2 pregões depois da entrada no VERMELHO: o IBOV caiu 1% ou mais em 24 de 60 casos com o preço abaixo da média e em 50 de 120 com o preço acima; numa barra qualquer, em 43% das vezes. Os números ficam perto da base: não há vantagem medida para nenhum lado. É leitura de risco, e o risco é de quem opera.
 
-**🔶 ALTA PAROU** — Medido desde 05/11/2021 até 09/12/2026, 2 pregões depois de o ζ Fundo passar de 60% com o preço acima da média: o IBOV caiu 1% ou mais em 75 de 161 casos e subiu 1% ou mais em 72; numa barra qualquer, caiu em 43% e subiu em 46% das vezes. Os números ficam perto da base: não há vantagem medida para nenhum lado. É leitura de risco, e o risco é de quem opera.
+**🔶 ALTA PAROU** — Medido desde 05/11/2021 até 10/12/2026, 2 pregões depois de o ζ Fundo passar de 60% com o preço acima da média: o IBOV caiu 1% ou mais em 75 de 161 casos e subiu 1% ou mais em 72; numa barra qualquer, caiu em 43% e subiu em 46% das vezes. Os números ficam perto da base: não há vantagem medida para nenhum lado. É leitura de risco, e o risco é de quem opera.
 
 Por que existem: a senóide do ajuste acompanha uma queda (ou uma alta) e continua na mesma direção depois dela; o preço que só parou passa a parecer "esticado" para o lado oposto. Medido em 08/12/2026: VERMELHO de 99% com o IBOV de lado, 2,9% abaixo da média. Os dois estados descrevem o que o preço fez; os estudos acima dizem, ao lado da taxa de base, se algum deles antecedeu queda ou alta mais vezes que uma barra qualquer.
 

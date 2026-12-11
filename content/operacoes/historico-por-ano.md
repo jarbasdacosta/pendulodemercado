@@ -1,6 +1,6 @@
 ---
 title: "📅 Histórico por ano"
-date: 2026-12-10
+date: 2026-12-11
 pregao: 2026-12-10
 tags: [operacoes]
 description: "Todas as operações de cada regra, ano a ano, desde 2000"
