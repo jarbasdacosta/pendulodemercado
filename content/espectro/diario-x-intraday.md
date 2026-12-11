@@ -1,21 +1,21 @@
 ---
 title: "🔀 O ζ diário e o ζ intraday concordam — e daí?"
-date: 2026-12-10
+date: 2026-12-11
 description: "As 13 vezes em 5 anos em que os dois IMAs apontaram topo ao mesmo tempo, o que veio depois, e por que no lado do fundo não há nada"
 tags: [espectro]
 ---
 
-*Página refeita em 10/12/2026 18:45 · medição de 10/12/2026 às 18:45 · **dados do ζ até 10/12/2026 17:30**.*
+*Página refeita em 11/12/2026 18:45 · medição de 11/12/2026 às 18:45 · **dados do ζ até 11/12/2026 17:30**.*
 
 > [!info] O dado não vai até hoje
 > 
-> Os caches de ζ usados aqui terminam em **10/12/2026**. O que aconteceu no mercado depois dessa data não está nesta página. Quando os caches forem recalculados, ela se refaz sozinha.
+> Os caches de ζ usados aqui terminam em **11/12/2026**. O que aconteceu no mercado depois dessa data não está nesta página. Quando os caches forem recalculados, ela se refaz sozinha.
 
 ## A pergunta
 
 O sistema calcula o ζ em duas frequências: no **diário**, com janela de 252 pregões, e no **intraday**, em velas de 15 minutos. Os dois nunca tinham sido cruzados. A pergunta é direta: *houve momentos em que os dois apontaram topo ao mesmo tempo? E fundo? O que veio depois?*
 
-Resposta: sim, e é raro. No período de **12/11/2021 a 10/12/2026** (1.267 pregões, 18.571 leituras de 30 em 30 minutos), os dois concordaram em **13 episódios de topo** e **8 de fundo** — menos de 1% do tempo.
+Resposta: sim, e é raro. No período de **12/11/2021 a 11/12/2026** (1.268 pregões, 18.587 leituras de 30 em 30 minutos), os dois concordaram em **13 episódios de topo** e **8 de fundo** — menos de 1% do tempo.
 
 > [!warning] O que esta página NÃO diz
 > 
@@ -29,10 +29,10 @@ Resposta: sim, e é raro. No período de **12/11/2021 a 10/12/2026** (1.267 preg
 
 | horizonte | episódios negativos | o normal seria | mediana | mediana de um pregão qualquer | chance de ser sorte |
 |---|---|---|---|---|---|
-| 1 pregão | **10 de 13** (77%) | 49% | -0,86% | +0,03% | 0,042 |
+| 1 pregão | **10 de 13** (77%) | 49% | -0,86% | +0,02% | 0,042 |
 | 5 pregões | **11 de 13** (85%) | 48% | -1,00% | +0,11% | 0,008 |
-| 20 pregões | **9 de 13** (69%) | 44% | -1,40% | +0,97% | 0,065 |
-| 60 pregões | **9 de 13** (69%) | 42% | -3,23% | +1,97% | 0,048 |
+| 20 pregões | **9 de 13** (69%) | 45% | -1,40% | +0,97% | 0,066 |
+| 60 pregões | **9 de 13** (69%) | 42% | -3,23% | +1,96% | 0,049 |
 
 A coluna *o normal seria* é a taxa base: de todos os pregões do período, quantos teriam dado negativo naquele horizonte. O Ibovespa sobe mais do que cai, então essa taxa **não é 50%** — comparar com 50% inflaria o resultado a favor do sinal.
 
@@ -44,19 +44,19 @@ O corte que define "ζ alto" saiu do quantil 0,90 medido **só na primeira metad
 
 | horizonte | episódios negativos | o normal seria | mediana | mediana de um pregão qualquer | chance de ser sorte |
 |---|---|---|---|---|---|
-| 1 pregão | **4 de 6** (67%) | 49% | -0,70% | +0,03% | 0,332 |
+| 1 pregão | **4 de 6** (67%) | 49% | -0,70% | +0,02% | 0,333 |
 | 5 pregões | **5 de 6** (83%) | 48% | -0,93% | +0,11% | 0,092 |
-| 20 pregões | **3 de 6** (50%) | 44% | -0,88% | +0,97% | 0,548 |
-| 60 pregões | **4 de 6** (67%) | 42% | -1,74% | +1,97% | 0,216 |
+| 20 pregões | **3 de 6** (50%) | 45% | -0,88% | +0,97% | 0,549 |
+| 60 pregões | **4 de 6** (67%) | 42% | -1,74% | +1,96% | 0,216 |
 
 **Segunda metade (fora da amostra)** — 7 episódios
 
 | horizonte | episódios negativos | o normal seria | mediana | mediana de um pregão qualquer | chance de ser sorte |
 |---|---|---|---|---|---|
-| 1 pregão | **6 de 7** (86%) | 49% | -1,00% | +0,03% | 0,059 |
+| 1 pregão | **6 de 7** (86%) | 49% | -1,00% | +0,02% | 0,059 |
 | 5 pregões | **6 de 7** (86%) | 48% | -1,05% | +0,11% | 0,051 |
-| 20 pregões | **6 de 7** (86%) | 44% | -1,40% | +0,97% | 0,034 |
-| 60 pregões | **5 de 7** (71%) | 42% | -3,45% | +1,97% | 0,122 |
+| 20 pregões | **6 de 7** (86%) | 45% | -1,40% | +0,97% | 0,034 |
+| 60 pregões | **5 de 7** (71%) | 42% | -3,45% | +1,96% | 0,123 |
 
 A segunda metade saiu **igual ou mais forte** que a primeira. Sinal que melhora fora da amostra onde foi calibrado não tem cara de ajuste forçado. Mas são seis e sete episódios: a consistência entre as duas metades vale mais do que qualquer um dos números isolados.
 
@@ -74,10 +74,10 @@ Todo sinal precisa bater uma régua boba antes de valer alguma coisa. A régua a
 
 | horizonte | episódios negativos | o normal seria | mediana | mediana de um pregão qualquer | chance de ser sorte |
 |---|---|---|---|---|---|
-| 1 pregão | **5 de 5** (100%) | 49% | -0,89% | +0,03% | 0,029 |
-| 5 pregões | **5 de 5** (100%) | 48% | -2,58% | +0,11% | 0,025 |
-| 20 pregões | **5 de 5** (100%) | 44% | -4,02% | +0,97% | 0,018 |
-| 60 pregões | **4 de 5** (80%) | 42% | -5,29% | +1,97% | 0,108 |
+| 1 pregão | **5 de 5** (100%) | 49% | -0,89% | +0,02% | 0,029 |
+| 5 pregões | **5 de 5** (100%) | 48% | -2,58% | +0,11% | 0,026 |
+| 20 pregões | **5 de 5** (100%) | 45% | -4,02% | +0,97% | 0,018 |
+| 60 pregões | **4 de 5** (80%) | 42% | -5,29% | +1,96% | 0,108 |
 
 Olhando só essa tabela, a régua boba parece melhor: cai mais fundo e erra menos. Mas ela e a concordância **não são a mesma coisa**, e a diferença só aparece quando se olha o calendário:
 
@@ -111,7 +111,7 @@ No cruzamento das duas listas: **6 coincidem**, **7 só a concordância enxerga*
 | 26/11/2025 a 04/12/2025 | 3 | -4,23% | -3,03% | -1,40% | +8,86% |
 | 03/02/2026 a 11/02/2026 | 2 | -1,00% | +0,27% | -6,61% | -6,80% |
 | 04/03/2026 a 05/03/2026 | 2 | -0,86% | -0,67% | +4,05% | -3,45% |
-| 27/10/2026 | 1 | -2,71% | -4,66% | -0,12% | -5,71% |
+| 27/10/2026 | 1 | -2,71% | -4,66% | -0,12% | -6,01% |
 
 ## Lado do fundo: não serve
 
@@ -119,10 +119,10 @@ No cruzamento das duas listas: **6 coincidem**, **7 só a concordância enxerga*
 
 | horizonte | episódios negativos | o normal seria | mediana | mediana de um pregão qualquer | chance de ser sorte |
 |---|---|---|---|---|---|
-| 1 pregão | **2 de 8** (25%) | 49% | +0,24% | +0,03% | 0,962 |
-| 5 pregões | **4 de 8** (50%) | 48% | -0,05% | +0,11% | 0,593 |
-| 20 pregões | **3 de 8** (38%) | 44% | +1,50% | +0,97% | 0,771 |
-| 60 pregões | **3 de 8** (38%) | 42% | +1,06% | +1,97% | 0,735 |
+| 1 pregão | **2 de 8** (25%) | 49% | +0,24% | +0,02% | 0,962 |
+| 5 pregões | **4 de 8** (50%) | 48% | -0,05% | +0,11% | 0,594 |
+| 20 pregões | **3 de 8** (38%) | 45% | +1,50% | +0,97% | 0,772 |
+| 60 pregões | **3 de 8** (38%) | 42% | +1,06% | +1,96% | 0,736 |
 
 Nenhum horizonte se distingue da taxa base, nem na primeira metade nem na segunda. **Os dois ζ apontando fundo ao mesmo tempo não diz nada sobre o que vem depois** — e esta página registra isso com a mesma clareza com que registra o resultado do topo. Medição que só publica o que deu certo não é medição.
 
@@ -159,5 +159,5 @@ Nenhum horizonte se distingue da taxa base, nem na primeira metade nem na segund
 - **Taxa base** calculada sobre todos os pregões do mesmo período.
 - **Correção de múltiplos testes:** Holm-Bonferroni sobre as oito combinações.
 
-Fonte: `concordancia_zeta.py`, sobre os caches de ζ de 12/11/2021 a 10/12/2026. [Metodologia da Sinal IMA](../metodologia/crise) · [Espectro wavelet](./) · [Grandes tombos](grandes-tombos)
+Fonte: `concordancia_zeta.py`, sobre os caches de ζ de 12/11/2021 a 11/12/2026. [Metodologia da Sinal IMA](../metodologia/crise) · [Espectro wavelet](./) · [Grandes tombos](grandes-tombos)
 
