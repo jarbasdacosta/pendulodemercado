@@ -7,23 +7,23 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 11/12/2026 11:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 11/12/2026 11:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!info] Onde o mercado está agora (11/12 10:45, candles de 15 min): **⏸️ Queda parou acima da curva**
-> `Pânico ◀─────────────────●───▶ Euforia` · ζ Topo **66%** · ζ Fundo **0%** · régua = ζ Topo − ζ Fundo = **+66 p.p.** · ⏸️ ponteiro na euforia só pela curva do ajuste: o preço está abaixo da média, não é euforia
+> [!info] Onde o mercado está agora (11/12 11:00, candles de 15 min): **⏸️ Queda parou acima da curva**
+> `Pânico ◀────────────────────●▶ Euforia` · ζ Topo **98%** · ζ Fundo **0%** · régua = ζ Topo − ζ Fundo = **+98 p.p.** · ⏸️ ponteiro na euforia só pela curva do ajuste: o preço está abaixo da média, não é euforia
 >
-> **O Ibovespa está praticamente de lado agora, aos 165.944 pontos.** O ζ Topo acendeu, mas o Ibovespa está abaixo da sua média de 252 candles de 15 min: é a queda que parou acima da curva do ajuste, não alta forte. Não é topo.
+> **O Ibovespa está praticamente de lado agora, aos 166.167 pontos.** O ζ Topo acendeu, mas o Ibovespa está abaixo da sua média de 252 candles de 15 min: é a queda que parou acima da curva do ajuste, não alta forte. Não é topo.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
-> [!warning] ⚠️ Nível alto agora — IMA Intraday · 15 min (11/12 10:45)
-> - 🟡 **ζ Topo 66%** — preço esticado acima da tendência (risco de reversão)
+> [!danger] 🚨 Nível EXTREMO agora — IMA Intraday · 15 min (11/12 11:00)
+> - 🔴 **ζ Topo 98%** — preço esticado acima da tendência (risco de reversão)
 
 ## Agora
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟡 AMARELO · ⏸️ queda parou acima da curva · ζ Topo 🟡 **66%** | [relatório](intraday/2026-12-11) |
+| 🌊 **Sinal IMA** | 🔴 VERMELHO · ⏸️ queda parou acima da curva · ζ Topo 🔴 **98%** | [relatório](intraday/2026-12-11) |
 | 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
@@ -33,36 +33,36 @@ tags: [home]
 
 | Data e hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **11/12/2026 11:15** | IMA · 15 min | 🔴 Zona mudou: AMARELO → VERMELHO · pós-queda: preço abaixo da média, não é topo | Risco 98% · ζ Topo 98% · ζ Fundo 0% · LPPL 0% | — |
+| **11/12/2026 11:15** | IMA · 15 min | 🔴 ζ Topo entrou em nível EXTREMO | Risco 98% · ζ Topo 98% · ζ Fundo 0% · LPPL 0% | ✅ |
 | **11/12/2026 11:00** | IMA · 15 min | 🟡 Zona mudou: VERDE → AMARELO · pós-queda: preço abaixo da média, não é topo | Risco 66% · ζ Topo 66% · ζ Fundo 0% · LPPL 0% | — |
 | **11/12/2026 11:00** | IMA · 15 min | 🟡 ζ Topo entrou em nível alto | Risco 66% · ζ Topo 66% · ζ Fundo 0% · LPPL 0% | ✅ |
 | **11/12/2026 10:15** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BRAP4, ENEV3, ITSA4, LREN3, PETR3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.964 papéis catalogados · 7 com série viciada · 24 confiáveis pela nossa base ou pela B3 · 13 confiáveis com referência externa · 16 não conferidas | — |
-| **11/12/2026 10:15** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBDC4, BBSE3, BOVA11, BOVV11, BPAC11, CMIG4, CSAN3, CSNA3, CYRE3, EQTL3, GGBR4, GOAU4, HAPV3, HYPE3, IRBR3, ITUB4, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, RENT3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.964 papéis catalogados · 7 com série viciada · 24 confiáveis pela nossa base ou pela B3 · 13 confiáveis com referência externa · 16 não conferidas | — |
-| **11/12/2026 08:43** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: CSMG3 → salto de taxa em: CSMG3, NATU3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 2,3% → 20,7% a.a. (8,8× em 12 pregões) · NATU3: 2,4% → 24,7% a.a. (10,4× em 12 pregões) | — |
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!info] IMA Intraday · 15 min (11/12 10:45): ⏸️ **AMARELO pós-queda** — ζ Topo **66%** · ▲ +13 p.p. vs leitura anterior
-> > `█████████████░░░░░░░` **66%**
-> > Queda parou acima da curva. O ζ Topo acendeu com o preço 2,5% abaixo da média de 252 barras de 15 min: é a queda que parou acima da curva do ajuste, não esticamento para cima. Não é topo: o preço não subiu. Medido desde 05/11/2021 até 10/12/2026, 2 pregões depois da entrada no VERMELHO: o IBOV caiu 1% ou mais em 24 de 60 casos com o preço abaixo da média e em 50 de 120 com o preço acima; numa barra qualquer, em 43% das vezes. Os números ficam perto da base: não há vantagem medida para nenhum lado. É leitura de risco, e o risco é de quem opera.
+> > [!info] IMA Intraday · 15 min (11/12 11:00): ⏸️ **VERMELHO pós-queda** — ζ Topo **98%** · ▲ +32 p.p. vs leitura anterior
+> > `████████████████████` **98%**
+> > Queda parou acima da curva. O ζ Topo acendeu com o preço 2,3% abaixo da média de 252 barras de 15 min: é a queda que parou acima da curva do ajuste, não esticamento para cima. Não é topo: o preço não subiu. Medido desde 05/11/2021 até 10/12/2026, 2 pregões depois da entrada no VERMELHO: o IBOV caiu 1% ou mais em 24 de 60 casos com o preço abaixo da média e em 50 de 120 com o preço acima; numa barra qualquer, em 43% das vezes. Os números ficam perto da base: não há vantagem medida para nenhum lado. É leitura de risco, e o risco é de quem opera.
 >
 >
-> | Indicador — IMA Intraday · 15 min (11/12 10:45) | Valor |
+> | Indicador — IMA Intraday · 15 min (11/12 11:00) | Valor |
 > |---|---|
-> | 🟡 ζ Topo — preço esticado acima da tendência | 🟡 **66%** |
+> | 🔴 ζ Topo — preço esticado acima da tendência | 🔴 **98%** |
 > | ζ Fundo — preço esticado abaixo da tendência | 0% |
 > | ⏸️ Zona | PÓS-QUEDA |
-> | 📊 Ibovespa | 165.944 pts <span style="color:#f85149" title="caiu">▼</span> (−0,05%) |
-> | 📏 Distância da média | −2,5% (p26) |
+> | 📊 Ibovespa | 166.167 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,13%) |
+> | 📏 Distância da média | −2,3% (p31) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
-> **Multi-ativo:** 4% em tensão (0🔴 2🟡 de 27 ativos)
+> **Multi-ativo:** 11% em tensão (0🔴 4🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [11/12/2026](intraday/2026-12-11) | 165.944 <span style="color:#f85149" title="caiu">▼</span> | ⏸️ | 🟡 **66%** | **0%** | −2,5% (p26) |
+> | [11/12/2026](intraday/2026-12-11) | 166.167 <span style="color:#3fb950" title="subiu">▲</span> | ⏸️ | 🔴 **98%** | **0%** | −2,3% (p31) |
 > | [10/12/2026](intraday/2026-12-10) | 165.566 <span style="opacity:.45" title="estável">▬</span> | 🟢 | **32%** | **0%** | −2,8% (p18) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo. A distância à média decide dois casos: ⏸ PÓS-QUEDA é 🟡/🔴 com o preço abaixo da média (a queda parou acima da curva do ajuste, não é topo), e 🔶 ALTA PAROU é ζ Fundo ≥ 60% com o preço acima da média (não há queda forte, e também não é região de compra). Quando mais de um acende, vale esta ordem: 🔶, 🔪, ⏸ ou 🔴/🟡, 🔵, 🟢. Queda em andamento vem antes do topo porque é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
