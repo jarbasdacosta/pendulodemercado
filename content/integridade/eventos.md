@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*42 mudança(s) registrada(s) · página escrita em 11/12/2026 14:00*
+*43 mudança(s) registrada(s) · página escrita em 11/12/2026 14:15*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (13 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 11/12/2026 14:15 | Grade M15 do MT5 | sem divergência → divergência em: IBOV | 4 barra(s) fora do lugar em 1 de 28 arquivos · medido em 11/12/2026 às 14h15 |
 | 11/12/2026 08:42 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido), ConsolidatedTradesEquities 10/12 (encolhido) → divergência em: ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido), ConsolidatedTradesEquities 10/12 (encolhido) | 2.550 arquivos de 68 tabelas medidos · 3 em alarme · 31 perda(s) definitiva(s) · 18 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 11/12/2026 às 08h42 |
 | 11/12/2026 02:16 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) → divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido), ConsolidatedTradesEquities 10/12 (encolhido) | 2.534 arquivos de 68 tabelas medidos · 4 em alarme · 31 perda(s) definitiva(s) · 17 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 11/12/2026 às 02h16 |
 | 10/12/2026 08:42 | Régua de linhas em todo o acervo | divergência em: BTBLendingOpenPosition 09/12 (encolhido), ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) → divergência em: ConsolidatedTradesEquities 07/12 (encolhido), ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido) | 2.486 arquivos de 68 tabelas medidos · 3 em alarme · 31 perda(s) definitiva(s) · 17 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 10/12/2026 às 08h42 |
