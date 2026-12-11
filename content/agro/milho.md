@@ -1,9 +1,9 @@
 ---
 title: "🌽 Milho · Corn (ZC, CBOT)"
-date: 2026-12-10
+date: 2026-12-11
 ---
 
-*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 11/12/2026 02:16*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -21,33 +21,33 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Milho · CCM
 
-*Dados da B3 de 09/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 10/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**R\$ 68,38** no vencimento mais próximo
-(15/01/2027, 37 dias), -0,71% no pregão.
-Posição em aberto somando todos os vencimentos: **156.827 contratos**
-(+2,3% no dia).
+**R\$ 68,43** no vencimento mais próximo
+(15/01/2027, 36 dias), +0,07% no pregão.
+Posição em aberto somando todos os vencimentos: **157.980 contratos**
+(+0,7% no dia).
 
 Cada contrato equivale a **450 unidades**, então um contrato vale hoje
-**R\$ 30.771**. É esse número que dimensiona risco, não
+**R\$ 30.794**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 15/01/2027 | CCMF27 | 37 | **R\$ 68,38** | -0,71% | 42.309 | R\$ 30.771 |
-| 15/03/2027 | CCMH27 | 96 | **R\$ 73,39** | +0,19% | 38.164 | R\$ 33.026 |
-| 17/05/2027 | CCMK27 | 159 | **R\$ 72,87** | +0,08% | 8.246 | R\$ 32.792 |
-| 15/07/2027 | CCMN27 | 218 | **R\$ 73,38** | -0,27% | 14.421 | R\$ 33.021 |
-| 15/09/2027 | CCMU27 | 280 | **R\$ 74,15** | -0,11% | 44.993 | R\$ 33.368 |
-| 16/11/2027 | CCMX27 | 342 | **R\$ 76,71** | -0,23% | 8.541 | R\$ 34.520 |
-| 17/01/2028 | CCMF28 | 404 | **R\$ 80,70** | -0,10% | 153 | R\$ 36.315 |
+| 15/01/2027 | CCMF27 | 36 | **R\$ 68,43** | +0,07% | 42.211 | R\$ 30.794 |
+| 15/03/2027 | CCMH27 | 95 | **R\$ 73,78** | +0,53% | 39.901 | R\$ 33.201 |
+| 17/05/2027 | CCMK27 | 158 | **R\$ 73,33** | +0,63% | 8.181 | R\$ 32.998 |
+| 15/07/2027 | CCMN27 | 217 | **R\$ 73,42** | +0,05% | 14.424 | R\$ 33.039 |
+| 15/09/2027 | CCMU27 | 279 | **R\$ 74,24** | +0,12% | 44.521 | R\$ 33.408 |
+| 16/11/2027 | CCMX27 | 341 | **R\$ 76,98** | +0,35% | 8.589 | R\$ 34.641 |
+| 17/01/2028 | CCMF28 | 403 | **R\$ 80,79** | +0,11% | 153 | R\$ 36.356 |
 
 
-A curva do milho **sobe 18,0%** ao longo de 12 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+A curva do milho **sobe 18,1%** ao longo de 12 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ 1,97 (+3,0%)** — o vencimento mais curto está acima do físico (R\$ 66,41, *Cotação de Milho - Preço a vista R\$/60kg*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** milho, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 66,62 (*MILHO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ 2,01 (+3,0%)** — o vencimento mais curto está acima do físico (R\$ 66,42, *Cotação de Milho - Preço a vista R\$/60kg*). A bolsa está pagando mais que o balcão. Para quem **tem a mercadoria**, esse prêmio é o que remunera travar preço no futuro em vez de vender agora — vale a pena enquanto cobrir armazenagem e frete até a entrega. Para quem **compra** milho, é o aviso de que o futuro embute um custo que o físico ainda não cobra. O valor usado na liquidação é outro: R\$ 66,40 (*MILHO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
 
-O milho também é publicado em duas formas de pagamento: R\$ 66,41 à vista e R\$ 67,29 a prazo, com prazo médio de **25,9 dias**. A diferença é **+1,33% no período**, o que equivale a **+20,4% ao ano**. Esse é o juro que o mercado físico cobra embutido no preço, e quem vende a prazo está financiando o comprador a essa taxa. Comparar com o custo do próprio dinheiro — CDI, capital de giro, crédito rural — diz de que lado do balcão está a vantagem: quem consegue pagar à vista compra mais barato do que o dinheiro lhe custa, e quem vende a prazo só ganha se esse juro for maior que o que paga para se financiar.
+O milho também é publicado em duas formas de pagamento: R\$ 66,42 à vista e R\$ 67,27 a prazo, com prazo médio de **24,9 dias**. A diferença é **+1,28% no período**, o que equivale a **+20,5% ao ano**. Esse é o juro que o mercado físico cobra embutido no preço, e quem vende a prazo está financiando o comprador a essa taxa. Comparar com o custo do próprio dinheiro — CDI, capital de giro, crédito rural — diz de que lado do balcão está a vantagem: quem consegue pagar à vista compra mais barato do que o dinheiro lhe custa, e quem vende a prazo só ganha se esse juro for maior que o que paga para se financiar.
 
 ## Fora do comum
 

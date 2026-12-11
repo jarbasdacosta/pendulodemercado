@@ -1,10 +1,10 @@
 ---
 title: "📑 Contratos em aberto"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 ---
 
-*Dados da B3 de 09/12/2026 · atualizado em 10/12/2026 19:07*
+*Dados da B3 de 10/12/2026 · atualizado em 11/12/2026 02:15*
 
 **Volume conta quem passou. Posição em aberto conta quem ficou.**
 
@@ -31,28 +31,29 @@ limite. O gráfico é idêntico nos dois casos.
 
 | Contrato | O que é | Ajuste | Preço | Posição | Em aberto | Leitura de hoje |
 |---|---|---|---|---|---|---|
-| **WIN** | Minicontrato de Ibovespa | 168.598,00 | +0,25% | +1,31% | 1.452.350 | **Sem direção** |
-| **WDO** | Minicontrato de Dólar Comercia | 5.713,87 | -0,60% | +3,50% | 1.155.742 | **Dinheiro novo vendendo** |
-| **DOL** | Dólar Comercial | 5.713,87 | -0,60% | +0,42% | 818.100 | **Sem direção** |
-| **DI1** | Taxa Média de Depósitos Interf | 99.190,39 | 0,00% | -0,66% | 43.647.586 | **Sem direção** |
-| **IND** | Ibovespa | 168.598,00 | +0,25% | +2,57% | 217.629 | **Sem direção** |
-| **DAP** | Cupom de IPCA | 89.246,25 | -0,05% | -1,46% | 3.495.031 | **Liquidação** |
-| **DDI** | Cupom Cambial de DI1 | 98.181,19 | -0,60% | +0,81% | 4.741.740 | **Dinheiro novo vendendo** |
-| **WSP** | Microcontrato de Índice S&P500 | 7.266,00 | +0,02% | +0,90% | 104.363 | **Sem direção** |
-| **T10** | US Treasury Note de 10 Anos | 106,42 | +0,41% | +31,50% | 7.105 | **Dinheiro novo comprando** |
-| **ISP** | BVMF de Índice S&P500 | 7.266,00 | +0,02% | +0,05% | 10.898 | **Sem direção** |
-| **BIT** | Futuro de Bitcoin | 285.947,00 | +4,63% | +0,54% | 22.092 | **Sem direção** |
-| **BGI** | Boi Gordo | 392,80 | -0,11% | +0,27% | 39.590 | **Dinheiro novo vendendo** |
-| **CCM** | Milho | 74,15 | -0,11% | +2,26% | 156.827 | **Sem direção** |
-| **ICF** | Café Arábica 4/5 | 342,85 | +1,89% | +2,38% | 7.928 | **Dinheiro novo comprando** |
-| **GLD** | FUTURO OURO FINO | 3.820,25 | +0,14% | -0,25% | 152.826 | **Sem direção** |
-| **ETR** | Futuro de Ethereum | 1.501,86 | +4,44% | -7,98% | 3.401 | **Vendido recomprando** |
-| **PETRP** | Contrato Futuro de PETR4 | 41,31 | +1,40% | +1,00% | 10.672.300 | **Dinheiro novo comprando** |
-| **SJC** | Minicontrato de Soja do CME Gr | 27,90 | +0,42% | +0,15% | 5.383 | **Sem direção** |
-| **VALEO** | Contrato Futuro de VALE3 | 58,44 | -0,68% | -0,78% | 2.447.900 | **Liquidação** |
-| **ETH** | Etanol Hidratado | 3.239,50 | -0,08% | +0,03% | 19.703 | **Sem direção** |
+| **WIN** | Minicontrato de Ibovespa | 165.734,00 | -1,70% | +5,44% | 1.531.376 | **Dinheiro novo vendendo** |
+| **WDO** | Minicontrato de Dólar Comercia | 5.790,23 | +1,34% | +4,66% | 1.209.558 | **Dinheiro novo comprando** |
+| **DOL** | Dólar Comercial | 5.790,23 | +1,34% | +4,75% | 856.946 | **Dinheiro novo comprando** |
+| **DDI** | Cupom Cambial de DI1 | 101.072,70 | +1,34% | +0,40% | 4.760.614 | **Dinheiro novo comprando** |
+| **IND** | Ibovespa | 165.734,00 | -1,70% | +0,28% | 218.248 | **Dinheiro novo vendendo** |
+| **DI1** | Taxa Média de Depósitos Interf | 99.241,11 | 0,00% | -0,51% | 43.424.254 | **Sem direção** |
+| **DAP** | Cupom de IPCA | 89.284,25 | +0,01% | -0,14% | 3.490.071 | **Sem direção** |
+| **WSP** | Microcontrato de Índice S&P500 | 7.050,00 | -2,97% | +1,39% | 105.815 | **Dinheiro novo vendendo** |
+| **ISP** | BVMF de Índice S&P500 | 7.050,00 | -2,97% | +0,38% | 10.939 | **Dinheiro novo vendendo** |
+| **EUP** | Dólar dos Estados Unidos da Am | 1.078,57 | -0,66% | +3,63% | 40.521 | **Dinheiro novo vendendo** |
+| **BIT** | Futuro de Bitcoin | 274.392,82 | -4,04% | -7,11% | 20.521 | **Liquidação** |
+| **T10** | US Treasury Note de 10 Anos | 106,45 | +0,03% | -4,84% | 6.761 | **Sem direção** |
+| **GBR** | Dólar dos Estados Unidos da Am | 1.292,57 | -0,73% | +68,42% | 5.723 | **Dinheiro novo vendendo** |
+| **BGI** | Boi Gordo | 391,80 | -0,25% | +0,58% | 39.818 | **Dinheiro novo vendendo** |
+| **ICF** | Café Arábica 4/5 | 343,40 | +0,16% | +0,53% | 7.970 | **Sem direção** |
+| **GLD** | FUTURO OURO FINO | 3.762,00 | -1,52% | -0,60% | 151.905 | **Liquidação** |
+| **PETRP** | Contrato Futuro de PETR4 | 41,54 | +0,56% | +1,46% | 10.827.900 | **Dinheiro novo comprando** |
+| **SJC** | Minicontrato de Soja do CME Gr | 27,97 | +0,26% | +1,34% | 5.455 | **Dinheiro novo comprando** |
+| **ETR** | Futuro de Ethereum | 1.465,28 | -2,44% | -1,62% | 3.346 | **Liquidação** |
+| **VALEO** | Contrato Futuro de VALE3 | 57,50 | -1,61% | -1,91% | 2.401.100 | **Liquidação** |
+| **ETH** | Etanol Hidratado | 3.245,00 | +0,17% | +0,09% | 19.720 | **Sem direção** |
 
-Esta tabela mostra os **20 ativos acompanhados** — os maiores
+Esta tabela mostra os **21 ativos acompanhados** — os maiores
 em tamanho financeiro, mais os que entram sempre por lista declarada no alto do gerador: café,
 ouro, os futuros de PETR4 e VALE3, etanol, soja e ethereum. **Há outros contratos com posição em
 aberto no boletim**, e a lista inteira está no `derivativos.xlsx`.
@@ -64,42 +65,45 @@ soma todos os vencimentos do ativo.
 
 ### O padrão se manteve ou virou?
 
-Quantos dos 38 pregões guardados caíram em cada leitura. Um contrato que repete
+Quantos dos 39 pregões guardados caíram em cada leitura. Um contrato que repete
 a mesma leitura semanas a fio está num regime; um que alterna não está.
 
 | Contrato | Dinheiro novo comprando | Vendido recomprando | Dinheiro novo vendendo | Liquidação | Sem direção | Hoje |
 |---|---|---|---|---|---|---|
-| **WIN** | 6 | 2 | 12 | 9 | 8 | Sem direção |
-| **WDO** | 13 | 3 | 8 | 0 | 13 | Dinheiro novo vendendo |
-| **DOL** | 16 | 3 | 8 | 1 | 9 | Sem direção |
-| **DI1** | 2 | 6 | 4 | 3 | 22 | Sem direção |
-| **IND** | 11 | 0 | 10 | 8 | 8 | Sem direção |
-| **DAP** | 15 | 2 | 7 | 4 | 9 | Liquidação |
-| **DDI** | 13 | 1 | 10 | 2 | 11 | Dinheiro novo vendendo |
-| **WSP** | 3 | 7 | 13 | 3 | 11 | Sem direção |
-| **T10** | 10 | 2 | 5 | 7 | 13 | Dinheiro novo comprando |
-| **ISP** | 4 | 11 | 10 | 6 | 6 | Sem direção |
-| **BIT** | 2 | 3 | 13 | 5 | 14 | Sem direção |
-| **BGI** | 5 | 3 | 14 | 5 | 10 | Dinheiro novo vendendo |
-| **CCM** | 7 | 3 | 12 | 4 | 11 | Sem direção |
-| **ICF** | 8 | 4 | 5 | 11 | 9 | Dinheiro novo comprando |
-| **GLD** | 5 | 6 | 3 | 10 | 13 | Sem direção |
-| **ETR** | 5 | 5 | 10 | 11 | 6 | Vendido recomprando |
-| **PETRP** | 7 | 3 | 11 | 3 | 13 | Dinheiro novo comprando |
-| **SJC** | 4 | 5 | 8 | 9 | 11 | Sem direção |
-| **VALEO** | 7 | 2 | 6 | 7 | 15 | Liquidação |
-| **ETH** | 9 | 4 | 7 | 0 | 17 | Sem direção |
+| **WIN** | 6 | 2 | 13 | 9 | 8 | Dinheiro novo vendendo |
+| **WDO** | 14 | 3 | 8 | 0 | 13 | Dinheiro novo comprando |
+| **DOL** | 17 | 3 | 8 | 1 | 9 | Dinheiro novo comprando |
+| **DDI** | 14 | 1 | 10 | 2 | 11 | Dinheiro novo comprando |
+| **IND** | 11 | 0 | 11 | 8 | 8 | Dinheiro novo vendendo |
+| **DI1** | 2 | 6 | 4 | 3 | 23 | Sem direção |
+| **DAP** | 15 | 2 | 7 | 4 | 10 | Sem direção |
+| **WSP** | 2 | 5 | 14 | 3 | 14 | Dinheiro novo vendendo |
+| **ISP** | 4 | 11 | 11 | 6 | 6 | Dinheiro novo vendendo |
+| **EUP** | 5 | 5 | 10 | 9 | 9 | Dinheiro novo vendendo |
+| **BIT** | 2 | 3 | 13 | 6 | 14 | Liquidação |
+| **T10** | 10 | 2 | 5 | 7 | 14 | Sem direção |
+| **GBR** | 5 | 3 | 10 | 2 | 18 | Dinheiro novo vendendo |
+| **BGI** | 5 | 3 | 16 | 5 | 9 | Dinheiro novo vendendo |
+| **ICF** | 9 | 4 | 5 | 11 | 9 | Sem direção |
+| **GLD** | 5 | 6 | 3 | 11 | 13 | Liquidação |
+| **PETRP** | 8 | 3 | 11 | 3 | 13 | Dinheiro novo comprando |
+| **SJC** | 5 | 5 | 8 | 9 | 11 | Dinheiro novo comprando |
+| **ETR** | 5 | 5 | 10 | 12 | 6 | Liquidação |
+| **VALEO** | 7 | 1 | 6 | 8 | 16 | Liquidação |
+| **ETH** | 9 | 4 | 7 | 0 | 18 | Sem direção |
 
 A coluna **Sem direção** está aí para as contas fecharem: são os pregões em que o preço ou a posição andaram menos que o normal daquele contrato. O corte é calibrado por contrato, não é um número fixo — com limiar único, o DI ficaria mudo (o PU dele anda centésimos por cento) e o índice classificaria ruído como regime.
 
 ### O que isso sugere, contrato a contrato
 Leitura dos de maior volume financeiro do pregão. Contratos que dividem o mesmo ativo-objeto — mini e cheio — aparecem juntos, porque são o mesmo movimento. É análise do que o movimento tem de sustentação, não indicação de operação.
 
-**WDO** · Minicontrato de Dólar Comercial — O preço caiu -0,60% com posição nova entrando (+3,50%), e é a 2ª vez nos últimos 5 pregões. Queda com posição crescendo é gente montando posição contra, não gente saindo. Diferente de liquidação, isso não se esgota sozinho — a posição nova precisa ser desfeita um dia, e é esse desfazer que costuma produzir o repique.
+**WIN** e **IND** · Ibovespa — O preço caiu -1,70% com posição nova entrando (+5,44%), e é a 3ª vez nos últimos 5 pregões. Queda com posição crescendo é gente montando posição contra, não gente saindo. Diferente de liquidação, isso não se esgota sozinho — a posição nova precisa ser desfeita um dia, e é esse desfazer que costuma produzir o repique.
 
-**DAP** · Cupom de IPCA — Preço -0,05% e posição -1,46%, e é a 2ª vez nos últimos 5 pregões: os dois lados desmontando ao mesmo tempo. Movimento sem convicção nova dos dois lados tende a perder força por falta de combustível, e é o quadrante em que o preço engana mais — parece tendência e é esvaziamento.
+**WDO** e **DOL** · Dólar Comercial — O preço subiu +1,34% com posição nova entrando (+4,66%), e é a 3ª vez nos últimos 5 pregões. Aqui ninguém é obrigado a comprar: não há o combustível forçado da recompra, e também não há o limite dela. É o tipo de alta que dura enquanto durar o apetite, o que a torna mais difícil de cronometrar e menos propensa a terminar de uma vez.
 
-**DDI** · Cupom Cambial de DI1 — O preço caiu -0,60% com posição nova entrando (+0,81%), e é a 2ª vez nos últimos 5 pregões. Queda com posição crescendo é gente montando posição contra, não gente saindo. Diferente de liquidação, isso não se esgota sozinho — a posição nova precisa ser desfeita um dia, e é esse desfazer que costuma produzir o repique.
+**DDI** · Cupom Cambial de DI1 — O preço subiu +1,34% com posição nova entrando (+0,40%), e é a 2ª vez nos últimos 5 pregões. Aqui ninguém é obrigado a comprar: não há o combustível forçado da recompra, e também não há o limite dela. É o tipo de alta que dura enquanto durar o apetite, o que a torna mais difícil de cronometrar e menos propensa a terminar de uma vez.
+
+**WSP** e **ISP** · Índice S&P500 — O preço caiu -2,97% com posição nova entrando (+1,39%), e é a 2ª vez nos últimos 5 pregões. Queda com posição crescendo é gente montando posição contra, não gente saindo. Diferente de liquidação, isso não se esgota sozinho — a posição nova precisa ser desfeita um dia, e é esse desfazer que costuma produzir o repique.
 
 > [!warning] O que o quadrante não diz
 > **Não diz quem está comprado.** Posição em aberto é o total de contratos vivos, e todo contrato tem os dois lados. 'Dinheiro novo comprando' significa que entraram pares novos num dia de alta — quem apostou na direção foi quem aceitou o preço, e isso o dado não nomeia.
@@ -112,56 +116,56 @@ Em **contratos**. A variação no dia é publicada pela B3; a da semana é calcu
 
 | # | Contrato | O que é | Em aberto | No dia | Na semana | Vencimento mais próximo |
 |---|---|---|---|---|---|---|
-| 1 | **DI1** | Taxa Média de Depósitos Interfinanceir | 43.647.586 | -290.186 | +0,7% | 04/01/2027 |
-| 2 | **PETRP** | Contrato Futuro de PETR4 | 10.672.300 | +105.500 | +7,4% | 18/12/2026 |
-| 3 | **DDI** | Cupom Cambial de DI1 | 4.741.740 | +37.969 | +2,8% | 04/01/2027 |
-| 4 | **DAP** | Cupom de IPCA | 3.495.031 | -51.931 | -0,3% | 15/12/2026 |
-| 5 | **VALEO** | Contrato Futuro de VALE3 | 2.447.900 | -19.200 | +1,7% | 18/12/2026 |
+| 1 | **DI1** | Taxa Média de Depósitos Interfinanceir | 43.424.254 | -223.332 | 0,0% | 04/01/2027 |
+| 2 | **PETRP** | Contrato Futuro de PETR4 | 10.827.900 | +155.600 | +7,1% | 18/12/2026 |
+| 3 | **DDI** | Cupom Cambial de DI1 | 4.760.614 | +18.874 | +3,2% | 04/01/2027 |
+| 4 | **DAP** | Cupom de IPCA | 3.490.071 | -4.960 | -1,1% | 15/12/2026 |
+| 5 | **VALEO** | Contrato Futuro de VALE3 | 2.401.100 | -46.800 | +1,2% | 18/12/2026 |
 | 6 | **ENEVO** | Futuro de ENEV3 | 2.366.200 | — | 0,0% | 18/12/2026 |
-| 7 | **EQTLO** | Futuro de EQTL3 | 2.177.700 | +3.100 | +0,5% | 18/12/2026 |
-| 8 | **WIN** | Minicontrato de Ibovespa | 1.452.350 | +18.846 | +9,9% | 16/12/2026 |
-| 9 | **WDO** | Minicontrato de Dólar Comercial | 1.155.742 | +39.072 | +38,4% | 04/01/2027 |
-| 10 | **BBDCP** | Contrato Futuro de BBDC4 | 966.700 | +60.100 | +32,7% | 18/12/2026 |
-| 11 | **DOL** | Dólar Comercial | 818.100 | +3.430 | +5,8% | 04/01/2027 |
-| 12 | **ITUBP** | FUTURO DE ITUB4 | 626.300 | -3.700 | +25,2% | 18/12/2026 |
-| 13 | **BBASO** | Contrato Futuro de BBAS3 | 558.800 | +46.000 | +22,9% | 18/12/2026 |
-| 14 | **VIVTO** | FUTURO DE VIVT3 | 476.100 | -500 | +0,5% | 18/12/2026 |
+| 7 | **EQTLO** | Futuro de EQTL3 | 2.179.000 | +1.300 | +0,5% | 18/12/2026 |
+| 8 | **WIN** | Minicontrato de Ibovespa | 1.531.376 | +79.026 | +13,9% | 16/12/2026 |
+| 9 | **WDO** | Minicontrato de Dólar Comercial | 1.209.558 | +53.816 | +30,3% | 04/01/2027 |
+| 10 | **BBDCP** | Contrato Futuro de BBDC4 | 1.031.000 | +64.300 | +33,5% | 18/12/2026 |
+| 11 | **DOL** | Dólar Comercial | 856.946 | +38.846 | +8,8% | 04/01/2027 |
+| 12 | **BBASO** | Contrato Futuro de BBAS3 | 647.100 | +88.300 | +35,9% | 18/12/2026 |
+| 13 | **ITUBP** | FUTURO DE ITUB4 | 623.600 | -2.700 | +13,8% | 18/12/2026 |
+| 14 | **VIVTO** | FUTURO DE VIVT3 | 474.800 | -1.300 | -0,4% | 18/12/2026 |
 | 15 | **ABEVO** | FUTURO DE ABEV3 | 459.900 | — | 0,0% | 18/12/2026 |
-| 16 | **LRENO** | Contrato Futuro de LREN3 | 398.900 | -2.500 | +21,0% | 18/12/2026 |
-| 17 | **SUZBO** | Contrato Futuro de SUZB3 | 300.400 | +6.800 | +58,5% | 18/12/2026 |
-| 18 | **RENTO** | Contrato Futuro de RENT3 | 254.200 | +12.100 | +222,2% | 18/12/2026 |
+| 16 | **LRENO** | Contrato Futuro de LREN3 | 410.700 | +11.800 | +14,3% | 18/12/2026 |
+| 17 | **SUZBO** | Contrato Futuro de SUZB3 | 300.700 | +300 | +8,9% | 18/12/2026 |
+| 18 | **RENTO** | Contrato Futuro de RENT3 | 289.200 | +35.000 | +156,8% | 18/12/2026 |
 
 
 ### Abrindo posição hoje
 
 | Contrato | O que é | Contratos novos | Em aberto | Na semana |
 |---|---|---|---|---|
-| **PETRP** | Contrato Futuro de PETR4 | **+105.500** | 10.672.300 | +7,4% |
-| **BBDCP** | Contrato Futuro de BBDC4 | **+60.100** | 966.700 | +32,7% |
-| **BBASO** | Contrato Futuro de BBAS3 | **+46.000** | 558.800 | +22,9% |
-| **WDO** | Minicontrato de Dólar Comercial | **+39.072** | 1.155.742 | +38,4% |
-| **DDI** | Cupom Cambial de DI1 | **+37.969** | 4.741.740 | +2,8% |
-| **BOVAE** | FUTURO DE BOVA11 | **+19.600** | 130.007 | +726,9% |
-| **WIN** | Minicontrato de Ibovespa | **+18.846** | 1.452.350 | +9,9% |
-| **B3SAO** | FUTURO DE B3SA3 | **+15.700** | 218.000 | +80,8% |
-| **RENTO** | Contrato Futuro de RENT3 | **+12.100** | 254.200 | +222,2% |
-| **VBBRO** | Contrato Futuro de VBBR3 | **+8.800** | 71.100 | +35,4% |
+| **PETRP** | Contrato Futuro de PETR4 | **+155.600** | 10.827.900 | +7,1% |
+| **BBASO** | Contrato Futuro de BBAS3 | **+88.300** | 647.100 | +35,9% |
+| **WIN** | Minicontrato de Ibovespa | **+79.026** | 1.531.376 | +13,9% |
+| **BBDCP** | Contrato Futuro de BBDC4 | **+64.300** | 1.031.000 | +33,5% |
+| **WDO** | Minicontrato de Dólar Comercial | **+53.816** | 1.209.558 | +30,3% |
+| **DOL** | Dólar Comercial | **+38.846** | 856.946 | +8,8% |
+| **B3SAO** | FUTURO DE B3SA3 | **+36.500** | 254.500 | +71,0% |
+| **RENTO** | Contrato Futuro de RENT3 | **+35.000** | 289.200 | +156,8% |
+| **NATUO** | Contrato Futuro de NATU3 | **+20.100** | 75.000 | +19,2% |
+| **DDI** | Cupom Cambial de DI1 | **+18.874** | 4.760.614 | +3,2% |
 
 
 ### Fechando posição hoje
 
 | Contrato | O que é | Contratos desfeitos | Em aberto | Na semana |
 |---|---|---|---|---|
-| **DI1** | Taxa Média de Depósitos Interfinan | **-290.186** | 43.647.586 | +0,7% |
-| **DAP** | Cupom de IPCA | **-51.931** | 3.495.031 | -0,3% |
-| **VALEO** | Contrato Futuro de VALE3 | **-19.200** | 2.447.900 | +1,7% |
-| **NATUO** | Contrato Futuro de NATU3 | **-8.800** | 54.900 | -12,4% |
-| **ITUBP** | FUTURO DE ITUB4 | **-3.700** | 626.300 | +25,2% |
-| **LRENO** | Contrato Futuro de LREN3 | **-2.500** | 398.900 | +21,0% |
-| **RAILO** | Contrato Futuro de RAIL3 | **-2.500** | 44.800 | +14,0% |
-| **CSANO** | FUTURO DE CSAN3 | **-2.400** | 27.600 | -8,0% |
-| **SBSPO** | FUTURO DE SBSP3 | **-800** | 38.700 | -1,3% |
-| **VIVTO** | FUTURO DE VIVT3 | **-500** | 476.100 | +0,5% |
+| **DI1** | Taxa Média de Depósitos Interfinan | **-223.332** | 43.424.254 | 0,0% |
+| **VALEO** | Contrato Futuro de VALE3 | **-46.800** | 2.401.100 | +1,2% |
+| **MOTVO** | Contrato Futuro de MOTV3 | **-5.600** | 2.800 | -17,6% |
+| **DAP** | Cupom de IPCA | **-4.960** | 3.490.071 | -1,1% |
+| **ITUBP** | FUTURO DE ITUB4 | **-2.700** | 623.600 | +13,8% |
+| **SBSPO** | FUTURO DE SBSP3 | **-1.900** | 36.800 | -6,8% |
+| **ITSAP** | Contrato Futuro de ITSA4 | **-1.700** | 54.700 | -1,3% |
+| **BIT** | Futuro de Bitcoin | **-1.571** | 20.521 | -32,1% |
+| **VIVTO** | FUTURO DE VIVT3 | **-1.300** | 474.800 | -0,4% |
+| **GLD** | FUTURO OURO FINO | **-921** | 151.905 | -0,2% |
 
 
 ## Não são futuros, embora pareçam
@@ -171,41 +175,41 @@ apareceriam no topo por tamanho, e seria opção disfarçada de futuro. Ficam se
 
 | Contrato | O que é | Mercado | Em aberto | No dia |
 |---|---|---|---|---|
-| **IDI** | Opções sobre IDI | OPTIONS ON SPOT | 54.215.647 | +345.707 |
-| **CPM** | COPOM | OPTIONS ON SPOT | 14.351.894 | +50.692 |
+| **IDI** | Opções sobre IDI | OPTIONS ON SPOT | 54.140.635 | -75.012 |
+| **CPM** | COPOM | OPTIONS ON SPOT | 5.934.947 | +70.053 |
 | **SCS** | Swap Cambial de OC1 | FORWARD | 1.805.000 | — |
-| **DOL** | Dólar Comercial | OPTIONS ON SPOT | 814.757 | +10.250 |
-| **CCM** | Milho | OPTIONS ON FUTURE | 230.214 | -14.926 |
-| **BGI** | Boi Gordo | OPTIONS ON FUTURE | 40.779 | -128 |
+| **DOL** | Dólar Comercial | OPTIONS ON SPOT | 818.042 | +3.285 |
+| **CCM** | Milho | OPTIONS ON FUTURE | 230.994 | +780 |
+| **BGI** | Boi Gordo | OPTIONS ON FUTURE | 41.124 | +345 |
 | **D17** | Opções sobre Futuro de D17 | OPTIONS ON FUTURE | 10.000 | — |
-| **ISP** | BVMF de Índice S&P500 | OPTIONS ON FUTURE | 1.892 | — |
+| **ISP** | BVMF de Índice S&P500 | OPTIONS ON FUTURE | 1.872 | -20 |
 
 
 ## Opções de ações
 Aqui a unidade muda e **não se soma com a de cima**: futuro se conta em
 contratos, opção de ação se conta em posições, que é número de ativos. No fechamento havia
-**3.891 milhões em call** e **3.429 milhões em put** abertas.
+**3.940 milhões em call** e **3.493 milhões em put** abertas.
 
 A B3 não publica variação diária para opção; a da semana abaixo é calculada diferenciando os
 pregões guardados aqui.
 
 | # | Ativo | Posições abertas (mi) | Call (mi) | Put (mi) | Put ÷ Call | Descoberta | Séries | Na semana |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **PETR** | **923,8** | 424,3 | 499,5 | 1,18 | 61% | 1.973 | +14,9% |
-| 2 | **BBAS** | **630,2** | 347,5 | 282,7 | 0,81 | 39% | 1.221 | +4,4% |
-| 3 | **BOVA** | **583,7** | 273,3 | 310,4 | 1,14 | 47% | 1.891 | +6,8% |
-| 4 | **BBDC** | **516,6** | 290,7 | 225,9 | 0,78 | 51% | 1.190 | +14,9% |
-| 5 | **VALE** | **342,8** | 189,3 | 153,5 | 0,81 | 53% | 1.420 | +5,4% |
-| 6 | **ITUB** | **258,6** | 139,8 | 118,8 | 0,85 | 43% | 1.184 | +9,6% |
-| 7 | **B3SA** | **212,3** | 89,0 | 123,3 | 1,39 | 25% | 607 | +7,9% |
-| 8 | **MGLU** | **149,7** | 88,9 | 60,8 | 0,68 | 49% | 714 | +8,4% |
-| 9 | **ABEV** | **142,9** | 78,3 | 64,7 | 0,83 | 61% | 336 | +5,8% |
-| 10 | **CSAN** | **137,9** | 89,7 | 48,2 | 0,54 | 61% | 547 | +11,8% |
-| 11 | **ISAE** | **135,0** | 67,4 | 67,6 | 1,00 | 94% | 216 | +34,3% |
-| 12 | **CPLE** | **134,5** | 61,8 | 72,7 | 1,18 | 80% | 183 | -5,4% |
-| 13 | **SMAL** | **129,9** | 99,5 | 30,5 | 0,31 | 44% | 535 | +5,2% |
-| 14 | **COGN** | **117,9** | 69,2 | 48,7 | 0,70 | 54% | 362 | +10,0% |
-| 15 | **BBSE** | **110,2** | 47,8 | 62,4 | 1,31 | 72% | 488 | +2,7% |
+| 1 | **PETR** | **915,3** | 420,4 | 494,9 | 1,18 | 60% | 1.983 | +8,1% |
+| 2 | **BBAS** | **635,8** | 352,7 | 283,1 | 0,80 | 40% | 1.227 | +5,0% |
+| 3 | **BOVA** | **586,5** | 274,5 | 312,1 | 1,14 | 47% | 1.913 | +5,7% |
+| 4 | **BBDC** | **539,2** | 293,7 | 245,5 | 0,84 | 52% | 1.203 | +17,8% |
+| 5 | **VALE** | **353,9** | 194,4 | 159,5 | 0,82 | 53% | 1.442 | +7,6% |
+| 6 | **ITUB** | **277,9** | 148,3 | 129,6 | 0,87 | 45% | 1.205 | +15,3% |
+| 7 | **B3SA** | **216,7** | 91,6 | 125,1 | 1,37 | 27% | 608 | +7,5% |
+| 8 | **MGLU** | **153,4** | 92,2 | 61,2 | 0,66 | 49% | 722 | +5,3% |
+| 9 | **ABEV** | **151,7** | 82,1 | 69,6 | 0,85 | 61% | 348 | +9,6% |
+| 10 | **CSAN** | **138,8** | 89,8 | 49,0 | 0,54 | 61% | 559 | +13,1% |
+| 11 | **ISAE** | **137,0** | 68,4 | 68,6 | 1,00 | 91% | 220 | +54,8% |
+| 12 | **SMAL** | **132,0** | 101,6 | 30,5 | 0,30 | 44% | 550 | +5,0% |
+| 13 | **CPLE** | **130,3** | 60,2 | 70,0 | 1,16 | 79% | 184 | -8,4% |
+| 14 | **COGN** | **120,8** | 69,6 | 51,2 | 0,74 | 55% | 365 | +12,7% |
+| 15 | **BBSE** | **110,5** | 48,0 | 62,5 | 1,30 | 72% | 494 | +1,5% |
 
 
 ### Onde há mais put que call
@@ -213,16 +217,16 @@ A razão **put ÷ call por posição em aberto** — não por volume. Volume med
 
 | Ativo | Put ÷ Call | Call (mi) | Put (mi) | Posições (mi) |
 |---|---|---|---|---|
-| **LJQQ** | **2,64** | 3,8 | 10,1 | 13,9 |
-| **MBRF** | **2,20** | 8,7 | 19,2 | 27,9 |
-| **BRKM** | **1,95** | 4,8 | 9,4 | 14,3 |
-| **CYRE** | **1,88** | 18,8 | 35,4 | 54,2 |
-| **AZZA** | **1,87** | 6,2 | 11,6 | 17,7 |
-| **EQTL** | **1,66** | 26,0 | 43,0 | 69,0 |
-| **RADL** | **1,63** | 11,2 | 18,3 | 29,5 |
-| **DIRR** | **1,60** | 11,4 | 18,3 | 29,7 |
-| **B3SA** | **1,39** | 89,0 | 123,3 | 212,3 |
-| **MULT** | **1,38** | 4,9 | 6,8 | 11,7 |
+| **LJQQ** | **2,63** | 3,9 | 10,1 | 14,0 |
+| **MBRF** | **2,17** | 8,9 | 19,3 | 28,1 |
+| **BRKM** | **1,92** | 4,9 | 9,4 | 14,3 |
+| **CYRE** | **1,88** | 18,8 | 35,3 | 54,1 |
+| **AZZA** | **1,85** | 6,3 | 11,6 | 17,9 |
+| **EQTL** | **1,67** | 26,2 | 43,6 | 69,8 |
+| **RADL** | **1,62** | 11,3 | 18,3 | 29,6 |
+| **DIRR** | **1,57** | 11,7 | 18,4 | 30,1 |
+| **MULT** | **1,40** | 4,9 | 6,9 | 11,8 |
+| **B3SA** | **1,37** | 91,6 | 125,1 | 216,7 |
 
 
 ### Quanto está descoberto
@@ -237,43 +241,15 @@ coisa se o preço andar contra.
 | Ativo | Descoberta | Posições (mi) | Descobertas (mi) | Put ÷ Call |
 |---|---|---|---|---|
 | **BOVV** | **98%** | 27,1 | 26,6 | 0,94 |
-| **BRSR** | **97%** | 47,6 | 46,1 | 0,96 |
-| **ISAE** | **94%** | 135,0 | 126,9 | 1,00 |
+| **BRSR** | **97%** | 48,7 | 47,2 | 0,96 |
 | **BMGB** | **93%** | 27,8 | 25,9 | 0,98 |
-| **CXSE** | **92%** | 104,4 | 95,9 | 1,00 |
-| **FLRY** | **91%** | 40,4 | 36,8 | 0,94 |
-| **WIZC** | **90%** | 21,7 | 19,6 | 0,91 |
-| **HYPE** | **85%** | 17,6 | 15,0 | 0,77 |
-| **BRKM** | **84%** | 14,3 | 11,9 | 1,95 |
-| **VBBR** | **83%** | 49,7 | 41,2 | 1,02 |
-
-
-## Termo de ações
-No termo, o comprador leva a ação agora e paga depois, numa data combinada
-— é compra alavancada com prazo. Quem financia é quem vende a termo. A posição em aberto é o
-que ainda não venceu: **R\$ 4,88 bilhões** no fechamento.
-
-Papel muito termado é papel que está sendo comprado com dinheiro emprestado. Isso amplifica os
-dois lados: se o preço sobe, o retorno do comprador é maior; se cai, a garantia aperta e pode
-virar venda forçada.
-
-| # | Papel | Posição a termo | Ações | Contratos | Preço médio | Na semana |
-|---|---|---|---|---|---|---|
-| 1 | **ENGI** | **R\$ 532.875.697** | 10.845.393 | 138 | R\$ 49,13 | +7,4% |
-| 2 | **VBBR** | **R\$ 383.384.151** | 11.447.800 | 140 | R\$ 33,49 | +11,0% |
-| 3 | **AXIA** | **R\$ 328.179.606** | 6.299.374 | 494 | R\$ 52,10 | +4,3% |
-| 4 | **BBAS** | **R\$ 284.559.307** | 12.475.177 | 1.386 | R\$ 22,81 | -19,7% |
-| 5 | **ASAI** | **R\$ 265.087.478** | 27.484.551 | 114 | R\$ 9,64 | +5,4% |
-| 6 | **VALE** | **R\$ 227.293.073** | 3.428.686 | 1.296 | R\$ 66,29 | +4,7% |
-| 7 | **JHSF** | **R\$ 187.299.831** | 17.678.208 | 170 | R\$ 10,59 | -0,5% |
-| 8 | **ITUB** | **R\$ 176.901.586** | 4.236.740 | 426 | R\$ 41,75 | +44,0% |
-| 9 | **SPXU** | **R\$ 175.570.941** | 9.256.921 | 1.372 | R\$ 18,97 | -1,3% |
-| 10 | **MRVE** | **R\$ 142.140.497** | 22.826.847 | 254 | R\$ 6,23 | -21,6% |
-| 11 | **TEND** | **R\$ 117.984.052** | 5.259.000 | 116 | R\$ 22,43 | +2,3% |
-| 12 | **GOLX** | **R\$ 103.349.368** | 1.791.964 | 2.088 | R\$ 57,67 | -2,3% |
-| 13 | **PETR** | **R\$ 84.925.647** | 1.869.911 | 1.269 | R\$ 45,42 | +5,3% |
-| 14 | **BOVA** | **R\$ 83.279.925** | 451.124 | 378 | R\$ 184,61 | -6,2% |
-| 15 | **GOLD** | **R\$ 73.155.012** | 2.771.629 | 217 | R\$ 26,39 | -16,0% |
+| **CXSE** | **92%** | 104,4 | 95,8 | 0,99 |
+| **FLRY** | **91%** | 40,5 | 36,8 | 0,94 |
+| **ISAE** | **91%** | 137,0 | 124,5 | 1,00 |
+| **WIZC** | **90%** | 20,7 | 18,6 | 0,91 |
+| **HYPE** | **85%** | 17,7 | 15,0 | 0,77 |
+| **BRKM** | **84%** | 14,3 | 12,0 | 1,92 |
+| **VBBR** | **83%** | 51,0 | 42,6 | 1,02 |
 
 
 ## Como usar esta página
@@ -317,7 +293,7 @@ com posição nova entrando não tem esse limite. Quem só olha preço não dist
 diferença aparece justamente no que vem depois.
 
 Hoje o contrato que mais abriu posição foi o **PETRP**
-(Contrato Futuro de PETR4), com +105.500 contratos novos num único pregão.
+(Contrato Futuro de PETR4), com +155.600 contratos novos num único pregão.
 
 ### O número que mede fragilidade, não direção
 
@@ -332,7 +308,7 @@ comprar por cima — e obrigação é mais previsível que opinião.
 ### A hipótese, que ainda não está testada
 
 Se posição descoberta alta num papel amplifica o movimento quando ele começa, é plausível pelo
-mecanismo e **não está medido aqui**. São 38 pregões de histórico. O arquivo
+mecanismo e **não está medido aqui**. São 39 pregões de histórico. O arquivo
 cresce todo dia útil; com alguns meses dá para comparar o retorno depois de descoberta alta
 contra o de um dia qualquer, com casos suficientes para a diferença significar algo.
 
@@ -360,5 +336,5 @@ informação: é o cruzamento que distingue dinheiro novo de recompra, não a po
 > [!abstract] Confira a conta você mesmo
 > <a href="derivativos.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar derivativos.xlsx</a> — os 73 contratos e 190 ativos com opção, mais a série pregão a pregão.
 > 
-> Fonte: Boletim Diário do Mercado da B3, tabelas *Posições em aberto* e *Cadastro de instrumentos* — é do cadastro que vem o nome de cada contrato e a separação entre futuro e opção. Histórico de 38 pregões arquivados.
+> Fonte: Boletim Diário do Mercado da B3, tabelas *Posições em aberto* e *Cadastro de instrumentos* — é do cadastro que vem o nome de cada contrato e a separação entre futuro e opção. Histórico de 39 pregões arquivados.
 

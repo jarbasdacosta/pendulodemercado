@@ -1,9 +1,9 @@
 ---
 title: "🌱 Óleo de soja · Soybean Oil (ZL, CBOT)"
-date: 2026-12-10
+date: 2026-12-11
 ---
 
-*USDA de 12/2026 · CFTC de 01/12/2026 · página gerada em 10/12/2026 19:07*
+*USDA de 12/2026 · CFTC de 01/12/2026 · página gerada em 11/12/2026 02:16*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.

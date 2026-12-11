@@ -1,11 +1,11 @@
 ---
 title: "🔔 Linha do tempo"
-date: 2026-12-10
+date: 2026-12-11
 description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais recente para o mais antigo"
 tags: [eventos]
 ---
 
-*Atualizada 10/12/2026 20:20 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 11/12/2026 02:17 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,7 +18,27 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · qui, 10/12/2026 · 33 eventos
+### Hoje · sex, 11/12/2026 · 15 eventos
+
+| Hora | Módulo | Evento | Detalhe | 📲 |
+|---|---|---|---|---|
+| **02:15** | Derivativos · WIN | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 10/12/2026 · 1.531.376 contratos em aberto · ajuste 165.734,00 (-1,7% no dia) · preço cai com posição nova entrando | — |
+| **02:15** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 10/12/2026 · 1.209.558 contratos em aberto · ajuste 5.790,23 (+1,3% no dia) · preço sobe com posição nova entrando | — |
+| **02:15** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 10/12/2026 · 856.946 contratos em aberto · ajuste 5.790,23 (+1,3% no dia) · preço sobe com posição nova entrando | — |
+| **02:15** | Derivativos · DDI | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Cupom Cambial de DI1 · fechamento do pregão de 10/12/2026 · 4.760.614 contratos em aberto · ajuste 101.072,70 (+1,3% no dia) · preço sobe com posição nova entrando | — |
+| **02:15** | Derivativos · IND | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Ibovespa · fechamento do pregão de 10/12/2026 · 218.248 contratos em aberto · ajuste 165.734,00 (-1,7% no dia) · preço cai com posição nova entrando | — |
+| **02:15** | Derivativos · DAP | 📊 Liquidação → Sem direção ⏱ | Cupom de IPCA · fechamento do pregão de 10/12/2026 · 3.490.071 contratos em aberto · ajuste 89.284,25 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **02:15** | Derivativos · WSP | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Microcontrato de Índice S&P500 · fechamento do pregão de 10/12/2026 · 105.815 contratos em aberto · ajuste 7.050,00 (-3,0% no dia) · preço cai com posição nova entrando | — |
+| **02:15** | Derivativos · ISP | 📊 Sem direção → Dinheiro novo vendendo ⏱ | BVMF de Índice S&P500 · fechamento do pregão de 10/12/2026 · 10.939 contratos em aberto · ajuste 7.050,00 (-3,0% no dia) · preço cai com posição nova entrando | — |
+| **02:15** | Derivativos · BIT | 📊 Sem direção → Liquidação ⏱ | Futuro de Bitcoin · fechamento do pregão de 10/12/2026 · 20.521 contratos em aberto · ajuste 274.392,82 (-4,0% no dia) · preço cai com os dois lados desmontando | — |
+| **02:15** | Derivativos · T10 | 📊 Dinheiro novo comprando → Sem direção ⏱ | US Treasury Note de 10 Anos · fechamento do pregão de 10/12/2026 · 6.761 contratos em aberto · ajuste 106,45 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **02:15** | Derivativos · GBR | 📊 Passou a ser acompanhado: Dinheiro novo vendendo ⏱ | Dólar dos Estados Unidos da América por Libra Esterlina · fechamento do pregão de 10/12/2026 · 5.723 contratos em aberto · ajuste 1.292,57 (-0,7% no dia) · preço cai com posição nova entrando | — |
+| **02:15** | Derivativos · ICF | 📊 Dinheiro novo comprando → Sem direção ⏱ | Café Arábica 4/5 · fechamento do pregão de 10/12/2026 · 7.970 contratos em aberto · ajuste 343,40 (+0,2% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **02:15** | Derivativos · GLD | 📊 Sem direção → Liquidação ⏱ | FUTURO OURO FINO · fechamento do pregão de 10/12/2026 · 151.905 contratos em aberto · ajuste 3.762,00 (-1,5% no dia) · preço cai com os dois lados desmontando | — |
+| **02:15** | Derivativos · SJC | 📊 Sem direção → Dinheiro novo comprando ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 10/12/2026 · 5.455 contratos em aberto · ajuste 27,97 (+0,3% no dia) · preço sobe com posição nova entrando | — |
+| **02:15** | Derivativos · ETR | 📊 Vendido recomprando → Liquidação ⏱ | Futuro de Ethereum · fechamento do pregão de 10/12/2026 · 3.346 contratos em aberto · ajuste 1.465,28 (-2,4% no dia) · preço cai com os dois lados desmontando | — |
+
+### qui, 10/12/2026 · 33 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -156,82 +176,13 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **02:16** | Derivativos · ETH | 📊 Dinheiro novo comprando → Sem direção ⏱ | Etanol Hidratado · fechamento do pregão de 04/12/2026 · 19.197 contratos em aberto · ajuste 3.210,00 (+0,5% no dia) · variação pequena demais para o padrão deste contrato | — |
 | **02:16** | Fluxo de mercados · Papéis líquidos barrados | 🌊 barrados: AZUL53, BEEF1, M1RN34, RCSL4 → barrados: AZUL53, M1RN34 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 04/12/2026 · 99 bloqueados no total · líquidos entre eles: 2 | — |
 
-### sex, 04/12/2026 · 64 eventos
-
-| Hora | Módulo | Evento | Detalhe | 📲 |
-|---|---|---|---|---|
-| **19:05** | Agro · Farelo de soja: nível histórico dos grandes especuladores | 📈 comprados → muito comprados ⏱ | relatório legado da CFTC de 01/12/2026 · líquido dos grandes especuladores em 29,4% da posição aberta · 96% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 19h05 | — |
-| **19:04** | Agro · Farelo de soja: nível histórico dos fundos | 📈 comprados → muito comprados ⏱ | relatório desagregado da CFTC de 01/12/2026 · líquido dos fundos em 25,8% da posição aberta · 93% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 19h04 | — |
-| **16:22** | Agro · Açúcar: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +113.555 contratos · comerciais −151.698 · pequenos +38.143 | — |
-| **16:22** | Agro · Algodão: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +69.262 contratos · comerciais −72.332 · pequenos +3.070 | — |
-| **16:22** | Agro · Carne bovina: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +30.548 contratos · comerciais −21.975 · pequenos −8.573 | — |
-| **16:22** | Agro · Suco de laranja: grandes × comerciais | 📉 Passou a ser acompanhado: grandes abaixo dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes −1.262 contratos · comerciais +1.354 · pequenos −92 | — |
-| **16:22** | Agro · Cacau: grandes × comerciais | 📉 Passou a ser acompanhado: grandes abaixo dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes −13.831 contratos · comerciais +12.803 · pequenos +1.028 | — |
-| **16:21** | Agro · Café: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +7.476 contratos · comerciais −6.405 · pequenos −1.071 | — |
-| **16:21** | Agro · Soja: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +155.702 contratos · comerciais −135.966 · pequenos −19.736 | — |
-| **16:21** | Agro · Farelo de soja: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +145.227 contratos · comerciais −163.442 · pequenos +18.215 | — |
-| **16:21** | Agro · Óleo de soja: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +13.467 contratos · comerciais −13.848 · pequenos +381 | — |
-| **16:21** | Agro · Milho: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +5.291 contratos · comerciais −29.334 · pequenos +24.043 | — |
-| **16:21** | Agro · Trigo: grandes × comerciais | 📉 Passou a ser acompanhado: grandes abaixo dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes −64.619 contratos · comerciais +63.089 · pequenos +1.530 | — |
-| **16:21** | Agro · Arroz: grandes × comerciais | 📈 Passou a ser acompanhado: grandes acima dos comerciais ⏱ | relatório legado da CFTC de 24/11/2026 · grandes +5.095 contratos · comerciais −6.165 · pequenos +1.070 | — |
-| **16:18** | Agro · Café: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,2% da posição aberta · 41% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Óleo de soja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,2% da posição aberta · 44% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Milho: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,5% da posição aberta · 43% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Milho: nível histórico dos grandes especuladores | 📉 neutros → vendidos ⏱ | relatório legado da CFTC de 24/11/2026 · líquido dos grandes especuladores em 0,3% da posição aberta · 31% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Trigo: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em -10,8% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Arroz: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: muito comprados ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 30,9% da posição aberta · 93% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Açúcar: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 13,7% da posição aberta · 55% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Algodão: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: comprados ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 21,8% da posição aberta · 73% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Carne bovina: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 5,9% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Carne bovina: nível histórico dos grandes especuladores | 📈 vendidos → neutros ⏱ | relatório legado da CFTC de 24/11/2026 · líquido dos grandes especuladores em 10,4% da posição aberta · 39% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Suco de laranja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em -1,7% da posição aberta · 24% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Cacau: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em -9,3% da posição aberta · 12% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Soja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 15,1% da posição aberta · 58% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **16:18** | Agro · Farelo de soja: nível histórico dos grandes especuladores | 🆕 Passou a ser acompanhado: comprados ⏱ | relatório legado da CFTC de 10/11/2026 · líquido dos grandes especuladores em 19,1% da posição aberta · 73% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 16h18 | — |
-| **15:25** | Agro · Óleo de soja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 3,2% da posição aberta · 42% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Óleo de soja: nível histórico dos fundos | 📉 neutros → vendidos ⏱ | relatório desagregado da CFTC de 24/11/2026 · líquido dos fundos em -0,6% da posição aberta · 31% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Milho: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -1,1% da posição aberta · 32% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Trigo: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -14,6% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Arroz: nível histórico dos fundos | 🆕 Passou a ser acompanhado: muito comprados ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 25,5% da posição aberta · 95% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Açúcar: nível histórico dos fundos | 🆕 Passou a ser acompanhado: comprados ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 17,1% da posição aberta · 75% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Açúcar: nível histórico dos fundos | 📉 comprados → neutros ⏱ | relatório desagregado da CFTC de 24/11/2026 · líquido dos fundos em 13,8% da posição aberta · 63% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Algodão: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 12,9% da posição aberta · 47% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Carne bovina: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 11,5% da posição aberta · 28% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Carne bovina: nível histórico dos fundos | 📈 vendidos → neutros ⏱ | relatório desagregado da CFTC de 17/11/2026 · líquido dos fundos em 14,4% da posição aberta · 37% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Suco de laranja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -12,4% da posição aberta · 19% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Cacau: nível histórico dos fundos | 🆕 Passou a ser acompanhado: muito vendidos ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em -10,3% da posição aberta · 6% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Soja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 12,1% da posição aberta · 50% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Farelo de soja: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 11,6% da posição aberta · 48% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **15:25** | Agro · Farelo de soja: nível histórico dos fundos | 📈 neutros → comprados ⏱ | relatório desagregado da CFTC de 24/11/2026 · líquido dos fundos em 19,0% da posição aberta · 72% da série até ali igual ou menor · chegou aqui em 04/12/2026 às 15h25 | — |
-| **13:57** | LPPL papel a papel · Bolha em nível alto | 🫧 Passou a ser acompanhado: bolha em nível alto: CXSE3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 12 acima de zero · maior leitura: CXSE3 com 33% · nível alto a partir de 30% das janelas, a régua do índice | — |
-| **13:57** | LPPL papel a papel · Antibolha em nível alto | 🫧 Passou a ser acompanhado: antibolha em nível alto: BRAP3 ⏱ | LPPL por ação, leitura mais recente de 03/12/2026 · 120 papéis lidos · 13 acima de zero · maior leitura: BRAP3 com 31% · nível alto a partir de 30% das janelas, a régua do índice | — |
-| **13:51** | Fluxo de mercados · Papéis líquidos barrados | 🌊 Passou a ser acompanhado: barrados: AZUL53, BEEF1, M1RN34, RCSL4 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 17/11/2026 · 95 bloqueados no total · líquidos entre eles: 4 | — |
-| **13:51** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 Passou a ser acompanhado: salto de taxa em: BEEF3, CSMG3, PCAR3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · BEEF3: 3,3% → 38,8% a.a. (11,7× em 12 pregões) · CSMG3: 0,5% → 21,9% a.a. (48,8× em 12 pregões) · PCAR3: 4,5% → 24,8% a.a. (5,5× em 12 pregões) | — |
-| **13:48** | Selo de série · Séries viciadas | 🏷️ Passou a ser acompanhado: viciadas: BBDC3, BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, IRBR3, ITSA4, ITUB4, KLBN11, LREN3, MRVE3, PETR3, RENT3, SANB11, TOTS3, UGPA3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.858 papéis catalogados · 18 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 6 confiáveis com referência externa · 16 não conferidas | — |
-| **13:48** | Selo de série · Séries confiáveis | 🏷️ Passou a ser acompanhado: confiáveis: ABEV3, B3SA3, BBAS3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, MGLU3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.858 papéis catalogados · 18 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 6 confiáveis com referência externa · 16 não conferidas | — |
-| **13:27** | Café · Posição dos fundos no Coffee C | ☕ Passou a ser acompanhado: fundos no quinto menos comprado de 3 anos ⏱ | Coffee C na ICE de Nova York · relatório da CFTC de 24/11/2026 · fundos com líquido de +5.690 contratos (4,07% da posição aberta) · 1% das últimas 156 semanas tiveram posição igual ou menor | — |
-| **06:31** | Derivativos · WIN | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 03/12/2026 · 1.344.573 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
-| **06:31** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 03/12/2026 · 927.995 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
-| **06:31** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 03/12/2026 · 787.706 contratos em aberto · ajuste 5.682,43 (+1,4% no dia) · preço sobe com posição nova entrando | — |
-| **06:31** | Derivativos · IND | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Ibovespa · fechamento do pregão de 03/12/2026 · 210.370 contratos em aberto · ajuste 171.506,00 (-1,2% no dia) · preço cai com posição nova entrando | — |
-| **06:31** | Derivativos · DAP | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Cupom de IPCA · fechamento do pregão de 03/12/2026 · 3.528.019 contratos em aberto · ajuste 89.107,83 (0,0% no dia) · preço cai com posição nova entrando | — |
-| **06:31** | Derivativos · BGI | 📊 Liquidação → Dinheiro novo vendendo ⏱ | Boi Gordo · fechamento do pregão de 03/12/2026 · 39.014 contratos em aberto · ajuste 401,35 (-0,6% no dia) · preço cai com posição nova entrando | — |
-| **06:31** | Derivativos · CCM | 📊 Liquidação → Sem direção ⏱ | Milho · fechamento do pregão de 03/12/2026 · 150.763 contratos em aberto · ajuste 69,61 (-0,6% no dia) · variação pequena demais para o padrão deste contrato | — |
-| **06:31** | Derivativos · T10 | 📊 Dinheiro novo vendendo → Sem direção ⏱ | US Treasury Note de 10 Anos · fechamento do pregão de 03/12/2026 · 3.796 contratos em aberto · ajuste 105,50 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
-| **06:31** | Derivativos · SOL | 📊 Passou a ser acompanhado: Dinheiro novo vendendo ⏱ | Futuro de Solana · fechamento do pregão de 03/12/2026 · 1.139 contratos em aberto · ajuste 68,11 (-6,1% no dia) · preço cai com posição nova entrando | — |
-| **06:31** | Derivativos · GLD | 📊 Vendido recomprando → Sem direção ⏱ | FUTURO OURO FINO · fechamento do pregão de 03/12/2026 · 152.134 contratos em aberto · ajuste 3.789,00 (+2,5% no dia) · variação pequena demais para o padrão deste contrato | — |
-| **06:31** | Derivativos · ETH | 📊 Sem direção → Dinheiro novo comprando ⏱ | Etanol Hidratado · fechamento do pregão de 03/12/2026 · 19.197 contratos em aberto · ajuste 3.192,50 (+0,5% no dia) · preço sobe com posição nova entrando | — |
-| **06:31** | Derivativos · PETRP | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Contrato Futuro de PETR4 · fechamento do pregão de 03/12/2026 · 10.106.100 contratos em aberto · ajuste 41,62 (-1,0% no dia) · preço cai com posição nova entrando | — |
-| **06:31** | Derivativos · VALEO | 📊 Sem direção → Vendido recomprando ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 03/12/2026 · 2.372.300 contratos em aberto · ajuste 58,07 (+0,8% no dia) · preço sobe com posição sendo desmontada | — |
-| **06:31** | Derivativos · SJC | 📊 Vendido recomprando → Dinheiro novo vendendo ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 03/12/2026 · 4.225 contratos em aberto · ajuste 28,00 (-0,7% no dia) · preço cai com posição nova entrando | — |
-
 ## Histórico por ano
 
 Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 430 | 46 | 59 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 445 | 46 | 59 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 165 | 57 | 52 | 43 | 9 |
 | **[2024](linha-do-tempo/2024)** | 219 | 73 | 77 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 160 | 52 | 53 | 53 | 1 |
