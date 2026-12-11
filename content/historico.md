@@ -6,9 +6,9 @@ tags: [historico]
 
 # 📜 Histórico de leituras (v5)
 
-**3.009 leituras** desde 2026-07-03. Na página ficam os últimos 3 dias leitura por leitura e o resumo de cada dia anterior; o registro inteiro está no arquivo para baixar.
+**3.010 leituras** desde 2026-07-03. Na página ficam os últimos 3 dias leitura por leitura e o resumo de cada dia anterior; o registro inteiro está no arquivo para baixar.
 
-<a href="historico-completo.csv" target="_blank" download type="text/csv">⬇ Baixar o histórico completo (157 KB)</a>
+<a href="historico-completo.csv" target="_blank" download type="text/csv">⬇ Baixar o histórico completo (158 KB)</a>
 
 > [!info] Antes de 03/07/2026
 > As leituras do método v3 ficam em [histórico anterior](historico-anterior) — a escala do risco era outra, por isso elas não entram na mesma tabela.
@@ -19,6 +19,7 @@ tags: [historico]
 
 | Data | Fechamento | Zona | ζ Topo |
 |---|---:|---|---|
+| 2026-12-11 17:00 | 165.339 ▼ | 🟢 | **34%** |
 | 2026-12-11 16:45 | 165.946 ▼ | 🟢 | **41%** |
 | 2026-12-11 16:30 | 166.003 ▲ | 🟢 | **41%** |
 | 2026-12-11 16:15 | 165.996 ▼ | 🟢 | **41%** |

@@ -7,12 +7,12 @@ tags: [home]
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 11/12/2026 17:00 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 11/12/2026 17:15 BRT · Intraday 15min · preço da corretora, tempo real*
 
-> [!success] Onde o mercado está agora (11/12 16:45, candles de 15 min): **🟢 Sem esticamento**
-> `Pânico ◀──────────────●──────▶ Euforia` · ζ Topo **41%** · ζ Fundo **0%** · régua = ζ Topo − ζ Fundo = **+41 p.p.**
+> [!success] Onde o mercado está agora (11/12 17:00, candles de 15 min): **🟢 Sem esticamento**
+> `Pânico ◀─────────────●───────▶ Euforia` · ζ Topo **34%** · ζ Fundo **1%** · régua = ζ Topo − ζ Fundo = **+34 p.p.**
 >
-> **O Ibovespa está praticamente de lado agora, aos 165.946 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa está praticamente de lado agora, aos 165.339 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -20,7 +20,7 @@ tags: [home]
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 41% | [relatório](intraday/2026-12-11) |
+| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 34% | [relatório](intraday/2026-12-11) |
 | 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
@@ -39,27 +39,27 @@ tags: [home]
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (11/12 16:45): 🟢 **VERDE** — ζ Topo **41%** · ▼ -1 p.p. vs leitura anterior
-> > `████████░░░░░░░░░░░░` **41%**
+> > [!success] IMA Intraday · 15 min (11/12 17:00): 🟢 **VERDE** — ζ Topo **34%** · ▼ -6 p.p. vs leitura anterior
+> > `███████░░░░░░░░░░░░░` **34%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (11/12 16:45) | Valor |
+> | Indicador — IMA Intraday · 15 min (11/12 17:00) | Valor |
 > |---|---|
-> | ζ Topo — preço esticado acima da tendência | **41%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 0% |
+> | ζ Topo — preço esticado acima da tendência | **34%** |
+> | ζ Fundo — preço esticado abaixo da tendência | 1% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 165.946 pts <span style="color:#f85149" title="caiu">▼</span> (−0,03%) |
-> | 📏 Distância da média | −1,9% (p45) |
+> | 📊 Ibovespa | 165.339 pts <span style="color:#f85149" title="caiu">▼</span> (−0,37%) |
+> | 📏 Distância da média | −2,3% (p34) |
 > | 🛰️ Fonte do preço | preço da corretora, tempo real |
 >
-> **Multi-ativo:** 26% em tensão (2🔴 7🟡 de 27 ativos)
+> **Multi-ativo:** 22% em tensão (2🔴 7🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [11/12/2026](intraday/2026-12-11) | 165.946 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **41%** | **0%** | −1,9% (p45) |
+> | [11/12/2026](intraday/2026-12-11) | 165.339 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **34%** | **1%** | −2,3% (p34) |
 > | [10/12/2026](intraday/2026-12-10) | 165.566 <span style="opacity:.45" title="estável">▬</span> | 🟢 | **32%** | **0%** | −2,8% (p18) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo. A distância à média decide dois casos: ⏸ PÓS-QUEDA é 🟡/🔴 com o preço abaixo da média (a queda parou acima da curva do ajuste, não é topo), e 🔶 ALTA PAROU é ζ Fundo ≥ 60% com o preço acima da média (não há queda forte, e também não é região de compra). Quando mais de um acende, vale esta ordem: 🔶, 🔪, ⏸ ou 🔴/🟡, 🔵, 🟢. Queda em andamento vem antes do topo porque é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
