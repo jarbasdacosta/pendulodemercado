@@ -4,7 +4,7 @@ date: 2026-12-11
 pregao: 2026-12-10
 ---
 
-*Dados da B3 de 10/12/2026 · atualizado em 11/12/2026 19:06*
+*Dados da B3 de 10/12/2026 · atualizado em 11/12/2026 20:12*
 
 **Volume conta quem passou. Posição em aberto conta quem ficou.**
 
@@ -250,6 +250,10 @@ coisa se o preço andar contra.
 | **HYPE** | **85%** | 17,7 | 15,0 | 0,77 |
 | **BRKM** | **84%** | 14,3 | 12,0 | 1,92 |
 | **VBBR** | **83%** | 51,0 | 42,6 | 1,02 |
+
+
+> [!danger] Termo de ações ausente no boletim da B3
+> O arquivo de posições em aberto deste pregão (OpenPositionsEquities) veio sem nenhuma linha do termo de ações (segmento EQUITY FORWARD); nos pregões anteriores eram cerca de 370. Não é filtro desta página: a seção volta quando a B3 voltar a publicar.
 
 
 ## Como usar esta página
