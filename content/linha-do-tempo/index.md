@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 11/12/2026 10:46 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 11/12/2026 11:00 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,12 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 11/12/2026 · 18 eventos
+### Hoje · sex, 11/12/2026 · 20 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **11:00** | IMA · 15 min | 🟡 Zona mudou: VERDE → AMARELO · pós-queda: preço abaixo da média, não é topo | Risco 66% · ζ Topo 66% · ζ Fundo 0% · LPPL 0% | — |
+| **11:00** | IMA · 15 min | 🟡 ζ Topo entrou em nível alto | Risco 66% · ζ Topo 66% · ζ Fundo 0% · LPPL 0% | ✅ |
 | **10:15** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BRAP4, ENEV3, ITSA4, LREN3, PETR3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.964 papéis catalogados · 7 com série viciada · 24 confiáveis pela nossa base ou pela B3 · 13 confiáveis com referência externa · 16 não conferidas | — |
 | **10:15** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBDC4, BBSE3, BOVA11, BOVV11, BPAC11, CMIG4, CSAN3, CSNA3, CYRE3, EQTL3, GGBR4, GOAU4, HAPV3, HYPE3, IRBR3, ITUB4, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, RENT3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.964 papéis catalogados · 7 com série viciada · 24 confiáveis pela nossa base ou pela B3 · 13 confiáveis com referência externa · 16 não conferidas | — |
 | **08:43** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: CSMG3 → salto de taxa em: CSMG3, NATU3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 2,3% → 20,7% a.a. (8,8× em 12 pregões) · NATU3: 2,4% → 24,7% a.a. (10,4× em 12 pregões) | — |
@@ -185,7 +187,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 443 | 46 | 59 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 445 | 46 | 59 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 165 | 57 | 52 | 43 | 9 |
 | **[2024](linha-do-tempo/2024)** | 219 | 73 | 77 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 160 | 52 | 53 | 53 | 1 |
