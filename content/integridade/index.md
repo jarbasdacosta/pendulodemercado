@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 669 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 11/12 16:45 |
+| Página escrita mais recentemente | 11/12 17:00 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -123,7 +123,7 @@ Pregão mais recente declarado por alguma página: **11/12/2026**.
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 19.0 |
 | `espectro/index.md` | 04/12 21:10 | 6.8 |
 | `ofertas.md` | 05/12 07:15 | 6.4 |
-| `por-onde-comecar.md` | 09/12 15:34 | 2.0 |
+| `por-onde-comecar.md` | 09/12 15:34 | 2.1 |
 
 ### Página sem data de dado declarada
 
