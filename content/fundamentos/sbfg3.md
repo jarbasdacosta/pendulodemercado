@@ -1,14 +1,14 @@
 ---
 title: "📊 SBFG3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SBFG3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `GRUPO SBF S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 18h17 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 18h17 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,17 +41,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 3,87 (09/12/2026) | Valor de mercado | R$ 0,9 bi |
-| P/L | 2,83 | P/VP | 0,28 |
-| EV/EBITDA | 3,47 | EV/EBIT | 6,36 |
-| P/EBIT | 1,51 | PSR | 0,11 |
-| P/Ativo | 0,09 | P/Capital de giro | 0,51 |
-| Dividend yield (pago em 12 meses) | 13,42% | LPA | R$ 1,37 |
+| Cotação | R$ 3,62 (10/12/2026) | Valor de mercado | R$ 0,8 bi |
+| P/L | 2,65 | P/VP | 0,26 |
+| EV/EBITDA | 3,41 | EV/EBIT | 6,26 |
+| P/EBIT | 1,41 | PSR | 0,10 |
+| P/Ativo | 0,09 | P/Capital de giro | 0,47 |
+| Dividend yield (pago em 12 meses) | 14,34% | LPA | R$ 1,37 |
 | VPA | R$ 13,95 | Margem bruta | 48,78% |
 | Margem EBIT | 6,99% | Margem líquida | 3,72% |
 | ROE | 9,80% | ROIC | 6,42% |

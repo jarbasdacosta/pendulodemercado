@@ -1,14 +1,14 @@
 ---
 title: "📊 REDE3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de REDE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `REDE ENERGIA PARTICIPAÇÕES S.A.` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h19 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h19 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,20 (09/12/2026) | Valor de mercado | R$ 13,4 bi |
-| P/L | 11,66 | P/VP | 1,95 |
-| EV/EBITDA | 6,42 | EV/EBIT | 8,34 |
-| P/EBIT | 3,62 | PSR | 0,65 |
-| P/Ativo | 0,36 | P/Capital de giro | 3,97 |
-| Dividend yield (pago em 12 meses) | 4,15% | LPA | R$ 0,45 |
+| Cotação | R$ 5,05 (10/12/2026) | Valor de mercado | R$ 13,0 bi |
+| P/L | 11,32 | P/VP | 1,89 |
+| EV/EBITDA | 6,34 | EV/EBIT | 8,24 |
+| P/EBIT | 3,52 | PSR | 0,64 |
+| P/Ativo | 0,35 | P/Capital de giro | 3,86 |
+| Dividend yield (pago em 12 meses) | 4,28% | LPA | R$ 0,45 |
 | VPA | R$ 2,67 | Margem bruta | 25,25% |
 | Margem EBIT | 18,08% | Margem líquida | 5,62% |
 | ROE | 16,70% | ROIC | 9,82% |

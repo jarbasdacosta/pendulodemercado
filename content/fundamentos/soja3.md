@@ -1,14 +1,14 @@
 ---
 title: "📊 SOJA3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SOJA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BOA SAFRA SEMENTES S.A.` · setor: Alimentos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 00h03 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 00h03 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,27 (09/12/2026) | Valor de mercado | R$ 0,6 bi |
-| P/L | 37,83 | P/VP | 0,44 |
-| EV/EBITDA | 9,44 | EV/EBIT | 12,66 |
-| P/EBIT | 4,52 | PSR | 0,24 |
-| P/Ativo | 0,15 | P/Capital de giro | 0,35 |
-| Dividend yield (pago em 12 meses) | 6,18% | LPA | R$ 0,11 |
+| Cotação | R$ 4,15 (10/12/2026) | Valor de mercado | R$ 0,6 bi |
+| P/L | 36,77 | P/VP | 0,43 |
+| EV/EBITDA | 9,34 | EV/EBIT | 12,53 |
+| P/EBIT | 4,39 | PSR | 0,23 |
+| P/Ativo | 0,15 | P/Capital de giro | 0,34 |
+| Dividend yield (pago em 12 meses) | 6,36% | LPA | R$ 0,11 |
 | VPA | R$ 9,70 | Margem bruta | 11,44% |
 | Margem EBIT | 5,29% | Margem líquida | 0,63% |
 | ROE | 1,16% | ROIC | 3,57% |

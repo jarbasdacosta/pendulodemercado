@@ -1,14 +1,14 @@
 ---
 title: "📊 PLPL3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PLPL3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h19 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h19 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,19 (09/12/2026) | Valor de mercado | R$ 0,9 bi |
-| P/L | 3,02 | P/VP | 0,73 |
-| EV/EBITDA | 2,63 | EV/EBIT | 2,77 |
-| P/EBIT | 1,92 | PSR | 0,24 |
-| P/Ativo | 0,20 | P/Capital de giro | 0,34 |
-| Dividend yield (pago em 12 meses) | 11,75% | LPA | R$ 1,39 |
+| Cotação | R$ 4,09 (10/12/2026) | Valor de mercado | R$ 0,8 bi |
+| P/L | 2,95 | P/VP | 0,71 |
+| EV/EBITDA | 2,58 | EV/EBIT | 2,73 |
+| P/EBIT | 1,87 | PSR | 0,23 |
+| P/Ativo | 0,19 | P/Capital de giro | 0,33 |
+| Dividend yield (pago em 12 meses) | 12,04% | LPA | R$ 1,39 |
 | VPA | R$ 5,78 | Margem bruta | 27,99% |
 | Margem EBIT | 12,30% | Margem líquida | 7,82% |
 | ROE | 24,01% | ROIC | 17,61% |

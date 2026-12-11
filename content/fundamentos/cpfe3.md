@@ -1,14 +1,14 @@
 ---
 title: "📊 CPFE3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CPFE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `CPFL ENERGIA S.A.` · setor: Emp. Adm. Part. - Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 19h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 19h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,17 +41,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 42,14 (09/12/2026) | Valor de mercado | R$ 48,6 bi |
-| P/L | 8,22 | P/VP | 2,03 |
-| EV/EBITDA | 5,43 | EV/EBIT | 6,62 |
-| P/EBIT | 4,26 | PSR | 1,08 |
-| P/Ativo | 0,57 | P/Capital de giro | 37,90 |
-| Dividend yield (pago em 12 meses) | 7,96% | LPA | R$ 5,13 |
+| Cotação | R$ 41,31 (10/12/2026) | Valor de mercado | R$ 47,6 bi |
+| P/L | 8,06 | P/VP | 1,99 |
+| EV/EBITDA | 5,37 | EV/EBIT | 6,54 |
+| P/EBIT | 4,17 | PSR | 1,05 |
+| P/Ativo | 0,56 | P/Capital de giro | 37,16 |
+| Dividend yield (pago em 12 meses) | 8,12% | LPA | R$ 5,13 |
 | VPA | R$ 20,75 | Margem bruta | 32,20% |
 | Margem EBIT | 25,25% | Margem líquida | 13,08% |
 | ROE | 24,70% | ROIC | 14,51% |

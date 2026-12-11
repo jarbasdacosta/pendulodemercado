@@ -1,14 +1,14 @@
 ---
 title: "📊 AZZA3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de AZZA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `AZZAS 2154 S.A.` · setor: Têxtil e Vestuário*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h51 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h51 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 14,38 (09/12/2026) | Valor de mercado | R$ 2,9 bi |
-| P/L | 8,63 | P/VP | 0,35 |
-| EV/EBITDA | 3,34 | EV/EBIT | 6,03 |
-| P/EBIT | 3,54 | PSR | 0,26 |
-| P/Ativo | 0,19 | P/Capital de giro | 0,78 |
+| Cotação | R$ 13,63 (10/12/2026) | Valor de mercado | R$ 2,8 bi |
+| P/L | 8,18 | P/VP | 0,34 |
+| EV/EBITDA | 3,23 | EV/EBIT | 5,84 |
+| P/EBIT | 3,36 | PSR | 0,24 |
+| P/Ativo | 0,18 | P/Capital de giro | 0,74 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 1,67 |
 | VPA | R$ 40,67 | Margem bruta | 55,23% |
 | Margem EBIT | 7,30% | Margem líquida | 2,99% |

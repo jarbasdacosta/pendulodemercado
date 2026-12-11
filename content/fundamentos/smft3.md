@@ -1,14 +1,14 @@
 ---
 title: "📊 SMFT3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SMFT3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.` · setor: Brinquedos e Lazer*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 19h16 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 19h16 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 19,60 (09/12/2026) | Valor de mercado | R$ 12,0 bi |
-| P/L | 15,90 | P/VP | 1,97 |
-| EV/EBITDA | 4,09 | EV/EBIT | 8,17 |
-| P/EBIT | 5,83 | PSR | 1,40 |
-| P/Ativo | 0,52 | P/Capital de giro | 8,59 |
-| Dividend yield (pago em 12 meses) | 1,86% | LPA | R$ 1,23 |
+| Cotação | R$ 19,22 (10/12/2026) | Valor de mercado | R$ 11,8 bi |
+| P/L | 15,59 | P/VP | 1,93 |
+| EV/EBITDA | 4,03 | EV/EBIT | 8,06 |
+| P/EBIT | 5,71 | PSR | 1,37 |
+| P/Ativo | 0,51 | P/Capital de giro | 8,43 |
+| Dividend yield (pago em 12 meses) | 1,90% | LPA | R$ 1,23 |
 | VPA | R$ 9,94 | Margem bruta | 43,60% |
 | Margem EBIT | 24,01% | Margem líquida | 8,80% |
 | ROE | 12,39% | ROIC | 12,39% |

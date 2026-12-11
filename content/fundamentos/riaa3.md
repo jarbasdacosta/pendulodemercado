@@ -1,14 +1,14 @@
 ---
 title: "📊 RIAA3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de RIAA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `GUARARAPES CONFECCOES S.A.` · setor: Têxtil e Vestuário*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 19h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 19h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,45 (09/12/2026) | Valor de mercado | R$ 2,7 bi |
-| P/L | — | P/VP | 0,50 |
-| EV/EBITDA | 1,28 | EV/EBIT | 1,72 |
-| P/EBIT | 1,15 | PSR | 0,26 |
-| P/Ativo | 0,19 | P/Capital de giro | 0,88 |
-| Dividend yield (pago em 12 meses) | 54,97% | LPA | R$ −0,37 |
+| Cotação | R$ 5,04 (10/12/2026) | Valor de mercado | R$ 2,5 bi |
+| P/L | — | P/VP | 0,47 |
+| EV/EBITDA | 1,21 | EV/EBIT | 1,63 |
+| P/EBIT | 1,06 | PSR | 0,24 |
+| P/Ativo | 0,18 | P/Capital de giro | 0,82 |
+| Dividend yield (pago em 12 meses) | 59,45% | LPA | R$ −0,37 |
 | VPA | R$ 10,83 | Margem bruta | 62,48% |
 | Margem EBIT | 22,20% | Margem líquida | −1,73% |
 | ROE | −3,40% | ROIC | 23,14% |

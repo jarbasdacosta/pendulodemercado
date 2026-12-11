@@ -1,14 +1,14 @@
 ---
 title: "📊 LEVE3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de LEVE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MAHLE METAL LEVE S.A.` · setor: Máquinas, Equipamentos, Veículos e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 31,31 (09/12/2026) | Valor de mercado | R$ 4,2 bi |
-| P/L | 6,36 | P/VP | 3,81 |
-| EV/EBITDA | 4,89 | EV/EBIT | 5,56 |
+| Cotação | R$ 31,34 (10/12/2026) | Valor de mercado | R$ 4,2 bi |
+| P/L | 6,37 | P/VP | 3,81 |
+| EV/EBITDA | 4,89 | EV/EBIT | 5,57 |
 | P/EBIT | 4,61 | PSR | 0,80 |
-| P/Ativo | 1,11 | P/Capital de giro | 6,37 |
-| Dividend yield (pago em 12 meses) | 9,10% | LPA | R$ 4,92 |
+| P/Ativo | 1,11 | P/Capital de giro | 6,38 |
+| Dividend yield (pago em 12 meses) | 9,09% | LPA | R$ 4,92 |
 | VPA | R$ 8,22 | Margem bruta | 27,45% |
 | Margem EBIT | 17,29% | Margem líquida | 12,53% |
 | ROE | 59,93% | ROIC | 30,48% |

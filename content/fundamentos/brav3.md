@@ -1,14 +1,14 @@
 ---
 title: "📊 BRAV3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BRAV3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BRAVA ENERGIA S.A.` · setor: Petróleo e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 21h19 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 21h19 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 12,07 (09/12/2026) | Valor de mercado | R$ 5,6 bi |
-| P/L | — | P/VP | 0,46 |
-| EV/EBITDA | 2,80 | EV/EBIT | 5,65 |
-| P/EBIT | 1,96 | PSR | 0,44 |
-| P/Ativo | 0,13 | P/Capital de giro | 11,41 |
+| Cotação | R$ 11,18 (10/12/2026) | Valor de mercado | R$ 5,2 bi |
+| P/L | — | P/VP | 0,43 |
+| EV/EBITDA | 2,73 | EV/EBIT | 5,51 |
+| P/EBIT | 1,81 | PSR | 0,41 |
+| P/Ativo | 0,12 | P/Capital de giro | 10,57 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −0,48 |
 | VPA | R$ 26,13 | Margem bruta | 30,81% |
 | Margem EBIT | 22,61% | Margem líquida | −1,75% |

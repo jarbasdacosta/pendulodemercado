@@ -1,14 +1,14 @@
 ---
 title: "📊 OPCT3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de OPCT3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `OCEANPACT SERVIÇOS MARITIMOS S.A.` · setor: Petróleo e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 21h40 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 21h40 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,16 +41,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 8,47 (09/12/2026) | Valor de mercado | R$ 4,0 bi |
-| P/L | 28,46 | P/VP | 1,02 |
-| EV/EBITDA | 12,04 | EV/EBIT | 24,34 |
-| P/EBIT | 10,76 | PSR | 1,58 |
-| P/Ativo | 0,37 | P/Capital de giro | 169,54 |
+| Cotação | R$ 8,33 (10/12/2026) | Valor de mercado | R$ 3,9 bi |
+| P/L | 27,99 | P/VP | 1,00 |
+| EV/EBITDA | 11,95 | EV/EBIT | 24,16 |
+| P/EBIT | 10,58 | PSR | 1,55 |
+| P/Ativo | 0,37 | P/Capital de giro | 166,74 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,30 |
 | VPA | R$ 8,31 | Margem bruta | 28,35% |
 | Margem EBIT | 14,67% | Margem líquida | 5,54% |

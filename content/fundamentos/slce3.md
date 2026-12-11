@@ -1,14 +1,14 @@
 ---
 title: "📊 SLCE3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SLCE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `SLC AGRICOLA S.A.` · setor: Agricultura (Açúcar, Álcool e Cana)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 16,99 (09/12/2026) | Valor de mercado | R$ 8,4 bi |
-| P/L | 14,12 | P/VP | 1,51 |
-| EV/EBITDA | 5,69 | EV/EBIT | 7,43 |
-| P/EBIT | 4,08 | PSR | 0,83 |
-| P/Ativo | 0,38 | P/Capital de giro | 1,51 |
-| Dividend yield (pago em 12 meses) | 4,82% | LPA | R$ 1,20 |
+| Cotação | R$ 17,11 (10/12/2026) | Valor de mercado | R$ 8,5 bi |
+| P/L | 14,22 | P/VP | 1,52 |
+| EV/EBITDA | 5,72 | EV/EBIT | 7,46 |
+| P/EBIT | 4,11 | PSR | 0,84 |
+| P/Ativo | 0,39 | P/Capital de giro | 1,52 |
+| Dividend yield (pago em 12 meses) | 4,79% | LPA | R$ 1,20 |
 | VPA | R$ 11,24 | Margem bruta | 32,38% |
 | Margem EBIT | 20,47% | Margem líquida | 5,91% |
 | ROE | 10,70% | ROIC | 10,35% |

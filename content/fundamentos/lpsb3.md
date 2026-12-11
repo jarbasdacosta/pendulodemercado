@@ -1,14 +1,14 @@
 ---
 title: "📊 LPSB3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de LPSB3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `LPS BRASIL - CONSULTORIA DE IMOVEIS S.A.` · setor: Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h36 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h36 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 0,98 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 0,97 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,01 | P/VP | 0,00 |
 | EV/EBITDA | −1,07 | EV/EBIT | −1,75 |
 | P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 32.209,96% | LPA | R$ 135,11 |
+| Dividend yield (pago em 12 meses) | 32.542,02% | LPA | R$ 135,11 |
 | VPA | R$ 1.811,35 | Margem bruta | 71,40% |
 | Margem EBIT | 15,88% | Margem líquida | 8,97% |
 | ROE | 7,46% | ROIC | 11,95% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 WEST3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de WEST3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `WESTWING COMÉRCIO VAREJISTA S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h06 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h06 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 3,43 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
-| P/L | — | P/VP | 0,27 |
+| Cotação | R$ 3,65 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | — | P/VP | 0,29 |
 | EV/EBITDA | — | EV/EBIT | — |
-| P/EBIT | — | PSR | 0,26 |
-| P/Ativo | 0,18 | P/Capital de giro | 0,82 |
+| P/EBIT | — | PSR | 0,28 |
+| P/Ativo | 0,19 | P/Capital de giro | 0,87 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −1,32 |
 | VPA | R$ 12,80 | Margem bruta | 40,10% |
 | Margem EBIT | −21,03% | Margem líquida | −10,05% |

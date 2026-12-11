@@ -1,14 +1,14 @@
 ---
 title: "📊 JSLG3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de JSLG3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `JSL S.A.` · setor: Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 29/10/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 29/10/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 6,21 (09/12/2026) | Valor de mercado | R$ 1,8 bi |
-| P/L | — | P/VP | 1,47 |
-| EV/EBITDA | 4,45 | EV/EBIT | 8,69 |
-| P/EBIT | 1,93 | PSR | 0,18 |
-| P/Ativo | 0,14 | P/Capital de giro | 1,43 |
-| Dividend yield (pago em 12 meses) | 5,88% | LPA | R$ −0,34 |
+| Cotação | R$ 5,94 (10/12/2026) | Valor de mercado | R$ 1,7 bi |
+| P/L | — | P/VP | 1,40 |
+| EV/EBITDA | 4,41 | EV/EBIT | 8,61 |
+| P/EBIT | 1,85 | PSR | 0,17 |
+| P/Ativo | 0,14 | P/Capital de giro | 1,37 |
+| Dividend yield (pago em 12 meses) | 6,15% | LPA | R$ −0,34 |
 | VPA | R$ 4,23 | Margem bruta | 15,37% |
 | Margem EBIT | 9,23% | Margem líquida | −0,99% |
 | ROE | −8,12% | ROIC | 8,17% |

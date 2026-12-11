@@ -1,14 +1,14 @@
 ---
 title: "📊 RANI3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de RANI3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `IRANI PAPEL E EMBALAGEM S.A.` · setor: Embalagens*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 30/10/2026 às 06h32 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 30/10/2026 às 06h32 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 7,51 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 7,37 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,01 | P/VP | 0,00 |
 | EV/EBITDA | 1,75 | EV/EBIT | 2,94 |
-| P/EBIT | 0,01 | PSR | 0,00 |
+| P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 5.389,64% | LPA | R$ 632,45 |
+| Dividend yield (pago em 12 meses) | 5.492,02% | LPA | R$ 632,45 |
 | VPA | R$ 6.440,68 | Margem bruta | 36,60% |
 | Margem EBIT | 20,02% | Margem líquida | 8,45% |
 | ROE | 9,82% | ROIC | 9,13% |

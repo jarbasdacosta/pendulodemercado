@@ -1,14 +1,14 @@
 ---
 title: "📊 VTRU3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de VTRU3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `VITRU EDUCAÇÃO S.A.` · setor: Educação*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h59 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h59 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 13,68 (09/12/2026) | Valor de mercado | R$ 2,0 bi |
-| P/L | — | P/VP | 0,50 |
-| EV/EBITDA | 3,64 | EV/EBIT | 4,87 |
-| P/EBIT | 2,98 | PSR | 0,86 |
-| P/Ativo | 0,30 | P/Capital de giro | 2,55 |
-| Dividend yield (pago em 12 meses) | 0,17% | LPA | R$ 0,00 |
+| Cotação | R$ 13,25 (10/12/2026) | Valor de mercado | R$ 2,0 bi |
+| P/L | — | P/VP | 0,48 |
+| EV/EBITDA | 3,57 | EV/EBIT | 4,78 |
+| P/EBIT | 2,89 | PSR | 0,83 |
+| P/Ativo | 0,29 | P/Capital de giro | 2,47 |
+| Dividend yield (pago em 12 meses) | 0,18% | LPA | R$ 0,00 |
 | VPA | R$ 27,53 | Margem bruta | 66,10% |
 | Margem EBIT | 28,80% | Margem líquida | 0,00% |
 | ROE | 0,00% | ROIC | 8,36% |

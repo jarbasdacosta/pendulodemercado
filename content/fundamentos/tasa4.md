@@ -1,7 +1,7 @@
 ---
 title: "📊 TASA4 · TASA3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 aliases: [fundamentos/tasa3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TASA4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `TAURUS ARMAS S.A.` · setor: Máquinas, Equipamentos, Veículos e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h02 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h02 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,69 (09/12/2026) | Valor de mercado | R$ 0,7 bi |
-| P/L | — | P/VP | 0,52 |
-| EV/EBITDA | 7,92 | EV/EBIT | 15,93 |
-| P/EBIT | 9,97 | PSR | 0,44 |
-| P/Ativo | 0,27 | P/Capital de giro | 1,19 |
-| Dividend yield (pago em 12 meses) | 0,06% | LPA | R$ −0,06 |
+| Cotação | R$ 4,49 (10/12/2026) | Valor de mercado | R$ 0,6 bi |
+| P/L | — | P/VP | 0,50 |
+| EV/EBITDA | 7,77 | EV/EBIT | 15,63 |
+| P/EBIT | 9,67 | PSR | 0,43 |
+| P/Ativo | 0,26 | P/Capital de giro | 1,15 |
+| Dividend yield (pago em 12 meses) | 0,07% | LPA | R$ −0,06 |
 | VPA | R$ 9,21 | Margem bruta | 32,58% |
 | Margem EBIT | 4,43% | Margem líquida | −0,58% |
 | ROE | −0,69% | ROIC | 2,63% |

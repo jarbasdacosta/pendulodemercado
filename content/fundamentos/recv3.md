@@ -1,14 +1,14 @@
 ---
 title: "📊 RECV3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de RECV3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `PETRORECÔNCAVO S.A.` · setor: Emp. Adm. Part. - Petróleo e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h31 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h31 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 9,94 (09/12/2026) | Valor de mercado | R$ 2,9 bi |
-| P/L | 4,57 | P/VP | 0,66 |
-| EV/EBITDA | 2,67 | EV/EBIT | 6,63 |
-| P/EBIT | 4,32 | PSR | 0,98 |
-| P/Ativo | 0,32 | P/Capital de giro | 2,25 |
-| Dividend yield (pago em 12 meses) | 3,43% | LPA | R$ 2,18 |
+| Cotação | R$ 9,52 (10/12/2026) | Valor de mercado | R$ 2,8 bi |
+| P/L | 4,38 | P/VP | 0,63 |
+| EV/EBITDA | 2,60 | EV/EBIT | 6,45 |
+| P/EBIT | 4,14 | PSR | 0,94 |
+| P/Ativo | 0,30 | P/Capital de giro | 2,16 |
+| Dividend yield (pago em 12 meses) | 3,58% | LPA | R$ 2,18 |
 | VPA | R$ 15,07 | Margem bruta | 32,98% |
 | Margem EBIT | 22,63% | Margem líquida | 21,40% |
 | ROE | 14,43% | ROIC | 7,45% |

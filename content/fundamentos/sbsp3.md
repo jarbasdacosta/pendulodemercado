@@ -1,14 +1,14 @@
 ---
 title: "📊 SBSP3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SBSP3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `CIA SANEAMENTO BASICO EST SAO PAULO` · setor: Saneamento, Serv. Água e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 28,16 (09/12/2026) | Valor de mercado | R$ 98,7 bi |
-| P/L | 34,88 | P/VP | 2,11 |
-| EV/EBITDA | 8,30 | EV/EBIT | 9,95 |
-| P/EBIT | 7,22 | PSR | 2,37 |
-| P/Ativo | 0,86 | P/Capital de giro | 35,04 |
-| Dividend yield (pago em 12 meses) | 1,71% | LPA | R$ 0,81 |
+| Cotação | R$ 27,56 (10/12/2026) | Valor de mercado | R$ 96,6 bi |
+| P/L | 34,14 | P/VP | 2,07 |
+| EV/EBITDA | 8,17 | EV/EBIT | 9,79 |
+| P/EBIT | 7,07 | PSR | 2,32 |
+| P/Ativo | 0,84 | P/Capital de giro | 34,30 |
+| Dividend yield (pago em 12 meses) | 1,75% | LPA | R$ 0,81 |
 | VPA | R$ 13,32 | Margem bruta | 36,91% |
 | Margem EBIT | 32,87% | Margem líquida | 6,81% |
 | ROE | 6,06% | ROIC | 10,75% |

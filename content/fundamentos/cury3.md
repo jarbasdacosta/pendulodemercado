@@ -1,14 +1,14 @@
 ---
 title: "📊 CURY3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CURY3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `CURY CONSTRUTORA E INCORPORADORA S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h26 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h26 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 24,65 (09/12/2026) | Valor de mercado | R$ 7,6 bi |
-| P/L | 6,56 | P/VP | 4,27 |
-| EV/EBITDA | 4,55 | EV/EBIT | 4,67 |
-| P/EBIT | 4,87 | PSR | 1,16 |
-| P/Ativo | 1,11 | P/Capital de giro | 4,79 |
-| Dividend yield (pago em 12 meses) | 19,53% | LPA | R$ 3,76 |
+| Cotação | R$ 24,28 (10/12/2026) | Valor de mercado | R$ 7,5 bi |
+| P/L | 6,46 | P/VP | 4,20 |
+| EV/EBITDA | 4,48 | EV/EBIT | 4,59 |
+| P/EBIT | 4,79 | PSR | 1,14 |
+| P/Ativo | 1,09 | P/Capital de giro | 4,71 |
+| Dividend yield (pago em 12 meses) | 19,83% | LPA | R$ 3,76 |
 | VPA | R$ 5,77 | Margem bruta | 39,57% |
 | Margem EBIT | 23,78% | Margem líquida | 17,64% |
 | ROE | 65,06% | ROIC | 55,05% |

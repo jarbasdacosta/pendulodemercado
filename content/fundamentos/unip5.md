@@ -1,7 +1,7 @@
 ---
 title: "📊 UNIP5 · UNIP3 · UNIP6"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 aliases: [fundamentos/unip3, fundamentos/unip6]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de UNIP5, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `UNIPAR CARBOCLORO S.A.` · setor: Petroquímicos e Borracha*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 46,25 (09/12/2026) | Valor de mercado | R$ 5,2 bi |
-| P/L | 36,01 | P/VP | 2,59 |
-| EV/EBITDA | 9,48 | EV/EBIT | 16,20 |
-| P/EBIT | 11,22 | PSR | 0,98 |
-| P/Ativo | 0,68 | P/Capital de giro | 3,46 |
-| Dividend yield (pago em 12 meses) | 13,24% | LPA | R$ 1,29 |
+| Cotação | R$ 43,50 (10/12/2026) | Valor de mercado | R$ 4,9 bi |
+| P/L | 33,86 | P/VP | 2,43 |
+| EV/EBITDA | 9,09 | EV/EBIT | 15,52 |
+| P/EBIT | 10,55 | PSR | 0,92 |
+| P/Ativo | 0,64 | P/Capital de giro | 3,26 |
+| Dividend yield (pago em 12 meses) | 14,09% | LPA | R$ 1,29 |
 | VPA | R$ 17,89 | Margem bruta | 24,28% |
 | Margem EBIT | 8,77% | Margem líquida | 2,73% |
 | ROE | 7,18% | ROIC | 7,07% |

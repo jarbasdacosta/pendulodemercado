@@ -1,14 +1,14 @@
 ---
 title: "📊 CBAV3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CBAV3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `COMPANHIA BRASILEIRA DE ALUMÍNIO` · setor: Extração Mineral*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 19h21 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 19h21 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 11,39 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 11,41 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,01 | P/VP | 0,00 |
 | EV/EBITDA | 1,55 | EV/EBIT | 2,70 |
 | P/EBIT | 0,01 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 1.919,29% | LPA | R$ 1.648,94 |
+| Dividend yield (pago em 12 meses) | 1.915,92% | LPA | R$ 1.648,94 |
 | VPA | R$ 8.715,99 | Margem bruta | 16,48% |
 | Margem EBIT | 11,48% | Margem líquida | 11,04% |
 | ROE | 18,92% | ROIC | 8,27% |

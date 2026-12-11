@@ -1,14 +1,14 @@
 ---
 title: "📊 NUTR3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de NUTR3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `NUTRIPLANT INDUSTRIA E COMERCIO S.A.` · setor: Agricultura (Açúcar, Álcool e Cana)*
 
-*Balanço de 30/06/2026 (2T26), entregue à CVM em 11/08/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/06/2026 (2T26), entregue à CVM em 11/08/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,16 +41,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/06/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/06/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,55 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
-| P/L | 8,74 | P/VP | 0,66 |
-| EV/EBITDA | 4,11 | EV/EBIT | 4,44 |
-| P/EBIT | 2,98 | PSR | 0,19 |
-| P/Ativo | 0,28 | P/Capital de giro | 1,13 |
+| Cotação | R$ 2,79 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | 9,57 | P/VP | 0,72 |
+| EV/EBITDA | 4,37 | EV/EBIT | 4,72 |
+| P/EBIT | 3,26 | PSR | 0,21 |
+| P/Ativo | 0,30 | P/Capital de giro | 1,24 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,29 |
 | VPA | R$ 3,86 | Margem bruta | 18,98% |
 | Margem EBIT | 6,37% | Margem líquida | 2,17% |

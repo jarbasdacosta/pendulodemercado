@@ -1,14 +1,14 @@
 ---
 title: "📊 AUAU3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de AUAU3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `UNIÃO PET PARTICIPAÇÕES S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h26 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h26 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,62 (09/12/2026) | Valor de mercado | R$ 4,0 bi |
-| P/L | — | P/VP | 1,22 |
-| EV/EBITDA | 3,38 | EV/EBIT | 7,11 |
-| P/EBIT | 7,96 | PSR | 0,66 |
-| P/Ativo | 0,58 | P/Capital de giro | 7,44 |
-| Dividend yield (pago em 12 meses) | 9,40% | LPA | R$ 0,00 |
+| Cotação | R$ 4,50 (10/12/2026) | Valor de mercado | R$ 3,9 bi |
+| P/L | — | P/VP | 1,19 |
+| EV/EBITDA | 3,28 | EV/EBIT | 6,90 |
+| P/EBIT | 7,75 | PSR | 0,65 |
+| P/Ativo | 0,56 | P/Capital de giro | 7,24 |
+| Dividend yield (pago em 12 meses) | 9,65% | LPA | R$ 0,00 |
 | VPA | R$ 3,79 | Margem bruta | 47,31% |
 | Margem EBIT | 8,35% | Margem líquida | 0,00% |
 | ROE | 0,00% | ROIC | 11,62% |

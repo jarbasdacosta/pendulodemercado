@@ -1,14 +1,14 @@
 ---
 title: "📊 EQTL3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de EQTL3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `EQUATORIAL S.A.` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 35,41 (09/12/2026) | Valor de mercado | R$ 44,4 bi |
-| P/L | 35,59 | P/VP | 1,65 |
-| EV/EBITDA | 8,76 | EV/EBIT | 12,59 |
-| P/EBIT | 5,64 | PSR | 0,83 |
-| P/Ativo | 0,37 | P/Capital de giro | 4,77 |
-| Dividend yield (pago em 12 meses) | 11,37% | LPA | R$ 0,99 |
+| Cotação | R$ 34,59 (10/12/2026) | Valor de mercado | R$ 43,4 bi |
+| P/L | 34,76 | P/VP | 1,61 |
+| EV/EBITDA | 8,66 | EV/EBIT | 12,46 |
+| P/EBIT | 5,51 | PSR | 0,81 |
+| P/Ativo | 0,36 | P/Capital de giro | 4,66 |
+| Dividend yield (pago em 12 meses) | 11,64% | LPA | R$ 0,99 |
 | VPA | R$ 21,46 | Margem bruta | 26,85% |
 | Margem EBIT | 14,69% | Margem líquida | 2,33% |
 | ROE | 4,64% | ROIC | 6,16% |

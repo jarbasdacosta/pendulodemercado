@@ -1,6 +1,6 @@
 ---
 title: "📊 SOND6"
-date: 2026-12-10
+date: 2026-12-11
 pregao: 2026-11-27
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SOND6, trimestre a trimestre"
@@ -8,7 +8,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `SONDOTECNICA ENGENHARIA SOLOS S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 27/11/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h01 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 27/11/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 

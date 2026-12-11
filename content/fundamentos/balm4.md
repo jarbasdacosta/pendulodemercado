@@ -1,7 +1,7 @@
 ---
 title: "📊 BALM4 · BALM3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 aliases: [fundamentos/balm3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BALM4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `BAUMER S.A.` · setor: Metalurgia e Siderurgia*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 às 17h15 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 16/11/2026 às 17h15 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 17,80 (09/12/2026) | Valor de mercado | R$ 0,2 bi |
-| P/L | 6,28 | P/VP | 1,10 |
-| EV/EBITDA | 3,37 | EV/EBIT | 3,92 |
-| P/EBIT | 5,08 | PSR | 0,92 |
-| P/Ativo | 0,63 | P/Capital de giro | 1,37 |
-| Dividend yield (pago em 12 meses) | 29,57% | LPA | R$ 3,17 |
+| Cotação | R$ 17,50 (10/12/2026) | Valor de mercado | R$ 0,2 bi |
+| P/L | 6,23 | P/VP | 1,09 |
+| EV/EBITDA | 3,34 | EV/EBIT | 3,88 |
+| P/EBIT | 5,04 | PSR | 0,91 |
+| P/Ativo | 0,63 | P/Capital de giro | 1,36 |
+| Dividend yield (pago em 12 meses) | 29,79% | LPA | R$ 3,17 |
 | VPA | R$ 18,16 | Margem bruta | 63,85% |
 | Margem EBIT | 18,06% | Margem líquida | 14,60% |
 | ROE | 17,44% | ROIC | 19,89% |

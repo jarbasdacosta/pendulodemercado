@@ -1,14 +1,14 @@
 ---
 title: "📊 JHSF3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de JHSF3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `JHSF PARTICIPACOES S.A.` · setor: Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h22 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h22 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 9,81 (09/12/2026) | Valor de mercado | R$ 6,5 bi |
-| P/L | 3,07 | P/VP | 0,83 |
-| EV/EBITDA | 2,82 | EV/EBIT | 3,42 |
-| P/EBIT | 2,45 | PSR | 1,48 |
-| P/Ativo | 0,33 | P/Capital de giro | 1,70 |
-| Dividend yield (pago em 12 meses) | 7,31% | LPA | R$ 3,20 |
+| Cotação | R$ 9,58 (10/12/2026) | Valor de mercado | R$ 6,3 bi |
+| P/L | 3,00 | P/VP | 0,81 |
+| EV/EBITDA | 2,77 | EV/EBIT | 3,36 |
+| P/EBIT | 2,39 | PSR | 1,45 |
+| P/Ativo | 0,32 | P/Capital de giro | 1,66 |
+| Dividend yield (pago em 12 meses) | 7,48% | LPA | R$ 3,20 |
 | VPA | R$ 11,78 | Margem bruta | 63,52% |
 | Margem EBIT | 60,44% | Margem líquida | 48,27% |
 | ROE | 27,16% | ROIC | 16,12% |

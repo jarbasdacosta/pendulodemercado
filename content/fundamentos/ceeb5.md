@@ -1,6 +1,6 @@
 ---
 title: "📊 CEEB5 · CEEB3"
-date: 2026-12-10
+date: 2026-12-11
 pregao: 2026-12-01
 aliases: [fundamentos/ceeb3]
 tags: [fundamentos]
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `CIA ELETRICIDADE EST. DA BAHIA - COELBA` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 20/10/2026 às 19h31 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 01/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 20/10/2026 às 19h31 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 01/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -50,7 +50,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 | EV/EBITDA | 3,63 | EV/EBIT | 4,61 |
 | P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 13.385,73% | LPA | R$ 5.517,06 |
+| Dividend yield (pago em 12 meses) | 13.389,50% | LPA | R$ 5.517,06 |
 | VPA | R$ 31.923,42 | Margem bruta | 28,24% |
 | Margem EBIT | 22,23% | Margem líquida | 7,54% |
 | ROE | 17,28% | ROIC | 10,05% |

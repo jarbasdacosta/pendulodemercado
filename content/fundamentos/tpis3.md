@@ -1,14 +1,14 @@
 ---
 title: "📊 TPIS3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TPIS3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `TPI - TRIUNFO PARTICIP. E INVEST. S.A.` · setor: Emp. Adm. Part. - Serviços Transporte e Logística*
 
-*Balanço de 31/03/2026 (1T26), entregue à CVM em 15/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 31/03/2026 (1T26), entregue à CVM em 15/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -43,12 +43,12 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 31/03/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 31/03/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 13,00 (09/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 14,00 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | — | P/VP | 0,00 |
 | EV/EBITDA | — | EV/EBIT | — |
 | P/EBIT | — | PSR | 0,00 |

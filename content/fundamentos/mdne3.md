@@ -1,14 +1,14 @@
 ---
 title: "📊 MDNE3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MDNE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MOURA DUBEUX ENGENHARIA S/A` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 18,25 (09/12/2026) | Valor de mercado | R$ 1,9 bi |
-| P/L | 3,18 | P/VP | 0,77 |
-| EV/EBITDA | 3,75 | EV/EBIT | 3,87 |
-| P/EBIT | 3,28 | PSR | 0,68 |
-| P/Ativo | 0,28 | P/Capital de giro | 1,09 |
-| Dividend yield (pago em 12 meses) | 10,63% | LPA | R$ 5,75 |
+| Cotação | R$ 17,14 (10/12/2026) | Valor de mercado | R$ 1,8 bi |
+| P/L | 2,98 | P/VP | 0,72 |
+| EV/EBITDA | 3,55 | EV/EBIT | 3,67 |
+| P/EBIT | 3,08 | PSR | 0,64 |
+| P/Ativo | 0,26 | P/Capital de giro | 1,02 |
+| Dividend yield (pago em 12 meses) | 11,32% | LPA | R$ 5,75 |
 | VPA | R$ 23,65 | Margem bruta | 36,73% |
 | Margem EBIT | 20,70% | Margem líquida | 21,37% |
 | ROE | 24,29% | ROIC | 13,65% |

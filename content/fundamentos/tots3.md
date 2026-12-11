@@ -1,14 +1,14 @@
 ---
 title: "📊 TOTS3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TOTS3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `TOTVS S.A.` · setor: Comunicação e Informática*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 18h08 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 18h08 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 32,15 (09/12/2026) | Valor de mercado | R$ 18,1 bi |
-| P/L | 12,74 | P/VP | 3,41 |
-| EV/EBITDA | 12,10 | EV/EBIT | 16,06 |
-| P/EBIT | 13,57 | PSR | 2,64 |
-| P/Ativo | 1,44 | P/Capital de giro | 12,31 |
-| Dividend yield (pago em 12 meses) | 2,19% | LPA | R$ 2,52 |
+| Cotação | R$ 31,02 (10/12/2026) | Valor de mercado | R$ 17,5 bi |
+| P/L | 12,29 | P/VP | 3,29 |
+| EV/EBITDA | 11,74 | EV/EBIT | 15,58 |
+| P/EBIT | 13,09 | PSR | 2,55 |
+| P/Ativo | 1,39 | P/Capital de giro | 11,88 |
+| Dividend yield (pago em 12 meses) | 2,27% | LPA | R$ 2,52 |
 | VPA | R$ 9,44 | Margem bruta | 71,30% |
 | Margem EBIT | 19,45% | Margem líquida | 20,72% |
 | ROE | 26,73% | ROIC | 10,20% |

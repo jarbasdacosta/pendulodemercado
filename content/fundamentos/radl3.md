@@ -1,14 +1,14 @@
 ---
 title: "📊 RADL3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de RADL3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `RAIA DROGASIL S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 18h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/11/2026 às 18h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 16,08 (09/12/2026) | Valor de mercado | R$ 28,1 bi |
-| P/L | 21,68 | P/VP | 3,72 |
-| EV/EBITDA | 6,14 | EV/EBIT | 11,00 |
-| P/EBIT | 9,98 | PSR | 0,62 |
-| P/Ativo | 1,10 | P/Capital de giro | 6,76 |
-| Dividend yield (pago em 12 meses) | 1,23% | LPA | R$ 0,74 |
+| Cotação | R$ 15,81 (10/12/2026) | Valor de mercado | R$ 27,6 bi |
+| P/L | 21,32 | P/VP | 3,66 |
+| EV/EBITDA | 6,04 | EV/EBIT | 10,83 |
+| P/EBIT | 9,81 | PSR | 0,61 |
+| P/Ativo | 1,08 | P/Capital de giro | 6,65 |
+| Dividend yield (pago em 12 meses) | 1,25% | LPA | R$ 0,74 |
 | VPA | R$ 4,32 | Margem bruta | 32,02% |
 | Margem EBIT | 6,24% | Margem líquida | 2,87% |
 | ROE | 17,17% | ROIC | 17,83% |

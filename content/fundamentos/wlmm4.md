@@ -1,7 +1,7 @@
 ---
 title: "📊 WLMM4 · WLMM3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 aliases: [fundamentos/wlmm3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de WLMM4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A.` · setor: Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -42,17 +42,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 15,17 (09/12/2026) | Valor de mercado | R$ 0,6 bi |
-| P/L | 6,58 | P/VP | 0,68 |
-| EV/EBITDA | 5,19 | EV/EBIT | 6,18 |
-| P/EBIT | 3,42 | PSR | 0,19 |
-| P/Ativo | 0,31 | P/Capital de giro | 1,25 |
-| Dividend yield (pago em 12 meses) | 6,90% | LPA | R$ 2,38 |
+| Cotação | R$ 15,28 (10/12/2026) | Valor de mercado | R$ 0,6 bi |
+| P/L | 6,61 | P/VP | 0,68 |
+| EV/EBITDA | 5,20 | EV/EBIT | 6,19 |
+| P/EBIT | 3,43 | PSR | 0,19 |
+| P/Ativo | 0,31 | P/Capital de giro | 1,26 |
+| Dividend yield (pago em 12 meses) | 6,87% | LPA | R$ 2,38 |
 | VPA | R$ 22,96 | Margem bruta | 14,09% |
 | Margem EBIT | 5,61% | Margem líquida | 2,91% |
 | ROE | 10,37% | ROIC | 8,51% |

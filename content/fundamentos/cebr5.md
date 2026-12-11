@@ -1,7 +1,7 @@
 ---
 title: "📊 CEBR5 · CEBR3 · CEBR6"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 aliases: [fundamentos/cebr3, fundamentos/cebr6]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CEBR5, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h24 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h24 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 22,50 (09/12/2026) | Valor de mercado | R$ 1,6 bi |
-| P/L | 9,73 | P/VP | 1,76 |
-| EV/EBITDA | 5,84 | EV/EBIT | 5,84 |
-| P/EBIT | 6,87 | PSR | 3,61 |
-| P/Ativo | 1,21 | P/Capital de giro | 3,70 |
-| Dividend yield (pago em 12 meses) | 21,62% | LPA | R$ 2,33 |
+| Cotação | R$ 22,94 (10/12/2026) | Valor de mercado | R$ 1,7 bi |
+| P/L | 9,86 | P/VP | 1,79 |
+| EV/EBITDA | 5,93 | EV/EBIT | 5,93 |
+| P/EBIT | 6,97 | PSR | 3,66 |
+| P/Ativo | 1,23 | P/Capital de giro | 3,75 |
+| Dividend yield (pago em 12 meses) | 21,32% | LPA | R$ 2,33 |
 | VPA | R$ 12,87 | Margem bruta | 49,85% |
 | Margem EBIT | 52,56% | Margem líquida | 37,14% |
 | ROE | 18,14% | ROIC | 17,32% |

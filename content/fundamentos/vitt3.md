@@ -1,14 +1,14 @@
 ---
 title: "📊 VITT3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de VITT3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `VITTIA S.A.` · setor: Agricultura (Açúcar, Álcool e Cana)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 21h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 21h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,62 (09/12/2026) | Valor de mercado | R$ 0,4 bi |
-| P/L | 6,81 | P/VP | 0,66 |
-| EV/EBITDA | 6,53 | EV/EBIT | 9,10 |
-| P/EBIT | 6,57 | PSR | 0,53 |
-| P/Ativo | 0,43 | P/Capital de giro | 1,15 |
-| Dividend yield (pago em 12 meses) | 6,24% | LPA | R$ 0,38 |
+| Cotação | R$ 2,64 (10/12/2026) | Valor de mercado | R$ 0,4 bi |
+| P/L | 6,86 | P/VP | 0,66 |
+| EV/EBITDA | 6,57 | EV/EBIT | 9,15 |
+| P/EBIT | 6,62 | PSR | 0,53 |
+| P/Ativo | 0,43 | P/Capital de giro | 1,16 |
+| Dividend yield (pago em 12 meses) | 6,19% | LPA | R$ 0,38 |
 | VPA | R$ 3,99 | Margem bruta | 29,49% |
 | Margem EBIT | 8,01% | Margem líquida | 7,73% |
 | ROE | 9,63% | ROIC | 5,26% |

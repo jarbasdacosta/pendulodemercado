@@ -1,14 +1,14 @@
 ---
 title: "📊 FIQE3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de FIQE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `UNIFIQUE TELECOMUNICAÇÕES S.A.` · setor: Emp. Adm. Part. - Telecomunicações*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h10 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 6,99 (09/12/2026) | Valor de mercado | R$ 2,7 bi |
-| P/L | 12,03 | P/VP | 2,17 |
-| EV/EBITDA | 4,49 | EV/EBIT | 8,53 |
-| P/EBIT | 7,54 | PSR | 2,01 |
-| P/Ativo | 0,82 | P/Capital de giro | 6,43 |
+| Cotação | R$ 7,00 (10/12/2026) | Valor de mercado | R$ 2,7 bi |
+| P/L | 12,04 | P/VP | 2,18 |
+| EV/EBITDA | 4,49 | EV/EBIT | 8,54 |
+| P/EBIT | 7,56 | PSR | 2,01 |
+| P/Ativo | 0,83 | P/Capital de giro | 6,44 |
 | Dividend yield (pago em 12 meses) | 2,66% | LPA | R$ 0,58 |
 | VPA | R$ 3,22 | Margem bruta | 49,67% |
 | Margem EBIT | 26,59% | Margem líquida | 16,68% |

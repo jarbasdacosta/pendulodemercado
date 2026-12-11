@@ -1,7 +1,7 @@
 ---
 title: "📊 ENMT4 · ENMT3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 aliases: [fundamentos/enmt3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ENMT4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 28,00 (09/12/2026) | Valor de mercado | R$ 6,2 bi |
-| P/L | 10,85 | P/VP | 1,49 |
-| EV/EBITDA | 7,27 | EV/EBIT | 9,24 |
-| P/EBIT | 3,87 | PSR | 0,64 |
-| P/Ativo | 0,35 | P/Capital de giro | 3,46 |
-| Dividend yield (pago em 12 meses) | 5,68% | LPA | R$ 2,63 |
+| Cotação | R$ 27,56 (10/12/2026) | Valor de mercado | R$ 6,2 bi |
+| P/L | 10,73 | P/VP | 1,47 |
+| EV/EBITDA | 7,24 | EV/EBIT | 9,19 |
+| P/EBIT | 3,83 | PSR | 0,63 |
+| P/Ativo | 0,34 | P/Capital de giro | 3,43 |
+| Dividend yield (pago em 12 meses) | 5,75% | LPA | R$ 2,63 |
 | VPA | R$ 19,15 | Margem bruta | 23,49% |
 | Margem EBIT | 16,54% | Margem líquida | 5,90% |
 | ROE | 13,72% | ROIC | 8,29% |

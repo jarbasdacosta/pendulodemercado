@@ -1,14 +1,14 @@
 ---
 title: "📊 ABEV3"
-date: 2026-12-10
-pregao: 2026-12-09
+date: 2026-12-11
+pregao: 2026-12-10
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ABEV3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `AMBEV S.A.` · setor: Bebidas e Fumo*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 29/10/2026 às 03h04 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 10/12/2026 08:17*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 29/10/2026 às 03h04 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 15,91 (09/12/2026) | Valor de mercado | R$ 0,2 bi |
+| Cotação | R$ 15,59 (10/12/2026) | Valor de mercado | R$ 0,2 bi |
 | P/L | 0,02 | P/VP | 0,00 |
 | EV/EBITDA | −0,63 | EV/EBIT | −0,81 |
 | P/EBIT | 0,01 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,10 |
-| Dividend yield (pago em 12 meses) | 4.994,95% | LPA | R$ 1.021,45 |
+| Dividend yield (pago em 12 meses) | 5.097,47% | LPA | R$ 1.021,45 |
 | VPA | R$ 5.896,01 | Margem bruta | 51,78% |
 | Margem EBIT | 26,28% | Margem líquida | 17,69% |
 | ROE | 17,32% | ROIC | 21,37% |
