@@ -1,7 +1,7 @@
 ---
 title: "🎯 Entradas do método"
 date: 2026-12-11
-pregao: 2026-12-10
+pregao: 2026-12-11
 tags: [operacoes]
 description: "Compra depois de um sinal de fundo: Nadaraya no diário, semáforo no semanal e H4"
 ---
@@ -57,7 +57,7 @@ description: "Compra depois de um sinal de fundo: Nadaraya no diário, semáforo
 
 > [!tip] 🎯 Entradas do método — 🧪 em teste ao vivo desde 23/10/2026 (só compra)
 >
-> 🌊 **Contexto do IMA para compras:** neutro, nenhum dos três contextos ativo — ζ Topo 0% · ζ Fundo 43% em 10/12 · *informa, não filtra*
+> 🌊 **Contexto do IMA para compras:** neutro, nenhum dos três contextos ativo — ζ Topo 0% · ζ Fundo 41% em 11/12 · *informa, não filtra*
 >
 > **Placar ao vivo** (só as regras que avisam no Telegram): 1 operação(ões), 0 com lucro, média -0,8%, soma -0,8%
 >
@@ -81,7 +81,7 @@ description: "Compra depois de um sinal de fundo: Nadaraya no diário, semáforo
 > | 15 min · IMA ζ Fundo 90% | 07/10/26 11:15 a 205.220 | 14/10/26 16:15 a 206.404 | **+0,6%** | limite de 132 velas |
 > | 15 min · IMA ζ Fundo 90% | 24/09/26 13:00 a 184.397 | 30/09/26 10:00 a 186.084 | **+0,9%** | ζ Topo cruzou 45% |
 >
-> <small>Atualizado 10/12 19:01 · checado no pregão às 18:15. Nota: ✅ passou no teste fora da amostra (walk-forward 2008–2026) · 🧪 em teste (H4 e 15 min, com aviso no Telegram) · 🧪 na tabela = operação do teste ao vivo.</small>
+> <small>Atualizado 11/12 19:01. Nota: ✅ passou no teste fora da amostra (walk-forward 2008–2026) · 🧪 em teste (H4 e 15 min, com aviso no Telegram) · 🧪 na tabela = operação do teste ao vivo.</small>
 >
 > *Regras: depois de um sinal de fundo, o Diário entra quando o Nadaraya vira para cima; o Semanal e o H4 entram quando um fundo do semáforo fica fixo. O 15 min compra quando o ζ Fundo do IMA cruza 90% e sai quando o ζ Topo cruza 45% ou em 132 velas, sem stop. Stop e saída de cada regra na [metodologia](metodologia/regras-de-operacao#entradas-do-método). Nenhuma regra de venda passou no teste. Os números do histórico têm viés de escolha (overfitting); o placar ao vivo é o que vale. Leitura educacional do método, não recomendação.*
 

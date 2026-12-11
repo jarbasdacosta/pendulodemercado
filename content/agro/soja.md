@@ -3,7 +3,7 @@ title: "🌱 Soja · Soybeans (ZS, CBOT)"
 date: 2026-12-11
 ---
 
-*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 11/12/2026 08:41*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 08/12/2026 · página gerada em 11/12/2026 19:06*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -14,7 +14,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Brasil.** A CONAB estima **180.407 mil t** em 2025/26, +5,21% contra 2024/25.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+146.347 contratos**, 14,56% da posição aberta. Nas últimas 156 semanas, 77% tiveram posição igual ou menor: **fundos acima do meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 56%: nível histórico **neutros**.
+**Fundos.** No relatório de 08/12/2026 os fundos estavam com líquido de **+133.904 contratos**, 13,40% da posição aberta. Nas últimas 156 semanas, 76% tiveram posição igual ou menor: **fundos acima do meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 53%: nível histórico **neutros**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -73,7 +73,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **12/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Soja: produção, consumo e estoque/uso no mundo](graficos/agro_soja_mundo_20261201.png)
+![Soja: produção, consumo e estoque/uso no mundo](graficos/agro_soja_mundo_20261208.png)
 
 ### As 10 últimas safras
 
@@ -182,7 +182,7 @@ Safra 2025/26: **180.407 mil t**, +5,21% contra 2024/25 (171.472 mil t). Soma da
 > [!note] USDA e CONAB quase iguais
 > Para a safra 2025/26 o USDA estima **180.500 mil t** e a CONAB, **180.407 mil t**: +0,05% de diferença. São dois levantamentos independentes, com métodos e calendários próprios; a CONAB vai a campo no Brasil e o USDA estima de fora. Quando a diferença é grande, o mercado costuma andar na direção de quem revisar primeiro.
 
-![Soja: produção e produtividade no Brasil](graficos/agro_soja_brasil_20261201.png)
+![Soja: produção e produtividade no Brasil](graficos/agro_soja_brasil_20261208.png)
 
 ### Cada levantamento da safra 2025/26
 
@@ -241,28 +241,29 @@ Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Compradores e vendedores — CFTC
 
-Soja em Chicago, relatório de 01/12/2026.
+Soja em Chicago, relatório de 08/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 1.005.401 | — |
-| Fundos comprados | 177.551 | +7.867 |
-| Fundos vendidos | 31.204 | −10.790 |
-| Fundos, líquido | +146.347 | — |
-| Comerciais, líquido | −233.576 | — |
+| Posição aberta total | 998.929 | — |
+| Fundos comprados | 170.638 | −6.913 |
+| Fundos vendidos | 36.734 | +5.530 |
+| Fundos, líquido | +133.904 | — |
+| Comerciais, líquido | −229.355 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 56% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **neutros**.
+Em toda a série do acervo (1070 semanas, desde 13/06/2006), 53% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **neutros**.
 
 Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
-![Soja: líquido dos fundos em % da posição aberta](graficos/agro_soja_fundos_20261201.png)
+![Soja: líquido dos fundos em % da posição aberta](graficos/agro_soja_fundos_20261208.png)
 
-![Soja: fundos comprados e vendidos, e posição aberta](graficos/agro_soja_lados_20261201.png)
+![Soja: fundos comprados e vendidos, e posição aberta](graficos/agro_soja_lados_20261208.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 08/12/2026 | 998.929 | 170.638 | 36.734 | +133.904 | 13,40% | −229.355 |
 | 01/12/2026 | 1.005.401 | 177.551 | 31.204 | +146.347 | 14,56% | −233.576 |
 | 24/11/2026 | 1.010.173 | 169.684 | 41.994 | +127.690 | 12,64% | −223.059 |
 | 17/11/2026 | 997.948 | 170.322 | 56.692 | +113.630 | 11,39% | −213.425 |
@@ -274,17 +275,16 @@ Nível histórico: a posição líquida dos fundos, em % da posição aberta, co
 | 06/10/2026 | 1.121.298 | 289.942 | 31.876 | +258.066 | 23,01% | −311.767 |
 | 29/09/2026 | 1.090.227 | 280.875 | 34.317 | +246.558 | 22,62% | −291.145 |
 | 22/09/2026 | 1.114.328 | 300.742 | 35.583 | +265.159 | 23,80% | −322.240 |
-| 15/09/2026 | 1.104.880 | 282.581 | 41.080 | +241.501 | 21,86% | −312.329 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −22,26% em 05/03/2024 | 24,17% em 18/11/2025 | 2,38% |
-| Série inteira (1069 semanas) | −22,61% em 14/05/2019 | 30,84% em 21/08/2012 | 9,73% |
+| Últimas 156 semanas | −22,26% em 05/03/2024 | 24,17% em 18/11/2025 | 2,44% |
+| Série inteira (1070 semanas) | −22,61% em 14/05/2019 | 30,84% em 21/08/2012 | 9,73% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **5 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **6 semanas seguidas**.
 
 ### Ano a ano
 
@@ -292,7 +292,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 48 | 1,75% | 15,13% | 24,03% | 14,56% |
+| 2026 | 49 | 1,75% | 15,10% | 24,03% | 13,40% |
 | 2025 | 52 | −6,29% | 5,20% | 24,17% | 11,59% |
 | 2024 | 53 | −22,26% | −11,94% | −0,19% | −3,11% |
 | 2023 | 52 | −0,41% | 11,75% | 25,85% | 1,80% |
@@ -319,19 +319,20 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Soja em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+167.992 contratos**, os comerciais com **−149.181** e os pequenos com −18.811: **grandes acima dos comerciais**, há 61 semanas seguidas, desde o relatório de 07/10/2025.
+Soja em Chicago, relatório de 08/12/2026. Os grandes especuladores estão com líquido de **+154.013 contratos**, os comerciais com **−140.719** e os pequenos com −13.294: **grandes acima dos comerciais**, há 62 semanas seguidas, desde o relatório de 07/10/2025.
 
-Contra a série inteira do legado (1508 semanas, desde 06/01/1998), 61% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
+Contra a série inteira do legado (1509 semanas, desde 06/01/1998), 58% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
-![Soja em Chicago: comerciais, grandes e pequenos](graficos/agro_soja_cot_20261201.png)
+![Soja em Chicago: comerciais, grandes e pequenos](graficos/agro_soja_cot_20261208.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 08/12/2026 | +154.013 | −140.719 | −13.294 | +294.732 |
 | 01/12/2026 | +167.992 | −149.181 | −18.811 | +317.173 |
 | 24/11/2026 | +155.702 | −135.966 | −19.736 | +291.668 |
 | 17/11/2026 | +145.816 | −126.147 | −19.669 | +271.963 |
@@ -343,7 +344,6 @@ Contra a série inteira do legado (1508 semanas, desde 06/01/1998), 61% das sema
 | 06/10/2026 | +273.896 | −249.997 | −23.899 | +523.893 |
 | 29/09/2026 | +256.872 | −232.975 | −23.897 | +489.847 |
 | 22/09/2026 | +281.581 | −257.544 | −24.037 | +539.125 |
-| 15/09/2026 | +261.183 | −238.575 | −22.608 | +499.758 |
 
 
 ### As últimas trocas de lado

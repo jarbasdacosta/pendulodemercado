@@ -1,12 +1,14 @@
 ---
 title: "📈 Avanço e declínio"
-date: 2026-12-10
+date: 2026-12-11
 pregao: 2026-12-10
 description: "Linha de avanço e declínio do Ibovespa: ações que subiram menos as que caíram, acumulado"
 tags: [amplitude]
 ---
 
-*Atualizado 10/12/2026 19:04 · fechamento de 10/12/2026 · Ibovespa: Yahoo (^BVSP).*
+*Atualizado 11/12/2026 19:04 · fechamento de 10/12/2026 · Ibovespa: reserva ibov_diario.csv, último pregão 10/12/2026.*
+
+> [!warning] O Ibovespa desta página veio da reserva ibov_diario.csv, último pregão 10/12/2026, não do Yahoo — a série pode estar um pregão atrás do que o resto do site mostra.
 
 Em cada pregão, conta quantas ações da carteira do Ibovespa **subiram** e quantas **caíram**. O saldo do dia (subiram − caíram) é somado dia após dia: essa é a **linha de avanço e declínio**. Ela mostra se a alta do índice é de muitas ações ou só de algumas grandes. **Divergência:** o Ibovespa faz um **topo maior** que o topo anterior e a linha, nesse topo, fica **abaixo** do pico que tinha no topo anterior — a alta está ficando estreita.
 
@@ -46,7 +48,7 @@ Desde 2001: **42** topos maiores confirmados · **15** com divergência.
 | 09/12/2026 | 41 | 34 | **+7** | 962 | 168.112 |
 | 08/12/2026 | 17 | 57 | **-40** | 955 | 167.726 |
 | 07/12/2026 | 22 | 50 | **-28** | 995 | 168.867 |
-| 04/12/2026 | 26 | 47 | **-21** | 1.023 | 170.285 |
+| 04/12/2026 | 26 | 47 | **-21** | 1.023 | 170.284 |
 | 03/12/2026 | 12 | 63 | **-51** | 1.044 | 170.703 |
 | 02/12/2026 | 13 | 61 | **-48** | 1.095 | 172.625 |
 | 01/12/2026 | 5 | 71 | **-66** | 1.143 | 174.631 |

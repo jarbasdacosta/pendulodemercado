@@ -3,7 +3,7 @@ title: "🍚 Arroz · Rough Rice (ZR, CBOT)"
 date: 2026-12-11
 ---
 
-*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 01/12/2026 · página gerada em 11/12/2026 08:41*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 08/12/2026 · página gerada em 11/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -14,7 +14,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Brasil.** A CONAB estima **11.076 mil t** em 2025/26, −13,17% contra 2024/25.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+3.977 contratos**, 26,35% da posição aberta. Nas últimas 156 semanas, 90% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 95%: nível histórico **muito comprados**.
+**Fundos.** No relatório de 08/12/2026 os fundos estavam com líquido de **+4.019 contratos**, 26,82% da posição aberta. Nas últimas 156 semanas, 91% tiveram posição igual ou menor: **fundos no quinto mais comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 96%: nível histórico **muito comprados**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -22,7 +22,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 ## Fora do comum
 
 - **Produção mundial muito diferente da anterior**: para 2026/27 o USDA estima −2,84% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior.
-- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor).
+- **Fundos num extremo**: fundos no quinto mais comprado de 3 anos (91% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
@@ -33,7 +33,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **12/2026**, em mil t (beneficiado). É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Arroz: produção, consumo e estoque/uso no mundo](graficos/agro_arroz_mundo_20261201.png)
+![Arroz: produção, consumo e estoque/uso no mundo](graficos/agro_arroz_mundo_20261208.png)
 
 ### As 10 últimas safras
 
@@ -142,7 +142,7 @@ Safra 2025/26: **11.076 mil t**, −13,17% contra 2024/25 (12.757 mil t). Soma d
 > [!note] USDA e CONAB não se comparam aqui
 > o USDA conta arroz beneficiado e a CONAB, arroz em casca; os dois números não se comparam diretamente.
 
-![Arroz: produção e produtividade no Brasil](graficos/agro_arroz_brasil_20261201.png)
+![Arroz: produção e produtividade no Brasil](graficos/agro_arroz_brasil_20261208.png)
 
 ### Cada levantamento da safra 2025/26
 
@@ -203,28 +203,29 @@ Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Compradores e vendedores — CFTC
 
-Arroz em casca em Chicago, relatório de 01/12/2026.
+Arroz em casca em Chicago, relatório de 08/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 15.091 | — |
-| Fundos comprados | 5.379 | −78 |
-| Fundos vendidos | 1.402 | +108 |
-| Fundos, líquido | +3.977 | — |
-| Comerciais, líquido | −5.814 | — |
+| Posição aberta total | 14.985 | — |
+| Fundos comprados | 5.370 | −9 |
+| Fundos vendidos | 1.351 | −51 |
+| Fundos, líquido | +4.019 | — |
+| Comerciais, líquido | −5.704 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 95% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **muito comprados**.
+Em toda a série do acervo (1070 semanas, desde 13/06/2006), 96% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **muito comprados**.
 
 Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
-![Arroz: líquido dos fundos em % da posição aberta](graficos/agro_arroz_fundos_20261201.png)
+![Arroz: líquido dos fundos em % da posição aberta](graficos/agro_arroz_fundos_20261208.png)
 
-![Arroz: fundos comprados e vendidos, e posição aberta](graficos/agro_arroz_lados_20261201.png)
+![Arroz: fundos comprados e vendidos, e posição aberta](graficos/agro_arroz_lados_20261208.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 08/12/2026 | 14.985 | 5.370 | 1.351 | +4.019 | 26,82% | −5.704 |
 | 01/12/2026 | 15.091 | 5.379 | 1.402 | +3.977 | 26,35% | −5.814 |
 | 24/11/2026 | 15.175 | 5.457 | 1.294 | +4.163 | 27,43% | −6.104 |
 | 17/11/2026 | 14.711 | 4.959 | 1.347 | +3.612 | 24,55% | −5.900 |
@@ -236,17 +237,16 @@ Nível histórico: a posição líquida dos fundos, em % da posição aberta, co
 | 06/10/2026 | 14.403 | 3.817 | 1.637 | +2.180 | 15,14% | −4.546 |
 | 29/09/2026 | 13.869 | 3.616 | 1.497 | +2.119 | 15,28% | −4.616 |
 | 22/09/2026 | 13.288 | 3.612 | 1.772 | +1.840 | 13,85% | −4.382 |
-| 15/09/2026 | 13.164 | 3.669 | 1.677 | +1.992 | 15,13% | −4.419 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −54,28% em 12/08/2025 | 39,61% em 27/02/2024 | −16,77% |
-| Série inteira (1069 semanas) | −55,99% em 05/03/2019 | 39,61% em 27/02/2024 | −0,25% |
+| Últimas 156 semanas | −54,28% em 12/08/2025 | 39,61% em 27/02/2024 | −16,79% |
+| Série inteira (1070 semanas) | −55,99% em 05/03/2019 | 39,61% em 27/02/2024 | −0,23% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **10 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **11 semanas seguidas**.
 
 ### Ano a ano
 
@@ -254,7 +254,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 48 | −46,28% | −6,14% | 27,43% | 26,35% |
+| 2026 | 49 | −46,28% | −5,47% | 27,43% | 26,82% |
 | 2025 | 52 | −54,28% | −46,25% | −30,10% | −47,46% |
 | 2024 | 53 | −37,44% | −0,18% | 39,61% | −37,44% |
 | 2023 | 52 | −30,78% | 7,16% | 32,94% | 32,94% |
@@ -281,19 +281,20 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Arroz em casca em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+4.798 contratos**, os comerciais com **−5.892** e os pequenos com +1.094: **grandes acima dos comerciais**, há 23 semanas seguidas, desde o relatório de 30/06/2026.
+Arroz em casca em Chicago, relatório de 08/12/2026. Os grandes especuladores estão com líquido de **+4.853 contratos**, os comerciais com **−5.782** e os pequenos com +929: **grandes acima dos comerciais**, há 24 semanas seguidas, desde o relatório de 30/06/2026.
 
-Contra a série inteira do legado (1677 semanas, desde 04/10/1994), 94% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **muito comprados**.
+Contra a série inteira do legado (1678 semanas, desde 04/10/1994), 94% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **muito comprados**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
-![Arroz em casca em Chicago: comerciais, grandes e pequenos](graficos/agro_arroz_cot_20261201.png)
+![Arroz em casca em Chicago: comerciais, grandes e pequenos](graficos/agro_arroz_cot_20261208.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 08/12/2026 | +4.853 | −5.782 | +929 | +10.635 |
 | 01/12/2026 | +4.798 | −5.892 | +1.094 | +10.690 |
 | 24/11/2026 | +5.095 | −6.165 | +1.070 | +11.260 |
 | 17/11/2026 | +4.624 | −5.961 | +1.337 | +10.585 |
@@ -305,7 +306,6 @@ Contra a série inteira do legado (1677 semanas, desde 04/10/1994), 94% das sema
 | 06/10/2026 | +3.009 | −4.492 | +1.483 | +7.501 |
 | 29/09/2026 | +2.735 | −4.494 | +1.759 | +7.229 |
 | 22/09/2026 | +2.245 | −4.123 | +1.878 | +6.368 |
-| 15/09/2026 | +2.370 | −4.160 | +1.790 | +6.530 |
 
 
 ### As últimas trocas de lado

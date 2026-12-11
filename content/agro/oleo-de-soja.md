@@ -3,7 +3,7 @@ title: "🌱 Óleo de soja · Soybean Oil (ZL, CBOT)"
 date: 2026-12-11
 ---
 
-*USDA de 12/2026 · CFTC de 01/12/2026 · página gerada em 11/12/2026 08:41*
+*USDA de 12/2026 · CFTC de 08/12/2026 · página gerada em 11/12/2026 19:06*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -12,7 +12,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Mundo.** Para 2026/27 o USDA estima produção de **75.331** (+2,18% contra 2025/26) e consumo de **73.858** (+2,09%), em mil t. O estoque final, 6.507, cobre **8,8% do consumo de um ano**; 19% das 27 safras desde 2000/01 tiveram relação igual ou menor.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−1.329 contratos**, −0,23% da posição aberta. Nas últimas 156 semanas, 39% tiveram posição igual ou menor: **fundos abaixo do meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 32%: nível histórico **vendidos**.
+**Fundos.** No relatório de 08/12/2026 os fundos estavam com líquido de **+2.150 contratos**, 0,35% da posição aberta. Nas últimas 156 semanas, 43% tiveram posição igual ou menor: **fundos no meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 35%: nível histórico **vendidos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -30,7 +30,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **12/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Óleo de soja: produção, consumo e estoque/uso no mundo](graficos/agro_oleo-de-soja_mundo_20261201.png)
+![Óleo de soja: produção, consumo e estoque/uso no mundo](graficos/agro_oleo-de-soja_mundo_20261208.png)
 
 ### As 10 últimas safras
 
@@ -134,28 +134,29 @@ Na coleta de 10/12/2026 o USDA mudou **104 número(s)** desta commodity (arquivo
 
 ## Compradores e vendedores — CFTC
 
-Óleo de soja em Chicago, relatório de 01/12/2026.
+Óleo de soja em Chicago, relatório de 08/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 587.284 | — |
-| Fundos comprados | 83.111 | +3.117 |
-| Fundos vendidos | 84.440 | +814 |
-| Fundos, líquido | −1.329 | — |
-| Comerciais, líquido | −108.848 | — |
+| Posição aberta total | 606.084 | — |
+| Fundos comprados | 87.612 | +4.501 |
+| Fundos vendidos | 85.462 | +1.022 |
+| Fundos, líquido | +2.150 | — |
+| Comerciais, líquido | −113.956 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 32% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **vendidos**.
+Em toda a série do acervo (1070 semanas, desde 13/06/2006), 35% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **vendidos**.
 
 Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
-![Óleo de soja: líquido dos fundos em % da posição aberta](graficos/agro_oleo-de-soja_fundos_20261201.png)
+![Óleo de soja: líquido dos fundos em % da posição aberta](graficos/agro_oleo-de-soja_fundos_20261208.png)
 
-![Óleo de soja: fundos comprados e vendidos, e posição aberta](graficos/agro_oleo-de-soja_lados_20261201.png)
+![Óleo de soja: fundos comprados e vendidos, e posição aberta](graficos/agro_oleo-de-soja_lados_20261208.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 08/12/2026 | 606.084 | 87.612 | 85.462 | +2.150 | 0,35% | −113.956 |
 | 01/12/2026 | 587.284 | 83.111 | 84.440 | −1.329 | −0,23% | −108.848 |
 | 24/11/2026 | 586.860 | 79.994 | 83.626 | −3.632 | −0,62% | −105.630 |
 | 17/11/2026 | 612.107 | 81.049 | 65.915 | +15.134 | 2,47% | −120.597 |
@@ -167,17 +168,16 @@ Nível histórico: a posição líquida dos fundos, em % da posição aberta, co
 | 06/10/2026 | 549.657 | 116.042 | 22.524 | +93.518 | 17,01% | −213.814 |
 | 29/09/2026 | 549.820 | 110.278 | 26.714 | +83.564 | 15,20% | −205.297 |
 | 22/09/2026 | 605.458 | 119.764 | 27.627 | +92.137 | 15,22% | −210.576 |
-| 15/09/2026 | 605.960 | 126.365 | 24.885 | +101.480 | 16,75% | −222.969 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −18,51% em 25/06/2024 | 23,66% em 05/05/2026 | 2,98% |
-| Série inteira (1069 semanas) | −18,51% em 25/06/2024 | 27,15% em 05/10/2010 | 5,72% |
+| Últimas 156 semanas | −18,51% em 25/06/2024 | 23,66% em 05/05/2026 | 3,02% |
+| Série inteira (1070 semanas) | −18,51% em 25/06/2024 | 27,15% em 05/10/2010 | 5,72% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **2 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **1 semana seguida**.
 
 ### Ano a ano
 
@@ -185,7 +185,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 48 | −10,30% | 12,48% | 23,66% | −0,23% |
+| 2026 | 49 | −10,30% | 12,23% | 23,66% | 0,35% |
 | 2025 | 52 | −10,63% | 3,12% | 11,69% | −10,63% |
 | 2024 | 53 | −18,51% | −5,17% | 12,48% | −5,86% |
 | 2023 | 52 | −10,31% | 3,42% | 16,12% | −10,31% |
@@ -212,19 +212,20 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Óleo de soja em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+20.081 contratos**, os comerciais com **−16.950** e os pequenos com −3.131: **grandes acima dos comerciais**, há 46 semanas seguidas, desde o relatório de 20/01/2026.
+Óleo de soja em Chicago, relatório de 08/12/2026. Os grandes especuladores estão com líquido de **+24.027 contratos**, os comerciais com **−19.838** e os pequenos com −4.189: **grandes acima dos comerciais**, há 47 semanas seguidas, desde o relatório de 20/01/2026.
 
-Contra a série inteira do legado (1944 semanas, desde 15/01/1986), 39% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
+Contra a série inteira do legado (1945 semanas, desde 15/01/1986), 41% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
-![Óleo de soja em Chicago: comerciais, grandes e pequenos](graficos/agro_oleo-de-soja_cot_20261201.png)
+![Óleo de soja em Chicago: comerciais, grandes e pequenos](graficos/agro_oleo-de-soja_cot_20261208.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 08/12/2026 | +24.027 | −19.838 | −4.189 | +43.865 |
 | 01/12/2026 | +20.081 | −16.950 | −3.131 | +37.031 |
 | 24/11/2026 | +13.467 | −13.848 | +381 | +27.315 |
 | 17/11/2026 | +27.100 | −27.134 | +34 | +54.234 |
@@ -236,7 +237,6 @@ Contra a série inteira do legado (1944 semanas, desde 15/01/1986), 39% das sema
 | 06/10/2026 | +111.279 | −125.188 | +13.909 | +236.467 |
 | 29/09/2026 | +101.866 | −114.914 | +13.048 | +216.780 |
 | 22/09/2026 | +110.200 | −122.586 | +12.386 | +232.786 |
-| 15/09/2026 | +124.778 | −138.429 | +13.651 | +263.207 |
 
 
 ### As últimas trocas de lado

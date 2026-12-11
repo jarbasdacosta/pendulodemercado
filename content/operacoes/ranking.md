@@ -1,7 +1,7 @@
 ---
 title: "🏆 Ranking das operações"
 date: 2026-12-11
-pregao: 2026-12-10
+pregao: 2026-12-11
 tags: [operacoes]
 description: "As regras de compra do site ordenadas pelo resultado, com treino, teste e placar ao vivo"
 ---
@@ -55,7 +55,7 @@ description: "As regras de compra do site ordenadas pelo resultado, com treino, 
 > 
 > Operação **com 🧪** começou depois de **23/10/2026**, com as regras congeladas. É o único resultado sem nenhum ajuste ao passado, e é por ele que cada regra está sendo julgada.
 
-*Atualizado 11/12/2026 18:30 · histórico simulado com as regras congeladas em 23/10/2026 + placar ao vivo.*
+*Atualizado 11/12/2026 19:07 · histórico simulado com as regras congeladas em 23/10/2026 + placar ao vivo.*
 
 As regras de compra do site, **da que mais rendeu para a que menos rendeu**. O resultado é por operação, no índice à vista, sem custos e sem juros compostos (a soma é só a soma das operações). **Treino** = entradas de 2001 a 2013 e **teste** = 2014 em diante: uma regra só é confiável se ganhou nos dois. O único resultado sem nenhum ajuste ao histórico é o **placar ao vivo**.
 
@@ -85,14 +85,14 @@ As regras de compra do site, **da que mais rendeu para a que menos rendeu**. O r
 
 ## Como carteira (Tendência)
 
-- **📈 Tendência MME9 · Diário**: +12,9% ao ano, maior queda 35% (comprar e segurar +8,7% e 60%)
-- **📈 Tendência MME9 · Semanal**: +8,4% ao ano, maior queda 29% (comprar e segurar +8,8% e 57%)
+- **📈 Tendência MME9 · Diário**: +12,9% ao ano, maior queda 35% (comprar e segurar +8,6% e 60%)
+- **📈 Tendência MME9 · Semanal**: +8,4% ao ano, maior queda 29% (comprar e segurar +8,7% e 57%)
 
 ## Contexto do IMA
 
 Como as compras de cada regra se saíram conforme o **ζ do pregão anterior** (estudo de 23/10/2026). **Informa, não filtra:** nenhum desses contextos passou no critério rigoroso; aparecem nos avisos de compra para você pesar na decisão.
 
-**Agora:** neutro, nenhum dos três contextos ativo — ζ Topo 0% · ζ Fundo 43% em 10/12
+**Agora:** neutro, nenhum dos três contextos ativo — ζ Topo 0% · ζ Fundo 41% em 11/12
 
 | Regra | Normal | 🔪 queda forte ativa | 🔴 ζ Topo no vermelho | 🚀 Força recente |
 |---|---|---|---|---|

@@ -1,18 +1,18 @@
 ---
 title: Pêndulo de Mercado
 date: 2026-12-11
-pregao: 2026-12-10
+pregao: 2026-12-11
 tags: [home]
 ---
 
 **As ondas do mercado, explicadas.** Leitura do Ibovespa com estatística de 26 anos, baseada no trabalho de pesquisadores e traders reconhecidos e adaptada por Jarbas Daniel da Costa.
 
-*Última atualização: 11/12/2026 18:30 BRT · Intraday 15min · preço da corretora, tempo real*
+*Última atualização: 11/12/2026 19:07 BRT · Diário D1 · fonte do preço: Yahoo, fechamento ajustado*
 
-> [!success] Onde o mercado está agora (11/12 18:00, candles de 15 min): **🟢 Sem esticamento**
-> `Pânico ····················· Euforia` · **sem leitura** — os dois ζ abaixo de 20% (Topo 16%, Fundo 14%). A régua mede ζ Topo − ζ Fundo, hoje +2 p.p.; ponteiro no centro seria lido como equilíbrio, e não há esticamento medido de nenhum dos dois lados.
+> [!success] Onde o mercado está no fechamento de 11/12: **🟢 Sem esticamento**
+> `Pânico ◀──────●──────────────▶ Euforia` · ζ Topo **0%** · ζ Fundo **41%** · régua = ζ Topo − ζ Fundo = **−41 p.p.**
 >
-> **O Ibovespa está praticamente de lado agora, aos 165.174 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
+> **O Ibovespa fechou praticamente de lado hoje, aos 165.174 pontos.** O preço não fez movimento brusco em relação à sua tendência, nem para cima nem para baixo. Isso fala da velocidade do movimento, não do nível do preço.
 >
 > *Leitura educacional baseada em 26 anos de dados. Não é recomendação de investimento.*
 
@@ -20,7 +20,7 @@ tags: [home]
 
 | Módulo | Agora | |
 |---|---|---|
-| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 16% | [relatório](intraday/2026-12-11) |
+| 🌊 **Sinal IMA** | 🟢 VERDE · 🟢 calmo · ζ Topo 0% | [relatório](diario/2026-12-11) |
 | 📈 **Tendência MME9** | Diário — fora<br>Semanal — fora | [abrir](operacoes/tendencia) |
 | 🎯 **Entradas do método** | — nenhuma regra com setup ativo | [abrir](operacoes/entradas) |
 | 📍 **Sinais** | hoje: nenhum sinal | [abrir](sinais-topo-fundo/) |
@@ -30,36 +30,49 @@ tags: [home]
 
 | Data e hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
-| **11/12/2026 15:31** | IMA · 15 min | 🟢 Zona mudou: AMARELO → VERDE | Risco 45% · ζ Topo 45% · ζ Fundo 6% · LPPL 0% | — |
-| **11/12/2026 13:45** | IMA · 15 min | 🟡 Zona mudou: VERMELHO → AMARELO · pós-queda: preço abaixo da média, não é topo | Risco 72% · ζ Topo 72% · ζ Fundo 2% · LPPL 0% | — |
-| **11/12/2026 12:30** | IMA · 15 min | 🔴 Zona mudou: VERDE → VERMELHO · pós-queda: preço abaixo da média, não é topo | Risco 97% · ζ Topo 97% · ζ Fundo 0% · LPPL 0% | — |
-| **11/12/2026 12:30** | IMA · 15 min | 🔴 ζ Topo entrou em nível EXTREMO | Risco 97% · ζ Topo 97% · ζ Fundo 0% · LPPL 0% | ✅ |
-| **11/12/2026 11:45** | IMA · 15 min | 🟢 Zona mudou: VERMELHO → VERDE | Risco 43% · ζ Topo 43% · ζ Fundo 1% · LPPL 0% | — |
+| **11/12/2026 19:07** | Agro · Algodão: fora do comum | 🔎 Algodão: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (91% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **11/12/2026 19:07** | Agro · Carne bovina: fora do comum | 🔎 Carne bovina: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (6% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **11/12/2026 19:05** | Agro · Carne bovina: nível histórico dos grandes especuladores | 📉 neutros → vendidos ⏱ | relatório legado da CFTC de 08/12/2026 · líquido dos grandes especuladores em 6,0% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 11/12/2026 às 19h05 | — |
+| **11/12/2026 19:04** | Agro · Algodão: nível histórico dos fundos | 📈 neutros → comprados ⏱ | relatório desagregado da CFTC de 08/12/2026 · líquido dos fundos em 19,9% da posição aberta · 66% da série até ali igual ou menor · chegou aqui em 11/12/2026 às 19h04 | — |
+| **11/12/2026 19:04** | Agro · Carne bovina: nível histórico dos fundos | 📉 neutros → vendidos ⏱ | relatório desagregado da CFTC de 08/12/2026 · líquido dos fundos em 11,6% da posição aberta · 28% da série até ali igual ou menor · chegou aqui em 11/12/2026 às 19h04 | — |
 
 *[Linha do tempo completa](linha-do-tempo/) — todo sinal, ordem, stop e aviso, do mais recente para o mais antigo. ⚡ = vale durante o pregão · ⏱️ = no fechamento.*
 
+> [!note] 🧭 IMA Diário · situação: ⚪ **Neutro**
+> 📚 sem diferença estatística em relação a um dia qualquer
+>
+> Eventos recentes: 🌱 10/11 Fundo se desfazendo · 🔪 03/11 Queda forte em curso · 📉 28/10 Esticamento desinflando · 📉 16/09 Esticamento desinflando
+>
+> *Leitura educacional baseada em 26 anos de dados, não recomendação. [Como usar](metodologia/crise#3-como-usar-na-prática).*
+
 > [!info]- 🌊 Detalhes do Sinal IMA (indicadores e últimos 7 pregões)
-> > [!success] IMA Intraday · 15 min (11/12 18:00): 🟢 **VERDE** — ζ Topo **16%** · ▼ -5 p.p. vs leitura anterior
-> > `███░░░░░░░░░░░░░░░░░` **16%**
+> > [!success] IMA Diário (11/12): 🟢 **VERDE** — ζ Topo **0%** · ＝ +0 p.p. vs leitura anterior
+> > `░░░░░░░░░░░░░░░░░░░░` **0%**
 > > Sem esticamento brusco em relação à tendência.
 >
 >
-> | Indicador — IMA Intraday · 15 min (11/12 18:00) | Valor |
+> | Indicador — IMA Diário (11/12) | Valor |
 > |---|---|
-> | ζ Topo — preço esticado acima da tendência | **16%** |
-> | ζ Fundo — preço esticado abaixo da tendência | 14% |
+> | ζ Topo — preço esticado acima da tendência | **0%** |
+> | ζ Fundo — preço esticado abaixo da tendência | 41% |
 > | 🟢 Zona | VERDE |
-> | 📊 Ibovespa | 165.174 pts <span style="color:#3fb950" title="subiu">▲</span> (+0,11%) |
-> | 📏 Distância da média | −2,3% (p33) |
-> | 🛰️ Fonte do preço | preço da corretora, tempo real |
+> | 📊 Ibovespa | 165.174 pts <span style="color:#f85149" title="caiu">▼</span> (−0,24%) |
+> | 📏 Distância da média | 🔵 −7,3% (p1) |
+> | 🛰️ Fonte do preço | Yahoo, fechamento ajustado |
 >
-> **Multi-ativo:** 7% em tensão (1🔴 2🟡 de 27 ativos)
+> **Multi-ativo:** 4% em tensão (0🔴 3🟡 de 27 ativos)
 >
 > **Últimos 7 pregões**
 >
 > | Data | Fechamento | Zona | ζ Topo | ζ Fundo | Dist. média |
 > |---|---|---|---|---|---|
-> | [11/12/2026](intraday/2026-12-11) | 165.174 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **16%** | **14%** | −2,3% (p33) |
+> | [11/12/2026](diario/2026-12-11) | 165.174 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **41%** | 🔵 −7,3% (p1) |
+> | [10/12/2026](diario/2026-12-10) | 165.566 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **0%** | **43%** | 🔵 −7,1% (p1) |
+> | [09/12/2026](diario/2026-12-09) | 168.112 <span style="color:#3fb950" title="subiu">▲</span> | 🟢 | **0%** | **45%** | 🔵 −5,6% (p4) |
+> | [08/12/2026](diario/2026-12-08) | 167.726 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **1%** | **46%** | 🔵 −5,8% (p4) |
+> | [07/12/2026](diario/2026-12-07) | 168.867 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **5%** | **46%** | 🔵 −5,2% (p5) |
+> | [04/12/2026](diario/2026-12-04) | 170.285 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **8%** | **50%** | 🔵 −4,3% (p6) |
+> | [03/12/2026](diario/2026-12-03) | 170.703 <span style="color:#f85149" title="caiu">▼</span> | 🟢 | **10%** | **52%** | 🔵 −4,1% (p6) |
 >
 > <small>Destaques: 🟡 ≥ 60% · 🔴 ≥ 90% (ζ Topo) · 🔵 ≥ 60% · 🔪 ≥ 90% (ζ Fundo)<br>**Zona**: 🟢 calmo, 🟡 atenção e 🔴 extremo vêm do ζ Topo; 🔵 FUNDO (ζ Fundo ≥ 60%) e 🔪 FACA (≥ 90%) vêm do ζ Fundo. A distância à média decide dois casos: ⏸ PÓS-QUEDA é 🟡/🔴 com o preço abaixo da média (a queda parou acima da curva do ajuste, não é topo), e 🔶 ALTA PAROU é ζ Fundo ≥ 60% com o preço acima da média (não há queda forte, e também não é região de compra). Quando mais de um acende, vale esta ordem: 🔶, 🔪, ⏸ ou 🔴/🟡, 🔵, 🟢. Queda em andamento vem antes do topo porque é fato medido, não previsão.<br>**Dist. média**: a distância do preço à média dos 252 pregões — **≈ 1 ano** — e, entre parênteses, o percentil dessa distância nos 500 pregões anteriores (**≈ 2 anos**). `−8,2% (p0)` = o preço está 8,2% **abaixo** da média e nunca esteve tão abaixo em toda a janela. 🔵 ≤ p10 · 🔴 ≥ p90. É a régua simples contra a qual o ζ precisa provar que acrescenta algo.</small>
 >

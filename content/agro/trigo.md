@@ -3,7 +3,7 @@ title: "🌾 Trigo · Chicago SRW Wheat (ZW, CBOT)"
 date: 2026-12-11
 ---
 
-*USDA de 12/2026 · CONAB, safra 2025 · CFTC de 01/12/2026 · página gerada em 11/12/2026 08:41*
+*USDA de 12/2026 · CONAB, safra 2025 · CFTC de 08/12/2026 · página gerada em 11/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -14,7 +14,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Brasil.** A CONAB estima **5.740 mil t** em 2025, −23,84% contra 2024.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−83.919 contratos**, −17,36% da posição aberta. Nas últimas 156 semanas, 37% tiveram posição igual ou menor: **fundos abaixo do meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 19%: nível histórico **vendidos**.
+**Fundos.** No relatório de 08/12/2026 os fundos estavam com líquido de **−76.629 contratos**, −14,95% da posição aberta. Nas últimas 156 semanas, 56% tiveram posição igual ou menor: **fundos no meio da faixa de 3 anos**. Contra a série inteira, desde 13/06/2006, 25%: nível histórico **vendidos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -32,7 +32,7 @@ Critérios desta página: estoque/uso no décimo mais alto ou mais baixo das 27 
 
 Estimativa do USDA datada de **12/2026**, em mil t. É a soma dos países do arquivo do USDA, de 2000/01 em diante.
 
-![Trigo: produção, consumo e estoque/uso no mundo](graficos/agro_trigo_mundo_20261201.png)
+![Trigo: produção, consumo e estoque/uso no mundo](graficos/agro_trigo_mundo_20261208.png)
 
 ### As 10 últimas safras
 
@@ -141,7 +141,7 @@ Safra 2025: **5.740 mil t**, −23,84% contra 2024 (7.536 mil t). Soma das unida
 > [!warning] USDA e CONAB não dão o mesmo número
 > Para a safra 2025 o USDA estima **5.000 mil t** no ano 2026/27 do USDA (o trigo da safra 2025 da CONAB é o colhido em 2026) e a CONAB, **5.740 mil t**: −12,89% de diferença. São dois levantamentos independentes, com métodos e calendários próprios; a CONAB vai a campo no Brasil e o USDA estima de fora. Quando a diferença é grande, o mercado costuma andar na direção de quem revisar primeiro.
 
-![Trigo: produção e produtividade no Brasil](graficos/agro_trigo_brasil_20261201.png)
+![Trigo: produção e produtividade no Brasil](graficos/agro_trigo_brasil_20261208.png)
 
 ### Cada levantamento da safra 2025
 
@@ -205,28 +205,29 @@ Fonte: **CONAB**, Portal de Informações Agropecuárias.
 
 ## Compradores e vendedores — CFTC
 
-Trigo SRW em Chicago, relatório de 01/12/2026.
+Trigo SRW em Chicago, relatório de 08/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 483.359 | — |
-| Fundos comprados | 90.375 | +2.148 |
-| Fundos vendidos | 174.294 | +3.930 |
-| Fundos, líquido | −83.919 | — |
-| Comerciais, líquido | −4.492 | — |
+| Posição aberta total | 512.442 | — |
+| Fundos comprados | 97.946 | +7.571 |
+| Fundos vendidos | 174.575 | +281 |
+| Fundos, líquido | −76.629 | — |
+| Comerciais, líquido | −1.656 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 19% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **vendidos**.
+Em toda a série do acervo (1070 semanas, desde 13/06/2006), 25% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **vendidos**.
 
 Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
-![Trigo: líquido dos fundos em % da posição aberta](graficos/agro_trigo_fundos_20261201.png)
+![Trigo: líquido dos fundos em % da posição aberta](graficos/agro_trigo_fundos_20261208.png)
 
-![Trigo: fundos comprados e vendidos, e posição aberta](graficos/agro_trigo_lados_20261201.png)
+![Trigo: fundos comprados e vendidos, e posição aberta](graficos/agro_trigo_lados_20261208.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 08/12/2026 | 512.442 | 97.946 | 174.575 | −76.629 | −14,95% | −1.656 |
 | 01/12/2026 | 483.359 | 90.375 | 174.294 | −83.919 | −17,36% | −4.492 |
 | 24/11/2026 | 482.420 | 88.227 | 170.364 | −82.137 | −17,03% | −3.253 |
 | 17/11/2026 | 558.414 | 90.741 | 175.577 | −84.836 | −15,19% | −7.813 |
@@ -238,15 +239,14 @@ Nível histórico: a posição líquida dos fundos, em % da posição aberta, co
 | 06/10/2026 | 497.181 | 86.954 | 115.784 | −28.830 | −5,80% | −56.769 |
 | 29/09/2026 | 483.142 | 82.747 | 104.856 | −22.109 | −4,58% | −57.195 |
 | 22/09/2026 | 483.279 | 88.801 | 100.817 | −12.016 | −2,49% | −68.854 |
-| 15/09/2026 | 485.138 | 95.798 | 99.472 | −3.674 | −0,76% | −73.619 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −25,09% em 29/04/2025 | 3,17% em 01/09/2026 | −13,93% |
-| Série inteira (1069 semanas) | −34,40% em 25/04/2017 | 15,90% em 07/08/2012 | −5,84% |
+| Últimas 156 semanas | −25,09% em 29/04/2025 | 3,17% em 01/09/2026 | −13,90% |
+| Série inteira (1070 semanas) | −34,40% em 25/04/2017 | 15,90% em 07/08/2012 | −5,85% |
 
 Pelos cortes da janela de hoje, a posição está nesta faixa há **1 semana seguida**.
 
@@ -256,7 +256,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 48 | −21,87% | −8,38% | 3,17% | −17,36% |
+| 2026 | 49 | −21,87% | −8,51% | 3,17% | −14,95% |
 | 2025 | 52 | −25,09% | −17,92% | −10,94% | −19,90% |
 | 2024 | 53 | −24,42% | −14,78% | −6,52% | −19,75% |
 | 2023 | 52 | −34,22% | −23,59% | −13,53% | −16,77% |
@@ -283,19 +283,20 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Trigo SRW em Chicago, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **−58.384 contratos**, os comerciais com **+57.786** e os pequenos com +598: **grandes abaixo dos comerciais**, há 11 semanas seguidas, desde o relatório de 22/09/2026.
+Trigo SRW em Chicago, relatório de 08/12/2026. Os grandes especuladores estão com líquido de **−60.840 contratos**, os comerciais com **+57.800** e os pequenos com +3.040: **grandes abaixo dos comerciais**, há 12 semanas seguidas, desde o relatório de 22/09/2026.
 
-Contra a série inteira do legado (1508 semanas, desde 06/01/1998), 21% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
+Contra a série inteira do legado (1509 semanas, desde 06/01/1998), 22% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
-![Trigo SRW em Chicago: comerciais, grandes e pequenos](graficos/agro_trigo_cot_20261201.png)
+![Trigo SRW em Chicago: comerciais, grandes e pequenos](graficos/agro_trigo_cot_20261208.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 08/12/2026 | −60.840 | +57.800 | +3.040 | −118.640 |
 | 01/12/2026 | −58.384 | +57.786 | +598 | −116.170 |
 | 24/11/2026 | −64.619 | +63.089 | +1.530 | −127.708 |
 | 17/11/2026 | −59.540 | +59.326 | +214 | −118.866 |
@@ -307,7 +308,6 @@ Contra a série inteira do legado (1508 semanas, desde 06/01/1998), 21% das sema
 | 06/10/2026 | −16.048 | +13.670 | +2.378 | −29.718 |
 | 29/09/2026 | −16.462 | +13.451 | +3.011 | −29.913 |
 | 22/09/2026 | −7.360 | +2.978 | +4.382 | −10.338 |
-| 15/09/2026 | +1.228 | −4.799 | +3.571 | +6.027 |
 
 
 ### As últimas trocas de lado

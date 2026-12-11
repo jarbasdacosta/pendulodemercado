@@ -3,21 +3,21 @@ title: "🍫 Cacau · Cocoa (CC, ICE)"
 date: 2026-12-11
 ---
 
-*CFTC de 01/12/2026 · página gerada em 11/12/2026 08:41*
+*CFTC de 08/12/2026 · página gerada em 11/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Leitura de hoje
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **−16.431 contratos**, −10,21% da posição aberta. Nas últimas 156 semanas, 4% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 7%: nível histórico **muito vendidos**.
+**Fundos.** No relatório de 08/12/2026 os fundos estavam com líquido de **−15.365 contratos**, −9,61% da posição aberta. Nas últimas 156 semanas, 6% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 8%: nível histórico **muito vendidos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
 
 ## Fora do comum
 
-- **Fundos num extremo**: fundos no quinto menos comprado de 3 anos (4% das últimas 156 semanas tiveram posição igual ou menor).
+- **Fundos num extremo**: fundos no quinto menos comprado de 3 anos (6% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
@@ -30,28 +30,29 @@ Critérios desta página: fundos no décimo mais comprado ou menos comprado de 1
 
 ## Compradores e vendedores — CFTC
 
-Cacau em Nova York, relatório de 01/12/2026.
+Cacau em Nova York, relatório de 08/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 161.000 | — |
-| Fundos comprados | 16.750 | −389 |
-| Fundos vendidos | 33.181 | +68 |
-| Fundos, líquido | −16.431 | — |
-| Comerciais, líquido | −18.838 | — |
+| Posição aberta total | 159.828 | — |
+| Fundos comprados | 17.664 | +914 |
+| Fundos vendidos | 33.029 | −152 |
+| Fundos, líquido | −15.365 | — |
+| Comerciais, líquido | −24.440 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 7% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **muito vendidos**.
+Em toda a série do acervo (1070 semanas, desde 13/06/2006), 8% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **muito vendidos**.
 
 Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
-![Cacau: líquido dos fundos em % da posição aberta](graficos/agro_cacau_fundos_20261201.png)
+![Cacau: líquido dos fundos em % da posição aberta](graficos/agro_cacau_fundos_20261208.png)
 
-![Cacau: fundos comprados e vendidos, e posição aberta](graficos/agro_cacau_lados_20261201.png)
+![Cacau: fundos comprados e vendidos, e posição aberta](graficos/agro_cacau_lados_20261208.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 08/12/2026 | 159.828 | 17.664 | 33.029 | −15.365 | −9,61% | −24.440 |
 | 01/12/2026 | 161.000 | 16.750 | 33.181 | −16.431 | −10,21% | −18.838 |
 | 24/11/2026 | 161.527 | 17.139 | 33.113 | −15.974 | −9,89% | −18.731 |
 | 17/11/2026 | 170.032 | 15.912 | 35.125 | −19.213 | −11,30% | −15.699 |
@@ -63,17 +64,16 @@ Nível histórico: a posição líquida dos fundos, em % da posição aberta, co
 | 06/10/2026 | 179.765 | 19.845 | 30.897 | −11.052 | −6,15% | −20.226 |
 | 29/09/2026 | 183.888 | 18.590 | 34.612 | −16.022 | −8,71% | −13.483 |
 | 22/09/2026 | 178.964 | 17.515 | 33.921 | −16.406 | −9,17% | −14.481 |
-| 15/09/2026 | 182.691 | 22.660 | 32.199 | −9.539 | −5,22% | −23.740 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | −11,36% em 09/06/2026 | 31,77% em 26/11/2024 | 9,90% |
-| Série inteira (1069 semanas) | −20,95% em 22/08/2017 | 38,91% em 12/11/2013 | 11,03% |
+| Últimas 156 semanas | −11,36% em 09/06/2026 | 31,77% em 26/11/2024 | 9,68% |
+| Série inteira (1070 semanas) | −20,95% em 22/08/2017 | 38,91% em 12/11/2013 | 11,01% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **6 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **7 semanas seguidas**.
 
 ### Ano a ano
 
@@ -81,7 +81,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 48 | −11,36% | −6,19% | 0,11% | −10,21% |
+| 2026 | 49 | −11,36% | −6,26% | 0,11% | −9,61% |
 | 2025 | 52 | −10,63% | 11,88% | 28,57% | −1,38% |
 | 2024 | 53 | 11,45% | 21,71% | 31,77% | 30,24% |
 | 2023 | 52 | 0,85% | 17,69% | 28,19% | 23,68% |
@@ -108,19 +108,20 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Cacau em Nova York, relatório de 01/12/2026. Os grandes especuladores estão com líquido de **−14.371 contratos**, os comerciais com **+13.766** e os pequenos com +605: **grandes abaixo dos comerciais**, há 13 semanas seguidas, desde o relatório de 08/09/2026.
+Cacau em Nova York, relatório de 08/12/2026. Os grandes especuladores estão com líquido de **−12.600 contratos**, os comerciais com **+9.876** e os pequenos com +2.724: **grandes abaixo dos comerciais**, há 14 semanas seguidas, desde o relatório de 08/09/2026.
 
-Contra a série inteira do legado (1941 semanas, desde 15/01/1986), 12% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
+Contra a série inteira do legado (1942 semanas, desde 15/01/1986), 14% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
-![Cacau em Nova York: comerciais, grandes e pequenos](graficos/agro_cacau_cot_20261201.png)
+![Cacau em Nova York: comerciais, grandes e pequenos](graficos/agro_cacau_cot_20261208.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 08/12/2026 | −12.600 | +9.876 | +2.724 | −22.476 |
 | 01/12/2026 | −14.371 | +13.766 | +605 | −28.137 |
 | 24/11/2026 | −13.831 | +12.803 | +1.028 | −26.634 |
 | 17/11/2026 | −17.653 | +17.844 | −191 | −35.497 |
@@ -132,7 +133,6 @@ Contra a série inteira do legado (1941 semanas, desde 15/01/1986), 12% das sema
 | 06/10/2026 | −10.648 | +9.663 | +985 | −20.311 |
 | 29/09/2026 | −14.119 | +12.806 | +1.313 | −26.925 |
 | 22/09/2026 | −15.050 | +13.275 | +1.775 | −28.325 |
-| 15/09/2026 | −6.938 | +3.397 | +3.541 | −10.335 |
 
 
 ### As últimas trocas de lado

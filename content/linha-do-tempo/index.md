@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 11/12/2026 18:47 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 11/12/2026 19:09 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,15 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 11/12/2026 · 25 eventos
+### Hoje · sex, 11/12/2026 · 30 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **19:07** | Agro · Algodão: fora do comum | 🔎 Algodão: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (91% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **19:07** | Agro · Carne bovina: fora do comum | 🔎 Carne bovina: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (6% das últimas 156 semanas tiveram posição igual ou menor). | — |
+| **19:05** | Agro · Carne bovina: nível histórico dos grandes especuladores | 📉 neutros → vendidos ⏱ | relatório legado da CFTC de 08/12/2026 · líquido dos grandes especuladores em 6,0% da posição aberta · 26% da série até ali igual ou menor · chegou aqui em 11/12/2026 às 19h05 | — |
+| **19:04** | Agro · Algodão: nível histórico dos fundos | 📈 neutros → comprados ⏱ | relatório desagregado da CFTC de 08/12/2026 · líquido dos fundos em 19,9% da posição aberta · 66% da série até ali igual ou menor · chegou aqui em 11/12/2026 às 19h04 | — |
+| **19:04** | Agro · Carne bovina: nível histórico dos fundos | 📉 neutros → vendidos ⏱ | relatório desagregado da CFTC de 08/12/2026 · líquido dos fundos em 11,6% da posição aberta · 28% da série até ali igual ou menor · chegou aqui em 11/12/2026 às 19h04 | — |
 | **15:31** | IMA · 15 min | 🟢 Zona mudou: AMARELO → VERDE | Risco 45% · ζ Topo 45% · ζ Fundo 6% · LPPL 0% | — |
 | **13:45** | IMA · 15 min | 🟡 Zona mudou: VERMELHO → AMARELO · pós-queda: preço abaixo da média, não é topo | Risco 72% · ζ Topo 72% · ζ Fundo 2% · LPPL 0% | — |
 | **12:30** | IMA · 15 min | 🔴 Zona mudou: VERDE → VERMELHO · pós-queda: preço abaixo da média, não é topo | Risco 97% · ζ Topo 97% · ζ Fundo 0% · LPPL 0% | — |
@@ -173,8 +178,8 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 434 | 46 | 63 | 35 | 35 |
-| **[2025](linha-do-tempo/2025)** | 165 | 57 | 52 | 43 | 9 |
+| **[2026](linha-do-tempo/2026)** | 444 | 46 | 63 | 35 | 35 |
+| **[2025](linha-do-tempo/2025)** | 164 | 57 | 52 | 43 | 8 |
 | **[2024](linha-do-tempo/2024)** | 219 | 73 | 77 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 160 | 52 | 53 | 53 | 1 |
 | **[2022](linha-do-tempo/2022)** | 151 | 56 | 53 | 39 | 2 |

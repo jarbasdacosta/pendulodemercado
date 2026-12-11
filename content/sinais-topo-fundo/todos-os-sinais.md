@@ -1,9 +1,9 @@
 ---
 title: Todos os sinais
-date: 2026-12-10
+date: 2026-12-11
 tags: [sinais]
 description: Histórico dos sinais de topo e fundo por tempo gráfico
-pregao: 2026-12-10
+pregao: 2026-12-11
 ---
 
 Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas com 🔥 = sinal **forte**. [← Voltar aos sinais de hoje](sinais-topo-fundo/)
@@ -48,7 +48,7 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 
 ## Diário
 
-Últimos 250 candles: 13 sinais, **3 fortes**.
+Últimos 250 candles: 12 sinais, **3 fortes**.
 
 | Candle | Tipo | Sinal | Força | Acerto (n) | vs. acaso |
 |---|---|---|---|---|---|
@@ -64,7 +64,6 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 | **09/06/2026** | 🟢 FUNDO | **[FD+RSI](tecnico/#diário)** — Fechou fora→dentro da BB inferior + RSI≤30 | 🔥 **FORTE** | **71%** <small>(51 casos)</small> | 2,8× |
 | **21/05/2026** | 🟢 FUNDO | **[BT+RSI](tecnico/#diário)** — Bottom tail + RSI≤30 | 🔥 **FORTE** | **73%** <small>(40 casos)</small> | 3,2× |
 | 17/04/2026 | 🟠 TOPO (proteção) | **[TT+RSI](tecnico/#diário)** — Top tail + RSI≥70 | moderado | 35% <small>(58 casos)</small> | 1,6× |
-| 08/12/2025 | 🟠 TOPO (proteção) | **[TT+RSI](tecnico/#diário)** — Top tail + RSI≥70 | moderado | 35% <small>(58 casos)</small> | 1,6× |
 
 ## H4
 
@@ -87,4 +86,4 @@ Histórico de cada tempo gráfico, do mais recente para o mais antigo. Linhas co
 
 *⚠ **não validado**: o sinal não passou no teste de robustez — exige lift ≥ 1,3 em cada metade da história e percentil ≥ 90 contra 300 deslocamentos aleatórios do próprio sinal. Continua publicado por transparência, com a ressalva.*
 
-*Atualizado em 10/12/2026 19:01 BRT.*
+*Atualizado em 11/12/2026 19:01 BRT.*

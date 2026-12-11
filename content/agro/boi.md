@@ -3,7 +3,7 @@ title: "🐂 Boi e carne bovina · Live Cattle (LE, CME)"
 date: 2026-12-11
 ---
 
-*USDA de 10/2026 · CFTC de 01/12/2026 · página gerada em 11/12/2026 08:41*
+*USDA de 10/2026 · CFTC de 08/12/2026 · página gerada em 11/12/2026 19:07*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -12,7 +12,7 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 **Mundo.** Para 2027 o USDA estima produção de **60.031** (−0,32% contra 2026) e consumo de **58.583** (−0,11%), em mil t em equivalente-carcaça.
 
-**Fundos.** No relatório de 01/12/2026 os fundos estavam com líquido de **+45.282 contratos**, 15,31% da posição aberta. Nas últimas 156 semanas, 13% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 40%: nível histórico **neutros**.
+**Fundos.** No relatório de 08/12/2026 os fundos estavam com líquido de **+33.634 contratos**, 11,56% da posição aberta. Nas últimas 156 semanas, 6% tiveram posição igual ou menor: **fundos no quinto menos comprado de 3 anos**. Contra a série inteira, desde 13/06/2006, 28%: nível histórico **vendidos**.
 
 > [!note] Esta página não dá compra, venda ou fora
 > Ela junta o que pesa na decisão e mostra onde cada medida está no próprio histórico. A regra que transforma isso em posição ainda não foi definida.
@@ -48,6 +48,7 @@ A curva do boi Gordo **sobe 4,2%** ao longo de 10 meses: a entrega futura vale m
 ## Fora do comum
 
 - **Produção mundial muito diferente da de 3 safras antes**: para 2027 o USDA estima −3,01% contra 2024; das 24 variações anteriores da série em 3 safras, só 1 foi queda maior.
+- **Fundos num extremo**: fundos no quinto menos comprado de 3 anos (6% das últimas 156 semanas tiveram posição igual ou menor).
 
 > [!warning] Extremo não é sinal
 > Estoque apertado pode ficar apertado por anos, e fundo muito comprado pode continuar comprando. Isto marca onde olhar, não o que fazer.
@@ -58,7 +59,7 @@ Critérios desta página: fundos no décimo mais comprado ou menos comprado de 1
 
 Estimativa do USDA datada de **10/2026**, em mil t em equivalente-carcaça. É a soma dos países do arquivo do USDA, de 2000 em diante.
 
-![Carne bovina: produção, consumo e estoque/uso no mundo](graficos/agro_boi_mundo_20261201.png)
+![Carne bovina: produção, consumo e estoque/uso no mundo](graficos/agro_boi_mundo_20261208.png)
 
 ### As 10 últimas safras
 
@@ -134,28 +135,29 @@ Nenhuma revisão do USDA registrada para esta commodity desde 04/12/2026, quando
 
 ## Compradores e vendedores — CFTC
 
-Boi gordo em Chicago (Live Cattle), relatório de 01/12/2026.
+Boi gordo em Chicago (Live Cattle), relatório de 08/12/2026.
 
 | Medida | Contratos | Na semana |
 |---|---|---|
-| Posição aberta total | 295.861 | — |
-| Fundos comprados | 70.864 | −1.077 |
-| Fundos vendidos | 25.582 | −401 |
-| Fundos, líquido | +45.282 | — |
-| Comerciais, líquido | −83.453 | — |
+| Posição aberta total | 291.054 | — |
+| Fundos comprados | 64.319 | −6.545 |
+| Fundos vendidos | 30.685 | +5.103 |
+| Fundos, líquido | +33.634 | — |
+| Comerciais, líquido | −74.383 | — |
 
-Em toda a série do acervo (1069 semanas, desde 13/06/2006), 40% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **neutros**.
+Em toda a série do acervo (1070 semanas, desde 13/06/2006), 28% das semanas tiveram posição líquida dos fundos igual ou menor que a atual: nível histórico **vendidos**.
 
 Nível histórico: a posição líquida dos fundos, em % da posição aberta, contra todas as semanas da série. Até 10% das semanas com posição igual ou menor: muito vendidos; até 35%: vendidos; até 65%: neutros; até 90%: comprados; acima disso: muito comprados. É relativo ao próprio histórico: vendidos pode ser um líquido ainda comprado, só que menor que o habitual.
 
-![Carne bovina: líquido dos fundos em % da posição aberta](graficos/agro_boi_fundos_20261201.png)
+![Carne bovina: líquido dos fundos em % da posição aberta](graficos/agro_boi_fundos_20261208.png)
 
-![Carne bovina: fundos comprados e vendidos, e posição aberta](graficos/agro_boi_lados_20261201.png)
+![Carne bovina: fundos comprados e vendidos, e posição aberta](graficos/agro_boi_lados_20261208.png)
 
 ### As 12 últimas semanas
 
 | Relatório | Posição aberta | Comprados | Vendidos | Líquido | % da posição aberta | Comerciais, líquido |
 |---|---|---|---|---|---|---|
+| 08/12/2026 | 291.054 | 64.319 | 30.685 | +33.634 | 11,56% | −74.383 |
 | 01/12/2026 | 295.861 | 70.864 | 25.582 | +45.282 | 15,31% | −83.453 |
 | 24/11/2026 | 294.287 | 71.941 | 25.983 | +45.958 | 15,62% | −86.345 |
 | 17/11/2026 | 293.453 | 71.501 | 29.304 | +42.197 | 14,38% | −81.736 |
@@ -167,17 +169,16 @@ Nível histórico: a posição líquida dos fundos, em % da posição aberta, co
 | 06/10/2026 | 293.647 | 80.017 | 29.322 | +50.695 | 17,26% | −90.608 |
 | 29/09/2026 | 293.639 | 81.722 | 28.529 | +53.193 | 18,12% | −95.274 |
 | 22/09/2026 | 284.889 | 80.270 | 31.180 | +49.090 | 17,23% | −87.543 |
-| 15/09/2026 | 282.118 | 80.686 | 32.990 | +47.696 | 16,91% | −86.328 |
 
 
 ### Extremos do líquido dos fundos, em % da posição aberta
 
 | Período | Menor | Maior | Média |
 |---|---|---|---|
-| Últimas 156 semanas | 4,95% em 16/01/2024 | 40,46% em 14/01/2025 | 26,47% |
-| Série inteira (1069 semanas) | −3,13% em 17/09/2019 | 40,46% em 14/01/2025 | 19,03% |
+| Últimas 156 semanas | 4,95% em 16/01/2024 | 40,46% em 14/01/2025 | 26,49% |
+| Série inteira (1070 semanas) | −3,13% em 17/09/2019 | 40,46% em 14/01/2025 | 19,02% |
 
-Pelos cortes da janela de hoje, a posição está nesta faixa há **4 semanas seguidas**.
+Pelos cortes da janela de hoje, a posição está nesta faixa há **5 semanas seguidas**.
 
 ### Ano a ano
 
@@ -185,7 +186,7 @@ Líquido dos fundos em % da posição aberta.
 
 | Ano | Semanas | Menor | Média | Maior | Última do ano |
 |---|---|---|---|---|---|
-| 2026 | 48 | 11,46% | 27,75% | 39,18% | 15,31% |
+| 2026 | 49 | 11,46% | 27,42% | 39,18% | 11,56% |
 | 2025 | 52 | 24,71% | 32,40% | 40,46% | 28,19% |
 | 2024 | 53 | 4,95% | 20,59% | 38,93% | 37,43% |
 | 2023 | 52 | 6,36% | 26,46% | 35,19% | 6,36% |
@@ -212,19 +213,20 @@ Fonte: **CFTC**, Commitments of Traders, relatório desagregado, só futuros.
 
 ## Comerciais, grandes e pequenos — CFTC
 
-Boi gordo em Chicago (Live Cattle), relatório de 01/12/2026. Os grandes especuladores estão com líquido de **+28.285 contratos**, os comerciais com **−19.541** e os pequenos com −8.744: **grandes acima dos comerciais**, há 562 semanas seguidas, desde o relatório de 01/03/2016.
+Boi gordo em Chicago (Live Cattle), relatório de 08/12/2026. Os grandes especuladores estão com líquido de **+17.444 contratos**, os comerciais com **−9.815** e os pequenos com −7.629: **grandes acima dos comerciais**, há 563 semanas seguidas, desde o relatório de 01/03/2016.
 
-Contra a série inteira do legado (1944 semanas, desde 15/01/1986), 36% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **neutros**.
+Contra a série inteira do legado (1945 semanas, desde 15/01/1986), 26% das semanas tiveram o líquido dos grandes, em % da posição aberta, igual ou menor: nível histórico dos grandes **vendidos**.
 
 > [!note] Este é outro recorte da mesma CFTC
 > O relatório legado divide o mercado em três: comerciais (quem faz hedge), grandes especuladores e pequenos. Os três líquidos somam zero. A seção de fundos, acima, usa o relatório desagregado, que separa de outro jeito, e por isso os números não são os mesmos. A data do relatório é a da posição, e as contas usam o último relatório de cada semana.
 
-![Boi gordo em Chicago (Live Cattle): comerciais, grandes e pequenos](graficos/agro_boi_cot_20261201.png)
+![Boi gordo em Chicago (Live Cattle): comerciais, grandes e pequenos](graficos/agro_boi_cot_20261208.png)
 
 ### As 12 últimas semanas do relatório legado
 
 | Relatório | Grandes | Comerciais | Pequenos | Grandes − comerciais |
 |---|---|---|---|---|
+| 08/12/2026 | +17.444 | −9.815 | −7.629 | +27.259 |
 | 01/12/2026 | +28.285 | −19.541 | −8.744 | +47.826 |
 | 24/11/2026 | +30.548 | −21.975 | −8.573 | +52.523 |
 | 17/11/2026 | +26.401 | −17.175 | −9.226 | +43.576 |
@@ -236,7 +238,6 @@ Contra a série inteira do legado (1944 semanas, desde 15/01/1986), 36% das sema
 | 06/10/2026 | +29.392 | −22.901 | −6.491 | +52.293 |
 | 29/09/2026 | +35.168 | −29.993 | −5.175 | +65.161 |
 | 22/09/2026 | +28.312 | −23.227 | −5.085 | +51.539 |
-| 15/09/2026 | +28.768 | −21.104 | −7.664 | +49.872 |
 
 
 ### As últimas trocas de lado

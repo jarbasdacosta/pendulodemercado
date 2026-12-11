@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **10/12/2026**, com 61 tabelas no acervo · página gerada em 11/12/2026 18:30*
+*Pregão conferido: **10/12/2026**, com 61 tabelas no acervo · página gerada em 11/12/2026 19:07*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -21,9 +21,9 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas sem alvo publicado pela B3 | 6 — não há como conferir |
 | Pregão com sinal de que aconteceu | sim |
 | Tabelas com conteúdo fora da curva | nenhuma |
-| Páginas publicadas | 669 |
+| Páginas publicadas | 670 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 11/12 18:30 |
+| Página escrita mais recentemente | 11/12 19:07 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -120,7 +120,7 @@ Pregão mais recente declarado por alguma página: **11/12/2026**.
 | página | escrita em | dias parada |
 |---|---|---:|
 | `autopsias/index.md` | 19/11 14:39 | 22.2 |
-| `espectro/grandes-tombos.md` | 22/11 17:30 | 19.0 |
+| `espectro/grandes-tombos.md` | 22/11 17:30 | 19.1 |
 | `espectro/index.md` | 04/12 21:10 | 6.9 |
 | `ofertas.md` | 05/12 07:15 | 6.5 |
 | `por-onde-comecar.md` | 09/12 15:34 | 2.1 |
@@ -143,7 +143,7 @@ Outras **25** estão **dispensadas** de declarar `pregao:` por não se referirem
 
 Cada página do safecluster é conferida contra as operações do motor. Isso não basta: em 17/11/2026 a página de operações mostrava o pregão do dia e o extrato da carteira parava no dia anterior — **as duas corretas em relação à própria fonte, e contraditórias entre si**. A auditoria passou com "68 certas, 0 erradas" porque ninguém comparava as duas versões do mesmo fato. Desde 18/11/2026 ela também compara.
 
-*Última auditoria: 2026-12-10 às 18:47:45 · 70 conferências, 0 divergência(s).*
+*Última auditoria: 2026-12-11 às 18:47:14 · 70 conferências, 0 divergência(s).*
 
 Nenhuma divergência entre páginas nesta rodada.
 
@@ -262,7 +262,7 @@ Derivativos com preço diferente: `BITZ26`, `DITF31`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ### 3 arquivos em alarme
 
-Medido em 11/12/2026 às 18h30: **2.550 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 10/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 11/12/2026 às 19h07: **2.550 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 10/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
@@ -287,7 +287,7 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 ## 7 · Grade M15 do MT5
 
-**0 barra(s) fora do lugar** em 0 de 28 arquivos M15 · medido em 11/12/2026 às 18h30
+**0 barra(s) fora do lugar** em 0 de 28 arquivos M15 · medido em 11/12/2026 às 19h07
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 
