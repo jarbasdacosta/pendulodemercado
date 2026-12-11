@@ -6,7 +6,7 @@ description: "O que foi conferido, contra qual fonte e quando — medido na hora
 tags: [integridade]
 ---
 
-*Pregão conferido: **10/12/2026**, com 61 tabelas no acervo · página gerada em 11/12/2026 08:17*
+*Pregão conferido: **10/12/2026**, com 61 tabelas no acervo · página gerada em 11/12/2026 08:42*
 
 O pregão conferido é o último **fechado e arquivado inteiro**, não o de hoje: enquanto o dia corre, só algumas tabelas estão gravadas, e conferir um dia pela metade produziria alarme falso.
 
@@ -23,7 +23,7 @@ Esta página não declara que o site está correto. Ela **mede** e escreve o res
 | Tabelas com conteúdo fora da curva | nenhuma |
 | Páginas publicadas | 668 |
 | Conferências cruzadas das páginas | 70 certas, nenhuma divergência |
-| Página escrita mais recentemente | 11/12 08:17 |
+| Página escrita mais recentemente | 11/12 08:42 |
 | Páginas sem data no cabeçalho | 6 — cegas para a conferência de dado |
 
 ## 1 · Acervo do boletim diário
@@ -119,10 +119,10 @@ Pregão mais recente declarado por alguma página: **10/12/2026**.
 
 | página | escrita em | dias parada |
 |---|---|---:|
-| `autopsias/index.md` | 19/11 14:39 | 21.7 |
+| `autopsias/index.md` | 19/11 14:39 | 21.8 |
 | `espectro/grandes-tombos.md` | 22/11 17:30 | 18.6 |
 | `espectro/index.md` | 04/12 21:10 | 6.5 |
-| `ofertas.md` | 05/12 07:15 | 6.0 |
+| `ofertas.md` | 05/12 07:15 | 6.1 |
 
 ### Página sem data de dado declarada
 
@@ -259,15 +259,14 @@ Derivativos com preço diferente: `BITZ26`, `DITF31`, `ETRZ26`, `GLDG27`, `GLDZ2
 
 ## 6 · Régua de linhas em todo o acervo
 
-### 4 arquivos em alarme
+### 3 arquivos em alarme
 
-Medido em 11/12/2026 às 08h17: **2.550 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 10/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
+Medido em 11/12/2026 às 08h42: **2.550 arquivos** de 68 tabelas, do pregão de 12/10/2026 ao de 10/12/2026. As conferências de cima olham só o pregão mais recente; esta olha todos os que estão guardados.
 
 A régua procura três coisas em cada arquivo: **linha repetida**, **papel declarado pela B3 que não veio** e **arquivo encolhido** (menos da metade da mediana e do menor dos dez dias anteriores da mesma tabela; em tabela estável, cujos dez dias de referência variam até 10% entre si, abaixo de 70% da mediana). Linha repetida é o sinal de um defeito da API da B3 na captura da madrugada: uma linha entra duas vezes na borda de uma página e outra some no lugar dela, de modo que o arquivo fica com o número certo de linhas e o conteúdo errado. Em 06 e 07/12/2026 a régua, passada à mão, achou 34 arquivos assim em 8 tabelas, e nenhum deles tinha alarme.
 
 | tabela | pregão | linhas | defeito | pregões desde então |
 |---|---|---:|---|---:|
-| `ConsolidatedTradesEquities` | 07/12/2026 | 12.149 | encolhido: o normal é perto de 63.977 | 3 |
 | `ConsolidatedTradesEquities` | 08/12/2026 | 2.478 | encolhido: o normal é perto de 63.977 | 2 |
 | `ConsolidatedTradesEquities` | 09/12/2026 | 3.243 | encolhido: o normal é perto de 63.977 | 1 |
 | `ConsolidatedTradesEquities` | 10/12/2026 | 1.871 | encolhido: o normal é perto de 63.977 | 0 |
@@ -276,18 +275,18 @@ A B3 mantém no ar cerca de 21 pregões, e o prazo não é igual para todas as t
 
 **Sem conserto** (31): `ConsolidatedTradesEquities` em 1 pregão, `InstrumentsEquities` em 6 pregões, `NegotiStrategi` em 1 pregão, `Renewals` em 11 pregões, `Trade` em 12 pregões. Passaram do prazo da B3 sem serem refeitos; a lista, dia a dia, está nas perdas definitivas da seção 3.
 
-**Menores que o normal, e é dado da B3** (9): `AnalyticalFramework2` em 03/12/2026, `BTBLoanBalance` em 12/11/2026, `ConsolidatedTradesRVAfter` em 05/11/2026, `DeadlineDepositSecurities` em 25/11/2026, `EconomicIndicators` em 2 pregões, de 06/11 a 26/11, `ForwardMarket` em 13/11/2026, `ProventionCreditVariable` em 02/12/2026, `SaleOff` em 17/11/2026. Foram baixados de novo e a B3 entrega o mesmo conteúdo; o arquivo guardado é fiel à fonte.
+**Menores que o normal, e é dado da B3** (10): `AnalyticalFramework2` em 03/12/2026, `BTBLoanBalance` em 12/11/2026, `ConsolidatedTradesEquities` em 07/12/2026, `ConsolidatedTradesRVAfter` em 05/11/2026, `DeadlineDepositSecurities` em 25/11/2026, `EconomicIndicators` em 2 pregões, de 06/11 a 26/11, `ForwardMarket` em 13/11/2026, `ProventionCreditVariable` em 02/12/2026, `SaleOff` em 17/11/2026. Foram baixados de novo e a B3 entrega o mesmo conteúdo; o arquivo guardado é fiel à fonte.
 
 **Menores que o normal, sem como conferir** (8): `BTBLoanBalance` de 05/11/2026 (3.202 linhas contra cerca de 4.736), `ConsolidatedTradesRVAfter` de 03/11/2026 (33 linhas contra cerca de 776), `ConsolidatedTradesRVAfter` de 04/11/2026 (30 linhas contra cerca de 776), `FlexibleOptions` de 26/10/2026 (215 linhas contra cerca de 1.220), `MarginScenarios` de 04/11/2026 (3.371 linhas contra cerca de 132.067), `ProventionCreditVariable` de 28/10/2026 (7 linhas contra cerca de 25), `ProventionCreditVariable` de 03/11/2026 (7 linhas contra cerca de 24), `Renewals` de 26/10/2026 (507 linhas contra cerca de 26.214). A B3 já não entrega esses dias; não dá para saber se foi dia fraco ou arquivo cortado.
 
-**Conserto automático.** Última rodada em 10/12/2026 às 08h40: 4 arquivo(s) em alarme no começo; 1 refeito(s), 3 aguardando a B3 completar; 3 em alarme no fim; 1 min.
+**Conserto automático.** Última rodada em 11/12/2026 às 08h40: 4 arquivo(s) em alarme no começo; 1 conferido(s) como dado da B3, 2 aguardando a B3 completar, 1 precisa(m) de olho humano; 3 em alarme no fim; 1 min.
 
 **Fora da conta** (9 arquivos): `ConsolidatedRecords`, `InstrumentRegistration`. São tabelas que o site deixou de coletar por decisão própria; o que já estava guardado ficou como estava.
 
 
 ## 7 · Grade M15 do MT5
 
-**0 barra(s) fora do lugar** em 0 de 27 arquivos M15 · medido em 11/12/2026 às 08h17
+**0 barra(s) fora do lugar** em 0 de 27 arquivos M15 · medido em 11/12/2026 às 08h42
 
 Barra fora do lugar é cópia exata de outra barra do mesmo papel, três horas depois, gravada em bloco no lugar da barra verdadeira. Quem lê o M15 (o backtest dos setups, os estudos intraday) vê naquele horário o preço de outro horário. A regra é a do `limpar_offset_v1.py`, que é quem apaga, depois do fechamento.
 

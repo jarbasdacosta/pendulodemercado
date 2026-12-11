@@ -6,7 +6,7 @@ aliases:
   - ../posicionamento/cafe
 ---
 
-*CEPEA de 10/12/2026 · ICO de 09/12/2026 · CFTC de 01/12/2026 · coletado em 10/12/2026 19:04 · página gerada em 11/12/2026 02:15*
+*CEPEA de 10/12/2026 · ICO de 09/12/2026 · CFTC de 01/12/2026 · coletado em 10/12/2026 19:04 · página gerada em 11/12/2026 08:41*
 
 **Três medidas de três fontes, que não se somam.** O preço físico no Brasil, o
 indicador internacional e a posição dos fundos em Nova York medem coisas

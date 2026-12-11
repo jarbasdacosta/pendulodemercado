@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 11/12/2026 08:17 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 11/12/2026 08:43 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,10 +18,11 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 11/12/2026 · 15 eventos
+### Hoje · sex, 11/12/2026 · 16 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
+| **08:43** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: CSMG3 → salto de taxa em: CSMG3, NATU3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 2,3% → 20,7% a.a. (8,8× em 12 pregões) · NATU3: 2,4% → 24,7% a.a. (10,4× em 12 pregões) | — |
 | **02:15** | Derivativos · WIN | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 10/12/2026 · 1.531.376 contratos em aberto · ajuste 165.734,00 (-1,7% no dia) · preço cai com posição nova entrando | — |
 | **02:15** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 10/12/2026 · 1.209.558 contratos em aberto · ajuste 5.790,23 (+1,3% no dia) · preço sobe com posição nova entrando | — |
 | **02:15** | Derivativos · DOL | 📊 Sem direção → Dinheiro novo comprando ⏱ | Dólar Comercial · fechamento do pregão de 10/12/2026 · 856.946 contratos em aberto · ajuste 5.790,23 (+1,3% no dia) · preço sobe com posição nova entrando | — |
@@ -182,7 +183,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 445 | 46 | 59 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 446 | 46 | 59 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 165 | 57 | 52 | 43 | 9 |
 | **[2024](linha-do-tempo/2024)** | 219 | 73 | 77 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 160 | 52 | 53 | 53 | 1 |
