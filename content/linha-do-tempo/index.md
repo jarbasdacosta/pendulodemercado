@@ -5,7 +5,7 @@ description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais re
 tags: [eventos]
 ---
 
-*Atualizada 11/12/2026 16:45 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 11/12/2026 17:00 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,7 +18,7 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 11/12/2026 · 27 eventos
+### Hoje · sex, 11/12/2026 · 25 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -31,8 +31,6 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **11:15** | IMA · 15 min | 🔴 ζ Topo entrou em nível EXTREMO | Risco 98% · ζ Topo 98% · ζ Fundo 0% · LPPL 0% | ✅ |
 | **11:00** | IMA · 15 min | 🟡 Zona mudou: VERDE → AMARELO · pós-queda: preço abaixo da média, não é topo | Risco 66% · ζ Topo 66% · ζ Fundo 0% · LPPL 0% | — |
 | **11:00** | IMA · 15 min | 🟡 ζ Topo entrou em nível alto | Risco 66% · ζ Topo 66% · ζ Fundo 0% · LPPL 0% | ✅ |
-| **10:15** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BRAP4, ENEV3, ITSA4, LREN3, PETR3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.964 papéis catalogados · 7 com série viciada · 24 confiáveis pela nossa base ou pela B3 · 13 confiáveis com referência externa · 16 não conferidas | — |
-| **10:15** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBDC4, BBSE3, BOVA11, BOVV11, BPAC11, CMIG4, CSAN3, CSNA3, CYRE3, EQTL3, GGBR4, GOAU4, HAPV3, HYPE3, IRBR3, ITUB4, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, RENT3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.964 papéis catalogados · 7 com série viciada · 24 confiáveis pela nossa base ou pela B3 · 13 confiáveis com referência externa · 16 não conferidas | — |
 | **08:43** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: CSMG3 → salto de taxa em: CSMG3, NATU3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 2,3% → 20,7% a.a. (8,8× em 12 pregões) · NATU3: 2,4% → 24,7% a.a. (10,4× em 12 pregões) | — |
 | **02:15** | Derivativos · WIN | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 10/12/2026 · 1.531.376 contratos em aberto · ajuste 165.734,00 (-1,7% no dia) · preço cai com posição nova entrando | — |
 | **02:15** | Derivativos · WDO | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 10/12/2026 · 1.209.558 contratos em aberto · ajuste 5.790,23 (+1,3% no dia) · preço sobe com posição nova entrando | — |
@@ -50,24 +48,12 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **02:15** | Derivativos · SJC | 📊 Sem direção → Dinheiro novo comprando ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 10/12/2026 · 5.455 contratos em aberto · ajuste 27,97 (+0,3% no dia) · preço sobe com posição nova entrando | — |
 | **02:15** | Derivativos · ETR | 📊 Vendido recomprando → Liquidação ⏱ | Futuro de Ethereum · fechamento do pregão de 10/12/2026 · 3.346 contratos em aberto · ajuste 1.465,28 (-2,4% no dia) · preço cai com os dois lados desmontando | — |
 
-### qui, 10/12/2026 · 33 eventos
+### qui, 10/12/2026 · 21 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
 | **19:10** | Fluxo de mercados · Papéis líquidos barrados | 🌊 barrados: AZUL53, M1RN34 → barrados: M1RN34 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 09/12/2026 · 92 bloqueados no total · líquidos entre eles: 1 | — |
 | **19:07** | Agro · Milho: fora do comum | 🔎 Milho: produção mundial muito diferente da anterior | Produção mundial muito diferente da anterior: para 2026/27 o USDA estima −3,94% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior. | — |
-| **16:03** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.964 papéis catalogados · 12 com série viciada · 21 confiáveis pela nossa base ou pela B3 · 11 confiáveis com referência externa · 16 não conferidas | — |
-| **16:03** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.964 papéis catalogados · 12 com série viciada · 21 confiáveis pela nossa base ou pela B3 · 11 confiáveis com referência externa · 16 não conferidas | — |
-| **15:44** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.964 papéis catalogados · 13 com série viciada · 21 confiáveis pela nossa base ou pela B3 · 10 confiáveis com referência externa · 16 não conferidas | — |
-| **15:44** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.964 papéis catalogados · 13 com série viciada · 21 confiáveis pela nossa base ou pela B3 · 10 confiáveis com referência externa · 16 não conferidas | — |
-| **10:49** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3, UGPA3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.872 papéis catalogados · 12 com série viciada · 21 confiáveis pela nossa base ou pela B3 · 11 confiáveis com referência externa · 16 não conferidas | — |
-| **10:49** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.872 papéis catalogados · 12 com série viciada · 21 confiáveis pela nossa base ou pela B3 · 11 confiáveis com referência externa · 16 não conferidas | — |
-| **10:31** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3, UGPA3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.872 papéis catalogados · 14 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 10 confiáveis com referência externa · 16 não conferidas | — |
-| **10:31** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.872 papéis catalogados · 14 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 10 confiáveis com referência externa · 16 não conferidas | — |
-| **10:06** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3, UGPA3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.872 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
-| **10:06** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.872 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
-| **09:47** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3, UGPA3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.872 papéis catalogados · 13 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 11 confiáveis com referência externa · 16 não conferidas | — |
-| **09:47** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.872 papéis catalogados · 13 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 11 confiáveis com referência externa · 16 não conferidas | — |
 | **08:42** | Fluxo de mercados · Salto na taxa de aluguel | 🌊 salto de taxa em: CSMG3, KEPL3, NATU3 → salto de taxa em: CSMG3 ⏱ | Taxa de aluguel que pelo menos dobrou no acervo de 12 pregões · CSMG3: 2,3% → 21,8% a.a. (9,3× em 12 pregões) | — |
 | **03:22** | Derivativos · WIN | 📊 Dinheiro novo vendendo → Sem direção ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 09/12/2026 · 1.452.350 contratos em aberto · ajuste 168.598,00 (+0,3% no dia) · variação pequena demais para o padrão deste contrato | — |
 | **03:22** | Derivativos · WDO | 📊 Dinheiro novo comprando → Dinheiro novo vendendo ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 09/12/2026 · 1.155.742 contratos em aberto · ajuste 5.713,87 (-0,6% no dia) · preço cai com posição nova entrando | — |
@@ -149,13 +135,6 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **17:00** | IMA · 15 min | 🔪 ζ Fundo entrou em nível EXTREMO | Risco 0% · ζ Topo 0% · ζ Fundo 98% · LPPL 0% | ✅ |
 | **16:30** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 2% · ζ Topo 2% · ζ Fundo 68% · LPPL 0% | ✅ |
 
-### dom, 06/12/2026 · 2 eventos
-
-| Hora | Módulo | Evento | Detalhe | 📲 |
-|---|---|---|---|---|
-| **07:53** | Selo de série · Séries viciadas | 🏷️ viciadas: BBDC3, BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, GOAU4, IRBR3, ITSA4, ITUB4, KLBN11, LREN3, MRVE3, PETR3, RENT3, SANB11, TOTS3, UGPA3 → viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 ⏱ | Séries de ação com distorção conhecida no ajuste · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
-| **07:53** | Selo de série · Séries confiáveis | 🏷️ confiáveis: ABEV3, B3SA3, BBAS3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, HAPV3, HYPE3, MGLU3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, VALE3, VBBR3, WEGE3 → confiáveis: ABEV3, B3SA3, BBAS3, BBDC3, BBSE3, BOVA11, BOVV11, BPAC11, CSAN3, CSNA3, CYRE3, EQTL3, GOAU4, HAPV3, HYPE3, IRBR3, KLBN11, MGLU3, MRVE3, MULT3, PETR4, PRIO3, RADL3, RAIL3, RDOR3, SBSP3, SMAL11, SUZB3, UGPA3, VALE3, VBBR3, WEGE3 ⏱ | Séries de ação com ajuste conferido · 3.868 papéis catalogados · 12 com série viciada · 20 confiáveis pela nossa base ou pela B3 · 12 confiáveis com referência externa · 16 não conferidas | — |
-
 ### sáb, 05/12/2026 · 27 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
@@ -194,7 +173,7 @@ Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 452 | 46 | 63 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 434 | 46 | 63 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 165 | 57 | 52 | 43 | 9 |
 | **[2024](linha-do-tempo/2024)** | 219 | 73 | 77 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 160 | 52 | 53 | 53 | 1 |
