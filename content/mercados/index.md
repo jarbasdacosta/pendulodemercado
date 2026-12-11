@@ -8,7 +8,7 @@ pregao: 2026-12-10
 
 > [!note] A que pregão se refere cada bloco
 >
-> **Internacional**: 2026-12-11 · **Ibovespa (fechamento oficial)**: 2026-12-10 · **Dólar (PTAX)**: 2026-12-10 · **Curva de juros**: 2026-12-10 · **O lado (painel de vantagem)**: 2026-12-10
+> **Internacional**: 2026-12-11 · **Ibovespa (fechamento oficial)**: 2026-12-10 · **Dólar (PTAX)**: 2026-12-11 · **Curva de juros**: 2026-12-10 · **O lado (painel de vantagem)**: 2026-12-10
 >
 > Blocos com datas diferentes é o normal: as bolsas lá fora negociam enquanto a B3 ainda não publicou o boletim do dia, e a PTAX sai no meio da tarde. O que não vale é comparar número de um com número de outro.
 
@@ -37,11 +37,11 @@ pregao: 2026-12-10
 | | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
 | Ibovespa 🔴 | 165.566 pts | -1,51% | -7,17% | 2,76% | 2,99% |
-| Dólar (PTAX) 🟢 | R$ 5,7344 | 0,86% | 3,32% | 4,22% | 6,17% |
+| Dólar (PTAX) 🟢 | R$ 5,7407 | 0,11% | 3,43% | 4,33% | 6,45% |
 | DI 2030 🟢 | 14,145% | 2 p.b. | 34 p.b. | 96 p.b. | 113 p.b. |
 | Dólar futuro (WDOF27) | 5.802,00 | — | — | — | — |
 
-<small>Ibovespa e DI pela série do MT5 (fecha em 2026-12-10); dólar pela PTAX do Banco Central em 2026-12-10, que é a taxa oficial e não tem salto de rolagem como o futuro contínuo. Juro em pontos-base, não em porcentagem de si mesmo: de 14,00% para 15,00% são 100 p.b., não “+7%”.</small>
+<small>Ibovespa e DI pela série do MT5 (fecha em 2026-12-10); dólar pela PTAX do Banco Central em 2026-12-11, que é a taxa oficial e não tem salto de rolagem como o futuro contínuo. Juro em pontos-base, não em porcentagem de si mesmo: de 14,00% para 15,00% são 100 p.b., não “+7%”.</small>
 
 **Curva de juros** · 42 vencimentos negociados em 2026-12-10
 
@@ -84,11 +84,11 @@ pregao: 2026-12-10
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Ouro 🟢 | 3.755,10 US$/oz | 0,25% | 2,44% | -13,50% | -13,32% |
-| Cobre 🟢 | 5,54 US$/lb | 1,22% | 1,46% | -1,56% | 4,82% |
-| Petróleo Brent 🔴 | 83,64 US$/bbl | -7,25% | -12,57% | 37,45% | 41,96% |
-| Dollar Index 🔴 | 105,14 pontos | -0,50% | 0,72% | 6,98% | 7,12% |
-| Juro EUA 10 anos 🔴 | 4,93 % a.a. | -1 p.b. | 1 p.b. | 77 p.b. | 75 p.b. |
+| Ouro 🔴 | 3.715,40 US$/oz | -0,81% | 1,35% | -14,41% | -14,24% |
+| Cobre 🔴 | 5,43 US$/lb | -0,75% | -0,51% | -3,48% | 2,78% |
+| Petróleo Brent 🔴 | 83,26 US$/bbl | -7,67% | -12,96% | 36,83% | 41,31% |
+| Dollar Index 🔴 | 105,44 pontos | -0,22% | 1,01% | 7,29% | 7,43% |
+| Juro EUA 10 anos 🔴 | 4,87 % a.a. | -6 p.b. | -5 p.b. | 71 p.b. | 72 p.b. |
 
 <small>Taxas de juro variam em **pontos-base**, não em porcentagem de si mesmas: um juro que vai de 4,16% a 5,10% subiu 94 p.b.; dizer “+22%” seria tecnicamente verdade e praticamente inútil.</small>
 
@@ -98,59 +98,59 @@ pregao: 2026-12-10
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Paládio 🟢 | 917,50 US$/oz | 1,87% | 4,76% | -43,68% | -43,59% |
-| Prata 🟢 | 44,26 US$/oz | 0,82% | 3,14% | -36,89% | -29,40% |
-| Platina 🔴 | 1.299,90 US$/oz | -0,25% | -0,02% | -36,11% | -30,49% |
-| Ouro 🟢 | 3.755,10 US$/oz | 0,25% | 2,44% | -13,50% | -13,32% |
+| Platina 🔴 | 1.272,00 US$/oz | -2,39% | -2,16% | -37,48% | -31,98% |
+| Prata 🔴 | 42,96 US$/oz | -2,15% | 0,10% | -38,75% | -31,48% |
+| Ouro 🔴 | 3.715,40 US$/oz | -0,81% | 1,35% | -14,41% | -14,24% |
+| Paládio 🟢 | 906,50 US$/oz | 0,64% | 3,51% | -44,36% | -44,27% |
 
 ### Metais industriais
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Aço laminado 🟢 | 1.470,00 US$/t | 3,67% | 4,78% | 57,22% | 62,07% |
-| Alumínio 🔴 | 2.778,25 US$/t | -3,39% | -1,72% | -4,40% | 0,09% |
-| Cobre 🟢 | 5,54 US$/lb | 1,22% | 1,46% | -1,56% | 4,82% |
+| Aço laminado 🟢 | 1.471,00 US$/t | 3,74% | 4,85% | 57,33% | 62,18% |
+| Alumínio 🔴 | 2.770,50 US$/t | -3,66% | -1,99% | -4,67% | -0,19% |
+| Cobre 🔴 | 5,43 US$/lb | -0,75% | -0,51% | -3,48% | 2,78% |
 | Minério de ferro 🔴 | 90,98 US$/t | -0,52% | 0,30% | -15,08% | -14,25% |
 
 ### Energia
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Petróleo Brent 🔴 | 83,64 US$/bbl | -7,25% | -12,57% | 37,45% | 41,96% |
-| Petróleo WTI 🔴 | 77,46 US$/bbl | -5,43% | -6,00% | 34,90% | 40,15% |
-| Gasolina 🔴 | 2,40 US$/gal | -3,25% | -1,49% | 40,61% | 42,66% |
-| Gás natural 🟢 | 4,08 US$/MMBtu | 2,72% | 20,66% | 10,74% | 5,04% |
-| Óleo de aquecimento 🔴 | 3,30 US$/gal | -1,39% | -9,39% | 55,79% | 55,20% |
+| Petróleo Brent 🔴 | 83,26 US$/bbl | -7,67% | -12,96% | 36,83% | 41,31% |
+| Petróleo WTI 🔴 | 76,83 US$/bbl | -6,20% | -6,76% | 33,80% | 39,01% |
+| Gasolina 🔴 | 2,37 US$/gal | -4,26% | -2,51% | 39,15% | 41,17% |
+| Óleo de aquecimento 🔴 | 3,23 US$/gal | -3,62% | -11,44% | 52,25% | 51,68% |
+| Gás natural 🟢 | 4,00 US$/MMBtu | 0,68% | 18,27% | 8,55% | 2,96% |
 
 ### Grãos
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Trigo 🟢 | 565,50 ¢/bu | 4,53% | 0,89% | 11,54% | 10,99% |
-| Aveia 🟢 | 368,50 ¢/bu | 4,02% | 4,17% | 21,82% | 32,91% |
-| Milho 🟢 | 448,00 ¢/bu | 3,76% | 1,70% | 1,76% | 2,63% |
-| Farelo de soja 🔴 | 346,50 US$/t | -1,34% | -4,96% | 17,66% | 14,58% |
-| Óleo de soja 🔴 | 57,42 ¢/lb | -1,26% | -1,76% | 19,45% | 18,73% |
-| Arroz 🟢 | 18,44 US$/cwt | 0,82% | -0,62% | 92,24% | 89,18% |
-| Soja 🔴 | 1.269,25 ¢/bu | -0,22% | 0,65% | 23,17% | 19,43% |
+| Aveia 🟢 | 371,75 ¢/bu | 4,94% | 5,09% | 22,89% | 34,08% |
+| Trigo 🟢 | 561,25 ¢/bu | 3,74% | 0,13% | 10,70% | 10,16% |
+| Milho 🟢 | 446,00 ¢/bu | 3,30% | 1,25% | 1,31% | 2,18% |
+| Óleo de soja 🔴 | 57,02 ¢/lb | -1,94% | -2,45% | 18,62% | 17,91% |
+| Farelo de soja 🔴 | 346,00 US$/t | -1,48% | -5,10% | 17,49% | 14,42% |
+| Arroz 🟢 | 18,53 US$/cwt | 0,49% | -0,13% | 93,17% | 95,21% |
+| Soja 🟢 | 1.276,00 ¢/bu | 0,31% | 1,19% | 23,82% | 20,07% |
 
 ### Softs
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Suco de laranja 🔴 | 130,15 ¢/lb | -4,09% | 6,38% | -36,57% | -21,67% |
-| Café arábica 🔴 | 272,15 ¢/lb | -2,65% | -0,20% | -21,96% | -28,25% |
-| Cacau 🟢 | 5.257,00 US$/t | 2,14% | 3,61% | -13,32% | -12,35% |
-| Açúcar 🟢 | 17,68 ¢/lb | 1,32% | -5,35% | 17,79% | 19,30% |
-| Algodão 🔴 | 90,20 ¢/lb | -1,19% | 10,05% | 40,35% | 42,95% |
+| Café arábica 🔴 | 272,00 ¢/lb | -2,70% | -0,26% | -22,01% | -28,29% |
+| Açúcar 🟢 | 17,59 ¢/lb | 0,80% | -5,84% | 17,19% | 18,69% |
+| Algodão 🟢 | 91,93 ¢/lb | 0,70% | 12,16% | 43,04% | 45,69% |
+| Cacau 🟢 | 5.158,00 US$/t | 0,21% | 1,66% | -14,95% | -14,00% |
+| Suco de laranja 🟢 | 130,25 ¢/lb | 0,08% | 6,46% | -36,53% | -22,47% |
 
 ### Proteína
 
 | ativo | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
-| Bezerro (EUA) 🟢 | 325,33 ¢/lb | 0,78% | -0,84% | -7,12% | -4,30% |
-| Boi gordo (EUA) 🟢 | 218,00 ¢/lb | 0,38% | -2,46% | -6,03% | -5,56% |
-| Suíno (EUA) 🟢 | 54,47 ¢/lb | 0,05% | 3,32% | -35,99% | -35,03% |
+| Bezerro (EUA) 🔴 | 318,67 ¢/lb | -2,04% | -2,87% | -9,01% | -7,18% |
+| Boi gordo (EUA) 🔴 | 216,40 ¢/lb | -0,73% | -3,18% | -6,72% | -6,38% |
+| Suíno (EUA) 🟢 | 54,62 ¢/lb | 0,28% | 3,60% | -35,81% | -35,56% |
 
 > As agrícolas negociadas **na B3**, com a curva e o que ela diz, estão na página [🌾 Agro](/agro). Aqui é o preço lá fora, que é o que chega antes.
 
@@ -326,12 +326,8 @@ A série inteira mostra a distorção se diluindo conforme o prazo cresce: **-15
 
 ### Por que a diferença entre o futuro e a PTAX engana
 
-| ajuste do `WDOF27` contra a PTAX | **+0,974%** |
-|---|---|
-| carrego de verdade, nos 15 dias úteis que faltam para o vencimento | +0,442% |
-| **sobra, que não é carrego** | **+0,532%** |
-
-A sobra não é o mercado apostando em alta do dólar. A PTAX é fixada por volta das 13h; o ajuste do futuro sai no fechamento. São cinco horas de pregão entre uma medida e outra, e tudo que o dólar andou nesse intervalo aparece como se fosse prêmio.
+> [!note] Hoje não dá para medir esse pedaço
+> PTAX é de 2026-12-11 e o boletim é de 2026-12-10. Comparar o ajuste de um dia com a PTAX de outro é exatamente o erro que esta seção existe para explicar, então o número não sai.
 
 ### Onde pode estar a vantagem, e o que não fazer
 
@@ -346,10 +342,7 @@ A sobra não é o mercado apostando em alta do dólar. A PTAX é fixada por volt
 
 | ativo | movimento | desvio | onde |
 |---|---|---|---|
-| **Aço laminado** | 3,67% | z 4,4 | internacional |
-| **Milho** | 3,76% | z 2,7 | internacional |
-| **S&P 500** | -2,91% | z -3,0 | internacional |
-| **Dow Jones** | -3,13% | z -3,5 | internacional |
+| **Aço laminado** | 3,74% | z 4,5 | internacional |
 | **USO (Petróleo WTI)** | volume 0,48× a mediana | abaixo do normal | fluxo de ETF |
 | **UNG (Gás natural)** | volume 1,94× a mediana | acima do normal | fluxo de ETF |
 | **VGK (Europa)** | volume 1,87× a mediana | acima do normal | fluxo de ETF |
@@ -365,13 +358,13 @@ A sobra não é o mercado apostando em alta do dólar. A PTAX é fixada por volt
 
 | bloco | fonte | coletado |
 |---|---|---|
-| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 11/12 às 08:43 |
-| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 11/12 às 08:43 |
-| Dólar | Banco Central · PTAX de venda (série SGS 1) | 11/12 às 08:43 |
-| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 11/12 às 08:43 |
+| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 11/12 às 13:15 |
+| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 11/12 às 13:15 |
+| Dólar | Banco Central · PTAX de venda (série SGS 1) | 11/12 às 13:15 |
+| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 11/12 às 13:15 |
 | Índices da B3 | B3 · acervo diário de índices | 11/12/2026 02:15 |
 | Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 11/12 às 08:43 |
-| O lado | medido sobre o painel do próprio site | 11/12 às 08:43 |
+| O lado | medido sobre o painel do próprio site | 11/12 às 13:15 |
 
 Os horários em que cada página do site atualiza estão em [🕐 Quando este site atualiza](/horarios).
 
