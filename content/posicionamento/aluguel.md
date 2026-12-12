@@ -1,10 +1,10 @@
 ---
 title: "Aluguel de ações"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 ---
 
-*Dados da B3 de 10/12/2026 · atualizado em 11/12/2026 19:07*
+*Dados da B3 de 11/12/2026 · atualizado em 12/12/2026 07:21*
 
 Quem aposta que uma ação vai cair precisa vendê-la sem tê-la. Para isso, **aluga o papel de
 quem o tem**, vende no mercado, e mais adiante recompra para devolver. Se o preço caiu, ganha
@@ -19,11 +19,11 @@ posicionado para o que vem — e posição grande em papel sem liquidez é exata
 em que movimentos violentos acontecem.
 
 > [!abstract] O mercado de aluguel hoje
-> **1.049 papéis** com posição em aberto, somando **R\$ 185,8 bilhões**.
+> **1.038 papéis** com posição em aberto, somando **R\$ 187,4 bilhões**.
 > 
-> Desses, **324 são ações** (R\$ 143,2 bilhões) e 725 são fundos e BDRs. Os rankings abaixo usam só as ações — a razão está explicada na seção dos fundos.
+> Desses, **325 são ações** (R\$ 145,0 bilhões) e 713 são fundos e BDRs. Os rankings abaixo usam só as ações — a razão está explicada na seção dos fundos.
 > 
-> Histórico acumulado até agora: 39 pregões. As medidas de tendência (custo subindo, saldo crescendo) ficam mais confiáveis a cada dia que passa.
+> Histórico acumulado até agora: 40 pregões. As medidas de tendência (custo subindo, saldo crescendo) ficam mais confiáveis a cada dia que passa.
 
 
 ## As ações mais alugadas
@@ -32,26 +32,26 @@ Onde está o dinheiro apostado contra. Saldo é a posição **em aberto** — o 
 
 | # | Papel | Empresa | Saldo | Ações | Preço médio | Custo ao ano | No dia |
 |---|---|---|---|---|---|---|---|
-| 1 | **PETR4** | PETROLEO BRASILEIRO S.A. PET | R\$ 13.744.775.180 | 326.309.192 | R\$ 42,12 | 0,74% | +8,5% |
-| 2 | **VALE3** | VALE S.A. | R\$ 9.978.327.256 | 169.515.783 | R\$ 58,86 | 0,03% | +3,2% |
-| 3 | **ITUB4** | ITAU UNIBANCO HOLDING S.A. | R\$ 8.114.067.910 | 199.216.504 | R\$ 40,73 | 0,06% | +0,8% |
-| 4 | **BBAS3** | BCO BRASIL S.A. | R\$ 6.977.036.487 | 447.435.620 | R\$ 15,59 | 0,43% | +2,9% |
-| 5 | **PETR3** | PETROLEO BRASILEIRO S.A. PET | R\$ 5.537.102.922 | 116.861.143 | R\$ 47,38 | 4,13% | +3,1% |
-| 6 | **BBSE3** | BB SEGURIDADE PARTICIPAÇÕES  | R\$ 4.939.855.265 | 134.863.553 | R\$ 36,63 | 0,14% | -0,6% |
-| 7 | **ABEV3** | AMBEV S.A. | R\$ 4.448.937.564 | 277.823.403 | R\$ 16,01 | 0,13% | +3,2% |
-| 8 | **BBDC4** | BCO BRADESCO S.A. | R\$ 3.965.101.215 | 272.458.007 | R\$ 14,55 | 0,02% | +0,4% |
-| 9 | **WEGE3** | WEG S.A. | R\$ 3.696.180.257 | 74.032.518 | R\$ 49,93 | 0,09% | +0,7% |
-| 10 | **B3SA3** | B3 S.A. - BRASIL, BOLSA, BAL | R\$ 3.001.105.029 | 192.610.418 | R\$ 15,58 | 0,08% | -1,2% |
-| 11 | **CSMG3** | CIA SANEAMENTO DE MINAS GERA | R\$ 2.980.111.081 | 48.748.760 | R\$ 61,13 | 20,67% | -0,7% |
-| 12 | **SBSP3** | CIA SANEAMENTO BASICO EST SA | R\$ 2.960.009.893 | 104.314.962 | R\$ 28,38 | 0,15% | -0,6% |
-| 13 | **SUZB3** | SUZANO S.A. | R\$ 2.706.097.153 | 50.955.133 | R\$ 53,11 | 3,30% | -2,6% |
-| 14 | **ITUB3** | ITAU UNIBANCO HOLDING S.A. | R\$ 2.669.146.543 | 59.311.522 | R\$ 45,00 | 1,36% | -0,1% |
-| 15 | **EMBJ3** | EMBRAER S.A. | R\$ 2.401.983.440 | 22.221.139 | R\$ 108,09 | 0,12% | +4,4% |
-| 16 | **BPAC11** | BCO BTG PACTUAL S.A. | R\$ 2.382.818.039 | 42.587.127 | R\$ 55,95 | 0,03% | -3,8% |
-| 17 | **ENEV3** | ENEVA S.A | R\$ 2.266.166.106 | 82.797.597 | R\$ 27,37 | 0,13% | +3,3% |
-| 18 | **AXIA3** | AXIA ENERGIA S.A. | R\$ 2.233.640.410 | 46.958.800 | R\$ 47,57 | 0,06% | -14,1% |
-| 19 | **TAEE11** | TRANSMISSORA ALIANÇA DE ENER | R\$ 2.040.553.499 | 50.568.910 | R\$ 40,35 | 0,48% | -0,4% |
-| 20 | **ISAE4** | ISA ENERGIA BRASIL S.A | R\$ 2.036.934.991 | 77.396.137 | R\$ 26,32 | 0,14% | +6,0% |
+| 1 | **PETR4** | PETROLEO BRASILEIRO S.A. PET | R\$ 13.974.349.512 | 332.322.713 | R\$ 42,05 | 0,62% | +1,8% |
+| 2 | **VALE3** | VALE S.A. | R\$ 9.960.683.437 | 170.711.071 | R\$ 58,35 | 0,03% | +0,7% |
+| 3 | **ITUB4** | ITAU UNIBANCO HOLDING S.A. | R\$ 8.113.121.099 | 200.263.807 | R\$ 40,51 | 0,06% | +0,5% |
+| 4 | **BBAS3** | BCO BRASIL S.A. | R\$ 6.990.788.399 | 447.794.568 | R\$ 15,61 | 0,40% | +0,1% |
+| 5 | **PETR3** | PETROLEO BRASILEIRO S.A. PET | R\$ 5.563.247.490 | 117.480.547 | R\$ 47,35 | 4,10% | +0,5% |
+| 6 | **ABEV3** | AMBEV S.A. | R\$ 5.276.433.824 | 331.134.822 | R\$ 15,93 | 0,74% | +19,2% |
+| 7 | **BBSE3** | BB SEGURIDADE PARTICIPAÇÕES  | R\$ 4.891.241.215 | 133.935.309 | R\$ 36,52 | 0,14% | -0,7% |
+| 8 | **BBDC4** | BCO BRADESCO S.A. | R\$ 4.191.668.289 | 290.192.567 | R\$ 14,44 | 0,02% | +6,5% |
+| 9 | **WEGE3** | WEG S.A. | R\$ 3.667.075.625 | 73.564.005 | R\$ 49,85 | 0,08% | -0,6% |
+| 10 | **B3SA3** | B3 S.A. - BRASIL, BOLSA, BAL | R\$ 3.047.967.076 | 195.993.144 | R\$ 15,55 | 0,08% | +1,8% |
+| 11 | **SBSP3** | CIA SANEAMENTO BASICO EST SA | R\$ 2.891.073.266 | 101.885.602 | R\$ 28,38 | 0,15% | -2,3% |
+| 12 | **CSMG3** | CIA SANEAMENTO DE MINAS GERA | R\$ 2.829.681.003 | 46.403.106 | R\$ 60,98 | 20,29% | -4,8% |
+| 13 | **ITUB3** | ITAU UNIBANCO HOLDING S.A. | R\$ 2.657.504.785 | 59.255.676 | R\$ 44,85 | 1,36% | -0,1% |
+| 14 | **SUZB3** | SUZANO S.A. | R\$ 2.630.014.817 | 49.835.621 | R\$ 52,77 | 3,38% | -2,2% |
+| 15 | **BPAC11** | BCO BTG PACTUAL S.A. | R\$ 2.577.082.786 | 46.272.514 | R\$ 55,69 | 0,03% | +8,7% |
+| 16 | **EMBJ3** | EMBRAER S.A. | R\$ 2.516.571.344 | 23.192.318 | R\$ 108,51 | 0,13% | +4,4% |
+| 17 | **ENEV3** | ENEVA S.A | R\$ 2.294.554.444 | 83.831.586 | R\$ 27,37 | 0,13% | +1,2% |
+| 18 | **AXIA3** | AXIA ENERGIA S.A. | R\$ 2.166.846.867 | 45.630.691 | R\$ 47,49 | 0,06% | -2,8% |
+| 19 | **ISAE4** | ISA ENERGIA BRASIL S.A | R\$ 2.028.422.867 | 77.097.878 | R\$ 26,31 | 0,14% | -0,4% |
+| 20 | **TAEE11** | TRANSMISSORA ALIANÇA DE ENER | R\$ 2.023.098.526 | 50.373.211 | R\$ 40,16 | 0,48% | -0,4% |
 
 
 **Para que serve o preço médio.** Comparado com a cotação de hoje, ele diz de que lado está quem apostou contra: posição marcada **acima** do preço atual é posição que, em média, está no lucro — o papel caiu desde que foi alugado. Marcada **abaixo**, o papel subiu e os vendidos estão perdendo, que é a condição em que uma recompra forçada começa.
@@ -71,16 +71,16 @@ Por isso eles aparecem aqui, à parte e contados, em vez de misturados com as a�
 
 | Papel | Nome | Classe | Saldo | Custo ao ano | No dia |
 |---|---|---|---|---|---|
-| **BOVA11** | ISHARES IBOVESPA FUNDO DE  | Fundo | R\$ 24.764.007.477 | 0,22% | +0,6% |
-| **BOVV11** | IT NOW IBOVESPA FUNDO DE Í | Fundo | R\$ 5.156.026.334 | 0,15% | -2,3% |
-| **SMAL11** | ISHARES BMFBOVESPA SMALL C | Fundo | R\$ 1.679.034.055 | 3,60% | +2,4% |
-| **IVVB11** | ISHARES S&P 500 FUNDO DE Í | Fundo | R\$ 1.514.868.090 | 0,42% | +3,7% |
-| **GOLD11** | TREND ETF LBMA OURO FDO. Í | Fundo | R\$ 652.156.989 | 0,10% | +1,5% |
-| **ROXO34** | NU HOLDINGS LTD. | BDR | R\$ 632.377.869 | 4,04% | +8,6% |
-| **NVDC34** | NVIDIA CORP | BDR | R\$ 571.300.766 | 0,09% | -5,3% |
-| **GOGL34** | ALPHABET INC. | BDR | R\$ 559.461.783 | 0,12% | +0,1% |
-| **M1TA34** | META PLATFORMS, INC. | BDR | R\$ 347.146.486 | 0,45% | -3,4% |
-| **MELI34** | MERCADOLIBRE INC | BDR | R\$ 341.514.307 | 0,33% | +2,6% |
+| **BOVA11** | ISHARES IBOVESPA FUNDO DE  | Fundo | R\$ 24.446.752.092 | 0,24% | -1,0% |
+| **BOVV11** | IT NOW IBOVESPA FUNDO DE Í | Fundo | R\$ 5.346.206.869 | 0,15% | +3,8% |
+| **SMAL11** | ISHARES BMFBOVESPA SMALL C | Fundo | R\$ 1.739.345.713 | 3,47% | +4,1% |
+| **IVVB11** | ISHARES S&P 500 FUNDO DE Í | Fundo | R\$ 1.428.279.705 | 0,41% | -5,7% |
+| **GOLD11** | TREND ETF LBMA OURO FDO. Í | Fundo | R\$ 653.755.347 | 0,10% | +0,3% |
+| **ROXO34** | NU HOLDINGS LTD. | BDR | R\$ 625.624.761 | 4,03% | -1,4% |
+| **NVDC34** | NVIDIA CORP | BDR | R\$ 570.878.432 | 0,09% | +1,2% |
+| **GOGL34** | ALPHABET INC. | BDR | R\$ 560.332.995 | 0,11% | +0,5% |
+| **M1TA34** | META PLATFORMS, INC. | BDR | R\$ 350.620.435 | 0,35% | +0,8% |
+| **AMZO34** | AMAZON.COM, INC | BDR | R\$ 333.979.875 | 0,10% | -1,3% |
 
 A classe vem do **ISIN**, não do final do código. `SANB11` e `TAEE11` terminam em 11 e são ação (unit); `BOVA11` termina igual e é ETF. Só o ISIN distingue.
 
@@ -89,26 +89,26 @@ A taxa que o **tomador** paga, ao ano, para alugar o papel. Quanto mais caro, ma
 
 | # | Papel | Custo ao ano | Máxima do dia | Saldo | Dias p/ recomprar |
 |---|---|---|---|---|---|
-| 1 | **CSNA3** | **42,99%** | 50,00% | R\$ 405.961.082 | 5,0 |
-| 2 | **CMIN3** | **39,71%** | 40,01% | R\$ 559.018.892 | 21,2 |
-| 3 | **AZUL3** | **38,00%** | 38,00% | R\$ 1.028.945 | 0,6 |
-| 4 | **BHIA3** | **37,33%** | 45,00% | R\$ 36.526.396 | 10,2 |
-| 5 | **BEEF3** | **35,10%** | 35,59% | R\$ 402.143.058 | 6,1 |
-| 6 | **KEPL3** | **33,36%** | 50,00% | R\$ 206.162.249 | 17,4 |
-| 7 | **NATU3** | **24,71%** | 40,00% | R\$ 330.896.952 | 4,3 |
-| 8 | **INTB3** | **24,37%** | 25,03% | R\$ 116.526.239 | 4,3 |
-| 9 | **PCAR3** | **20,99%** | 21,55% | R\$ 98.493.402 | 2,9 |
-| 10 | **CSMG3** | **20,67%** | 25,00% | R\$ 2.980.111.081 | 9,1 |
-| 11 | **OPCT3** | **20,00%** | 22,49% | R\$ 17.721.009 | 1,6 |
-| 12 | **MBRF3** | **17,30%** | 20,00% | R\$ 1.853.757.268 | 21,2 |
-| 13 | **BRKM5** | **16,39%** | 17,29% | R\$ 63.961.000 | 4,5 |
-| 14 | **YDUQ3** | **15,56%** | 15,68% | R\$ 212.995.571 | 4,7 |
-| 15 | **FRAS3** | **14,20%** | 14,97% | R\$ 92.020.679 | 13,6 |
-| 16 | **PFRM3** | **13,20%** | 13,20% | R\$ 2.280.853 | 1,5 |
-| 17 | **GGPS3** | **12,34%** | 12,48% | R\$ 402.953.852 | 8,8 |
-| 18 | **AZEV4** | **12,11%** | 12,16% | R\$ 1.344.451 | 0,6 |
-| 19 | **ORVR3** | **11,28%** | 11,46% | R\$ 342.738.143 | 6,1 |
-| 20 | **CYRE3** | **10,49%** | 11,05% | R\$ 745.203.412 | 5,8 |
+| 1 | **CSNA3** | **42,94%** | 50,00% | R\$ 406.136.428 | 4,9 |
+| 2 | **CMIN3** | **39,69%** | 40,45% | R\$ 550.191.934 | 20,9 |
+| 3 | **AZUL3** | **38,00%** | 38,00% | R\$ 1.580.108 | 0,9 |
+| 4 | **BHIA3** | **37,29%** | 50,00% | R\$ 36.544.554 | 10,9 |
+| 5 | **BEEF3** | **34,75%** | 37,29% | R\$ 372.700.737 | 5,8 |
+| 6 | **KEPL3** | **33,75%** | 100,00% | R\$ 184.317.649 | 14,8 |
+| 7 | **NATU3** | **28,11%** | 50,00% | R\$ 323.604.069 | 4,2 |
+| 8 | **INTB3** | **22,61%** | 24,37% | R\$ 145.297.233 | 5,1 |
+| 9 | **PCAR3** | **20,99%** | 50,00% | R\$ 91.941.031 | 2,7 |
+| 10 | **CSMG3** | **20,29%** | 21,81% | R\$ 2.829.681.003 | 8,8 |
+| 11 | **MBRF3** | **17,22%** | 19,43% | R\$ 1.879.799.392 | 21,5 |
+| 12 | **OPCT3** | **17,00%** | 20,00% | R\$ 13.715.651 | 1,2 |
+| 13 | **BRKM5** | **16,39%** | 17,77% | R\$ 64.248.963 | 4,6 |
+| 14 | **YDUQ3** | **15,55%** | 15,56% | R\$ 237.946.378 | 5,3 |
+| 15 | **FRAS3** | **13,92%** | 14,20% | R\$ 90.471.189 | 13,4 |
+| 16 | **PFRM3** | **13,20%** | 13,20% | R\$ 2.445.407 | 1,6 |
+| 17 | **GGPS3** | **12,24%** | 12,34% | R\$ 408.477.343 | 9,0 |
+| 18 | **AZEV4** | **12,11%** | 12,16% | R\$ 1.194.693 | 0,5 |
+| 19 | **ORVR3** | **11,28%** | 11,28% | R\$ 289.516.695 | 5,2 |
+| 20 | **CYRE3** | **9,91%** | 11,71% | R\$ 711.104.133 | 5,9 |
 
 
 ## O relógio do squeeze
@@ -116,26 +116,26 @@ Quantos pregões os vendidos levariam para recomprar tudo, se fossem os únicos 
 
 | # | Papel | Dias p/ recomprar | Saldo | Volume diário | Custo ao ano | Classe mais líquida |
 |---|---|---|---|---|---|---|
-| 1 | **CMIG3** | **34,2** | R\$ 49.088.952 | R\$ 1.479.838 | 0,23% | ⚠ CMIG4 · 102× o volume |
-| 2 | **ITUB3** | **31,8** | R\$ 2.669.146.543 | R\$ 81.759.894 | 1,36% | ⚠ ITUB4 · 14× o volume |
-| 3 | **ISAE4** | **25,3** | R\$ 2.036.934.991 | R\$ 80.696.659 | 0,14% | — |
-| 4 | **TAEE11** | **25,0** | R\$ 2.040.553.499 | R\$ 78.120.386 | 0,48% | — |
-| 5 | **AGRO3** | **23,9** | R\$ 57.669.563 | R\$ 2.421.806 | 0,12% | — |
-| 6 | **BBSE3** | **23,4** | R\$ 4.939.855.265 | R\$ 205.811.982 | 0,14% | — |
-| 7 | **WIZC3** | **22,4** | R\$ 97.451.426 | R\$ 4.178.073 | 0,29% | — |
-| 8 | **UNIP6** | **21,2** | R\$ 301.267.928 | R\$ 14.540.159 | 0,10% | — |
-| 9 | **CMIN3** | **21,2** | R\$ 559.018.892 | R\$ 26.496.226 | 39,71% | — |
-| 10 | **MBRF3** | **21,2** | R\$ 1.853.757.268 | R\$ 90.609.198 | 17,30% | — |
-| 11 | **BRSR6** | **20,1** | R\$ 375.283.252 | R\$ 19.597.303 | 0,16% | — |
-| 12 | **ABCB4** | **17,8** | R\$ 256.497.576 | R\$ 13.915.943 | 0,10% | — |
-| 13 | **RECV3** | **17,5** | R\$ 279.303.822 | R\$ 16.050.289 | 1,47% | — |
-| 14 | **KEPL3** | **17,4** | R\$ 206.162.249 | R\$ 11.161.679 | 33,36% | — |
-| 15 | **BMGB4** | **17,2** | R\$ 141.586.539 | R\$ 8.276.859 | 0,09% | — |
-| 16 | **CXSE3** | **16,1** | R\$ 1.846.179.060 | R\$ 116.063.575 | 0,10% | — |
-| 17 | **AURE3** | **15,1** | R\$ 601.329.697 | R\$ 39.640.532 | 0,06% | — |
-| 18 | **SLCE3** | **14,0** | R\$ 482.367.633 | R\$ 33.475.020 | 0,08% | — |
-| 19 | **FRAS3** | **13,6** | R\$ 92.020.679 | R\$ 6.884.975 | 14,20% | — |
-| 20 | **KLBN11** | **12,7** | R\$ 1.273.100.773 | R\$ 94.023.287 | 0,13% | — |
+| 1 | **CMIG3** | **34,6** | R\$ 49.523.209 | R\$ 1.479.838 | 0,22% | ⚠ CMIG4 · 102× o volume |
+| 2 | **ITUB3** | **31,8** | R\$ 2.657.504.785 | R\$ 81.759.894 | 1,36% | ⚠ ITUB4 · 14× o volume |
+| 3 | **TAEE11** | **24,9** | R\$ 2.023.098.526 | R\$ 78.120.386 | 0,48% | — |
+| 4 | **AGRO3** | **24,6** | R\$ 57.871.212 | R\$ 2.337.528 | 0,12% | — |
+| 5 | **BBSE3** | **24,1** | R\$ 4.891.241.215 | R\$ 202.400.199 | 0,14% | — |
+| 6 | **ISAE4** | **23,0** | R\$ 2.028.422.867 | R\$ 86.186.161 | 0,14% | — |
+| 7 | **WIZC3** | **22,5** | R\$ 97.767.899 | R\$ 4.178.073 | 0,29% | — |
+| 8 | **MBRF3** | **21,5** | R\$ 1.879.799.392 | R\$ 90.609.198 | 17,22% | — |
+| 9 | **UNIP6** | **21,0** | R\$ 294.177.750 | R\$ 14.540.159 | 0,10% | — |
+| 10 | **CMIN3** | **20,9** | R\$ 550.191.934 | R\$ 26.496.226 | 39,69% | — |
+| 11 | **BRSR6** | **20,3** | R\$ 378.141.428 | R\$ 19.897.085 | 0,16% | — |
+| 12 | **CXSE3** | **18,7** | R\$ 1.849.323.556 | R\$ 103.656.385 | 0,10% | — |
+| 13 | **ABCB4** | **18,0** | R\$ 257.892.359 | R\$ 13.915.943 | 0,10% | — |
+| 14 | **RECV3** | **17,8** | R\$ 282.973.193 | R\$ 16.050.289 | 1,38% | — |
+| 15 | **BMGB4** | **17,6** | R\$ 141.794.206 | R\$ 8.177.058 | 0,09% | — |
+| 16 | **AURE3** | **15,5** | R\$ 609.033.716 | R\$ 39.233.424 | 0,06% | — |
+| 17 | **KEPL3** | **14,8** | R\$ 184.317.649 | R\$ 12.132.141 | 33,75% | — |
+| 18 | **SLCE3** | **13,4** | R\$ 484.983.689 | R\$ 36.392.909 | 0,08% | — |
+| 19 | **FRAS3** | **13,4** | R\$ 90.471.189 | R\$ 6.628.315 | 13,92% | — |
+| 20 | **PETR3** | **13,2** | R\$ 5.563.247.490 | R\$ 417.068.799 | 4,10% | ⚠ PETR4 · 4× o volume |
 
 
 > [!warning] Atenção à coluna da direita
@@ -159,55 +159,55 @@ Variação do saldo em aberto no último pregão. **Aumento** é gente nova apos
 
 | Papel | No dia | Na semana | Saldo | Custo ao ano |
 |---|---|---|---|---|
-| **AXIA7** | +36,5% | +6,7% | R\$ 68.088.154 | 0,97% |
-| **BRSR6** | +33,0% | +352,0% | R\$ 375.283.252 | 0,16% |
-| **TAEE4** | +12,6% | +107,2% | R\$ 9.214.631 | 0,10% |
-| **HYPE3** | +11,4% | +24,4% | R\$ 197.230.227 | 0,04% |
-| **SBFG3** | +9,3% | +48,0% | R\$ 31.762.085 | 2,04% |
-| **MULT3** | +8,8% | +14,5% | R\$ 374.786.975 | 0,11% |
-| **PETR4** | +8,5% | +14,6% | R\$ 13.744.775.180 | 0,74% |
-| **SAPR11** | +8,4% | +41,9% | R\$ 549.415.596 | 0,16% |
-| **RAIL3** | +8,3% | +6,5% | R\$ 607.607.138 | 0,07% |
-| **WIZC3** | +6,7% | +68,0% | R\$ 97.451.426 | 0,29% |
-| **VBBR3** | +6,6% | +22,2% | R\$ 1.669.656.359 | 1,20% |
-| **ISAE4** | +6,0% | +45,4% | R\$ 2.036.934.991 | 0,14% |
+| **CMIG4** | +51,0% | +53,8% | R\$ 1.416.808.713 | 0,07% |
+| **INTB3** | +24,1% | +13,7% | R\$ 145.297.233 | 22,61% |
+| **SBFG3** | +19,5% | +70,8% | R\$ 36.366.026 | 1,80% |
+| **ABEV3** | +19,2% | +32,3% | R\$ 5.276.433.824 | 0,74% |
+| **MOVI3** | +14,0% | +21,5% | R\$ 308.526.862 | 4,13% |
+| **YDUQ3** | +12,6% | +2,8% | R\$ 237.946.378 | 15,55% |
+| **KLBN4** | +12,4% | +8,4% | R\$ 40.686.188 | 0,05% |
+| **FIQE3** | +8,7% | +3,0% | R\$ 11.601.904 | 2,56% |
+| **BPAC11** | +8,7% | +7,4% | R\$ 2.577.082.786 | 0,03% |
+| **RENT3** | +8,6% | +19,0% | R\$ 1.772.042.530 | 0,09% |
+| **RENT4** | +7,7% | -1,0% | R\$ 45.583.763 | 0,09% |
+| **SAPR4** | +7,6% | -10,8% | R\$ 6.096.478 | 0,04% |
 
 
 ### Diminuiu
 
 | Papel | No dia | Na semana | Saldo | Custo ao ano |
 |---|---|---|---|---|
-| **TEND3** | -22,0% | -18,3% | R\$ 137.656.455 | 0,31% |
-| **AXIA3** | -14,1% | -8,6% | R\$ 2.233.640.410 | 0,06% |
-| **DESK3** | -11,5% | -12,3% | R\$ 9.219.758 | 0,05% |
-| **YDUQ3** | -11,3% | -20,5% | R\$ 212.995.571 | 15,56% |
-| **NATU3** | -11,2% | +9,3% | R\$ 330.896.952 | 24,71% |
-| **EZTC3** | -10,1% | -17,1% | R\$ 227.411.150 | 5,04% |
-| **ECOR3** | -9,7% | -26,9% | R\$ 127.311.751 | 3,37% |
-| **INTB3** | -9,2% | -17,1% | R\$ 116.526.239 | 24,37% |
-| **RANI3** | -8,9% | -10,2% | R\$ 13.838.712 | 0,05% |
-| **PNVL3** | -8,2% | -56,5% | R\$ 15.347.275 | 0,02% |
-| **MLAS3** | -7,7% | +1,2% | R\$ 8.941.879 | 0,27% |
-| **BLAU3** | -7,7% | -9,2% | R\$ 7.431.102 | 0,12% |
+| **TUPY3** | -24,9% | -25,9% | R\$ 177.843.356 | 0,47% |
+| **TAEE4** | -23,2% | +26,8% | R\$ 7.049.664 | 0,10% |
+| **OPCT3** | -22,6% | +11,8% | R\$ 13.715.651 | 17,00% |
+| **TEND3** | -19,6% | -29,9% | R\$ 110.782.294 | 0,27% |
+| **ORVR3** | -15,1% | -7,1% | R\$ 289.516.695 | 11,28% |
+| **KEPL3** | -12,9% | +2,7% | R\$ 184.317.649 | 33,75% |
+| **SOJA3** | -10,4% | -17,4% | R\$ 37.214.652 | 0,47% |
+| **PCAR3** | -8,1% | -14,7% | R\$ 91.941.031 | 20,99% |
+| **BEEF3** | -7,6% | -13,8% | R\$ 372.700.737 | 34,75% |
+| **TOTS3** | -7,6% | -11,5% | R\$ 970.893.104 | 8,36% |
+| **VTRU3** | -7,5% | -16,3% | R\$ 13.129.114 | 0,11% |
+| **ECOR3** | -7,2% | -33,4% | R\$ 118.929.252 | 3,37% |
 
 
 ## O custo está subindo
-Variação da taxa do tomador ao longo dos 39 pregões guardados. Custo subindo com saldo alto é o sinal mais interessante da página: significa que apostar contra está ficando caro, e caro costuma ser sinônimo de escasso.
+Variação da taxa do tomador ao longo dos 40 pregões guardados. Custo subindo com saldo alto é o sinal mais interessante da página: significa que apostar contra está ficando caro, e caro costuma ser sinônimo de escasso.
 
 | Papel | Custo agora | Variação no período | Saldo | Dias p/ recomprar |
 |---|---|---|---|---|
-| **KEPL3** | 33,36% | +83300,0% | R\$ 206.162.249 | 17,4 |
-| **INTB3** | 24,37% | +24270,0% | R\$ 116.526.239 | 4,3 |
-| **CSMG3** | 20,67% | +17125,0% | R\$ 2.980.111.081 | 9,1 |
-| **EZTC3** | 5,04% | +9980,0% | R\$ 227.411.150 | 4,9 |
-| **CEAB3** | 4,13% | +8160,0% | R\$ 126.230.346 | 1,7 |
-| **PETR3** | 4,13% | +6783,3% | R\$ 5.537.102.922 | 12,5 |
-| **SUZB3** | 3,30% | +6500,0% | R\$ 2.706.097.153 | 8,1 |
-| **TOTS3** | 8,38% | +4310,5% | R\$ 1.056.903.393 | 7,1 |
-| **SBFG3** | 2,04% | +2814,3% | R\$ 31.762.085 | 1,2 |
-| **HBRE3** | 2,94% | +2000,0% | R\$ 6.045.155 | 2,0 |
-| **IRBR3** | 0,20% | +1900,0% | R\$ 103.254.417 | 2,2 |
-| **PETR4** | 0,74% | +1750,0% | R\$ 13.744.775.180 | 7,5 |
+| **KEPL3** | 33,75% | +84275,0% | R\$ 184.317.649 | 14,8 |
+| **INTB3** | 22,61% | +22510,0% | R\$ 145.297.233 | 5,1 |
+| **CSMG3** | 20,29% | +16808,3% | R\$ 2.829.681.003 | 8,8 |
+| **EZTC3** | 5,00% | +9900,0% | R\$ 233.526.888 | 5,3 |
+| **CEAB3** | 3,93% | +7760,0% | R\$ 119.789.037 | 1,7 |
+| **PETR3** | 4,10% | +6733,3% | R\$ 5.563.247.490 | 13,2 |
+| **SUZB3** | 3,38% | +6660,0% | R\$ 2.630.014.817 | 8,2 |
+| **TOTS3** | 8,36% | +4300,0% | R\$ 970.893.104 | 6,6 |
+| **SBFG3** | 1,80% | +2471,4% | R\$ 36.366.026 | 1,4 |
+| **IRBR3** | 0,20% | +1900,0% | R\$ 105.209.656 | 2,2 |
+| **HBRE3** | 2,63% | +1778,6% | R\$ 6.172.524 | 2,2 |
+| **CYRE4** | 0,48% | +1500,0% | R\$ 61.679.910 | 8,1 |
 
 
 ## Como usar esta página
@@ -247,7 +247,7 @@ certo para quem a montou. Taxa alta não é sinal de alta nem de baixa — é pr
 É o **relógio do carrego**. Quem está vendido paga a taxa todo dia que a posição fica aberta, e
 isso é conta fechada, não opinião.
 
-Hoje o papel mais caro de alugar é a **CSNA3**, a 42,99% ao ano.
+Hoje o papel mais caro de alugar é a **CSNA3**, a 42,94% ao ano.
 Quem está vendido nela perde cerca de **3,02% ao mês** só
 carregando a posição, antes de o preço andar um centavo. Para empatar, o papel precisa cair
 mais do que isso no mesmo prazo — e esse é um piso que a tabela entrega pronto, sem precisar
@@ -259,7 +259,7 @@ está do outro lado não pode esperar indefinidamente, e a pressa de quem paga c
 informação sobre o comportamento futuro dele, não sobre o preço justo do papel.
 
 O segundo número que não precisa de teste é a **largura da saída**. A
-**CMIG3** tem 34,2 pregões de volume em posição
+**CMIG3** tem 34,6 pregões de volume em posição
 vendida: se os vendidos precisarem recomprar ao mesmo tempo, é esse o tamanho da fila. Não diz
 que vão precisar — diz quanto custa se precisarem, e isso é o que se usa para dimensionar.
 
@@ -269,7 +269,7 @@ A combinação que parece promissora é **saldo grande + custo subindo + saída 
 juntos descrevem gente presa pagando caro num papel difícil de recomprar. É a condição que
 precede squeeze nos livros — e livro não é evidência.
 
-**Não vou fingir que sei.** São 39 pregões de histórico. Para responder se essa
+**Não vou fingir que sei.** São 40 pregões de histórico. Para responder se essa
 combinação antecipa alta, é preciso medir o retorno depois dela contra o retorno de um dia
 qualquer, com casos suficientes para a diferença significar algo. O arquivo cresce todo dia
 útil; em alguns meses a pergunta fica respondível. Até lá, é hipótese, e está escrito que é.
@@ -296,9 +296,9 @@ no ADR: o spread inteiro, cobrado na hora de sair.
 > é de quem opera, e o risco também.
 
 > [!abstract] Confira a conta você mesmo
-> <a href="aluguel.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar aluguel.xlsx</a> — os 1.049 papéis com todas as medidas, mais a série histórica de saldo e taxa.
+> <a href="aluguel.xlsx" target="_blank" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">⬇ Baixar aluguel.xlsx</a> — os 1.038 papéis com todas as medidas, mais a série histórica de saldo e taxa.
 > 
 > Fonte: Boletim Diário do Mercado da B3, tabelas de empréstimo de ativos e de negócios consolidados.
 > 
-> **Duas janelas, de propósito.** Saldo e taxa usam os **39 pregões** guardados, que é o histórico que a planilha entrega. A mediana de volume usa os **21 últimos**, porque mais do que isso não melhora a mediana e o arquivo de negócios é o mais pesado do acervo. A B3 só mantém os últimos 21 pregões no ar; o que passa disso é o que já foi arquivado aqui.
+> **Duas janelas, de propósito.** Saldo e taxa usam os **40 pregões** guardados, que é o histórico que a planilha entrega. A mediana de volume usa os **21 últimos**, porque mais do que isso não melhora a mediana e o arquivo de negócios é o mais pesado do acervo. A B3 só mantém os últimos 21 pregões no ar; o que passa disso é o que já foi arquivado aqui.
 

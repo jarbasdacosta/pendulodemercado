@@ -1,9 +1,9 @@
 ---
 title: "🐂 Boi e carne bovina · Live Cattle (LE, CME)"
-date: 2026-12-11
+date: 2026-12-12
 ---
 
-*USDA de 10/2026 · CFTC de 08/12/2026 · página gerada em 11/12/2026 19:07*
+*USDA de 10/2026 · CFTC de 08/12/2026 · página gerada em 12/12/2026 07:21*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -19,31 +19,31 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Boi Gordo · BGI
 
-*Dados da B3 de 10/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 11/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**R\$ 391,80** no vencimento mais próximo
-(30/12/2026, 20 dias), -0,25% no pregão.
-Posição em aberto somando todos os vencimentos: **39.743 contratos**
-(+0,5% no dia).
+**R\$ 391,60** no vencimento mais próximo
+(30/12/2026, 19 dias), -0,05% no pregão.
+Posição em aberto somando todos os vencimentos: **40.440 contratos**
+(+1,8% no dia).
 
 Cada contrato equivale a **330 unidades**, então um contrato vale hoje
-**R\$ 129.294**. É esse número que dimensiona risco, não
+**R\$ 129.228**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 30/12/2026 | BGIZ26 | 20 | **R\$ 391,80** | -0,25% | 16.454 | R\$ 129.294 |
-| 29/01/2027 | BGIF27 | 50 | **R\$ 399,90** | 0,00% | 11.386 | R\$ 131.967 |
-| 26/02/2027 | BGIG27 | 78 | **R\$ 403,30** | +0,17% | 6.081 | R\$ 133.089 |
-| 31/03/2027 | BGIH27 | 111 | **R\$ 403,15** | +0,16% | 4.461 | R\$ 133.040 |
-| 30/04/2027 | BGIJ27 | 141 | **R\$ 401,25** | +0,14% | 448 | R\$ 132.412 |
-| 31/05/2027 | BGIK27 | 172 | **R\$ 398,75** | -0,06% | 718 | R\$ 131.588 |
-| 29/10/2027 | BGIV27 | 323 | **R\$ 408,45** | 0,00% | 195 | R\$ 134.788 |
+| 30/12/2026 | BGIZ26 | 19 | **R\$ 391,60** | -0,05% | 16.208 | R\$ 129.228 |
+| 29/01/2027 | BGIF27 | 49 | **R\$ 399,85** | -0,01% | 11.836 | R\$ 131.950 |
+| 26/02/2027 | BGIG27 | 77 | **R\$ 403,90** | +0,15% | 6.175 | R\$ 133.287 |
+| 31/03/2027 | BGIH27 | 110 | **R\$ 404,20** | +0,26% | 4.781 | R\$ 133.386 |
+| 30/04/2027 | BGIJ27 | 140 | **R\$ 401,25** | 0,00% | 487 | R\$ 132.412 |
+| 31/05/2027 | BGIK27 | 171 | **R\$ 398,75** | 0,00% | 753 | R\$ 131.588 |
+| 29/10/2027 | BGIV27 | 322 | **R\$ 408,40** | -0,01% | 200 | R\$ 134.772 |
 
 
-A curva do boi Gordo **sobe 4,2%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
+A curva do boi Gordo **sobe 4,3%** ao longo de 10 meses: a entrega futura vale mais que a imediata. É o desenho de mercado abastecido, em que o preço a termo carrega armazenagem e juros. Para quem tem a mercadoria e consegue estocar, o mercado está pagando pela espera; para quem está comprado em vencimento longo, parte da valorização aparente é só esse carrego, e ele some conforme o contrato se aproxima.
 
-**Base: R\$ -4,64 (-1,2%)** — o vencimento mais curto está abaixo do físico (R\$ 396,44, *Cotação de Boi Gordo - Preço de  fechamento*). A bolsa está pagando **menos** que o balcão. Travar preço no futuro aqui significa aceitar desconto contra o que o mercado físico paga hoje — quem produz costuma preferir vender à vista. Para quem **compra**, é o lado bom: a mercadoria futura sai mais barata que a imediata. O valor usado na liquidação é outro: R\$ 397,80 (*BOI GORDO - Liquidação*), e é contra ele que o contrato é fechado no vencimento.
+**Base: R\$ -3,64 (-0,9%)** — o vencimento mais curto está abaixo do físico (R\$ 395,24, *Cotação de Boi Gordo - Preço de  fechamento*). A bolsa está pagando **menos** que o balcão. Travar preço no futuro aqui significa aceitar desconto contra o que o mercado físico paga hoje — quem produz costuma preferir vender à vista. Para quem **compra**, é o lado bom: a mercadoria futura sai mais barata que a imediata. O valor usado na liquidação é outro: R\$ 397,13 (*BOI GORDO - Média das últimas cinco cotações R\$/@*), e é contra ele que o contrato é fechado no vencimento.
 
 ## Fora do comum
 

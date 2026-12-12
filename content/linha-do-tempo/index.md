@@ -1,11 +1,11 @@
 ---
 title: "🔔 Linha do tempo"
-date: 2026-12-11
+date: 2026-12-12
 description: "Todo sinal, ordem, stop e aviso do Pêndulo de Mercado, do mais recente para o mais antigo"
 tags: [eventos]
 ---
 
-*Atualizada 11/12/2026 21:36 BRT · a cada 15 min no pregão e às 19h.*
+*Atualizada 12/12/2026 07:22 BRT · a cada 15 min no pregão e às 19h.*
 
 Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: sinais de topo e fundo, ordens de compra e de venda armadas, compras, vendas, stops, avisos de 🚨 preço perto do nível e mudanças do Sinal IMA. Os **últimos 7 dias** ficam abertos; o resto, por **ano → mês → dia**.
 
@@ -18,7 +18,29 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 
 ## Últimos 7 dias
 
-### Hoje · sex, 11/12/2026 · 30 eventos
+### Hoje · sáb, 12/12/2026 · 17 eventos
+
+| Hora | Módulo | Evento | Detalhe | 📲 |
+|---|---|---|---|---|
+| **07:20** | Derivativos · WIN | 📊 Dinheiro novo vendendo → Sem direção ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 11/12/2026 · 1.600.322 contratos em aberto · ajuste 165.352,00 (-0,2% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **07:20** | Derivativos · WDO | 📊 Dinheiro novo comprando → Dinheiro novo vendendo ⏱ | Minicontrato de Dólar Comercial · fechamento do pregão de 11/12/2026 · 1.232.008 contratos em aberto · ajuste 5.765,25 (-0,4% no dia) · preço cai com posição nova entrando | — |
+| **07:20** | Derivativos · DOL | 📊 Dinheiro novo comprando → Dinheiro novo vendendo ⏱ | Dólar Comercial · fechamento do pregão de 11/12/2026 · 869.835 contratos em aberto · ajuste 5.765,25 (-0,4% no dia) · preço cai com posição nova entrando | — |
+| **07:20** | Derivativos · IND | 📊 Dinheiro novo vendendo → Sem direção ⏱ | Ibovespa · fechamento do pregão de 11/12/2026 · 223.935 contratos em aberto · ajuste 165.352,00 (-0,2% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **07:20** | Derivativos · DAP | 📊 Sem direção → Dinheiro novo comprando ⏱ | Cupom de IPCA · fechamento do pregão de 11/12/2026 · 3.512.419 contratos em aberto · ajuste 89.384,83 (+0,1% no dia) · preço sobe com posição nova entrando | — |
+| **07:20** | Derivativos · WSP | 📊 Dinheiro novo vendendo → Vendido recomprando ⏱ | Microcontrato de Índice S&P500 · fechamento do pregão de 11/12/2026 · 104.936 contratos em aberto · ajuste 7.070,25 (+0,3% no dia) · preço sobe com posição sendo desmontada | — |
+| **07:20** | Derivativos · ISP | 📊 Dinheiro novo vendendo → Vendido recomprando ⏱ | BVMF de Índice S&P500 · fechamento do pregão de 11/12/2026 · 10.861 contratos em aberto · ajuste 7.070,25 (+0,3% no dia) · preço sobe com posição sendo desmontada | — |
+| **07:20** | Derivativos · T10 | 📊 Sem direção → Vendido recomprando ⏱ | US Treasury Note de 10 Anos · fechamento do pregão de 11/12/2026 · 5.498 contratos em aberto · ajuste 106,73 (+0,3% no dia) · preço sobe com posição sendo desmontada | — |
+| **07:20** | Derivativos · DDI | 📊 Dinheiro novo comprando → Sem direção ⏱ | Cupom Cambial de DI1 · fechamento do pregão de 11/12/2026 · 4.754.100 contratos em aberto · ajuste 99.825,64 (-0,4% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **07:20** | Derivativos · EUP | 📊 Dinheiro novo vendendo → Sem direção ⏱ | Dólar dos Estados Unidos da América por Euro · fechamento do pregão de 11/12/2026 · 38.339 contratos em aberto · ajuste 1.079,91 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **07:20** | Derivativos · BGI | 📊 Dinheiro novo vendendo → Sem direção ⏱ | Boi Gordo · fechamento do pregão de 11/12/2026 · 40.557 contratos em aberto · ajuste 391,60 (-0,1% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **07:20** | Derivativos · ICF | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Café Arábica 4/5 · fechamento do pregão de 11/12/2026 · 8.099 contratos em aberto · ajuste 338,90 (-1,3% no dia) · preço cai com posição nova entrando | — |
+| **07:20** | Derivativos · PETRP | 📊 Dinheiro novo comprando → Dinheiro novo vendendo ⏱ | Contrato Futuro de PETR4 · fechamento do pregão de 11/12/2026 · 10.941.300 contratos em aberto · ajuste 39,89 (-4,0% no dia) · preço cai com posição nova entrando | — |
+| **07:20** | Derivativos · GLD | 📊 Liquidação → Sem direção ⏱ | FUTURO OURO FINO · fechamento do pregão de 11/12/2026 · 151.830 contratos em aberto · ajuste 3.761,50 (0,0% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **07:20** | Derivativos · VALEO | 📊 Liquidação → Dinheiro novo comprando ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 11/12/2026 · 2.476.200 contratos em aberto · ajuste 58,14 (+1,1% no dia) · preço sobe com posição nova entrando | — |
+| **07:20** | Derivativos · ETR | 📊 Liquidação → Sem direção ⏱ | Futuro de Ethereum · fechamento do pregão de 11/12/2026 · 3.342 contratos em aberto · ajuste 1.437,10 (-1,9% no dia) · variação pequena demais para o padrão deste contrato | — |
+| **07:20** | Derivativos · SJC | 📊 Dinheiro novo comprando → Dinheiro novo vendendo ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 11/12/2026 · 5.518 contratos em aberto · ajuste 27,81 (-0,6% no dia) · preço cai com posição nova entrando | — |
+
+### sex, 11/12/2026 · 30 eventos
 
 | Hora | Módulo | Evento | Detalhe | 📲 |
 |---|---|---|---|---|
@@ -140,45 +162,13 @@ Tudo o que o sistema fez ou detectou, **do mais recente para o mais antigo**: si
 | **17:00** | IMA · 15 min | 🔪 ζ Fundo entrou em nível EXTREMO | Risco 0% · ζ Topo 0% · ζ Fundo 98% · LPPL 0% | ✅ |
 | **16:30** | IMA · 15 min | 🔵 ζ Fundo entrou em nível alto | Risco 2% · ζ Topo 2% · ζ Fundo 68% · LPPL 0% | ✅ |
 
-### sáb, 05/12/2026 · 27 eventos
-
-| Hora | Módulo | Evento | Detalhe | 📲 |
-|---|---|---|---|---|
-| **16:07** | Agro · Agro: referência externa da B3 | ⚠️ Agro: o boletim da B3 não traz mais a referência externa de KC (ICE (Nova York)) | boletim usado: 2026-12-03; última vez de cada família: KC 2026-11-19, SSL 2026-12-03, YK 2026-12-03 | — |
-| **08:20** | Agro · Açúcar: fora do comum | ↩️ Açúcar: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
-| **08:20** | Agro · Algodão: fora do comum | ↩️ Algodão: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
-| **08:20** | Agro · Carne bovina: fora do comum | ↩️ Carne bovina: voltou ao comum (fundos num extremo) | o achado não aparece mais no Fora do comum desta rodada | — |
-| **08:19** | Agro · Café: nível histórico dos fundos | 🆕 Passou a ser acompanhado: neutros ⏱ | relatório desagregado da CFTC de 10/11/2026 · líquido dos fundos em 7,1% da posição aberta · 49% da série até ali igual ou menor · chegou aqui em 05/12/2026 às 08h19 | — |
-| **08:08** | Agro · Arroz: fora do comum | 🔎 Arroz: produção mundial muito diferente da anterior | Produção mundial muito diferente da anterior: para 2026/27 o USDA estima −2,28% contra 2025/26; das 25 variações anteriores da série de uma safra para a outra, só 1 foi queda maior. | — |
-| **08:08** | Agro · Arroz: fora do comum | 🔎 Arroz: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor). | — |
-| **08:08** | Agro · Açúcar: fora do comum | 🔎 Açúcar: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (90% das últimas 156 semanas tiveram posição igual ou menor). | — |
-| **08:08** | Agro · Algodão: fora do comum | 🔎 Algodão: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (87% das últimas 156 semanas tiveram posição igual ou menor). | — |
-| **08:08** | Agro · Carne bovina: fora do comum | 🔎 Carne bovina: produção mundial muito diferente da de 3 safras antes | Produção mundial muito diferente da de 3 safras antes: para 2027 o USDA estima −3,01% contra 2024; das 24 variações anteriores da série em 3 safras, só 1 foi queda maior. | — |
-| **08:08** | Agro · Carne bovina: fora do comum | 🔎 Carne bovina: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (13% das últimas 156 semanas tiveram posição igual ou menor). | — |
-| **08:08** | Agro · Suco de laranja: fora do comum | 🔎 Suco de laranja: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (6% das últimas 156 semanas tiveram posição igual ou menor). | — |
-| **08:08** | Agro · Cacau: fora do comum | 🔎 Cacau: fundos num extremo | Fundos num extremo: fundos no quinto menos comprado de 3 anos (4% das últimas 156 semanas tiveram posição igual ou menor). | — |
-| **08:07** | Agro · Farelo de soja: fora do comum | 🔎 Farelo de soja: fundos num extremo | Fundos num extremo: fundos no quinto mais comprado de 3 anos (96% das últimas 156 semanas tiveram posição igual ou menor). | — |
-| **02:16** | Derivativos · WIN | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Minicontrato de Ibovespa · fechamento do pregão de 04/12/2026 · 1.328.141 contratos em aberto · ajuste 170.810,00 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
-| **02:16** | Derivativos · IND | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Ibovespa · fechamento do pregão de 04/12/2026 · 209.340 contratos em aberto · ajuste 170.810,00 (-0,4% no dia) · preço cai com os dois lados desmontando | — |
-| **02:16** | Derivativos · DAP | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Cupom de IPCA · fechamento do pregão de 04/12/2026 · 3.523.397 contratos em aberto · ajuste 89.096,86 (0,0% no dia) · preço cai com os dois lados desmontando | — |
-| **02:16** | Derivativos · WSP | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Microcontrato de Índice S&P500 · fechamento do pregão de 04/12/2026 · 107.351 contratos em aberto · ajuste 7.307,00 (-1,5% no dia) · preço cai com posição nova entrando | — |
-| **02:16** | Derivativos · T10 | 📊 Sem direção → Dinheiro novo comprando ⏱ | US Treasury Note de 10 Anos · fechamento do pregão de 04/12/2026 · 4.831 contratos em aberto · ajuste 105,88 (+0,4% no dia) · preço sobe com posição nova entrando | — |
-| **02:16** | Derivativos · ICF | 📊 Vendido recomprando → Liquidação ⏱ | Café Arábica 4/5 · fechamento do pregão de 04/12/2026 · 7.753 contratos em aberto · ajuste 334,70 (-1,4% no dia) · preço cai com os dois lados desmontando | — |
-| **02:16** | Derivativos · CCM | 📊 Sem direção → Dinheiro novo vendendo ⏱ | Milho · fechamento do pregão de 04/12/2026 · 151.495 contratos em aberto · ajuste 69,14 (-0,7% no dia) · preço cai com posição nova entrando | — |
-| **02:16** | Derivativos · GLD | 📊 Sem direção → Dinheiro novo comprando ⏱ | FUTURO OURO FINO · fechamento do pregão de 04/12/2026 · 155.747 contratos em aberto · ajuste 3.799,00 (+0,3% no dia) · preço sobe com posição nova entrando | — |
-| **02:16** | Derivativos · PETRP | 📊 Dinheiro novo vendendo → Dinheiro novo comprando ⏱ | Contrato Futuro de PETR4 · fechamento do pregão de 04/12/2026 · 10.301.000 contratos em aberto · ajuste 41,99 (+0,9% no dia) · preço sobe com posição nova entrando | — |
-| **02:16** | Derivativos · VALEO | 📊 Vendido recomprando → Dinheiro novo comprando ⏱ | Contrato Futuro de VALE3 · fechamento do pregão de 04/12/2026 · 2.380.500 contratos em aberto · ajuste 58,70 (+1,1% no dia) · preço sobe com posição nova entrando | — |
-| **02:16** | Derivativos · SJC | 📊 Dinheiro novo vendendo → Liquidação ⏱ | Minicontrato de Soja do CME Group · fechamento do pregão de 04/12/2026 · 4.202 contratos em aberto · ajuste 27,86 (-0,5% no dia) · preço cai com os dois lados desmontando | — |
-| **02:16** | Derivativos · ETH | 📊 Dinheiro novo comprando → Sem direção ⏱ | Etanol Hidratado · fechamento do pregão de 04/12/2026 · 19.197 contratos em aberto · ajuste 3.210,00 (+0,5% no dia) · variação pequena demais para o padrão deste contrato | — |
-| **02:16** | Fluxo de mercados · Papéis líquidos barrados | 🌊 barrados: AZUL53, BEEF1, M1RN34, RCSL4 → barrados: AZUL53, M1RN34 ⏱ | Papéis líquidos fora dos rankings por série crua, com salto sem ajuste · base até 04/12/2026 · 99 bloqueados no total · líquidos entre eles: 2 | — |
-
 ## Histórico por ano
 
 Clique no ano; na página do ano, clique no mês e depois no dia.
 
 | Ano | Eventos | 🟢 Compras | ⚪🔴 Vendas e stops | 📌⚠️ Ordens armadas | Sinais |
 |---|---|---|---|---|---|
-| **[2026](linha-do-tempo/2026)** | 444 | 46 | 63 | 35 | 35 |
+| **[2026](linha-do-tempo/2026)** | 461 | 46 | 63 | 35 | 35 |
 | **[2025](linha-do-tempo/2025)** | 164 | 57 | 52 | 43 | 8 |
 | **[2024](linha-do-tempo/2024)** | 219 | 73 | 77 | 57 | 3 |
 | **[2023](linha-do-tempo/2023)** | 160 | 52 | 53 | 53 | 1 |

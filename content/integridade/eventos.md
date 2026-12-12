@@ -1,6 +1,6 @@
 ---
 title: "🔎 Auditoria · o que mudou e quando"
-date: 2026-12-11
+date: 2026-12-12
 description: "Cada mudança de situação das conferências da auditoria, com data e hora"
 tags: [integridade]
 ---
@@ -9,12 +9,13 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*62 mudança(s) registrada(s) · página escrita em 11/12/2026 21:10*
+*63 mudança(s) registrada(s) · página escrita em 12/12/2026 07:21*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (24 KB)</a>
 
 | quando | conferência | o que mudou | detalhe |
 |---|---|---|---|
+| 12/12/2026 07:21 | Régua de linhas em todo o acervo | divergência em: ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido), ConsolidatedTradesEquities 10/12 (encolhido) → divergência em: ConsolidatedTradesEquities 08/12 (encolhido), ConsolidatedTradesEquities 09/12 (encolhido), ConsolidatedTradesEquities 10/12 (encolhido), ConsolidatedTradesEquities 11/12 (encolhido) | 2.606 arquivos de 68 tabelas medidos · 4 em alarme · 31 perda(s) definitiva(s) · 18 menor(es) que o normal já conferido(s) · 9 de tabelas não coletadas · 12/12/2026 às 07h21 |
 | 11/12/2026 14:31 | Grade M15 do MT5 | divergência em: IBOV → sem divergência | 0 barra(s) fora do lugar em 0 de 28 arquivos · medido em 11/12/2026 às 14h31 |
 | 11/12/2026 14:15 | Grade M15 do MT5 | sem divergência → divergência em: IBOV | 4 barra(s) fora do lugar em 1 de 28 arquivos · medido em 11/12/2026 às 14h15 |
 | 11/12/2026 10:15 | Selo de série · Séries viciadas | viciadas: BBDC4, BRAP4, CMIG4, ENEV3, GGBR4, ITSA4, ITUB4, LREN3, PETR3, RENT3, SANB11, TOTS3 → viciadas: BRAP4, ENEV3, ITSA4, LREN3, PETR3, SANB11, TOTS3 | Séries de ação com distorção conhecida no ajuste · 3.964 papéis catalogados · 7 com série viciada · 24 confiáveis pela nossa base ou pela B3 · 13 confiáveis com referência externa · 16 não conferidas |
@@ -74,7 +75,6 @@ Uma linha por **mudança de situação** de cada conferência. Nada é escrito q
 | 02/12/2026 10:23 | Conteúdo fora da curva | Passou a ser acompanhado: divergência em: Renewals | pregão 01/12/2026 · comparação com a mediana dos pregões de referência |
 | 02/12/2026 10:23 | Páginas sem data no cabeçalho | Passou a ser acompanhado: divergência em: autopsias/index.md, avisos/index.md, diario/index.md, historico.md, horarios/index.md, intraday/index.md, por-onde-comecar.md, posicionamento/index.md, sinais-topo-fundo/tutorial.md | 42 páginas vivas examinadas |
 | 02/12/2026 10:23 | Páginas declarando pregão que não existiu | Passou a ser acompanhado: divergência em: espectro/grandes-tombos.md | 42 páginas vivas examinadas · data declarada contra o calendário de pregões |
-| 02/12/2026 10:23 | Sinal de que o pregão aconteceu | Passou a ser acompanhado: sem divergência | pregão 01/12/2026 · 2 tabelas examinadas |
 
-_A página mostra as 60 mais recentes das 62; o registro inteiro está na planilha acima._
+_A página mostra as 60 mais recentes das 63; o registro inteiro está na planilha acima._
 

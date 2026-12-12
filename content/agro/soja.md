@@ -1,9 +1,9 @@
 ---
 title: "🌱 Soja · Soybeans (ZS, CBOT)"
-date: 2026-12-11
+date: 2026-12-12
 ---
 
-*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 08/12/2026 · página gerada em 11/12/2026 19:06*
+*USDA de 12/2026 · CONAB, safra 2025/26 · CFTC de 08/12/2026 · página gerada em 12/12/2026 07:20*
 
 Produção, consumo, estoque e quem está comprado ou vendido. Cada fonte mede uma coisa, numa
 frequência diferente, e cada medida é lida contra o próprio histórico.
@@ -21,23 +21,23 @@ frequência diferente, e cada medida é lida contra o próprio histórico.
 
 ## Na B3 — Minicontrato de Soja do CME Group · SJC
 
-*Dados da B3 de 10/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
+*Dados da B3 de 11/12/2026. Curva, base e valor do contrato estão explicados na [página do Agro](../agro/).*
 
-**US\$ 28,04** no vencimento mais próximo
-(29/12/2026, 19 dias), +0,20% no pregão.
-Posição em aberto somando todos os vencimentos: **5.363 contratos**
-(+1,4% no dia).
+**US\$ 27,87** no vencimento mais próximo
+(29/12/2026, 18 dias), -0,61% no pregão.
+Posição em aberto somando todos os vencimentos: **5.426 contratos**
+(+1,2% no dia).
 
 Cada contrato equivale a **450 unidades**, então um contrato vale hoje
-**US\$ 12.619**. É esse número que dimensiona risco, não
+**US\$ 12.542**. É esse número que dimensiona risco, não
 o ajuste.
 
 | Vencimento | Código | Dias | Ajuste | No dia | Em aberto | Valor do contrato |
 |---|---|---|---|---|---|---|
-| 29/12/2026 | SJCF27 | 19 | **US\$ 28,04** | +0,20% | 1.628 | US\$ 12.619 |
-| 25/02/2027 | SJCH27 | 77 | **US\$ 27,97** | +0,26% | 1.812 | US\$ 12.587 |
-| 29/04/2027 | SJCK27 | 140 | **US\$ 28,01** | +0,24% | 1.748 | US\$ 12.607 |
-| 29/06/2027 | SJCN27 | 201 | **US\$ 28,03** | +0,22% | 175 | US\$ 12.612 |
+| 29/12/2026 | SJCF27 | 18 | **US\$ 27,87** | -0,61% | 1.657 | US\$ 12.542 |
+| 25/02/2027 | SJCH27 | 76 | **US\$ 27,81** | -0,59% | 1.847 | US\$ 12.512 |
+| 29/04/2027 | SJCK27 | 139 | **US\$ 27,84** | -0,61% | 1.747 | US\$ 12.530 |
+| 29/06/2027 | SJCN27 | 200 | **US\$ 27,85** | -0,61% | 175 | US\$ 12.535 |
 
 
 A curva do minicontrato de Soja do CME Group está **plana** (-0,1% entre a ponta e o fim). Sem aperto nem folga precificados: o mercado não está pagando para ter agora nem para esperar.
@@ -47,18 +47,16 @@ A curva do minicontrato de Soja do CME Group está **plana** (-0,1% entre a pont
 
 | Vencimento | Dias | YK lá fora | Convertido | Ajuste na B3 | Diferença |
 |---|---|---|---|---|---|
-| 29/12/2026 | 19 | 1.269,50 | US\$ 27,99 | US\$ 28,04 | +0,20% |
-| 25/02/2027 | 77 | 1.265,50 | US\$ 27,90 | US\$ 27,97 | +0,26% |
-| 29/04/2027 | 140 | 1.267,75 | US\$ 27,95 | US\$ 28,01 | +0,24% |
-| 29/06/2027 | 201 | 1.268,50 | US\$ 27,97 | US\$ 28,03 | +0,22% |
+| 29/12/2026 | 18 | 1.264,25 | US\$ 27,87 | US\$ 27,87 | 0,00% |
+| 25/02/2027 | 76 | 1.261,25 | US\$ 27,81 | US\$ 27,81 | 0,00% |
+| 29/04/2027 | 139 | 1.263,00 | US\$ 27,84 | US\$ 27,84 | 0,00% |
+| 29/06/2027 | 200 | 1.263,50 | US\$ 27,86 | US\$ 27,85 | 0,00% |
 
 
 
-O contrato daqui negocia com **prêmio médio de 0,2%** contra a referência externa, e ele **não é uniforme**: o mais largo está em 25/02/2027 (0,3%) e o mais estreito em 29/12/2026 (0,2%).
+Os dois são **o mesmo preço** (diferença média de 0,00% entre todos os vencimentos). Isso não é coincidência nem oportunidade: este contrato da B3 é liquidado pelo preço de lá, e o que se negocia aqui é o preço de CME Group convertido de centavos de dólar por bushel para a unidade brasileira.
 
-**É aqui que mora a informação.** Esse prêmio é o preço que o mercado atribui à diferença entre o produto brasileiro e o padrão negociado lá fora: tipo, qualidade, local de entrega e custo de levar a mercadoria até o comprador internacional. Ele muda devagar, e é justamente por isso que serve de referência: quando se afasta do normal, ou mudou alguma coisa na oferta brasileira, ou alguém está pagando caro demais por um dos dois lados. Quem acompanha esse número ao longo do tempo tem uma régua; quem olha só o preço absoluto não tem.
-
-**Onde olhar primeiro:** 25/02/2027, o vencimento em que o produto daqui está mais barato contra o de fora (0,3% de prêmio). Isso não é sinal de compra — o prêmio pode ser justo, e normalmente é. Mas é ali que vale perguntar o que o mercado está precificando de diferente naquele mês, porque é a pergunta que o preço absoluto não faz.
+**A vantagem, aqui, não é de preço — é de acesso e de moeda.** Quem opera este contrato está comprando ou vendendo o mercado externo com liquidação em reais, sem conta lá fora e sem remessa. Quem procurar descolamento entre os dois para arbitrar vai achar só o custo da operação. O risco real é o cambial: o resultado vem em reais, e o dólar entra na conta inteiro.
 
 ## Fora do comum
 
