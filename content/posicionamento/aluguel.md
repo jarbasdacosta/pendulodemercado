@@ -4,7 +4,7 @@ date: 2026-12-12
 pregao: 2026-12-11
 ---
 
-*Dados da B3 de 11/12/2026 · atualizado em 12/12/2026 07:21*
+*Dados da B3 de 11/12/2026 · atualizado em 12/12/2026 08:41*
 
 Quem aposta que uma ação vai cair precisa vendê-la sem tê-la. Para isso, **aluga o papel de
 quem o tem**, vende no mercado, e mais adiante recompra para devolver. Se o preço caiu, ganha

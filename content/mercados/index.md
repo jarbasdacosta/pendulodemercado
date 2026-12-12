@@ -8,7 +8,7 @@ pregao: 2026-12-11
 
 > [!note] A que pregão se refere cada bloco
 >
-> **Internacional**: 2026-12-11 · **Ibovespa (fechamento oficial)**: 2026-12-11 · **Dólar (PTAX)**: 2026-12-11 · **Curva de juros**: 2026-12-11 · **O lado (painel de vantagem)**: 2026-12-11
+> **Internacional**: 2026-12-11 · **Ibovespa (fechamento oficial)**: 2026-12-11 · **Curva de juros**: 2026-12-11 · **O lado (painel de vantagem)**: 2026-12-11
 >
 > Blocos com datas diferentes é o normal: as bolsas lá fora negociam enquanto a B3 ainda não publicou o boletim do dia, e a PTAX sai no meio da tarde. O que não vale é comparar número de um com número de outro.
 
@@ -37,11 +37,10 @@ pregao: 2026-12-11
 | | último | dia | mês | ano | 360 dias |
 |---|---|---|---|---|---|
 | Ibovespa 🔴 | 165.174 pts | -0,24% | -7,39% | 2,51% | 1,66% |
-| Dólar (PTAX) 🟢 | R$ 5,7407 | 0,11% | 3,43% | 4,33% | 6,45% |
 | DI 2030 🔴 | 14,030% | -12 p.b. | 23 p.b. | 85 p.b. | 105 p.b. |
 | Dólar futuro (WDOF27) | 5.763,50 | — | — | — | — |
 
-<small>Ibovespa e DI pela série do MT5 (fecha em 2026-12-11); dólar pela PTAX do Banco Central em 2026-12-11, que é a taxa oficial e não tem salto de rolagem como o futuro contínuo. Juro em pontos-base, não em porcentagem de si mesmo: de 14,00% para 15,00% são 100 p.b., não “+7%”.</small>
+<small>Ibovespa e DI pela série do MT5 (fecha em 2026-12-11); dólar pela PTAX do Banco Central em None, que é a taxa oficial e não tem salto de rolagem como o futuro contínuo. Juro em pontos-base, não em porcentagem de si mesmo: de 14,00% para 15,00% são 100 p.b., não “+7%”.</small>
 
 **Curva de juros** · 42 vencimentos negociados em 2026-12-11
 
@@ -59,24 +58,7 @@ pregao: 2026-12-11
 
 ## Sincronia: Ibovespa, dólar e juro andam juntos?
 
-> [!example] 🟡 **bolsa cai e dólar sobe, juro em queda** em 2026-12-11
->
-> Ibovespa -0,24% · dólar +0,11% · juro -12 p.b.
->
-> Nos últimos 21 pregões, **10 de 21** dias tiveram os três em configuração coerente.
-
-| par | correlação (postos) | percentil histórico | Pearson | sem o dia mais influente |
-|---|---|---|---|---|
-| Ibovespa × dólar | **-0.318** | 78 | -0.448 | -0.202 |
-| Ibovespa × juro | **-0.689** | 26 | -0.733 | -0.618 |
-
-<small>⚠️ marca o par em que **um único dia carrega o número**: tirando aquele dia da janela, a correlação muda de patamar. Por isso o valor principal é o de postos (Spearman), que resiste a um ponto fora da curva, e o percentil é calculado contra ele. Vender “sincronia histórica” que na verdade é um pregão isolado seria estatística com cara de manchete.</small>
-
-> [!note] Desde 2026-10-26 (32 pregões): Ibovespa × dólar **-0.347** · Ibovespa × juro **-0.666**.
-> 
-> reeleição: Ibovespa -13,88%, dólar +8,8%, curva de DI +~260 p.b. em um dia, com circuit breaker.
-> 
-> **Para quem opera:** quando o elo com o dólar está fraco, usar o dólar como termômetro da bolsa é usar um termômetro desligado. O par com correlação mais forte é o que está mandando no período.
+> [!warning] Sem cálculo de sincronia: sem PTAX, nao calculo sincronia
 
 ## Internacional
 
@@ -200,9 +182,9 @@ Os índices publicados pela B3 no pregão de **11/12/2026**, na ordem do que mai
 
 > [!note] De que pregão é cada número deste bloco
 >
-> Rankings e mais negociadas: **nossa base até 10/12**. Oscilação do dia, aluguel e termo: **BDI de 11/12**. Os dois pregões são diferentes de propósito — o BDI sai depois do nosso fechamento.
+> Rankings e mais negociadas: **nossa base até 11/12**. Oscilação do dia, aluguel e termo: **BDI de 11/12**. Os dois pregões são diferentes de propósito — o BDI sai depois do nosso fechamento.
 >
-> Entram no ranking os 452 papéis com volume mediano acima de R$ 1.000.000 por dia (ação 206 · ETF/FII 160 · BDR 70 · unit 8 · outro 8).
+> Entram no ranking os 453 papéis com volume mediano acima de R$ 1.000.000 por dia (ação 206 · ETF/FII 160 · BDR 71 · unit 8 · outro 8).
 
 > [!warning] 1 papéis líquidos ficaram de fora dos rankings de período
 >
@@ -214,10 +196,10 @@ Os índices publicados pela B3 no pregão de **11/12/2026**, na ordem do que mai
 
 | período | desde | maiores altas | maiores baixas |
 |---|---|---|---|
-| dia | 09/12 · 190 papéis | **MBRF3** +5,0% · **AZUL3** +4,7% · **TUPY3** +2,0% | **AZEV3** -13,9% · **CSNA3** -8,5% · **ONCO3** -8,3% |
-| mês | 10/11 · 190 papéis | **HAPV3** +56,2% · **PCAR3** +54,3% · **ARML3** +40,6% | **ONCO3** -55,1% · **PMAM3** -48,0% · **BRKM5** -38,4% |
-| ano ⚠️ | 01/01 · 184 papéis | **AZEV3** +105,0% · **TASA4** +101,2% · **JSLG3** +97,0% | **AZEV4** -85,2% · **ONCO3** -83,8% · **BHIA3** -81,0% |
-| 360 dias ⚠️ | 15/12/2025 · 182 papéis | **AZEV3** +105,0% · **TASA4** +97,8% · **CBAV3** +77,7% | **AZEV4** -86,5% · **BHIA3** -80,3% · **ONCO3** -78,8% |
+| dia | 10/12 · 190 papéis | **AZEV4** +8,1% · **AZEV3** +7,0% · **YDUQ3** +5,6% | **ONCO3** -13,6% · **HAPV3** -10,4% · **CVCB3** -8,2% |
+| mês | 11/11 · 190 papéis | **PCAR3** +51,6% · **HAPV3** +28,5% · **FIQE3** +26,9% | **ONCO3** -56,8% · **PMAM3** -48,0% · **BRKM5** -41,4% |
+| ano ⚠️ | 01/01 · 184 papéis | **AZEV3** +119,4% · **TASA4** +99,4% · **JSLG3** +98,6% | **ONCO3** -86,0% · **AZEV4** -84,0% · **BHIA3** -81,0% |
+| 360 dias ⚠️ | 16/12/2025 · 182 papéis | **AZEV3** +128,5% · **TASA4** +95,6% · **CBAV3** +74,8% | **AZEV4** -84,8% · **ONCO3** -81,9% · **BHIA3** -80,1% |
 
 ### BDRs — separados de propósito
 
@@ -225,19 +207,19 @@ A variação de um BDR é a empresa lá fora multiplicada pelo dólar. É inform
 
 | período | desde | maiores altas | maiores baixas |
 |---|---|---|---|
-| dia | 09/12 · 69 papéis | **AVGO34** +6,1% · **JBSS32** +3,2% · **F1TN34** +3,1% | **CATP34** -7,4% · **BSLV39** -6,8% · **A1MT34** -6,5% |
-| mês | 10/11 · 68 papéis | **F1TN34** +50,0% · **P2AN34** +41,1% · **Z2SC34** +38,8% | **M2ST34** -44,9% · **IBIT39** -33,4% · **NVDC34** -24,1% |
-| ano ⚠️ | 01/01 · 64 papéis | **D1EL34** +175,6% · **P2AN34** +156,7% · **MUTC34** +155,7% | **M2ST34** -56,9% · **C2OI34** -54,0% · **STOC34** -51,7% |
-| 360 dias ⚠️ | 15/12/2025 · 64 papéis | **MUTC34** +218,9% · **D1EL34** +172,8% · **P2AN34** +160,8% | **M2ST34** -57,9% · **C2OI34** -56,2% · **STOC34** -51,7% |
+| dia | 10/12 · 70 papéis | **AVGO34** +7,2% · **MUTC34** +5,5% · **M1TA34** +5,1% | **D1EL34** -10,9% · **M2ST34** -7,5% · **D1DG34** -5,7% |
+| mês | 11/11 · 69 papéis | **F1TN34** +38,8% · **Z2SC34** +36,6% · **P2AN34** +31,4% | **M2ST34** -49,0% · **IBIT39** -35,4% · **C2OI34** -25,0% |
+| ano ⚠️ | 01/01 · 65 papéis | **MUTC34** +169,7% · **P2AN34** +146,0% · **D1EL34** +145,5% | **M2ST34** -60,1% · **C2OI34** -55,7% · **STOC34** -49,4% |
+| 360 dias ⚠️ | 16/12/2025 · 65 papéis | **MUTC34** +240,3% · **P2AN34** +147,8% · **D1EL34** +134,0% | **M2ST34** -62,2% · **C2OI34** -58,9% · **STOC34** -47,7% |
 
 ### ETFs e FIIs
 
 | período | desde | maiores altas | maiores baixas |
 |---|---|---|---|
-| dia | 09/12 · 135 papéis | **USDB11** +1,7% · **DOLX11** +1,7% · **LVBI11** +1,4% | **XBCI11** -5,6% · **BITH11** -4,3% · **HODL11** -4,2% |
-| mês | 10/11 · 135 papéis | **HIGH11** +5,8% · **USDB11** +3,8% · **DOLX11** +3,5% | **XBCI11** -49,8% · **COIN11** -34,0% · **HODL11** -33,6% |
-| ano ⚠️ | 01/01 · 127 papéis | **CHIP11** +19,5% · **VXXV11** +14,6% · **ISEN11** +12,8% | **TGAR11** -68,5% · **COIN11** -55,8% · **TRXF11** -49,0% |
-| 360 dias ⚠️ | 15/12/2025 · 124 papéis | **CHIP11** +24,5% · **VXXV11** +20,8% · **UTEC11** +15,2% | **TGAR11** -66,5% · **COIN11** -55,5% · **TRXF11** -49,5% |
+| dia | 10/12 · 136 papéis | **DIVS11** +3,9% · **CHIP11** +2,9% · **CPSH11** +2,0% | **SOLH11** -8,4% · **VGIR11** -5,9% · **HGRE11** -3,9% |
+| mês | 11/11 · 135 papéis | **USDB11** +4,0% · **DOLA11** +3,6% · **DOLX11** +3,5% | **XBCI11** -49,9% · **COIN11** -36,0% · **HODL11** -35,4% |
+| ano ⚠️ | 01/01 · 127 papéis | **CHIP11** +22,9% · **VXXV11** +14,6% · **ISEN11** +12,7% | **TGAR11** -68,8% · **COIN11** -56,8% · **SOLH11** -53,2% |
+| 360 dias ⚠️ | 16/12/2025 · 124 papéis | **CHIP11** +27,2% · **VXXV11** +20,8% · **UTEC11** +14,4% | **TGAR11** -66,9% · **COIN11** -57,8% · **SOLH11** -54,4% |
 
 <small>⚠️ marca a janela que atravessa 26/10, o pregão do circuit breaker: dos dois lados dessa data o mercado não é o mesmo, e a variação acumulada mistura os dois.</small>
 
@@ -245,12 +227,12 @@ A variação de um BDR é a empresa lá fora multiplicada pelo dólar. É inform
 
 | por volume financeiro | por número de negócios |
 |---|---|
-| **PETR4** <small>ação</small> R$ 1.586.690.925 | **INBR34** <small>BDR</small> 58.362 negócios |
-| **ITUB4** <small>ação</small> R$ 1.171.212.405 | **BBDC4** <small>ação</small> 50.234 negócios |
-| **VALE3** <small>ação</small> R$ 1.005.917.946 | **BBAS3** <small>ação</small> 50.144 negócios |
-| **BBAS3** <small>ação</small> R$ 907.690.965 | **MXRF11** <small>ETF/FII</small> 47.255 negócios |
-| **BPAC11** <small>unit</small> R$ 869.903.000 | **JBSS32** <small>BDR</small> 44.695 negócios |
-| **BBDC4** <small>ação</small> R$ 781.988.157 | **CSAN3** <small>ação</small> 42.551 negócios |
+| **PETR4** <small>ação</small> R$ 3.429.224.490 | **BOVA11** <small>ETF/FII</small> 77.068 negócios |
+| **VALE3** <small>ação</small> R$ 1.229.431.253 | **PETR4** <small>ação</small> 56.687 negócios |
+| **ABEV3** <small>ação</small> R$ 1.118.627.430 | **KNSC11** <small>ETF/FII</small> 50.131 negócios |
+| **ITUB4** <small>ação</small> R$ 743.090.295 | **MXRF11** <small>ETF/FII</small> 46.078 negócios |
+| **PRIO3** <small>ação</small> R$ 667.134.783 | **BBDC4** <small>ação</small> 40.459 negócios |
+| **BOVA11** <small>ETF/FII</small> R$ 614.208.017 | **VALE3** <small>ação</small> 40.053 negócios |
 
 <small>Aqui entra toda classe de ativo. Dinheiro negociado em BDR é fluxo real da B3: escondê-lo seria mentir sobre para onde o dinheiro foi, ainda que o papel acompanhe uma empresa de fora.</small>
 
@@ -322,12 +304,8 @@ A B3 publica o cupom cambial dela nos vencimentos longos: `DDIZ27` +5,88% · `DD
 
 ### Por que a diferença entre o futuro e a PTAX engana
 
-| ajuste do `WDOF27` contra a PTAX | **+0,428%** |
-|---|---|
-| carrego de verdade, nos 14 dias úteis que faltam para o vencimento | +0,413% |
-| **sobra, que não é carrego** | **+0,014%** |
-
-A sobra não é o mercado apostando em alta do dólar. A PTAX é fixada por volta das 13h; o ajuste do futuro sai no fechamento. São cinco horas de pregão entre uma medida e outra, e tudo que o dólar andou nesse intervalo aparece como se fosse prêmio.
+> [!note] Hoje não dá para medir esse pedaço
+> PTAX é de None e o boletim é de 2026-12-11. Comparar o ajuste de um dia com a PTAX de outro é exatamente o erro que esta seção existe para explicar, então o número não sai.
 
 ### Onde pode estar a vantagem, e o que não fazer
 
@@ -356,12 +334,12 @@ A sobra não é o mercado apostando em alta do dólar. A PTAX é fixada por volt
 
 | bloco | fonte | coletado |
 |---|---|---|
-| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 12/12 às 07:21 |
-| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 12/12 às 07:22 |
-| Dólar | Banco Central · PTAX de venda (série SGS 1) | 12/12 às 07:22 |
-| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 12/12 às 07:22 |
+| Internacional e commodities | Yahoo Finance · atraso de ~15 min, cotação revisável | 12/12 às 08:41 |
+| Ibovespa (fechamento) | B3 · Boletim Diário do Mercado | 12/12 às 08:43 |
+| Dólar | Banco Central · PTAX de venda (série SGS 1) | 12/12 às 08:43 |
+| Curva de juros | B3 · boletim, 43 vencimentos de DI1 | 12/12 às 08:43 |
 | Índices da B3 | B3 · acervo diário de índices | 12/12/2026 07:20 |
-| Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 12/12 às 07:22 |
+| Fluxo: rankings, aluguel e termo | B3 · Boletim Diário + nossa base COTAHIST ajustada | 12/12 às 08:45 |
 | O lado | medido sobre o painel do próprio site | 12/12 às 07:22 |
 
 Os horários em que cada página do site atualiza estão em [🕐 Quando este site atualiza](/horarios).
