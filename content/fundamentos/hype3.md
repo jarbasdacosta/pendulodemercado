@@ -1,14 +1,14 @@
 ---
 title: "📊 HYPE3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de HYPE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `HYPERA S.A.` · setor: Farmacêutico e Higiene*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 27/10/2026 às 19h16 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 27/10/2026 às 19h16 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 22,47 (10/12/2026) | Valor de mercado | R$ 15,8 bi |
-| P/L | 8,73 | P/VP | 1,07 |
-| EV/EBITDA | 7,45 | EV/EBIT | 8,41 |
-| P/EBIT | 6,22 | PSR | 1,75 |
-| P/Ativo | 0,60 | P/Capital de giro | 5,60 |
-| Dividend yield (pago em 12 meses) | 4,77% | LPA | R$ 2,57 |
+| Cotação | R$ 22,65 (11/12/2026) | Valor de mercado | R$ 15,9 bi |
+| P/L | 8,80 | P/VP | 1,08 |
+| EV/EBITDA | 7,50 | EV/EBIT | 8,46 |
+| P/EBIT | 6,27 | PSR | 1,77 |
+| P/Ativo | 0,61 | P/Capital de giro | 5,65 |
+| Dividend yield (pago em 12 meses) | 4,73% | LPA | R$ 2,57 |
 | VPA | R$ 20,98 | Margem bruta | 61,22% |
 | Margem EBIT | 28,19% | Margem líquida | 20,07% |
 | ROE | 12,27% | ROIC | 8,25% |

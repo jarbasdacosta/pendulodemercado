@@ -1,14 +1,14 @@
 ---
 title: "📊 MTSA4"
-date: 2026-12-11
-pregao: 2026-12-04
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MTSA4, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `METISA METALURGICA TIMBOENSE S.A.` · setor: Metalurgia e Siderurgia*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 08h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 04/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 08h07 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 04/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 40,11 (04/12/2026) | Valor de mercado | R$ 0,3 bi |
-| P/L | 11,84 | P/VP | 0,73 |
-| EV/EBITDA | 6,66 | EV/EBIT | 13,79 |
-| P/EBIT | 24,48 | PSR | 0,72 |
-| P/Ativo | 0,53 | P/Capital de giro | 0,91 |
-| Dividend yield (pago em 12 meses) | 4,48% | LPA | R$ 3,39 |
+| Cotação | R$ 39,77 (11/12/2026) | Valor de mercado | R$ 0,3 bi |
+| P/L | 11,74 | P/VP | 0,72 |
+| EV/EBITDA | 6,56 | EV/EBIT | 13,58 |
+| P/EBIT | 24,27 | PSR | 0,71 |
+| P/Ativo | 0,53 | P/Capital de giro | 0,90 |
+| Dividend yield (pago em 12 meses) | 4,52% | LPA | R$ 3,39 |
 | VPA | R$ 55,22 | Margem bruta | 19,84% |
 | Margem EBIT | 2,93% | Margem líquida | 6,06% |
 | ROE | 6,14% | ROIC | 2,87% |

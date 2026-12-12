@@ -1,7 +1,7 @@
 ---
 title: "📊 CRPG5 · CRPG6"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 aliases: [fundamentos/crpg6]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CRPG5, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `TRONOX PIGMENTOS DO BRASIL S.A.` · setor: Petroquímicos e Borracha*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h53 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h53 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,16 +40,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 7,90 (10/12/2026) | Valor de mercado | R$ 0,2 bi |
-| P/L | — | P/VP | 0,47 |
+| Cotação | R$ 7,40 (11/12/2026) | Valor de mercado | R$ 0,2 bi |
+| P/L | — | P/VP | 0,44 |
 | EV/EBITDA | — | EV/EBIT | — |
-| P/EBIT | — | PSR | 0,22 |
-| P/Ativo | 0,22 | P/Capital de giro | 0,80 |
+| P/EBIT | — | PSR | 0,21 |
+| P/Ativo | 0,21 | P/Capital de giro | 0,75 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −4,22 |
 | VPA | R$ 16,84 | Margem bruta | −4,52% |
 | Margem EBIT | −11,37% | Margem líquida | −11,82% |

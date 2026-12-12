@@ -9,7 +9,7 @@ tags: [integridade]
 
 Uma linha por **mudança de situação** de cada conferência. Nada é escrito quando nada muda, então esta lista é curta de propósito e cada linha é um acontecimento — o dia em que um problema nasceu ou foi embora. Estes eventos saíram da Linha do Tempo, que é o journal de mercado.
 
-*63 mudança(s) registrada(s) · página escrita em 12/12/2026 07:21*
+*63 mudança(s) registrada(s) · página escrita em 12/12/2026 08:17*
 
 <a href="eventos-auditoria.csv" target="_blank" download type="text/csv">⬇ Baixar o registro completo (24 KB)</a>
 

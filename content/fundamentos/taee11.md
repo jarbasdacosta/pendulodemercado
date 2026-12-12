@@ -1,7 +1,7 @@
 ---
 title: "📊 TAEE11 · TAEE3 · TAEE4"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 aliases: [fundamentos/taee3, fundamentos/taee4]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TAEE11, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.` · setor: Emp. Adm. Part. - Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 19h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 38,50 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 38,35 (11/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,01 | P/VP | 0,00 |
 | EV/EBITDA | 4,32 | EV/EBIT | 4,45 |
 | P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 10.573,53% | LPA | R$ 1.243,22 |
+| Dividend yield (pago em 12 meses) | 10.625,46% | LPA | R$ 1.243,22 |
 | VPA | R$ 7.958,28 | Margem bruta | 69,92% |
 | Margem EBIT | 74,45% | Margem líquida | 31,90% |
 | ROE | 15,62% | ROIC | 9,19% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 GFSA3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de GFSA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `GAFISA S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 31/03/2026 (1T26), entregue à CVM em 14/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 31/03/2026 (1T26), entregue à CVM em 14/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,12 +39,12 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 31/03/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 31/03/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 0,20 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 0,20 (11/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | — | P/VP | 0,00 |
 | EV/EBITDA | — | EV/EBIT | — |
 | P/EBIT | — | PSR | 0,00 |

@@ -1,14 +1,14 @@
 ---
 title: "📊 MOVI3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MOVI3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MOVIDA PARTICIPACOES SA` · setor: Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 27/10/2026 às 19h37 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 27/10/2026 às 19h37 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,42 (10/12/2026) | Valor de mercado | R$ 2,3 bi |
-| P/L | 18,46 | P/VP | 0,55 |
+| Cotação | R$ 5,43 (11/12/2026) | Valor de mercado | R$ 2,3 bi |
+| P/L | 18,49 | P/VP | 0,55 |
 | EV/EBITDA | 3,48 | EV/EBIT | 5,89 |
 | P/EBIT | 0,59 | PSR | 0,15 |
 | P/Ativo | 0,06 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 8,51% | LPA | R$ 0,29 |
+| Dividend yield (pago em 12 meses) | 8,50% | LPA | R$ 0,29 |
 | VPA | R$ 9,88 | Margem bruta | 36,67% |
 | Margem EBIT | 25,67% | Margem líquida | 0,83% |
 | ROE | 2,97% | ROIC | 10,35% |

@@ -1,14 +1,14 @@
 ---
 title: "📊 DIRR3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de DIRR3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `DIRECIONAL ENGENHARIA S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 18h12 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 18h12 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 8,69 (10/12/2026) | Valor de mercado | R$ 4,5 bi |
-| P/L | 5,45 | P/VP | 1,80 |
-| EV/EBITDA | 4,06 | EV/EBIT | 4,38 |
-| P/EBIT | 3,84 | PSR | 0,93 |
-| P/Ativo | 0,31 | P/Capital de giro | 0,90 |
-| Dividend yield (pago em 12 meses) | 21,89% | LPA | R$ 1,59 |
+| Cotação | R$ 8,75 (11/12/2026) | Valor de mercado | R$ 4,5 bi |
+| P/L | 5,49 | P/VP | 1,81 |
+| EV/EBITDA | 4,09 | EV/EBIT | 4,41 |
+| P/EBIT | 3,87 | PSR | 0,94 |
+| P/Ativo | 0,31 | P/Capital de giro | 0,91 |
+| Dividend yield (pago em 12 meses) | 21,74% | LPA | R$ 1,59 |
 | VPA | R$ 4,84 | Margem bruta | 41,08% |
 | Margem EBIT | 24,31% | Margem líquida | 17,13% |
 | ROE | 32,92% | ROIC | 21,53% |

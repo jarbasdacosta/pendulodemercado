@@ -1,14 +1,14 @@
 ---
 title: "📊 BIED3"
-date: 2026-12-11
-pregao: 2026-12-09
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BIED3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BIOMA EDUCAÇÃO S.A.` · setor: Emp. Adm. Part. - Educação*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h09 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 13/11/2026 às 18h09 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,64 (09/12/2026) | Valor de mercado | R$ 0,1 bi |
+| Cotação | R$ 2,21 (11/12/2026) | Valor de mercado | R$ 0,1 bi |
 | P/L | — | P/VP | — |
-| EV/EBITDA | 6,69 | EV/EBIT | — |
-| P/EBIT | — | PSR | 0,20 |
-| P/Ativo | 0,19 | P/Capital de giro | — |
+| EV/EBITDA | 6,08 | EV/EBIT | — |
+| P/EBIT | — | PSR | 0,17 |
+| P/Ativo | 0,16 | P/Capital de giro | — |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −1,94 |
 | VPA | R$ −0,08 | Margem bruta | 47,75% |
 | Margem EBIT | −4,71% | Margem líquida | −15,04% |

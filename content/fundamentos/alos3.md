@@ -1,14 +1,14 @@
 ---
 title: "📊 ALOS3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de ALOS3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `ALLOS S.A.` · setor: Emp. Adm. Part. - Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h11 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 18h11 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 26,86 (10/12/2026) | Valor de mercado | R$ 13,4 bi |
-| P/L | 12,21 | P/VP | 1,06 |
-| EV/EBITDA | 4,60 | EV/EBIT | 6,20 |
-| P/EBIT | 7,84 | PSR | 4,56 |
-| P/Ativo | 0,53 | P/Capital de giro | 5,33 |
-| Dividend yield (pago em 12 meses) | 12,34% | LPA | R$ 2,20 |
+| Cotação | R$ 27,16 (11/12/2026) | Valor de mercado | R$ 13,6 bi |
+| P/L | 12,35 | P/VP | 1,07 |
+| EV/EBITDA | 4,66 | EV/EBIT | 6,29 |
+| P/EBIT | 7,93 | PSR | 4,61 |
+| P/Ativo | 0,53 | P/Capital de giro | 5,39 |
+| Dividend yield (pago em 12 meses) | 12,20% | LPA | R$ 2,20 |
 | VPA | R$ 25,43 | Margem bruta | 73,54% |
 | Margem EBIT | 58,08% | Margem líquida | 37,30% |
 | ROE | 8,65% | ROIC | 11,28% |

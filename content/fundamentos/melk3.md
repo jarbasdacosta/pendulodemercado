@@ -1,14 +1,14 @@
 ---
 title: "📊 MELK3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MELK3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MELNICK DESENVOLVIMENTO IMOBILIÁRIO S.A.` · setor: Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h49 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h49 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,11 (10/12/2026) | Valor de mercado | R$ 0,4 bi |
-| P/L | 6,55 | P/VP | 0,39 |
-| EV/EBITDA | 8,24 | EV/EBIT | 8,74 |
-| P/EBIT | 3,99 | PSR | 0,39 |
-| P/Ativo | 0,15 | P/Capital de giro | 0,34 |
-| Dividend yield (pago em 12 meses) | 15,17% | LPA | R$ 0,32 |
+| Cotação | R$ 2,19 (11/12/2026) | Valor de mercado | R$ 0,4 bi |
+| P/L | 6,80 | P/VP | 0,41 |
+| EV/EBITDA | 8,38 | EV/EBIT | 8,89 |
+| P/EBIT | 4,14 | PSR | 0,40 |
+| P/Ativo | 0,16 | P/Capital de giro | 0,35 |
+| Dividend yield (pago em 12 meses) | 14,62% | LPA | R$ 0,32 |
 | VPA | R$ 5,40 | Margem bruta | 24,12% |
 | Margem EBIT | 9,76% | Margem líquida | 5,94% |
 | ROE | 5,97% | ROIC | 4,06% |

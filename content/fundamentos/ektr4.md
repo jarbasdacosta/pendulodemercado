@@ -1,14 +1,14 @@
 ---
 title: "📊 EKTR4"
-date: 2026-12-11
-pregao: 2026-12-04
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de EKTR4, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `ELEKTRO REDES S.A.` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 20/10/2026 às 18h46 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 04/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 20/10/2026 às 18h46 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,12 +39,12 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 04/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 34,80 (04/12/2026) | Valor de mercado | R$ 6,7 bi |
+| Cotação | R$ 34,80 (11/12/2026) | Valor de mercado | R$ 6,7 bi |
 | P/L | 9,25 | P/VP | 2,91 |
 | EV/EBITDA | 5,79 | EV/EBIT | 7,07 |
 | P/EBIT | 3,12 | PSR | 0,66 |

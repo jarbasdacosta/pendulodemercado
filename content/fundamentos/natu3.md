@@ -1,14 +1,14 @@
 ---
 title: "📊 NATU3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de NATU3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `NATURA COSMÉTICOS S.A.` · setor: Farmacêutico e Higiene*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h37 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h37 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,27 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 4,17 (11/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | — | P/VP | 0,00 |
 | EV/EBITDA | 1,87 | EV/EBIT | 3,67 |
 | P/EBIT | 0,01 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | −12,41% | LPA | R$ −1.587,39 |
+| Dividend yield (pago em 12 meses) | −12,71% | LPA | R$ −1.587,39 |
 | VPA | R$ 9.150,38 | Margem bruta | 65,38% |
 | Margem EBIT | 4,51% | Margem líquida | −10,31% |
 | ROE | −17,35% | ROIC | 3,92% |

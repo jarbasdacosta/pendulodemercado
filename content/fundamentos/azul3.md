@@ -1,14 +1,14 @@
 ---
 title: "📊 AZUL3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de AZUL3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `AZUL S.A.` · setor: Emp. Adm. Part. - Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 08h55 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 08h55 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,15 +39,15 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 11,37 (10/12/2026) | Valor de mercado | R$ 4,2 bi |
-| P/L | 33,56 | P/VP | — |
-| EV/EBITDA | 3,68 | EV/EBIT | 6,34 |
-| P/EBIT | 1,09 | PSR | 0,19 |
+| Cotação | R$ 11,79 (11/12/2026) | Valor de mercado | R$ 4,3 bi |
+| P/L | 34,80 | P/VP | — |
+| EV/EBITDA | 3,71 | EV/EBIT | 6,38 |
+| P/EBIT | 1,13 | PSR | 0,20 |
 | P/Ativo | 0,13 | P/Capital de giro | — |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ 0,34 |
 | VPA | R$ −15,33 | Margem bruta | 17,14% |

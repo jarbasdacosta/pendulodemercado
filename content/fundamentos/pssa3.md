@@ -1,13 +1,13 @@
 ---
 title: "📊 PSSA3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 ---
 
 *Razão social na CVM: `PORTO SEGURO S.A.` · setor: Seguradoras e Corretoras*
 
-*Balanço de 30/09/2026, entregue à CVM em 05/11/2026 às 06h46 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026, entregue à CVM em 05/11/2026 às 06h46 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#9c9c9c">Fora do modelo de Fleuriet</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">instituição financeira: o modelo Fleuriet e a dívida líquida não se aplicam</div></div>
 
@@ -16,10 +16,10 @@ tags: [fundamentos]
 
 | Indicador | Valor |
 |---|---|
-| Cotação | R$ 41,21 |
+| Cotação | R$ 41,15 |
 | Valor de mercado | R$ 26,1 bi |
 | P/VP | 1,56 |
-| P/L | 7,08 |
+| P/L | 7,07 |
 | ROE | 22,09% |
 | Dividend yield (pago em 12 meses) | 6,26% |
 

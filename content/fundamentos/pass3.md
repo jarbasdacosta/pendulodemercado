@@ -1,14 +1,14 @@
 ---
 title: "📊 PASS3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PASS3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `COMPASS GÁS E ENERGIA S.A.` · setor: Emp. Adm. Part. - Saneamento, Serv. Água e Gás*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 23h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 23h43 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 21,81 (10/12/2026) | Valor de mercado | R$ 15,5 bi |
-| P/L | 11,62 | P/VP | 2,36 |
-| EV/EBITDA | 5,44 | EV/EBIT | 7,33 |
-| P/EBIT | 3,90 | PSR | 1,03 |
-| P/Ativo | 0,44 | P/Capital de giro | 3,46 |
-| Dividend yield (pago em 12 meses) | 6,80% | LPA | R$ 1,88 |
+| Cotação | R$ 21,92 (11/12/2026) | Valor de mercado | R$ 15,6 bi |
+| P/L | 11,68 | P/VP | 2,37 |
+| EV/EBITDA | 5,45 | EV/EBIT | 7,35 |
+| P/EBIT | 3,92 | PSR | 1,04 |
+| P/Ativo | 0,45 | P/Capital de giro | 3,48 |
+| Dividend yield (pago em 12 meses) | 6,76% | LPA | R$ 1,88 |
 | VPA | R$ 9,24 | Margem bruta | 26,84% |
 | Margem EBIT | 26,45% | Margem líquida | 8,88% |
 | ROE | 20,32% | ROIC | 11,77% |

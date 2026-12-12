@@ -1,14 +1,14 @@
 ---
 title: "📊 BRST3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BRST3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A.` · setor: Telecomunicações*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 19h31 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 19h31 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 2,47 (10/12/2026) | Valor de mercado | R$ 1,1 bi |
-| P/L | 16,78 | P/VP | 0,67 |
-| EV/EBITDA | 3,59 | EV/EBIT | 10,75 |
-| P/EBIT | 4,20 | PSR | 0,58 |
-| P/Ativo | 0,22 | P/Capital de giro | 2,72 |
-| Dividend yield (pago em 12 meses) | 1,66% | LPA | R$ 0,15 |
+| Cotação | R$ 2,49 (11/12/2026) | Valor de mercado | R$ 1,1 bi |
+| P/L | 16,92 | P/VP | 0,67 |
+| EV/EBITDA | 3,61 | EV/EBIT | 10,78 |
+| P/EBIT | 4,24 | PSR | 0,59 |
+| P/Ativo | 0,22 | P/Capital de giro | 2,75 |
+| Dividend yield (pago em 12 meses) | 1,65% | LPA | R$ 0,15 |
 | VPA | R$ 3,70 | Margem bruta | 44,31% |
 | Margem EBIT | 13,81% | Margem líquida | 3,46% |
 | ROE | 3,97% | ROIC | 5,12% |

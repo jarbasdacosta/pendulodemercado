@@ -1,14 +1,14 @@
 ---
 title: "📊 BIOM3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BIOM3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BIOMM S.A.` · setor: Farmacêutico e Higiene*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/12/2026 às 18h05 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 03/12/2026 às 18h05 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres · ✂️ em efeito tesoura</div></div>
 
@@ -41,16 +41,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 5,25 (10/12/2026) | Valor de mercado | R$ 0,7 bi |
-| P/L | — | P/VP | 2,07 |
-| EV/EBITDA | 8,60 | EV/EBIT | 9,58 |
-| P/EBIT | 7,72 | PSR | 1,34 |
-| P/Ativo | 1,00 | P/Capital de giro | 5,52 |
+| Cotação | R$ 5,10 (11/12/2026) | Valor de mercado | R$ 0,7 bi |
+| P/L | — | P/VP | 2,01 |
+| EV/EBITDA | 8,40 | EV/EBIT | 9,36 |
+| P/EBIT | 7,50 | PSR | 1,30 |
+| P/Ativo | 0,97 | P/Capital de giro | 5,37 |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −0,04 |
 | VPA | R$ 2,54 | Margem bruta | 37,08% |
 | Margem EBIT | 17,35% | Margem líquida | −0,90% |

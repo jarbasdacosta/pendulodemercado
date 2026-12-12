@@ -1,14 +1,14 @@
 ---
 title: "📊 PFRM3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de PFRM3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `PROFARMA DISTRIB PROD FARMACEUTICOS S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 22h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 22h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 7,99 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 8,14 (11/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,01 | P/VP | 0,00 |
 | EV/EBITDA | 1,09 | EV/EBIT | 1,59 |
 | P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 8.064,01% | LPA | R$ 1.238,16 |
+| Dividend yield (pago em 12 meses) | 7.915,41% | LPA | R$ 1.238,16 |
 | VPA | R$ 12.119,34 | Margem bruta | 14,94% |
 | Margem EBIT | 3,65% | Margem líquida | 1,12% |
 | ROE | 10,22% | ROIC | 12,94% |

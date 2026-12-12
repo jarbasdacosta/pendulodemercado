@@ -1,14 +1,14 @@
 ---
 title: "📊 BMOB3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de BMOB3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BEMOBI MOBILE TECH S.A.` · setor: Comunicação e Informática*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h34 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h34 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 25,86 (10/12/2026) | Valor de mercado | R$ 2,1 bi |
-| P/L | 13,01 | P/VP | 2,16 |
-| EV/EBITDA | 6,77 | EV/EBIT | 9,34 |
-| P/EBIT | 10,76 | PSR | 1,07 |
-| P/Ativo | 0,99 | P/Capital de giro | 3,39 |
-| Dividend yield (pago em 12 meses) | 7,55% | LPA | R$ 1,99 |
+| Cotação | R$ 26,46 (11/12/2026) | Valor de mercado | R$ 2,1 bi |
+| P/L | 13,32 | P/VP | 2,21 |
+| EV/EBITDA | 6,95 | EV/EBIT | 9,59 |
+| P/EBIT | 11,01 | PSR | 1,09 |
+| P/Ativo | 1,01 | P/Capital de giro | 3,47 |
+| Dividend yield (pago em 12 meses) | 7,38% | LPA | R$ 1,99 |
 | VPA | R$ 11,96 | Margem bruta | 27,20% |
 | Margem EBIT | 9,93% | Margem líquida | 8,21% |
 | ROE | 16,62% | ROIC | 17,93% |

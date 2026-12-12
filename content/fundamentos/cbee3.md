@@ -1,14 +1,14 @@
 ---
 title: "📊 CBEE3"
-date: 2026-12-11
-pregao: 2026-11-30
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CBEE3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `AMPLA ENERGIA E SERVICOS S.A.` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 20h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 30/11/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 20h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Péssima · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo IV) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 30/11/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 7,57 (30/11/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 7,50 (11/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,01 | P/VP | 0,00 |
 | EV/EBITDA | 3,19 | EV/EBIT | 4,37 |
 | P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 4,52% | LPA | R$ 512,51 |
+| Dividend yield (pago em 12 meses) | 4,56% | LPA | R$ 512,51 |
 | VPA | R$ 22.092,06 | Margem bruta | 18,67% |
 | Margem EBIT | 12,47% | Margem líquida | 2,24% |
 | ROE | 2,32% | ROIC | 5,45% |

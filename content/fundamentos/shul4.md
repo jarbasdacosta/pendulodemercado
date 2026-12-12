@@ -1,14 +1,14 @@
 ---
 title: "📊 SHUL4"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de SHUL4, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `SCHULZ S.A.` · setor: Metalurgia e Siderurgia*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 11/11/2026 às 18h13 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,05 (10/12/2026) | Valor de mercado | R$ 1,4 bi |
-| P/L | 5,90 | P/VP | 0,90 |
-| EV/EBITDA | 4,22 | EV/EBIT | 6,58 |
-| P/EBIT | 7,45 | PSR | 0,76 |
-| P/Ativo | 0,46 | P/Capital de giro | 1,12 |
-| Dividend yield (pago em 12 meses) | 7,56% | LPA | R$ 0,69 |
+| Cotação | R$ 3,99 (11/12/2026) | Valor de mercado | R$ 1,4 bi |
+| P/L | 5,81 | P/VP | 0,89 |
+| EV/EBITDA | 4,15 | EV/EBIT | 6,47 |
+| P/EBIT | 7,34 | PSR | 0,75 |
+| P/Ativo | 0,45 | P/Capital de giro | 1,10 |
+| Dividend yield (pago em 12 meses) | 7,68% | LPA | R$ 0,69 |
 | VPA | R$ 4,48 | Margem bruta | 20,94% |
 | Margem EBIT | 10,25% | Margem líquida | 12,94% |
 | ROE | 15,34% | ROIC | 8,95% |

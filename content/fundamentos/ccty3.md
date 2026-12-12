@@ -1,14 +1,14 @@
 ---
 title: "📊 CCTY3"
-date: 2026-12-11
-pregao: 2026-11-30
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de CCTY3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 31/12/2025 (4T25), entregue à CVM em 13/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 30/11/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 31/12/2025 (4T25), entregue à CVM em 13/05/2026 (a CVM não publica a hora nos dados abertos) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 30/11/2026; contas de 12 meses até 31/12/2025.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 31/12/2025.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 4,15 (30/11/2026) | Valor de mercado | R$ 0,0 bi |
-| P/L | — | P/VP | 0,40 |
+| Cotação | R$ 4,00 (11/12/2026) | Valor de mercado | R$ 0,0 bi |
+| P/L | — | P/VP | 0,39 |
 | EV/EBITDA | — | EV/EBIT | — |
 | P/EBIT | — | PSR | — |
-| P/Ativo | 0,13 | P/Capital de giro | — |
+| P/Ativo | 0,12 | P/Capital de giro | — |
 | Dividend yield (pago em 12 meses) | 0,00% | LPA | R$ −15,76 |
 | VPA | R$ 10,38 | Margem bruta | — |
 | Margem EBIT | — | Margem líquida | — |

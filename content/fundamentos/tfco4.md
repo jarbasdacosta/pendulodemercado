@@ -1,14 +1,14 @@
 ---
 title: "📊 TFCO4"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TFCO4, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `TRACK & FIELD CO S.A.` · setor: Têxtil e Vestuário*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h57 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h57 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 9,04 (10/12/2026) | Valor de mercado | R$ 8,5 bi |
-| P/L | 39,30 | P/VP | 13,40 |
-| EV/EBITDA | 31,42 | EV/EBIT | 37,44 |
-| P/EBIT | 36,86 | PSR | 7,54 |
-| P/Ativo | 8,07 | P/Capital de giro | 17,72 |
+| Cotação | R$ 9,05 (11/12/2026) | Valor de mercado | R$ 8,5 bi |
+| P/L | 39,34 | P/VP | 13,42 |
+| EV/EBITDA | 31,45 | EV/EBIT | 37,48 |
+| P/EBIT | 36,90 | PSR | 7,55 |
+| P/Ativo | 8,08 | P/Capital de giro | 17,74 |
 | Dividend yield (pago em 12 meses) | 0,49% | LPA | R$ 0,23 |
 | VPA | R$ 0,67 | Margem bruta | 57,86% |
 | Margem EBIT | 20,46% | Margem líquida | 19,19% |

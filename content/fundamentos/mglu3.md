@@ -1,14 +1,14 @@
 ---
 title: "📊 MGLU3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MGLU3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MAGAZINE LUIZA S.A.` · setor: Comércio (Atacado e Varejo)*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 18h50 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 09/11/2026 às 18h50 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Insatisfatória · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo III) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 8,50 (10/12/2026) | Valor de mercado | R$ 6,6 bi |
-| P/L | — | P/VP | 0,59 |
-| EV/EBITDA | 3,24 | EV/EBIT | 5,81 |
-| P/EBIT | 3,94 | PSR | 0,17 |
-| P/Ativo | 0,18 | P/Capital de giro | 4,75 |
-| Dividend yield (pago em 12 meses) | 0,96% | LPA | R$ −0,01 |
+| Cotação | R$ 8,63 (11/12/2026) | Valor de mercado | R$ 6,7 bi |
+| P/L | — | P/VP | 0,60 |
+| EV/EBITDA | 3,27 | EV/EBIT | 5,87 |
+| P/EBIT | 4,00 | PSR | 0,18 |
+| P/Ativo | 0,18 | P/Capital de giro | 4,83 |
+| Dividend yield (pago em 12 meses) | 0,94% | LPA | R$ −0,01 |
 | VPA | R$ 14,40 | Margem bruta | 29,90% |
 | Margem EBIT | 4,38% | Margem líquida | −0,02% |
 | ROE | −0,06% | ROIC | 7,72% |

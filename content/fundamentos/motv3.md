@@ -1,14 +1,14 @@
 ---
 title: "📊 MOTV3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MOTV3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.` · setor: Emp. Adm. Part. - Serviços Transporte e Logística*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 18h11 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 18h11 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Excelente · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo I) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 15,91 (10/12/2026) | Valor de mercado | R$ 32,0 bi |
+| Cotação | R$ 15,90 (11/12/2026) | Valor de mercado | R$ 32,0 bi |
 | P/L | 5,27 | P/VP | 1,70 |
 | EV/EBITDA | 7,51 | EV/EBIT | 9,31 |
-| P/EBIT | 4,80 | PSR | 1,78 |
-| P/Ativo | 0,47 | P/Capital de giro | 4,20 |
+| P/EBIT | 4,80 | PSR | 1,77 |
+| P/Ativo | 0,47 | P/Capital de giro | 4,19 |
 | Dividend yield (pago em 12 meses) | 6,56% | LPA | R$ 3,02 |
 | VPA | R$ 9,37 | Margem bruta | 44,36% |
 | Margem EBIT | 37,00% | Margem líquida | 33,71% |

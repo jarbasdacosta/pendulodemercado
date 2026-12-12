@@ -1,14 +1,14 @@
 ---
 title: "📊 COCE5"
-date: 2026-12-11
-pregao: 2026-12-09
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de COCE5, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `CIA ENERGETICA DO CEARA - COELCE` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 20h16 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 09/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 28/10/2026 às 20h16 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#e76624">Muito ruim · Alavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo V) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,14 +39,14 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 09/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026. Valor de mercado aproximado: falta cotação de uma das classes.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 31,02 (09/12/2026) | Valor de mercado | R$ 2,7 bi |
-| P/L | 3,97 | P/VP | 0,46 |
-| EV/EBITDA | 3,88 | EV/EBIT | 4,94 |
+| Cotação | R$ 30,95 (11/12/2026) | Valor de mercado | R$ 2,7 bi |
+| P/L | 3,96 | P/VP | 0,46 |
+| EV/EBITDA | 3,88 | EV/EBIT | 4,93 |
 | P/EBIT | 1,40 | PSR | 0,27 |
 | P/Ativo | 0,15 | P/Capital de giro | — |
 | Dividend yield (pago em 12 meses) | 1,04% | LPA | R$ 7,82 |

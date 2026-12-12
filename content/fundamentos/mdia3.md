@@ -1,14 +1,14 @@
 ---
 title: "📊 MDIA3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MDIA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `M.DIAS BRANCO S.A. IND COM DE ALIMENTOS` · setor: Alimentos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 18h39 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 14,89 (10/12/2026) | Valor de mercado | R$ 5,0 bi |
-| P/L | 8,46 | P/VP | 0,58 |
-| EV/EBITDA | 3,93 | EV/EBIT | 6,67 |
-| P/EBIT | 8,35 | PSR | 0,48 |
-| P/Ativo | 0,37 | P/Capital de giro | 1,31 |
-| Dividend yield (pago em 12 meses) | 1,81% | LPA | R$ 1,76 |
+| Cotação | R$ 15,35 (11/12/2026) | Valor de mercado | R$ 5,2 bi |
+| P/L | 8,72 | P/VP | 0,60 |
+| EV/EBITDA | 4,08 | EV/EBIT | 6,93 |
+| P/EBIT | 8,61 | PSR | 0,50 |
+| P/Ativo | 0,38 | P/Capital de giro | 1,35 |
+| Dividend yield (pago em 12 meses) | 1,76% | LPA | R$ 1,76 |
 | VPA | R$ 25,68 | Margem bruta | 32,79% |
 | Margem EBIT | 5,77% | Margem líquida | 5,70% |
 | ROE | 6,86% | ROIC | 5,19% |

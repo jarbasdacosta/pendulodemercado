@@ -1,14 +1,14 @@
 ---
 title: "📊 TEND3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de TEND3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `CONSTRUTORA TENDA S.A.` · setor: Construção Civil, Mat. Constr. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 21h29 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 04/11/2026 às 21h29 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 14,55 (10/12/2026) | Valor de mercado | R$ 0,0 bi |
+| Cotação | R$ 14,86 (11/12/2026) | Valor de mercado | R$ 0,0 bi |
 | P/L | 0,00 | P/VP | 0,00 |
 | EV/EBITDA | 0,43 | EV/EBIT | 0,47 |
 | P/EBIT | 0,00 | PSR | 0,00 |
 | P/Ativo | 0,00 | P/Capital de giro | 0,00 |
-| Dividend yield (pago em 12 meses) | 8.434,32% | LPA | R$ 4.278,22 |
+| Dividend yield (pago em 12 meses) | 8.258,37% | LPA | R$ 4.278,22 |
 | VPA | R$ 12.446,83 | Margem bruta | 32,67% |
 | Margem EBIT | 14,80% | Margem líquida | 10,68% |
 | ROE | 34,37% | ROIC | 25,85% |

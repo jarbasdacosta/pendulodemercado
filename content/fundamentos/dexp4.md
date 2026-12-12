@@ -1,7 +1,7 @@
 ---
 title: "📊 DEXP4 · DEXP3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 aliases: [fundamentos/dexp3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de DEXP4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `DEXXOS PARTICIPAÇÕES S.A.` · setor: Emp. Adm. Part. - Sem Setor Principal*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h45 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 10/11/2026 às 18h45 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 6,84 (10/12/2026) | Valor de mercado | R$ 0,8 bi |
-| P/L | 3,36 | P/VP | 0,71 |
-| EV/EBITDA | 2,82 | EV/EBIT | 3,32 |
-| P/EBIT | 4,04 | PSR | 0,45 |
+| Cotação | R$ 6,74 (11/12/2026) | Valor de mercado | R$ 0,8 bi |
+| P/L | 3,38 | P/VP | 0,71 |
+| EV/EBITDA | 2,84 | EV/EBIT | 3,34 |
+| P/EBIT | 4,06 | PSR | 0,45 |
 | P/Ativo | 0,45 | P/Capital de giro | 0,92 |
-| Dividend yield (pago em 12 meses) | 7,39% | LPA | R$ 1,98 |
+| Dividend yield (pago em 12 meses) | 7,36% | LPA | R$ 1,98 |
 | VPA | R$ 9,44 | Margem bruta | 17,81% |
 | Margem EBIT | 11,14% | Margem líquida | 13,36% |
 | ROE | 20,98% | ROIC | 13,19% |

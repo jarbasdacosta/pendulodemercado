@@ -1,7 +1,7 @@
 ---
 title: "📊 GEPA4 · GEPA3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 aliases: [fundamentos/gepa3]
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de GEPA4, trimestre a trimestre"
@@ -9,7 +9,7 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 *Razão social na CVM: `RIO PARANAPANEMA ENERGIA S.A.` · setor: Energia Elétrica*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 20h29 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 12/11/2026 às 20h29 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#d28e05">Alto risco · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo VI) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -40,17 +40,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 33,00 (10/12/2026) | Valor de mercado | R$ 3,1 bi |
-| P/L | 16,93 | P/VP | 2,30 |
-| EV/EBITDA | 4,56 | EV/EBIT | 9,97 |
-| P/EBIT | 7,84 | PSR | 2,26 |
-| P/Ativo | 0,81 | P/Capital de giro | — |
-| Dividend yield (pago em 12 meses) | 23,74% | LPA | R$ 1,97 |
+| Cotação | R$ 34,00 (11/12/2026) | Valor de mercado | R$ 3,2 bi |
+| P/L | 17,26 | P/VP | 2,34 |
+| EV/EBITDA | 4,63 | EV/EBIT | 10,12 |
+| P/EBIT | 8,00 | PSR | 2,30 |
+| P/Ativo | 0,83 | P/Capital de giro | — |
+| Dividend yield (pago em 12 meses) | 23,28% | LPA | R$ 1,97 |
 | VPA | R$ 14,52 | Margem bruta | 33,83% |
 | Margem EBIT | 28,78% | Margem líquida | 13,34% |
 | ROE | 13,56% | ROIC | 11,91% |

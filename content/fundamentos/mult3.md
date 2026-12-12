@@ -1,14 +1,14 @@
 ---
 title: "📊 MULT3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de MULT3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `MULTIPLAN - EMPREEND IMOBILIARIOS S.A.` · setor: Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 29/10/2026 às 17h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 29/10/2026 às 17h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Estável</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,17 +39,17 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 27,68 (10/12/2026) | Valor de mercado | R$ 13,5 bi |
-| P/L | 8,75 | P/VP | 1,94 |
-| EV/EBITDA | 7,13 | EV/EBIT | 7,55 |
-| P/EBIT | 5,69 | PSR | 3,96 |
-| P/Ativo | 0,98 | P/Capital de giro | 11,31 |
-| Dividend yield (pago em 12 meses) | 3,58% | LPA | R$ 3,16 |
+| Cotação | R$ 28,12 (11/12/2026) | Valor de mercado | R$ 13,8 bi |
+| P/L | 8,88 | P/VP | 1,97 |
+| EV/EBITDA | 7,22 | EV/EBIT | 7,64 |
+| P/EBIT | 5,78 | PSR | 4,02 |
+| P/Ativo | 1,00 | P/Capital de giro | 11,49 |
+| Dividend yield (pago em 12 meses) | 3,53% | LPA | R$ 3,16 |
 | VPA | R$ 14,24 | Margem bruta | 82,10% |
 | Margem EBIT | 69,60% | Margem líquida | 45,25% |
 | ROE | 22,23% | ROIC | 13,77% |

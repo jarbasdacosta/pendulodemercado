@@ -1,14 +1,14 @@
 ---
 title: "📊 DASA3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavancagem de DASA3, trimestre a trimestre"
 ---
 
 *Razão social na CVM: `DIAGNOSTICOS DA AMERICA S.A.` · setor: Serviços Médicos*
 
-*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 19h32 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026 (3T26), entregue à CVM em 05/11/2026 às 19h32 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#00a888">Sólida · Desalavancando</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">estrutura financeira de Fleuriet (tipo II) · processo de alavancagem em 4 trimestres</div></div>
 
@@ -39,16 +39,16 @@ description: "Balanço, DRE e DFC pelo modelo Fleuriet, efeito tesoura e alavanc
 
 ## Indicadores
 
-*Cotação do pregão de 10/12/2026; contas de 12 meses até 30/09/2026.*
+*Cotação do pregão de 11/12/2026; contas de 12 meses até 30/09/2026.*
 
 
 | Indicador | Valor | Indicador | Valor |
 |---|---|---|---|
-| Cotação | R$ 3,00 (10/12/2026) | Valor de mercado | R$ 3,7 bi |
+| Cotação | R$ 2,99 (11/12/2026) | Valor de mercado | R$ 3,7 bi |
 | P/L | — | P/VP | 0,53 |
-| EV/EBITDA | 5,67 | EV/EBIT | 14,68 |
-| P/EBIT | 6,24 | PSR | 0,41 |
-| P/Ativo | 0,21 | P/Capital de giro | 2,20 |
+| EV/EBITDA | 5,66 | EV/EBIT | 14,66 |
+| P/EBIT | 6,22 | PSR | 0,41 |
+| P/Ativo | 0,21 | P/Capital de giro | 2,19 |
 | Dividend yield (pago em 12 meses) | 0,20% | LPA | R$ −0,67 |
 | VPA | R$ 5,64 | Margem bruta | 30,46% |
 | Margem EBIT | 6,55% | Margem líquida | −9,08% |

@@ -1,13 +1,13 @@
 ---
 title: "📊 BAZA3"
-date: 2026-12-11
-pregao: 2026-12-10
+date: 2026-12-12
+pregao: 2026-12-11
 tags: [fundamentos]
 ---
 
 *Razão social na CVM: `BCO AMAZONIA S.A.` · setor: Bancos*
 
-*Balanço de 30/09/2026, entregue à CVM em 16/11/2026 às 18h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 10/12/2026 · página gerada em 11/12/2026 08:56*
+*Balanço de 30/09/2026, entregue à CVM em 16/11/2026 às 18h30 (hora do sistema de entregas da CVM) · cotação: fechamento do pregão de 11/12/2026 · página gerada em 12/12/2026 08:17*
 
 <div style="margin:1.2rem 0 1.4rem 0"><div style="font-size:3rem;font-weight:800;line-height:1.1;color:#9c9c9c">Fora do modelo de Fleuriet</div><div style="color:#9c9c9c;font-size:1rem;margin-top:.3rem">instituição financeira: o modelo Fleuriet e a dívida líquida não se aplicam</div></div>
 
@@ -16,7 +16,7 @@ tags: [fundamentos]
 
 | Indicador | Valor |
 |---|---|
-| Cotação | R$ 59,95 |
+| Cotação | R$ 59,96 |
 | Valor de mercado | R$ 3,4 bi |
 | P/VP | 0,83 |
 | P/L | 5,51 |
